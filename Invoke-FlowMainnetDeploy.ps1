@@ -78,7 +78,7 @@ function Invoke-FlowMainnetDeploy {
             Write-FlowLine "`n+-----------------------------------------------------------------------+" Yellow $ScrollDelayMs
             Write-FlowLine "| [FLOW EVM PRE-FLIGHT COMPLETE] Ready for live Chain ID 747 broadcast. |" Yellow $ScrollDelayMs
             Write-FlowLine "| To sign with $NodeId and deploy live on Flow EVM:  |" White $ScrollDelayMs
-            Write-FlowLine "|   Invoke-FlowMainnetDeploy -ConfirmMainnetBroadcast -AutoPushReceipt  |" Cyan $ScrollDelayMs
+            Write-FlowLine "|   Invoke-FlowMainnetDeploy -AutoPushReceipt  |" Cyan $ScrollDelayMs
             Write-FlowLine "+-----------------------------------------------------------------------+" Yellow $ScrollDelayMs
         }
         else {
