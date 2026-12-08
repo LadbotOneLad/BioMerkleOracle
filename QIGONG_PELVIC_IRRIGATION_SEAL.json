@@ -1,0 +1,25 @@
+{
+    "Timestamp":  "2026-12-08T23:17:02.013+11:00",
+    "Entity":  "RobDoe Pty TLD",
+    "Conduit":  "Crown (GV-20) -\u003e Throat (CV-22) -\u003e Diaphragm (CV-12) -\u003e Lower Dantian (CV-6) -\u003e Pelvic Walls (CV-1)",
+    "Hydrodynamics":  {
+                          "Flow_Regime":  "Laminar",
+                          "Reynolds_Number":  1420,
+                          "Irrigation_Efficiency":  "100%"
+                      },
+    "Aerodynamics":  {
+                         "Breath_Cycle_Sec":  12,
+                         "Frequency_Hz":  0.0833,
+                         "Diaphragm_Piston_Ratio":  0.88
+                     },
+    "Trinity_Domain_Root":  "0x0248ea5fb99e7fdddc69074ffcbbb1030df90619d1d45ce46a58c2301a130d18",
+    "Channel_SHA256":  "0x3a5b1140690f29e1d24290d1416cdea30cdfc2f2dc911a19f5eb81d89f91090a",
+    "Master_Irrigation_Seal":  "0x0be6a87c3cdc397a4ba047d45323c992904da5cc0d28a3d5b248cf22ab7e287a",
+    "Gate_Sequence":  [
+                          "GV-20 | Crown Aperture (Baihui) | Aero Intake: 7.83 Hz Open Sky | Open the crown at Baihui. Cool aerodynamic intake enters like clear mountain mist, softening the scalp and cranial sutures.",
+                          "CV-22 | Throat \u0026 Thoracic Inlet | Laminar Drop: Re 1420 Smooth | Relax the jaw and tongue to the upper palate. The current descends smoothly down the throat without friction or resistance.",
+                          "CV-12 | Diaphragm \u0026 Middle Dantian | Aero Compression: 88% Piston | On the long slow exhale, the thoracic diaphragm descends like a hydraulic piston, pressuring warm Qi down into the abdominal cavity.",
+                          "CV-6 | Lower Dantian Sea of Qi | Hydro Reservoir: 100% Irrigation | Water irrigates the lower Dantian and Mingmen gate, nourishing the kidneys, lumbar fascia, and deep core channels.",
+                          "CV-1 | Pelvic Walls \u0026 Huiyin Bowl | Pelvic Seal: Balanced Elasticity | The hydro aerodynamic current settles evenly across the pelvic walls and Huiyin floor. Deep roots anchored, pressure balanced, channels clear."
+                      ]
+}
