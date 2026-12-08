@@ -1,15 +1,27 @@
 {
-    "schema":  "TETRAD_7CIRCLE_HEXAGONAL_SCHEMA_v2.0.0",
-    "timestamp_local":  "2026-12-08T22:21:24+11:00",
-    "timestamp_utc":  "2026-12-08T11:21:24Z",
-    "upstream_source":  "VPN_DNS_IPFS_WUSHU_OBFUSCATION.json",
-    "upstream_network_seal":  "0x638534c3106648276ad05164750b2a3cc845bdc76d1e8a13f7fc4b4120276d48",
-    "merkle_roots":  {
-                         "tetrad_root":  "0x4f1b732c72786025866640972b886d25aecfb4bf5753fff5d001b7a23f1030b3",
-                         "clock_train_root":  "0x423df47ba70fd0204d585e3840b8ad848744802275c5fc58dacf4e02b3af9fae",
-                         "seven_circle_root":  "0x9292c7546686eaaccfe0e02bcc6cd5fe25dc53a8a6b3c7b6f6b86d3dae69a6a9",
-                         "master_schema_seal":  "0xfbff7d412055ca811e3f85d616fb07bfd5390594fdc27ccd581499c8149cd327"
+    "schema":  "TETRAD_7CIRCLE_GENESIS_KDP_ORACLE_v2.1.0",
+    "timestamp_local":  "2026-12-08T22:36:50+11:00",
+    "timestamp_utc":  "2026-12-08T11:36:50Z",
+    "genesis_mint":  {
+                         "genesis_mint_root":  "0xece7d5acd361c226fac6f9b3b1138a7fa965eecc7c3d83ba6d5bde627811bc3e",
+                         "authority_bridge":  "0xf58f29f0ed5dd0d2239f4240e7c59200c2c8b200c1daba3c356f8860850238f4",
+                         "upstream_source":  "VPN_DNS_IPFS_WUSHU_OBFUSCATION.json",
+                         "upstream_seal":  "0x638534c3106648276ad05164750b2a3cc845bdc76d1e8a13f7fc4b4120276d48",
+                         "genesis_mint_seal":  "0x774ed945542efe5b1f94d236cc8d90a09bf90e10be77807d9215df044550c717"
                      },
+    "kdp_royalties":  {
+                          "asin":  "B0-GENESIS-KDP",
+                          "currency":  "AUD",
+                          "units_sold":  1,
+                          "list_price_aud":  14.99,
+                          "royalty_rate":  0.7,
+                          "printing_cost_aud":  0,
+                          "net_unit_royalty_aud":  10.493,
+                          "total_royalty_aud":  10.49,
+                          "kdp_royalty_seal":  "0x81b94b5dd2e99c522ff987249d46deac33f322832ffed07e46d19134ee03c6d9"
+                      },
+    "duality_mode":  "DIRECT_PHASE_ALPHA (+1)",
+    "tetrad_merkle_root":  "0xad1aa0aa7cffafc6992f6360d2f58b88941c23e95331ecc5be4feb6cd767a824",
     "tetrad_foundations":  [
                                {
                                    "quadrant":  1,
@@ -20,7 +32,8 @@
                                    "ion_channel":  "Na+",
                                    "system_pillar":  "Identity",
                                    "tolerance_ref":  0.034,
-                                   "quadrant_seal":  "0x59b2d4f6d1ed380541b80a6a6adf8fb339f3845e4c3b6e7fc21649d7fd06f079"
+                                   "polarity_sign":  1,
+                                   "quadrant_seal":  "0xe838ff45278d5d5460a1cee774286523e79837d67143ee6b1b6366393c5f2c5d"
                                },
                                {
                                    "quadrant":  2,
@@ -31,7 +44,8 @@
                                    "ion_channel":  "K+",
                                    "system_pillar":  "Network",
                                    "tolerance_ref":  0.052,
-                                   "quadrant_seal":  "0x7b0047a2cb6d7b69e4f34e0ee6bb7fb67c76a77949a87d65316c2f705a3628a9"
+                                   "polarity_sign":  1,
+                                   "quadrant_seal":  "0xfeb31871bd360ece880c1a7e608793ff5a90df49b6b80945b41bffe0bad38d97"
                                },
                                {
                                    "quadrant":  3,
@@ -42,7 +56,8 @@
                                    "ion_channel":  "Ca2+",
                                    "system_pillar":  "Silicon",
                                    "tolerance_ref":  0.075,
-                                   "quadrant_seal":  "0xe74d7803a5066f05c33f92109f952e8ee96fb5aa04f5045decd1f5a73d6e609c"
+                                   "polarity_sign":  1,
+                                   "quadrant_seal":  "0x74adaae75d07d145d80cf695aca5f836b4430155c500a146ea2632d9948e704c"
                                },
                                {
                                    "quadrant":  4,
@@ -53,7 +68,8 @@
                                    "ion_channel":  "Cl-",
                                    "system_pillar":  "Memory",
                                    "tolerance_ref":  0.15,
-                                   "quadrant_seal":  "0xe9dc57a8e148e1dd45b0a8f7190cf8dd841ae48bccbfe4a4f6c227a111e308a1"
+                                   "polarity_sign":  1,
+                                   "quadrant_seal":  "0xece2e376f0610622f6383f0b2dbcb08c98c013cd1bf2d059e5e49c3c55fe4b01"
                                }
                            ],
     "grid_inverter_control":  {
@@ -61,13 +77,9 @@
                                   "measured_hz":  50.02,
                                   "freq_deviation_hz":  0.02,
                                   "df_dt":  0.005,
-                                  "kf_inertia":  12,
-                                  "kp_droop":  25,
                                   "power_injection_mw":  -0.56,
-                                  "wobble_band_hz":  0.052,
-                                  "within_wobble_band":  true,
-                                  "pll_lock_state":  "PHASE_LOCKED_WITHIN_0.052",
-                                  "sampling_divisor":  7200,
+                                  "grid_state":  "PHASE_LOCKED_WITHIN_0.052",
+                                  "clock_merkle_root":  "0x7e34bd6ccf50c2f54862e6de4d08ae0354caa513cd30397a48fe5bd7c6a570d8",
                                   "clock_train_24":  [
                                                          {
                                                              "step":  1,
@@ -75,8 +87,7 @@
                                                              "tau_sec":  0.00013889,
                                                              "arc_deg":  15,
                                                              "theta_rad":  0.043651,
-                                                             "cos_phi":  0.999047,
-                                                             "sin_phi":  0.043637
+                                                             "step_seal":  "0xac6c77056f6712d6621bf8b49d5b8f8decfa28225c50ef45f073f9c69699fddf"
                                                          },
                                                          {
                                                              "step":  2,
@@ -84,8 +95,7 @@
                                                              "tau_sec":  0.00027778,
                                                              "arc_deg":  30,
                                                              "theta_rad":  0.087302,
-                                                             "cos_phi":  0.996192,
-                                                             "sin_phi":  0.087191
+                                                             "step_seal":  "0xd3e4f566f34aced7f64e9d74328ffc22096edffb435a102ccee91d9c04fd320e"
                                                          },
                                                          {
                                                              "step":  3,
@@ -93,8 +103,7 @@
                                                              "tau_sec":  0.00041667,
                                                              "arc_deg":  45,
                                                              "theta_rad":  0.130953,
-                                                             "cos_phi":  0.991438,
-                                                             "sin_phi":  0.130579
+                                                             "step_seal":  "0x0d35aea258619a4b4d6df60d6e5fc4909e6da8b2155d3b15a54bc43bfbcc4316"
                                                          },
                                                          {
                                                              "step":  4,
@@ -102,8 +111,7 @@
                                                              "tau_sec":  0.00055556,
                                                              "arc_deg":  60,
                                                              "theta_rad":  0.174604,
-                                                             "cos_phi":  0.984795,
-                                                             "sin_phi":  0.173718
+                                                             "step_seal":  "0x172a454f105087cba565559fbe48c663443c36289b35e6ab55eb9f25f9ecdc92"
                                                          },
                                                          {
                                                              "step":  5,
@@ -111,8 +119,7 @@
                                                              "tau_sec":  0.00069444,
                                                              "arc_deg":  75,
                                                              "theta_rad":  0.218252,
-                                                             "cos_phi":  0.976277,
-                                                             "sin_phi":  0.216523
+                                                             "step_seal":  "0x1f678029c88069eb8006ff3226a8bb708f9620f5121f6710896dada5a462d461"
                                                          },
                                                          {
                                                              "step":  6,
@@ -120,8 +127,7 @@
                                                              "tau_sec":  0.00083333,
                                                              "arc_deg":  90,
                                                              "theta_rad":  0.261903,
-                                                             "cos_phi":  0.965899,
-                                                             "sin_phi":  0.258919
+                                                             "step_seal":  "0x2ba12be23dc6160d8b51fdd14e495c3918505ed0bb61360599c4113293c58af6"
                                                          },
                                                          {
                                                              "step":  7,
@@ -129,8 +135,7 @@
                                                              "tau_sec":  0.00097222,
                                                              "arc_deg":  105,
                                                              "theta_rad":  0.305554,
-                                                             "cos_phi":  0.95368,
-                                                             "sin_phi":  0.300822
+                                                             "step_seal":  "0x87d99a0704157754e85169574775df82faa6199d4da99003e86fc7c3c451b4f4"
                                                          },
                                                          {
                                                              "step":  8,
@@ -138,8 +143,7 @@
                                                              "tau_sec":  0.00111111,
                                                              "arc_deg":  120,
                                                              "theta_rad":  0.349205,
-                                                             "cos_phi":  0.939645,
-                                                             "sin_phi":  0.342151
+                                                             "step_seal":  "0x02db8bb76c532dc2ab5f50e5e5c8d046d2e9ba01d47414be544b910d8fe0afed"
                                                          },
                                                          {
                                                              "step":  9,
@@ -147,8 +151,7 @@
                                                              "tau_sec":  0.00125,
                                                              "arc_deg":  135,
                                                              "theta_rad":  0.392856,
-                                                             "cos_phi":  0.923819,
-                                                             "sin_phi":  0.382828
+                                                             "step_seal":  "0xc1d9e3cdf5ccc908718fcd8d54374d70f4b0e9392363ed4c1b644c081c465b2b"
                                                          },
                                                          {
                                                              "step":  10,
@@ -156,8 +159,7 @@
                                                              "tau_sec":  0.00138889,
                                                              "arc_deg":  150,
                                                              "theta_rad":  0.436507,
-                                                             "cos_phi":  0.906234,
-                                                             "sin_phi":  0.422777
+                                                             "step_seal":  "0x90ee9fc1e64988a4008b922277f290bb8c44209313180683b4de7285c19c1370"
                                                          },
                                                          {
                                                              "step":  11,
@@ -165,8 +167,7 @@
                                                              "tau_sec":  0.00152778,
                                                              "arc_deg":  165,
                                                              "theta_rad":  0.480158,
-                                                             "cos_phi":  0.886922,
-                                                             "sin_phi":  0.461919
+                                                             "step_seal":  "0x33b7918d45bebee1f21a34f188f86c38678e3e35e2d797a42a441645cd1e1d4e"
                                                          },
                                                          {
                                                              "step":  12,
@@ -174,8 +175,7 @@
                                                              "tau_sec":  0.00166667,
                                                              "arc_deg":  180,
                                                              "theta_rad":  0.523809,
-                                                             "cos_phi":  0.86592,
-                                                             "sin_phi":  0.500182
+                                                             "step_seal":  "0x524587983973744a58650c24b8c718c7f4b030b48668e5cbf4a60e2623b031e8"
                                                          },
                                                          {
                                                              "step":  13,
@@ -183,8 +183,7 @@
                                                              "tau_sec":  0.00180556,
                                                              "arc_deg":  195,
                                                              "theta_rad":  0.56746,
-                                                             "cos_phi":  0.843269,
-                                                             "sin_phi":  0.537492
+                                                             "step_seal":  "0xf766113da7da0baedc9169df7ee41188f887d3072fba02ab0c1cf7fbf0fab2da"
                                                          },
                                                          {
                                                              "step":  14,
@@ -192,8 +191,7 @@
                                                              "tau_sec":  0.00194444,
                                                              "arc_deg":  210,
                                                              "theta_rad":  0.611108,
-                                                             "cos_phi":  0.819013,
-                                                             "sin_phi":  0.573775
+                                                             "step_seal":  "0x219d4a5564c32df6a0b06f5ab1352b067026eb43b90648766bf93e2ed489c1ac"
                                                          },
                                                          {
                                                              "step":  15,
@@ -201,8 +199,7 @@
                                                              "tau_sec":  0.00208333,
                                                              "arc_deg":  225,
                                                              "theta_rad":  0.654759,
-                                                             "cos_phi":  0.793195,
-                                                             "sin_phi":  0.608968
+                                                             "step_seal":  "0x789cf82d401f63d8b87014523669c70346725b88bdabf64bb92d1a5ef2f7130c"
                                                          },
                                                          {
                                                              "step":  16,
@@ -210,8 +207,7 @@
                                                              "tau_sec":  0.00222222,
                                                              "arc_deg":  240,
                                                              "theta_rad":  0.69841,
-                                                             "cos_phi":  0.765866,
-                                                             "sin_phi":  0.643001
+                                                             "step_seal":  "0x6d234214857686186ccbf3405e13e290f3aa34419abb26352b6b5ef330650168"
                                                          },
                                                          {
                                                              "step":  17,
@@ -219,8 +215,7 @@
                                                              "tau_sec":  0.00236111,
                                                              "arc_deg":  255,
                                                              "theta_rad":  0.742061,
-                                                             "cos_phi":  0.737077,
-                                                             "sin_phi":  0.675808
+                                                             "step_seal":  "0x6805cc43ab2398259dc65658889e0c04e88746a55ab990b17a87772818e85590"
                                                          },
                                                          {
                                                              "step":  18,
@@ -228,8 +223,7 @@
                                                              "tau_sec":  0.0025,
                                                              "arc_deg":  270,
                                                              "theta_rad":  0.785712,
-                                                             "cos_phi":  0.706885,
-                                                             "sin_phi":  0.707329
+                                                             "step_seal":  "0x259c0d62ff151422064cbb37777c9f56606cab5771fdf197dff4a9775faf15f5"
                                                          },
                                                          {
                                                              "step":  19,
@@ -237,8 +231,7 @@
                                                              "tau_sec":  0.00263889,
                                                              "arc_deg":  285,
                                                              "theta_rad":  0.829363,
-                                                             "cos_phi":  0.675346,
-                                                             "sin_phi":  0.737501
+                                                             "step_seal":  "0xb053d7aa5bb76585a8cb2638b5c9020478fd7c6db4256ea52ff2f752b86f9d9e"
                                                          },
                                                          {
                                                              "step":  20,
@@ -246,8 +239,7 @@
                                                              "tau_sec":  0.00277778,
                                                              "arc_deg":  300,
                                                              "theta_rad":  0.873014,
-                                                             "cos_phi":  0.64252,
-                                                             "sin_phi":  0.766269
+                                                             "step_seal":  "0x3f480332217ebab4f54622019362fcaaf2a06ed8627b7c5f3beee28878b42e84"
                                                          },
                                                          {
                                                              "step":  21,
@@ -255,8 +247,7 @@
                                                              "tau_sec":  0.00291667,
                                                              "arc_deg":  315,
                                                              "theta_rad":  0.916665,
-                                                             "cos_phi":  0.60847,
-                                                             "sin_phi":  0.793577
+                                                             "step_seal":  "0xb6d606aa08dc690197fdea89229edca0d4e12d6c8f6c361cb7d7f5a202c9b6e8"
                                                          },
                                                          {
                                                              "step":  22,
@@ -264,8 +255,7 @@
                                                              "tau_sec":  0.00305556,
                                                              "arc_deg":  330,
                                                              "theta_rad":  0.960316,
-                                                             "cos_phi":  0.573261,
-                                                             "sin_phi":  0.819373
+                                                             "step_seal":  "0x3a755f161debd6646abdf0fbeffc9d063c5256152cc33bbe7aab0e93a45ad492"
                                                          },
                                                          {
                                                              "step":  23,
@@ -273,8 +263,7 @@
                                                              "tau_sec":  0.00319444,
                                                              "arc_deg":  345,
                                                              "theta_rad":  1.003964,
-                                                             "cos_phi":  0.536962,
-                                                             "sin_phi":  0.843606
+                                                             "step_seal":  "0x55c7041e8fd64ac1139f205d40fa3cb80237f5d060da48b29a77962fe9f7d811"
                                                          },
                                                          {
                                                              "step":  24,
@@ -282,32 +271,276 @@
                                                              "tau_sec":  0.00333333,
                                                              "arc_deg":  360,
                                                              "theta_rad":  1.047615,
-                                                             "cos_phi":  0.499638,
-                                                             "sin_phi":  0.866234
+                                                             "step_seal":  "0x144b03ea386ef5490279b7bb23ea9786aeed2629b0bfd95f91494188a234fe12"
                                                          }
                                                      ]
                               },
-    "seven_circle_geometry":  {
-                                  "layout":  "2-3-2_HEXAGONAL_SEED_OF_LIFE",
-                                  "top_row":  [
-                                                  "Node_1_Electrons_Compute",
-                                                  "Node_2_Photons_Optics"
-                                              ],
-                                  "middle_row":  [
-                                                     "Node_3_Tetrad_Taxonomy",
-                                                     "Node_4_Core_Merkle_Hub",
-                                                     "Node_5_Grid_PLL_Clock"
-                                                 ],
-                                  "bottom_row":  [
-                                                     "Node_6_13Wk_0.052_Wobble",
-                                                     "Node_7_Chon72_ELUA_Root"
-                                                 ],
-                                  "cycle_weeks":  13,
-                                  "wobble_band":  0.052,
-                                  "arc_seconds_ref":  1296000,
-                                  "compressed_sec":  24,
-                                  "chon_harmonic_steps":  72,
-                                  "topology_root":  "0x9292c7546686eaaccfe0e02bcc6cd5fe25dc53a8a6b3c7b6f6b86d3dae69a6a9"
-                              },
-    "tetrad_7circle_seal":  "0xfbff7d412055ca811e3f85d616fb07bfd5390594fdc27ccd581499c8149cd327"
+    "bft_consensus":  {
+                          "validators_total":  12,
+                          "quorum_threshold":  8,
+                          "active_validators":  12,
+                          "quorum_met":  true,
+                          "bft_state":  "BFT_QUORUM_LOCKED (12/12)",
+                          "bft_quorum_root":  "0x406bb5bd89fc027fc1456ae2b0306b4c2da49be1ef042617d14af4399f52cd4d",
+                          "votes":  [
+                                        {
+                                            "validator_id":  1,
+                                            "active":  true,
+                                            "phase_angle_deg":  0,
+                                            "vote_seal":  "0xe6abc7bd3c5b4c79f2d077bed46aa29853c4462ac27664a2cea527cc89ca2204"
+                                        },
+                                        {
+                                            "validator_id":  2,
+                                            "active":  true,
+                                            "phase_angle_deg":  30,
+                                            "vote_seal":  "0x6eb7c75f8921fbd626100eb810f487a44b81a9794adf9255ba1b39d92c858666"
+                                        },
+                                        {
+                                            "validator_id":  3,
+                                            "active":  true,
+                                            "phase_angle_deg":  60,
+                                            "vote_seal":  "0x1c6749e4ac9ea50d5928d0cecb2aece9d34ee677251a0e4b0f3ae6d2dcddc66b"
+                                        },
+                                        {
+                                            "validator_id":  4,
+                                            "active":  true,
+                                            "phase_angle_deg":  90,
+                                            "vote_seal":  "0xc619e34c931f4efe138985ee5fb4c0b3db2674b7cc973346a3d8922f236dedec"
+                                        },
+                                        {
+                                            "validator_id":  5,
+                                            "active":  true,
+                                            "phase_angle_deg":  120,
+                                            "vote_seal":  "0x12d7153d12e178d5007c26f17bcdc10719954c5343a32cca23fb6399e05103e8"
+                                        },
+                                        {
+                                            "validator_id":  6,
+                                            "active":  true,
+                                            "phase_angle_deg":  150,
+                                            "vote_seal":  "0x2be03476ecd53143ae64b99afe76ae29547a14fe3c944ae919c342f0d9742ca9"
+                                        },
+                                        {
+                                            "validator_id":  7,
+                                            "active":  true,
+                                            "phase_angle_deg":  180,
+                                            "vote_seal":  "0x24c54a04b390fa606b8b2ce8d5535f2749031e1053fc952f504e233dbae93e13"
+                                        },
+                                        {
+                                            "validator_id":  8,
+                                            "active":  true,
+                                            "phase_angle_deg":  210,
+                                            "vote_seal":  "0x96174c056f025cab93ff8345bc0b4ce4c0a4007046c5573795777f7a699b0879"
+                                        },
+                                        {
+                                            "validator_id":  9,
+                                            "active":  true,
+                                            "phase_angle_deg":  240,
+                                            "vote_seal":  "0x449e3b64212c8b8d511e4895fa4bc69a91a811d9b2226208cc87f8106ff18934"
+                                        },
+                                        {
+                                            "validator_id":  10,
+                                            "active":  true,
+                                            "phase_angle_deg":  270,
+                                            "vote_seal":  "0xd1f6b45c458a494bde80b66ac657ec7aa83b9837514d52543e546aa6c5221fc4"
+                                        },
+                                        {
+                                            "validator_id":  11,
+                                            "active":  true,
+                                            "phase_angle_deg":  300,
+                                            "vote_seal":  "0xbb302998c692b3634ece33d93256c2caaf245c630c8c14841f33eb19a930c055"
+                                        },
+                                        {
+                                            "validator_id":  12,
+                                            "active":  true,
+                                            "phase_angle_deg":  330,
+                                            "vote_seal":  "0x3e8ad7e3b9e5b3f7cd3a9180739d49858ad325052fa2a1603f9575b7d721f2b6"
+                                        }
+                                    ]
+                      },
+    "live_probes":  {
+                        "enabled":  true,
+                        "git_head":  "760a399a554f2e46bb4f00547cb33b3e8bfb076f",
+                        "cpu_load_pct":  1
+                    },
+    "btree_merkle_dag":  {
+                             "btree_order":  4,
+                             "max_keys_per_node":  3,
+                             "tree_depth":  3,
+                             "total_sorted_keys":  9,
+                             "btree_dag_roothash":  "0x2277533aadd04a6fdbb7d27c196022ad6764265463a5d437f5004b5434f7f85a",
+                             "leaf_index":  [
+                                                {
+                                                    "key":  "01_upstream_seal",
+                                                    "value_hash":  "0x638534c3106648276ad05164750b2a3cc845bdc76d1e8a13f7fc4b4120276d48",
+                                                    "git_blob_oid":  "3487048e7b4af76c1c2c497df653db01268a8ff5",
+                                                    "node_seal":  "0x77d328aecb75741463c95c23e7898765e4e4940f4bc8b3ee6d12271427f61406"
+                                                },
+                                                {
+                                                    "key":  "02_genesis_mint_seal",
+                                                    "value_hash":  "0x774ed945542efe5b1f94d236cc8d90a09bf90e10be77807d9215df044550c717",
+                                                    "git_blob_oid":  "61815a856b31f7b66534941402f9e18e62bd0f83",
+                                                    "node_seal":  "0x254549ba6a223c32c69f62518a909215762d946e7b31060572e63bb5d31702c7"
+                                                },
+                                                {
+                                                    "key":  "03_kdp_royalty_seal",
+                                                    "value_hash":  "0x81b94b5dd2e99c522ff987249d46deac33f322832ffed07e46d19134ee03c6d9",
+                                                    "git_blob_oid":  "7026942547ab07a736b489d4759ceee698aa84c8",
+                                                    "node_seal":  "0xc79528aa7f9e7dbe7d96282b2b4f796959f13ba12ad5de016fd2e2043723b179"
+                                                },
+                                                {
+                                                    "key":  "04_duality_mode",
+                                                    "value_hash":  "DIRECT_PHASE_ALPHA (+1)",
+                                                    "git_blob_oid":  "a986336df0ade017005e0535ba5f6ad658d684ee",
+                                                    "node_seal":  "0x1c85fd729265ca974f125c326db4941c11cf15b2c95804d628b63c632d024cbc"
+                                                },
+                                                {
+                                                    "key":  "05_tetrad_merkle_root",
+                                                    "value_hash":  "0xad1aa0aa7cffafc6992f6360d2f58b88941c23e95331ecc5be4feb6cd767a824",
+                                                    "git_blob_oid":  "739badec8f18696ea4c6213cff5410162274e416",
+                                                    "node_seal":  "0x9833deb542c2fa273943bc00b68dcd10a9961d411c225c256fcfe88846734bc3"
+                                                },
+                                                {
+                                                    "key":  "06_clock_merkle_root",
+                                                    "value_hash":  "0x7e34bd6ccf50c2f54862e6de4d08ae0354caa513cd30397a48fe5bd7c6a570d8",
+                                                    "git_blob_oid":  "469ccf413d4283b464093aa2a041642061731112",
+                                                    "node_seal":  "0xfd8730dda0b3070f2e8773cd8405a2423f9b5fd2a749d558fba36db61a992d7c"
+                                                },
+                                                {
+                                                    "key":  "07_bft_quorum_root",
+                                                    "value_hash":  "0x406bb5bd89fc027fc1456ae2b0306b4c2da49be1ef042617d14af4399f52cd4d",
+                                                    "git_blob_oid":  "9535482446645d33737a3358ab70f147af09ac77",
+                                                    "node_seal":  "0x1fcded729013472e83a3a7c28fadfb6e29377444ba60391ac35abb6beed16d10"
+                                                },
+                                                {
+                                                    "key":  "08_grid_state",
+                                                    "value_hash":  "PHASE_LOCKED_WITHIN_0.052|P_inj=-0.56",
+                                                    "git_blob_oid":  "035f5306c74e8466c09c5196933fbb619afea906",
+                                                    "node_seal":  "0x0a36fe93af08d0f075980883c19fc1bba8873f79581bb31ebe596fc00524c066"
+                                                },
+                                                {
+                                                    "key":  "09_crawler_lattice",
+                                                    "value_hash":  "CHON_72",
+                                                    "git_blob_oid":  "29f3845e7d10b140167fddaf56196d47b36842c2",
+                                                    "node_seal":  "0x2a930291907295f9b27d6d55d76a4b69357dca28845cf0f1bbf36ad1d56a1075"
+                                                }
+                                            ],
+                             "dag_levels":  [
+                                                {
+                                                    "level":  0,
+                                                    "node_count":  9,
+                                                    "nodes":  [
+                                                                  {
+                                                                      "key":  "01_upstream_seal",
+                                                                      "value_hash":  "0x638534c3106648276ad05164750b2a3cc845bdc76d1e8a13f7fc4b4120276d48",
+                                                                      "git_blob_oid":  "3487048e7b4af76c1c2c497df653db01268a8ff5",
+                                                                      "node_seal":  "0x77d328aecb75741463c95c23e7898765e4e4940f4bc8b3ee6d12271427f61406"
+                                                                  },
+                                                                  {
+                                                                      "key":  "02_genesis_mint_seal",
+                                                                      "value_hash":  "0x774ed945542efe5b1f94d236cc8d90a09bf90e10be77807d9215df044550c717",
+                                                                      "git_blob_oid":  "61815a856b31f7b66534941402f9e18e62bd0f83",
+                                                                      "node_seal":  "0x254549ba6a223c32c69f62518a909215762d946e7b31060572e63bb5d31702c7"
+                                                                  },
+                                                                  {
+                                                                      "key":  "03_kdp_royalty_seal",
+                                                                      "value_hash":  "0x81b94b5dd2e99c522ff987249d46deac33f322832ffed07e46d19134ee03c6d9",
+                                                                      "git_blob_oid":  "7026942547ab07a736b489d4759ceee698aa84c8",
+                                                                      "node_seal":  "0xc79528aa7f9e7dbe7d96282b2b4f796959f13ba12ad5de016fd2e2043723b179"
+                                                                  },
+                                                                  {
+                                                                      "key":  "04_duality_mode",
+                                                                      "value_hash":  "DIRECT_PHASE_ALPHA (+1)",
+                                                                      "git_blob_oid":  "a986336df0ade017005e0535ba5f6ad658d684ee",
+                                                                      "node_seal":  "0x1c85fd729265ca974f125c326db4941c11cf15b2c95804d628b63c632d024cbc"
+                                                                  },
+                                                                  {
+                                                                      "key":  "05_tetrad_merkle_root",
+                                                                      "value_hash":  "0xad1aa0aa7cffafc6992f6360d2f58b88941c23e95331ecc5be4feb6cd767a824",
+                                                                      "git_blob_oid":  "739badec8f18696ea4c6213cff5410162274e416",
+                                                                      "node_seal":  "0x9833deb542c2fa273943bc00b68dcd10a9961d411c225c256fcfe88846734bc3"
+                                                                  },
+                                                                  {
+                                                                      "key":  "06_clock_merkle_root",
+                                                                      "value_hash":  "0x7e34bd6ccf50c2f54862e6de4d08ae0354caa513cd30397a48fe5bd7c6a570d8",
+                                                                      "git_blob_oid":  "469ccf413d4283b464093aa2a041642061731112",
+                                                                      "node_seal":  "0xfd8730dda0b3070f2e8773cd8405a2423f9b5fd2a749d558fba36db61a992d7c"
+                                                                  },
+                                                                  {
+                                                                      "key":  "07_bft_quorum_root",
+                                                                      "value_hash":  "0x406bb5bd89fc027fc1456ae2b0306b4c2da49be1ef042617d14af4399f52cd4d",
+                                                                      "git_blob_oid":  "9535482446645d33737a3358ab70f147af09ac77",
+                                                                      "node_seal":  "0x1fcded729013472e83a3a7c28fadfb6e29377444ba60391ac35abb6beed16d10"
+                                                                  },
+                                                                  {
+                                                                      "key":  "08_grid_state",
+                                                                      "value_hash":  "PHASE_LOCKED_WITHIN_0.052|P_inj=-0.56",
+                                                                      "git_blob_oid":  "035f5306c74e8466c09c5196933fbb619afea906",
+                                                                      "node_seal":  "0x0a36fe93af08d0f075980883c19fc1bba8873f79581bb31ebe596fc00524c066"
+                                                                  },
+                                                                  {
+                                                                      "key":  "09_crawler_lattice",
+                                                                      "value_hash":  "CHON_72",
+                                                                      "git_blob_oid":  "29f3845e7d10b140167fddaf56196d47b36842c2",
+                                                                      "node_seal":  "0x2a930291907295f9b27d6d55d76a4b69357dca28845cf0f1bbf36ad1d56a1075"
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "level":  1,
+                                                    "node_count":  3,
+                                                    "nodes":  [
+                                                                  {
+                                                                      "key":  "NODE_L0_0",
+                                                                      "children":  [
+                                                                                       "01_upstream_seal",
+                                                                                       "02_genesis_mint_seal",
+                                                                                       "03_kdp_royalty_seal"
+                                                                                   ],
+                                                                      "node_seal":  "0xdf86b46c59a238cd44f98ed0d47bb243c3b178639931bdf7f19b5689c9d1d0ab"
+                                                                  },
+                                                                  {
+                                                                      "key":  "NODE_L0_1",
+                                                                      "children":  [
+                                                                                       "04_duality_mode",
+                                                                                       "05_tetrad_merkle_root",
+                                                                                       "06_clock_merkle_root"
+                                                                                   ],
+                                                                      "node_seal":  "0x95381b908c7a17697b2c222e74fcfae75ef3455a2df4c2ad2c28bef8f795af55"
+                                                                  },
+                                                                  {
+                                                                      "key":  "NODE_L0_2",
+                                                                      "children":  [
+                                                                                       "07_bft_quorum_root",
+                                                                                       "08_grid_state",
+                                                                                       "09_crawler_lattice"
+                                                                                   ],
+                                                                      "node_seal":  "0x514ed6fe3f6c2e8718343050e4c05dd25b51c812d054725158c99b7f77285e0d"
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "level":  2,
+                                                    "node_count":  1,
+                                                    "nodes":  [
+                                                                  {
+                                                                      "key":  "NODE_L1_0",
+                                                                      "children":  [
+                                                                                       "NODE_L0_0",
+                                                                                       "NODE_L0_1",
+                                                                                       "NODE_L0_2"
+                                                                                   ],
+                                                                      "node_seal":  "0x2277533aadd04a6fdbb7d27c196022ad6764265463a5d437f5004b5434f7f85a"
+                                                                  }
+                                                              ]
+                                                }
+                                            ]
+                         },
+    "master_oracle_seal":  "0x1b0c1a0e2b70ae4aec6af77a816c5acfd01e0acd45c08cbe5ba724f9f7e651fa",
+    "gzip_archive":  {
+                         "raw_bytes":  13647,
+                         "compressed_bytes":  4869,
+                         "ratio_pct":  64.32,
+                         "compressed_sha":  "0xea8430d276f4f79fd705dc2223e3025d8b6309aa72f60e00c13e04483d85d6b3",
+                         "base64_blob":  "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"
+                     }
 }
