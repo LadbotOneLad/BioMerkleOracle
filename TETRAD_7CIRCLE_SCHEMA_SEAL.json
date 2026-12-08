@@ -1,7 +1,7 @@
 {
     "schema":  "TETRAD_7CIRCLE_GENESIS_KDP_ORACLE_v2.1.0",
-    "timestamp_local":  "2026-12-08T22:36:50+11:00",
-    "timestamp_utc":  "2026-12-08T11:36:50Z",
+    "timestamp_local":  "2026-12-08T22:37:58+11:00",
+    "timestamp_utc":  "2026-12-08T11:37:58Z",
     "genesis_mint":  {
                          "genesis_mint_root":  "0xece7d5acd361c226fac6f9b3b1138a7fa965eecc7c3d83ba6d5bde627811bc3e",
                          "authority_bridge":  "0xf58f29f0ed5dd0d2239f4240e7c59200c2c8b200c1daba3c356f8860850238f4",
@@ -10,15 +10,15 @@
                          "genesis_mint_seal":  "0x774ed945542efe5b1f94d236cc8d90a09bf90e10be77807d9215df044550c717"
                      },
     "kdp_royalties":  {
-                          "asin":  "B0-GENESIS-KDP",
+                          "asin":  "YOUR_REAL_ASIN",
                           "currency":  "AUD",
-                          "units_sold":  1,
+                          "units_sold":  5,
                           "list_price_aud":  14.99,
                           "royalty_rate":  0.7,
                           "printing_cost_aud":  0,
                           "net_unit_royalty_aud":  10.493,
-                          "total_royalty_aud":  10.49,
-                          "kdp_royalty_seal":  "0x81b94b5dd2e99c522ff987249d46deac33f322832ffed07e46d19134ee03c6d9"
+                          "total_royalty_aud":  52.46,
+                          "kdp_royalty_seal":  "0x972cca649a95be99b6e731d9a394dfd66ee7ec9186223aae055b1cf1d96bcc05"
                       },
     "duality_mode":  "DIRECT_PHASE_ALPHA (+1)",
     "tetrad_merkle_root":  "0xad1aa0aa7cffafc6992f6360d2f58b88941c23e95331ecc5be4feb6cd767a824",
@@ -281,93 +281,93 @@
                           "active_validators":  12,
                           "quorum_met":  true,
                           "bft_state":  "BFT_QUORUM_LOCKED (12/12)",
-                          "bft_quorum_root":  "0x406bb5bd89fc027fc1456ae2b0306b4c2da49be1ef042617d14af4399f52cd4d",
+                          "bft_quorum_root":  "0x2007f8aa423f43a0f5f50b0b81fa8379319eeedd96ec68dc67b1722efd0e4687",
                           "votes":  [
                                         {
                                             "validator_id":  1,
                                             "active":  true,
                                             "phase_angle_deg":  0,
-                                            "vote_seal":  "0xe6abc7bd3c5b4c79f2d077bed46aa29853c4462ac27664a2cea527cc89ca2204"
+                                            "vote_seal":  "0xf471b6040a2479be63d3ab711be8cb99f07656d922ea48aa588dcea7ca5a4a94"
                                         },
                                         {
                                             "validator_id":  2,
                                             "active":  true,
                                             "phase_angle_deg":  30,
-                                            "vote_seal":  "0x6eb7c75f8921fbd626100eb810f487a44b81a9794adf9255ba1b39d92c858666"
+                                            "vote_seal":  "0xccfc380f2dfeacdf30bc29ed797cab01ae52565e3088e397b926c84d545b4b51"
                                         },
                                         {
                                             "validator_id":  3,
                                             "active":  true,
                                             "phase_angle_deg":  60,
-                                            "vote_seal":  "0x1c6749e4ac9ea50d5928d0cecb2aece9d34ee677251a0e4b0f3ae6d2dcddc66b"
+                                            "vote_seal":  "0xb2616420cace3f209dcfc3f909759d81e7e23c6047ee707f46db97a9d3015b58"
                                         },
                                         {
                                             "validator_id":  4,
                                             "active":  true,
                                             "phase_angle_deg":  90,
-                                            "vote_seal":  "0xc619e34c931f4efe138985ee5fb4c0b3db2674b7cc973346a3d8922f236dedec"
+                                            "vote_seal":  "0xc427bdd0318ad8c2689a4aee34639303f61ee7303e4049c177b8c2c675773e3b"
                                         },
                                         {
                                             "validator_id":  5,
                                             "active":  true,
                                             "phase_angle_deg":  120,
-                                            "vote_seal":  "0x12d7153d12e178d5007c26f17bcdc10719954c5343a32cca23fb6399e05103e8"
+                                            "vote_seal":  "0x2893dc0a220bf479de7d9be3adfd6759e495af5f13d7594c0c4397ece37def9a"
                                         },
                                         {
                                             "validator_id":  6,
                                             "active":  true,
                                             "phase_angle_deg":  150,
-                                            "vote_seal":  "0x2be03476ecd53143ae64b99afe76ae29547a14fe3c944ae919c342f0d9742ca9"
+                                            "vote_seal":  "0x7f1454b52045c1e9356b4087b4dc35a28c9e925fe692b469e1b6909af89ff769"
                                         },
                                         {
                                             "validator_id":  7,
                                             "active":  true,
                                             "phase_angle_deg":  180,
-                                            "vote_seal":  "0x24c54a04b390fa606b8b2ce8d5535f2749031e1053fc952f504e233dbae93e13"
+                                            "vote_seal":  "0x6da3e603c7677842204723c97e197d83b0835d265c2bd15ffac57939e3e588ff"
                                         },
                                         {
                                             "validator_id":  8,
                                             "active":  true,
                                             "phase_angle_deg":  210,
-                                            "vote_seal":  "0x96174c056f025cab93ff8345bc0b4ce4c0a4007046c5573795777f7a699b0879"
+                                            "vote_seal":  "0x85afc70f88c830c70d74a3f746e2440690e9459fc40cff095317d83aec091628"
                                         },
                                         {
                                             "validator_id":  9,
                                             "active":  true,
                                             "phase_angle_deg":  240,
-                                            "vote_seal":  "0x449e3b64212c8b8d511e4895fa4bc69a91a811d9b2226208cc87f8106ff18934"
+                                            "vote_seal":  "0xdeab69aa267408adf6b214f4c0612eea554895fb5c415a1c02b188681005e799"
                                         },
                                         {
                                             "validator_id":  10,
                                             "active":  true,
                                             "phase_angle_deg":  270,
-                                            "vote_seal":  "0xd1f6b45c458a494bde80b66ac657ec7aa83b9837514d52543e546aa6c5221fc4"
+                                            "vote_seal":  "0xc27d6b8c651dcd1d972c038a1412e76f3a0d4ed480fd8d47cf110a938cc55776"
                                         },
                                         {
                                             "validator_id":  11,
                                             "active":  true,
                                             "phase_angle_deg":  300,
-                                            "vote_seal":  "0xbb302998c692b3634ece33d93256c2caaf245c630c8c14841f33eb19a930c055"
+                                            "vote_seal":  "0x0c7da21aaea62f4d0e6c066e6fc47a91cc2f15242a8f2f7bfdbc8d74c4860604"
                                         },
                                         {
                                             "validator_id":  12,
                                             "active":  true,
                                             "phase_angle_deg":  330,
-                                            "vote_seal":  "0x3e8ad7e3b9e5b3f7cd3a9180739d49858ad325052fa2a1603f9575b7d721f2b6"
+                                            "vote_seal":  "0xbf7ec9e20e2687d96f3c71ae6ee521ce71a80a8d925e63a58f6722506c03ecbc"
                                         }
                                     ]
                       },
     "live_probes":  {
-                        "enabled":  true,
-                        "git_head":  "760a399a554f2e46bb4f00547cb33b3e8bfb076f",
-                        "cpu_load_pct":  1
+                        "enabled":  false,
+                        "git_head":  "SKIPPED",
+                        "cpu_load_pct":  null
                     },
     "btree_merkle_dag":  {
                              "btree_order":  4,
                              "max_keys_per_node":  3,
                              "tree_depth":  3,
                              "total_sorted_keys":  9,
-                             "btree_dag_roothash":  "0x2277533aadd04a6fdbb7d27c196022ad6764265463a5d437f5004b5434f7f85a",
+                             "btree_dag_roothash":  "0xf2246717af3edaff149992f3432e29a4784d45089730b77a673fa56be4d0ff96",
                              "leaf_index":  [
                                                 {
                                                     "key":  "01_upstream_seal",
@@ -383,9 +383,9 @@
                                                 },
                                                 {
                                                     "key":  "03_kdp_royalty_seal",
-                                                    "value_hash":  "0x81b94b5dd2e99c522ff987249d46deac33f322832ffed07e46d19134ee03c6d9",
-                                                    "git_blob_oid":  "7026942547ab07a736b489d4759ceee698aa84c8",
-                                                    "node_seal":  "0xc79528aa7f9e7dbe7d96282b2b4f796959f13ba12ad5de016fd2e2043723b179"
+                                                    "value_hash":  "0x972cca649a95be99b6e731d9a394dfd66ee7ec9186223aae055b1cf1d96bcc05",
+                                                    "git_blob_oid":  "41d7c9c468093c918020a3be5605321c16011190",
+                                                    "node_seal":  "0xdffc679899543a315e61d04ccd153c55f2f9c22601a7a044721747ae531c180c"
                                                 },
                                                 {
                                                     "key":  "04_duality_mode",
@@ -407,9 +407,9 @@
                                                 },
                                                 {
                                                     "key":  "07_bft_quorum_root",
-                                                    "value_hash":  "0x406bb5bd89fc027fc1456ae2b0306b4c2da49be1ef042617d14af4399f52cd4d",
-                                                    "git_blob_oid":  "9535482446645d33737a3358ab70f147af09ac77",
-                                                    "node_seal":  "0x1fcded729013472e83a3a7c28fadfb6e29377444ba60391ac35abb6beed16d10"
+                                                    "value_hash":  "0x2007f8aa423f43a0f5f50b0b81fa8379319eeedd96ec68dc67b1722efd0e4687",
+                                                    "git_blob_oid":  "706a47eafbc0a7f90df3636353bfd305c0e586dd",
+                                                    "node_seal":  "0xba8dd6640669bc7dc59459874bc5ce2b6f8e9c9edb5cde45b97bc9eceb2dae2c"
                                                 },
                                                 {
                                                     "key":  "08_grid_state",
@@ -443,9 +443,9 @@
                                                                   },
                                                                   {
                                                                       "key":  "03_kdp_royalty_seal",
-                                                                      "value_hash":  "0x81b94b5dd2e99c522ff987249d46deac33f322832ffed07e46d19134ee03c6d9",
-                                                                      "git_blob_oid":  "7026942547ab07a736b489d4759ceee698aa84c8",
-                                                                      "node_seal":  "0xc79528aa7f9e7dbe7d96282b2b4f796959f13ba12ad5de016fd2e2043723b179"
+                                                                      "value_hash":  "0x972cca649a95be99b6e731d9a394dfd66ee7ec9186223aae055b1cf1d96bcc05",
+                                                                      "git_blob_oid":  "41d7c9c468093c918020a3be5605321c16011190",
+                                                                      "node_seal":  "0xdffc679899543a315e61d04ccd153c55f2f9c22601a7a044721747ae531c180c"
                                                                   },
                                                                   {
                                                                       "key":  "04_duality_mode",
@@ -467,9 +467,9 @@
                                                                   },
                                                                   {
                                                                       "key":  "07_bft_quorum_root",
-                                                                      "value_hash":  "0x406bb5bd89fc027fc1456ae2b0306b4c2da49be1ef042617d14af4399f52cd4d",
-                                                                      "git_blob_oid":  "9535482446645d33737a3358ab70f147af09ac77",
-                                                                      "node_seal":  "0x1fcded729013472e83a3a7c28fadfb6e29377444ba60391ac35abb6beed16d10"
+                                                                      "value_hash":  "0x2007f8aa423f43a0f5f50b0b81fa8379319eeedd96ec68dc67b1722efd0e4687",
+                                                                      "git_blob_oid":  "706a47eafbc0a7f90df3636353bfd305c0e586dd",
+                                                                      "node_seal":  "0xba8dd6640669bc7dc59459874bc5ce2b6f8e9c9edb5cde45b97bc9eceb2dae2c"
                                                                   },
                                                                   {
                                                                       "key":  "08_grid_state",
@@ -496,7 +496,7 @@
                                                                                        "02_genesis_mint_seal",
                                                                                        "03_kdp_royalty_seal"
                                                                                    ],
-                                                                      "node_seal":  "0xdf86b46c59a238cd44f98ed0d47bb243c3b178639931bdf7f19b5689c9d1d0ab"
+                                                                      "node_seal":  "0x55043ed063696a918c98750b14e68620b17816cb4d5afd5ff21570adf2277cd2"
                                                                   },
                                                                   {
                                                                       "key":  "NODE_L0_1",
@@ -514,7 +514,7 @@
                                                                                        "08_grid_state",
                                                                                        "09_crawler_lattice"
                                                                                    ],
-                                                                      "node_seal":  "0x514ed6fe3f6c2e8718343050e4c05dd25b51c812d054725158c99b7f77285e0d"
+                                                                      "node_seal":  "0xe40419982d3c21a1a47d71c5129798ff131425baa96f2339f283a891dbb9e0d1"
                                                                   }
                                                               ]
                                                 },
@@ -529,18 +529,18 @@
                                                                                        "NODE_L0_1",
                                                                                        "NODE_L0_2"
                                                                                    ],
-                                                                      "node_seal":  "0x2277533aadd04a6fdbb7d27c196022ad6764265463a5d437f5004b5434f7f85a"
+                                                                      "node_seal":  "0xf2246717af3edaff149992f3432e29a4784d45089730b77a673fa56be4d0ff96"
                                                                   }
                                                               ]
                                                 }
                                             ]
                          },
-    "master_oracle_seal":  "0x1b0c1a0e2b70ae4aec6af77a816c5acfd01e0acd45c08cbe5ba724f9f7e651fa",
+    "master_oracle_seal":  "0x3ab818079345bbf87ae3917ed5befccf311bb2bb8d2321b2690347a441e20a48",
     "gzip_archive":  {
-                         "raw_bytes":  13647,
-                         "compressed_bytes":  4869,
-                         "ratio_pct":  64.32,
-                         "compressed_sha":  "0xea8430d276f4f79fd705dc2223e3025d8b6309aa72f60e00c13e04483d85d6b3",
-                         "base64_blob":  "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"
+                         "raw_bytes":  13618,
+                         "compressed_bytes":  4862,
+                         "ratio_pct":  64.3,
+                         "compressed_sha":  "0xe68869c589a81766e320ad42813e89decba8de9c5d0263bc3c39ad1ab27ef95b",
+                         "base64_blob":  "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"
                      }
 }
