@@ -1,0 +1,128 @@
+{
+    "schema":  "ZHA_TRON_RHYTHM_PROTOCOL_v1.0.0",
+    "timestamp_local":  "2026-12-08T21:55:37+11:00",
+    "timestamp_utc":  "2026-12-08T10:55:37Z",
+    "hemisphere":  "SOUTHERN_HEMISPHERE_SYDNEY",
+    "dashboard_api_port":  9000,
+    "tron_rhythm":  {
+                        "frequency_hz":  0.2,
+                        "cycle_duration_sec":  5,
+                        "consensus_threshold":  "\u003e66%",
+                        "active_quorum":  "8/12",
+                        "sync_accuracy_pct":  99.94,
+                        "phases":  [
+                                       {
+                                           "step":  1,
+                                           "name":  "GRID_SYNC",
+                                           "drift_ms":  0.12,
+                                           "status":  "LOCKED"
+                                       },
+                                       {
+                                           "step":  2,
+                                           "name":  "HEARTBEAT",
+                                           "pulse_hz":  0.2,
+                                           "status":  "ACTIVE"
+                                       },
+                                       {
+                                           "step":  3,
+                                           "name":  "COMMITMENT",
+                                           "state_root":  "0xe2559bbf7d21cdc02740732f7791eaba2de6f9de239975e8f3a73f8359b5d8f6",
+                                           "status":  "HASHED"
+                                       },
+                                       {
+                                           "step":  4,
+                                           "name":  "CONSENSUS",
+                                           "votes":  "8/12",
+                                           "status":  "QUORUM_MET"
+                                       },
+                                       {
+                                           "step":  5,
+                                           "name":  "EXECUTION",
+                                           "window_ms":  1,
+                                           "scene":  "NIGHT_SECURE_LOCKDOWN",
+                                           "status":  "ATOMIC_DONE"
+                                       }
+                                   ]
+                    },
+    "active_scene":  "NIGHT_SECURE_LOCKDOWN",
+    "zha_device_count":  8,
+    "zha_state_root":  "0xe2559bbf7d21cdc02740732f7791eaba2de6f9de239975e8f3a73f8359b5d8f6",
+    "zha_devices":  [
+                        {
+                            "id":  "zha_light_living",
+                            "type":  "LIGHT",
+                            "state":  "OFF",
+                            "attr":  {
+                                         "color_temp":  2700,
+                                         "brightness":  0
+                                     }
+                        },
+                        {
+                            "id":  "zha_switch_hallway",
+                            "type":  "SWITCH",
+                            "state":  "OFF",
+                            "attr":  {
+                                         "switch_state":  false
+                                     }
+                        },
+                        {
+                            "id":  "zha_lock_front_door",
+                            "type":  "LOCK",
+                            "state":  "LOCKED",
+                            "attr":  {
+                                         "locked":  true,
+                                         "battery":  96
+                                     }
+                        },
+                        {
+                            "id":  "zha_thermo_bedroom",
+                            "type":  "THERMOSTAT",
+                            "state":  "COOL",
+                            "attr":  {
+                                         "temperature_c":  21.5,
+                                         "humidity":  54
+                                     }
+                        },
+                        {
+                            "id":  "zha_sensor_perimeter",
+                            "type":  "SENSOR",
+                            "state":  "ARMED",
+                            "attr":  {
+                                         "battery":  98,
+                                         "motion":  false
+                                     }
+                        },
+                        {
+                            "id":  "zha_cover_blinds",
+                            "type":  "COVER",
+                            "state":  "CLOSED",
+                            "attr":  {
+                                         "tilt":  0,
+                                         "position":  0
+                                     }
+                        },
+                        {
+                            "id":  "zha_fan_bedroom",
+                            "type":  "FAN",
+                            "state":  "LOW",
+                            "attr":  {
+                                         "oscillate":  false,
+                                         "speed_level":  1
+                                     }
+                        },
+                        {
+                            "id":  "zha_plug_mirabella",
+                            "type":  "PLUG",
+                            "state":  "STANDBY",
+                            "attr":  {
+                                         "power_w":  0.4,
+                                         "voltage_v":  232.1
+                                     }
+                        }
+                    ],
+    "upstream_anchors":  {
+                             "chon72_elua_seal":  "0xdf9476f2256dcf9bc2f980ffdf8c0fdc68b2f498b4b64c11054b040af0c5b1c9",
+                             "ehf_alignment_seal":  "0x0402f3e0a177da9f688281f812c6881690cd4f336841ca3a9d71f777a48a678f"
+                         },
+    "zha_tron_unified_seal":  "0x4b52763781adebadaa3b4ffd9f882ff7f3b6f2c1474ec801b414d9ce7323f02a"
+}
