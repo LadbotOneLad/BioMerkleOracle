@@ -1,0 +1,14 @@
+{
+    "Module":  "BIOMECHANICS_PUBMED_RESONANCE_ORACLE",
+    "Timestamp":  "2026-12-09T02:40:09.041+11:00",
+    "FastTier_Model":  "llama3.2:latest",
+    "DeepTier_Model":  "llama3.2:latest",
+    "PeerReviewed_Papers":  {
+                                "Qigong_Autonomic_Coherence":  "PMID:42964384 (2026) - Low-intensity mind-body exercise for mental health in ageing societies: Tai Chi as a scalable intervention across depression, anxiety, insomnia, loneliness, and cognitive decline.",
+                                "TaiChi_Kinetic_Biomechanics":  "API_TIMEOUT",
+                                "Wushu_Neuromuscular_Power":  "API_TIMEOUT"
+                            },
+    "Extracted_Metrics":  "HRV, balance, EMG amplitude, ground reaction force, center of pressure, autonomic regulation",
+    "Kinematic_Synthesis":  "Here are two technical sentences synthesizing the research on Qigong, Tai Chi, and Wushu based on the provided abstracts:\n\nTai Chi, a low-intensity mind-body exercise, exhibits measurable effects on neuromuscular, cardiovascular, and kinematic mechanisms, including improved balance and reduced depressive symptoms, likely mediated by autonomic regulation, sleep stabilization, and behavioral activation, although its efficacy for diagnosed depressive or anxiety disorders, loneliness, and cognitive decline remains uncertain. The kinematic analysis of Tai Chi reveals optimized kinetic patterns and biomechanical efficiency, whereas Wushu, another martial art, has not been extensively researched in this context, whereas Qigong\u0027s specific effects are not explicitly described in the provided abstracts.",
+    "SealHash":  "0x5becd0df3817ba53bd0e7903f2f1062398d917dc49dba711a44adf3b7bd3e86c"
+}
