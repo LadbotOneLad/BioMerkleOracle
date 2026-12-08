@@ -1,0 +1,33 @@
+{
+    "Module":  "ENERGY_EQUIVALENCE_EM_C2_ORACLE",
+    "Timestamp":  "2026-12-09T01:11:40.456+11:00",
+    "SpeedOfLight_ms":  299792458,
+    "C_Squared":  89875517873681764,
+    "SpectrumMatrix":  {
+                           "LowEnd_Micro":  {
+                                                "Mass_kg":  0.034,
+                                                "Energy_Joules":  3055767607705179.976,
+                                                "Energy_Scientific":  "3.055768E+015 J",
+                                                "Megatons_TNT":  0.730346
+                                            },
+                           "Cadence_52W":  {
+                                               "Mass_kg":  0.052,
+                                               "Energy_Joules":  4673526929431451.728,
+                                               "Energy_Scientific":  "4.673527E+015 J",
+                                               "Megatons_TNT":  1.117
+                                           },
+                           "HighEnd_Micro":  {
+                                                 "Mass_kg":  0.075,
+                                                 "Energy_Joules":  6740663840526132.300,
+                                                 "Energy_Scientific":  "6.740664E+015 J",
+                                                 "Megatons_TNT":  1.611057
+                                             },
+                           "Macro_Ceiling":  {
+                                                 "Mass_kg":  0.15,
+                                                 "Energy_Joules":  13481327681052264.60,
+                                                 "Energy_Scientific":  "1.348133E+016 J",
+                                                 "Megatons_TNT":  3.222115
+                                             }
+                       },
+    "SealHash":  "0xecb8d570b320ddb2f3e18a1521b57f8c04a9787bbd8c0828f9dc482c08e3bdc5"
+}
