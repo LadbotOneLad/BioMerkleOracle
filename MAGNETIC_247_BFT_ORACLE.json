@@ -1,0 +1,46 @@
+{
+    "engine":  "MAGNETIC_FIELD_ENGINE v1.0.0 (PowerShell 5.1 24/7 BFT Oracle)",
+    "timestamp_local":  "2026-12-08T20:37:19.5953333+11:00",
+    "cycle_number":  1,
+    "circadian_hour":  20.6219,
+    "circadian_phase_rad":  5.398812,
+    "zha_magnetic":  {
+                         "devices":  2000,
+                         "field_tesla":  5E-05,
+                         "trace_tesla":  0.1,
+                         "total_flux":  0.41674840684139436,
+                         "merkle_root":  "0xb4e9f1f66a7cf9b2dabd874bfb73e8da0be88523023121ba9276e8bb22716aab"
+                     },
+    "tron_bft_consensus":  {
+                               "validators":  12,
+                               "threshold":  8,
+                               "byzantine_faults":  3,
+                               "consensus_mag":  8.209764,
+                               "actual_alignment":  0.684147,
+                               "required_alignment":  0.666667,
+                               "locked":  true,
+                               "merkle_root":  "0x7b4ad058418ff26b14a34093acd668c51d04a1a10aae061e918c76e1a8b5a1cb"
+                           },
+    "ehf_bioelectric":  {
+                            "biomarkers_count":  11,
+                            "optimal_freq_hz":  0.212039,
+                            "total_field_tesla":  3.4209839875630224E-06,
+                            "fields_tesla":  {
+                                                 "heart_rate":  1.095445E-06,
+                                                 "hrv":  3.16228E-07,
+                                                 "temperature":  1E-08,
+                                                 "cortisol":  5.477E-09,
+                                                 "glucose":  4.4721E-08,
+                                                 "sleep_quality":  1E-08,
+                                                 "energy":  1.4142E-08,
+                                                 "stress":  3.87298E-07,
+                                                 "recovery":  2.82843E-07,
+                                                 "cognitive_load":  7.07107E-07,
+                                                 "performance":  5.47723E-07
+                                             },
+                            "merkle_root":  "0xcb62514153395b4807ec0c9c2e64121aba1d68466922b4ca5fe8a0391af0d0da"
+                        },
+    "unified_ode_tesla":  2.0531326060897256E-05,
+    "prior_master_seal":  "0xf20c4c769ae9062f26cf1a3e29b2e5e41ccaa7ec61c23f569cebffbfab246c7f",
+    "oracle_cycle_seal":  "0xe9569c61e2759182cddf1f67fe47b5e1353b000926d03e9379449ae62957009e"
+}
