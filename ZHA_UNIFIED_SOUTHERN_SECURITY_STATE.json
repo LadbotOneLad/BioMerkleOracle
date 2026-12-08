@@ -1,0 +1,96 @@
+{
+    "schema":  "ZHA_UNIFIED_SOUTHERN_HEMISPHERE_SECURITY_v1.0.0",
+    "timestamp_local":  "2026-12-08T22:00:38+11:00",
+    "timestamp_utc":  "2026-12-08T11:00:38Z",
+    "location_profile":  {
+                             "city":  "Sydney, NSW, Australia",
+                             "hemisphere":  "SOUTHERN",
+                             "season":  "SUMMER_SOLSTICE_PEAK",
+                             "active_scene":  "SLEEP_MODE_2200_SYDNEY_LOCKDOWN",
+                             "lorawan_band":  "AU915"
+                         },
+    "slot_73_green_software":  {
+                                   "slug":  "Green-Software-Foundation/awesome-green-software",
+                                   "head_oid":  "UNCLONED",
+                                   "merkle_root":  "0x0000000000000000000000000000000000000000000000000000000000000000"
+                               },
+    "network_security_policy":  {
+                                    "iot_vlan_subnet":  "192.168.30.0/24",
+                                    "wan_egress_blocked":  true,
+                                    "cloud_apis_disabled":  true,
+                                    "zigbee_encryption":  "AES-128-CCM",
+                                    "wifi_security":  "WPA3-SAE / WPA2-PSK-AES",
+                                    "lorawan_regional_plan":  "AU915 (Australia 915-928 MHz)",
+                                    "local_mqtt_broker":  "192.168.30.1:1883"
+                                },
+    "unified_devices":  [
+                            {
+                                "id":  "hue_lct015_living",
+                                "brand":  "Philips Hue",
+                                "protocol":  "ZIGBEE_3.0",
+                                "control":  "LOCAL_COORDINATOR",
+                                "state":  "OFF"
+                            },
+                            {
+                                "id":  "tradfri_e1603_motion",
+                                "brand":  "IKEA Tradfri",
+                                "protocol":  "ZIGBEE_3.0",
+                                "control":  "LOCAL_COORDINATOR",
+                                "state":  "ARMED"
+                            },
+                            {
+                                "id":  "tuya_mirabella_plug1",
+                                "brand":  "Tuya/Mirabella",
+                                "protocol":  "WIFI_2.4GHZ",
+                                "control":  "LOCAL_TASMOTA_LAN",
+                                "state":  "STANDBY"
+                            },
+                            {
+                                "id":  "aqara_gate_sensor1",
+                                "brand":  "Aqara",
+                                "protocol":  "ZIGBEE_3.0",
+                                "control":  "LOCAL_ZHA_DIRECT",
+                                "state":  "CLOSED"
+                            },
+                            {
+                                "id":  "xiaomi_ble_hygro1",
+                                "brand":  "Xiaomi",
+                                "protocol":  "MQTT_LOCAL",
+                                "control":  "LOCAL_ESP32_BRIDGE",
+                                "state":  "21.8C_53PCT"
+                            },
+                            {
+                                "id":  "gree_ac_bedroom",
+                                "brand":  "Gree",
+                                "protocol":  "WIFI_2.4GHZ",
+                                "control":  "LOCAL_UDP_7000",
+                                "state":  "COOL_22C"
+                            },
+                            {
+                                "id":  "midea_ac_living",
+                                "brand":  "Midea",
+                                "protocol":  "WIFI_2.4GHZ",
+                                "control":  "LOCAL_ESPHOME_UART",
+                                "state":  "ECO_STANDBY"
+                            },
+                            {
+                                "id":  "loock_nbiot_frontdoor",
+                                "brand":  "Loock",
+                                "protocol":  "NB_IOT",
+                                "control":  "ENCRYPTED_SIM_M2M",
+                                "state":  "LOCKED"
+                            },
+                            {
+                                "id":  "lora_perimeter_node1",
+                                "brand":  "LoRaWAN",
+                                "protocol":  "LORAWAN_AU915",
+                                "control":  "LOCAL_GATEWAY_915MHZ",
+                                "state":  "ACTIVE"
+                            }
+                        ],
+    "upstream_anchors":  {
+                             "chon72_elua_seal":  "0xdf9476f2256dcf9bc2f980ffdf8c0fdc68b2f498b4b64c11054b040af0c5b1c9",
+                             "zha_tron_seal":  "0x4b52763781adebadaa3b4ffd9f882ff7f3b6f2c1474ec801b414d9ce7323f02a"
+                         },
+    "unified_southern_seal":  "0x829525463a96999b0958eac71fedf206584e7deefd16474c1bc5b1ef2a55ad3a"
+}
