@@ -1,0 +1,33 @@
+{
+    "entity_designation":  "ELUA_HEXADECAD_16_REPO_TOP3_MESH",
+    "mesh_cardinality":  16,
+    "timestamp_utc":  "2026-12-08T10:20:26Z",
+    "prior_tridecad_seal":  "0x2754b375de7bc53e2fc70bbb67e4bf5561e3cdedaa9292a5bec08bfa7cd2d865",
+    "github_top3_anchors":  {
+                                "slot_14_rank1":  {
+                                                      "github_star_rank":  1,
+                                                      "slug":  "codecrafters-io/build-your-own-x",
+                                                      "head_oid":  "94e4be4102452119008fe47199f3cb915abe0c50",
+                                                      "object_count":  6,
+                                                      "blob_paths":  4,
+                                                      "merkle_root":  "0x925c5a2e679aca101e0f3a37e6c102267f19cb81f415cd5201ef302435a7b6b2"
+                                                  },
+                                "slot_15_rank2":  {
+                                                      "github_star_rank":  2,
+                                                      "slug":  "sindresorhus/awesome",
+                                                      "head_oid":  "bc98e517ddca672f55f9857d714fc3ea3c3540b2",
+                                                      "object_count":  28,
+                                                      "blob_paths":  26,
+                                                      "merkle_root":  "0x9fed27671ddb6b1f0e531699896c4da7d443ebf73c48207e004838ace108a379"
+                                                  },
+                                "slot_16_rank3":  {
+                                                      "github_star_rank":  3,
+                                                      "slug":  "public-apis/public-apis",
+                                                      "head_oid":  "6c553827338b609c462dc8142cd689631c66eb92",
+                                                      "object_count":  32,
+                                                      "blob_paths":  30,
+                                                      "merkle_root":  "0x5b1804b2f875164831b04795ef931a4a9a6b839347cdd68431c34d2181a9bb73"
+                                                  }
+                            },
+    "hexadecad_master_seal":  "0xb2bcd5af9efa8b30b71acb0ba8099be4c965dffa210cf51c91f43bb4a5de8f32"
+}
