@@ -1,0 +1,126 @@
+{
+    "entity_designation":  "ELUA_TRIACONTAHEXAD_36_REPO_HEAVY_IRON_MESH",
+    "mesh_cardinality":  36,
+    "timestamp_utc":  "2026-12-08T13:03:07Z",
+    "prior_23_icosakaitriad_seal":  "0xb52c2a8e0a44eb56d052f476848ab0cc9e862fcb3e597221c2ec701debf08937",
+    "heavy_iron_nodes":  [
+                             {
+                                 "slot":  24,
+                                 "slug":  "torvalds/linux",
+                                 "course_role":  "Monolithic OS Kernel",
+                                 "head_oid":  "36727e33dc6a7655d52370afb22696a0b418d70c",
+                                 "object_count":  103062,
+                                 "indexed_paths":  103060,
+                                 "merkle_root":  "0x86e7b81ce44d26efcfa306457480ea713332eb8c37a9b3de86111bc0acc766b4"
+                             },
+                             {
+                                 "slot":  25,
+                                 "slug":  "llvm/llvm-project",
+                                 "course_role":  "Compiler \u0026 IR Optimizer",
+                                 "head_oid":  "ba9ec6dfce057f9641936a6e99a1a999c191d1e3",
+                                 "object_count":  203432,
+                                 "indexed_paths":  203430,
+                                 "merkle_root":  "0x3c3e68c9d6c9b4c79fddc611766bca63a9bc5798d131a6c9d5d5c02828fe2bf6"
+                             },
+                             {
+                                 "slot":  26,
+                                 "slug":  "rust-lang/rust",
+                                 "course_role":  "Memory-Safe Systems Compiler",
+                                 "head_oid":  "4eff78e21974ae5164ad1c4b2c80563804dc4771",
+                                 "object_count":  68257,
+                                 "indexed_paths":  68255,
+                                 "merkle_root":  "0x8bf4d8f314d8634abab19553fdb65b32e8f3b904cdd72167cdd2869752490485"
+                             },
+                             {
+                                 "slot":  27,
+                                 "slug":  "ziglang/zig",
+                                 "course_role":  "Comptime Systems Toolchain",
+                                 "head_oid":  "738d2be9d6b6ef3ff3559130c05159ef53336224",
+                                 "object_count":  20810,
+                                 "indexed_paths":  20808,
+                                 "merkle_root":  "0x4fae35ab90d92b2afc61f40cb570d0288c20368131224aea673340ffdb12e54e"
+                             },
+                             {
+                                 "slot":  28,
+                                 "slug":  "seL4/seL4",
+                                 "course_role":  "Formally Verified Microkernel",
+                                 "head_oid":  "3f13ac3275134286fb8f0cca1dc59e237deef45f",
+                                 "object_count":  1437,
+                                 "indexed_paths":  1435,
+                                 "merkle_root":  "0xfb47f9458db4d6b3c524b9a5ef4725bf7c1c40d41ed285e9ac45f5419ee488dd"
+                             },
+                             {
+                                 "slot":  29,
+                                 "slug":  "leanprover/lean4",
+                                 "course_role":  "Interactive Theorem Prover",
+                                 "head_oid":  "a4d224037043921283cff3cafc31ee3b62f1e12d",
+                                 "object_count":  16370,
+                                 "indexed_paths":  16368,
+                                 "merkle_root":  "0x7c9c8134fb2a61363a6d2d25e16ccbc54ab398e307ee32eb160b039b7354dc26"
+                             },
+                             {
+                                 "slot":  30,
+                                 "slug":  "ethereum/go-ethereum",
+                                 "course_role":  "EVM Execution \u0026 MPT Engine",
+                                 "head_oid":  "849a9dfaabc9875c506b10bde7d0c64a3bfa26af",
+                                 "object_count":  2762,
+                                 "indexed_paths":  2760,
+                                 "merkle_root":  "0xf1176939d55ee82b75e289f2ec5ef67db49c75818e34e5b5224066f6d67a2952"
+                             },
+                             {
+                                 "slot":  31,
+                                 "slug":  "paradigmxyz/reth",
+                                 "course_role":  "High-Throughput Rust EVM Node",
+                                 "head_oid":  "12b7aeae360181dedc06b64e0b2b4ea94a398b2b",
+                                 "object_count":  2684,
+                                 "indexed_paths":  2682,
+                                 "merkle_root":  "0x2fa01c538f4b4d75ae508d5a9b46c07ff3c189d8c3b3458f8277ec81302decd2"
+                             },
+                             {
+                                 "slot":  32,
+                                 "slug":  "anza-xyz/agave",
+                                 "course_role":  "Tower BFT \u0026 PoH Validator",
+                                 "head_oid":  "b9b952e8cff664772328ca22ba00a6b5d4c71316",
+                                 "object_count":  233086,
+                                 "indexed_paths":  183296,
+                                 "merkle_root":  "0x2a497760ab7292bccdb72188c7c32dd46d0553d9929b6b5a82fa353e3f4730b6"
+                             },
+                             {
+                                 "slot":  33,
+                                 "slug":  "arkworks-rs/snark",
+                                 "course_role":  "Zero-Knowledge zkSNARK Algebra",
+                                 "head_oid":  "845ce9d50bbe535792f04b44db78b009ee402ed7",
+                                 "object_count":  64,
+                                 "indexed_paths":  62,
+                                 "merkle_root":  "0xee70d9bbb8129ed791f5772fcc89a9e9bf1b8e1cabc56aa41073cae9ec4643f7"
+                             },
+                             {
+                                 "slot":  34,
+                                 "slug":  "firecracker-microvm/firecracker",
+                                 "course_role":  "KVM Bare-Metal MicroVM VMM",
+                                 "head_oid":  "23d31c1393a38c452fab532faad1d8a1ba30a4e9",
+                                 "object_count":  1031,
+                                 "indexed_paths":  1029,
+                                 "merkle_root":  "0xcd7bbd53e23ddfbf5b8e68f01d64d01fd14235d0afcb4a230156d1126fbcc829"
+                             },
+                             {
+                                 "slot":  35,
+                                 "slug":  "cockroachdb/cockroach",
+                                 "course_role":  "Distributed Raft SQL Engine",
+                                 "head_oid":  "11147ab57483aac4cbd8bf18193ff0492f409db6",
+                                 "object_count":  23085,
+                                 "indexed_paths":  23083,
+                                 "merkle_root":  "0x9f7e7cbe508ff072a296f6efbbf1f59b37056c19f5ce7879c5079f30d8634219"
+                             },
+                             {
+                                 "slot":  36,
+                                 "slug":  "ggerganov/llama.cpp",
+                                 "course_role":  "C/C++ Quantized Tensor Engine",
+                                 "head_oid":  "5f44d5c8e3d3fb5ab9b20ca8cdfa7c8d78875686",
+                                 "object_count":  5494,
+                                 "indexed_paths":  5492,
+                                 "merkle_root":  "0xf3515c2cb0ba0dfd0fb7df6727211d824d8afd2bd7e94a845dd9e8ead20dc6e6"
+                             }
+                         ],
+    "triacontahexad_master_seal":  "0x9cf67c0efc1561501fc0a9c654ed0d3f6477c45ad176871bf29c8e4e5cca2ddc"
+}
