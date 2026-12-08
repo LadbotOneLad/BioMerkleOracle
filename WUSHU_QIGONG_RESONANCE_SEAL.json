@@ -1,0 +1,14 @@
+{
+    "Module":  "WUSHU_QIGONG_TAICHI_RESONANCE_ORACLE",
+    "Timestamp":  "2026-12-09T02:39:08.174+11:00",
+    "FastTier_Model":  "llama3.2:latest",
+    "DeepTier_Model":  "llama3.2:latest",
+    "Crawled_Sources":  {
+                            "Qigong_Flow":  "https://en.wikipedia.org/wiki/Qigong",
+                            "TaiChi_Mechanics":  "https://en.wikipedia.org/wiki/Tai_chi",
+                            "Wushu_Dynamics":  "https://en.wikipedia.org/wiki/Wushu_(sport)"
+                        },
+    "Resonance_Keys":  "Here are 5 core biomechanical or breath-flow keywords from the Wushu, Qigong, and Tai Chi text as a comma-separated list:\n\nQigong flow, Tai Chi mechanics, Wushu dynamics, Chi flow, Breath control",
+    "Harmonic_Summary":  "Here is a 2-sentence synthesis of how Qigong breath regulation, Tai Chi spiral momentum, and Wushu kinetic expression align as a unified fluid-resonance system:\n\nThe harmonious alignment of Qigong breath regulation, Tai Chi spiral momentum, and Wushu kinetic expression creates a unified fluid-resonance system that embodies the principles of Chinese medicine and martial arts, where the circular flow of energy (qi) is synchronized with the spiral movement of the body, generating a cohesive and efficient expression of kinetic energy. This fluid-resonance system enables practitioners to tap into the universal forces of nature, achieving a state of balance, harmony, and expression, where the boundaries between movement, breath, and energy dissolve, resulting in a seamless and effortless dance of body and spirit.",
+    "SealHash":  "0x6db4089c73ad4fb5cd891d3b25c5834600a4186e0924b2af5214eb77fc3bfe66"
+}
