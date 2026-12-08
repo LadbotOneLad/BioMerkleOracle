@@ -1,0 +1,740 @@
+{
+    "architecture":  "72-Layer QiDue Systemic Economy \u0026 Lymph-Node Meridian Invariants",
+    "languages":  [
+                      "Japanese",
+                      "Te Reo Maori",
+                      "English"
+                  ],
+    "timestamp_utc":  "2026-12-08T09:23:03.5942225Z",
+    "qidue_72_merkle_root":  "0x9e84cb9bd0b1711618774dc686407b6d8c6ec51f28f363cc20191e6334bcb608",
+    "chon_72_merkle_root":  "0xe9463c075fda528568b85564abf32ca56f5ef08c21f67e345f71c2a758d0799c",
+    "triad_authority_seal":  "0xf99bfe1bd1b31257658af843667de31205b756b85d175f3dcf67318fa8c68ce9",
+    "unified_qidue_triad_seal":  "0xf20c4c769ae9062f26cf1a3e29b2e5e41ccaa7ec61c23f569cebffbfab246c7f",
+    "layers":  [
+                   {
+                       "layer_id":  1,
+                       "english_name":  "WORLD",
+                       "japanese_layer":  "天層",
+                       "japanese_axiom":  "世界は変えられず、ただ受け取る。",
+                       "maori_axiom":  "Ko te ao tūturu, kāore e whakarerekēhia.",
+                       "chakra_level":  1,
+                       "chakra_name":  "01. ROOT \u0026 EARTH *",
+                       "node_hash":  "0x4bfc761010363144ba86638af09f7237b104889287778e70764e9fae40a449e1"
+                   },
+                   {
+                       "layer_id":  2,
+                       "english_name":  "RADAR RAW",
+                       "japanese_layer":  "観測層",
+                       "japanese_axiom":  "観察は触れず。",
+                       "maori_axiom":  "Kāore te tirohanga e pā atu.",
+                       "chakra_level":  2,
+                       "chakra_name":  "02. SACRAL (SVADH.)",
+                       "node_hash":  "0x3355b9d03848b223b6d701e800d10906478a87b777b2e316882717b5a358d0c8"
+                   },
+                   {
+                       "layer_id":  3,
+                       "english_name":  "INGEST",
+                       "japanese_layer":  "取得層",
+                       "japanese_axiom":  "事実をそのまま迎える。",
+                       "maori_axiom":  "Ko te kōrero mai a te ao, he mea tapu.",
+                       "chakra_level":  3,
+                       "chakra_name":  "03. NAVEL / DAN TIEN",
+                       "node_hash":  "0x2d62633e905a451215bb4d63f94b84ec1ec7f1a233d6c68f9f1c0509bdc30b77"
+                   },
+                   {
+                       "layer_id":  4,
+                       "english_name":  "VALIDATION",
+                       "japanese_layer":  "検証層",
+                       "japanese_axiom":  "歪みを許さず。",
+                       "maori_axiom":  "Ko te tika, ko te pono.",
+                       "chakra_level":  4,
+                       "chakra_name":  "04. SOLAR PLEXUS",
+                       "node_hash":  "0xd5fe8706cf94ea94b164d7657cf89f95b1ff304ab12b9aeb2d5b485321b53e52"
+                   },
+                   {
+                       "layer_id":  5,
+                       "english_name":  "GRID",
+                       "japanese_layer":  "格子層",
+                       "japanese_axiom":  "形を変えずに写す。",
+                       "maori_axiom":  "He whakaahua, ehara i te whakatau.",
+                       "chakra_level":  5,
+                       "chakra_name":  "05. HEART (ANAHATA)",
+                       "node_hash":  "0x43449b24df405f8296bbe2f42bff781166a99557b94cb432aa392dea2dce8bff"
+                   },
+                   {
+                       "layer_id":  6,
+                       "english_name":  "REGION",
+                       "japanese_layer":  "領域層",
+                       "japanese_axiom":  "境界は侵さず。",
+                       "maori_axiom":  "Ko te ārai he tapu.",
+                       "chakra_level":  6,
+                       "chakra_name":  "06. HIGH HEART/THYM",
+                       "node_hash":  "0xf5f0ed1848d79bc7b25dbf0a19c4a90047c5b64687e82c87aa5f2422da8ac2bf"
+                   },
+                   {
+                       "layer_id":  7,
+                       "english_name":  "SUMMARY",
+                       "japanese_layer":  "要約層",
+                       "japanese_axiom":  "揺らぎは隠さず。",
+                       "maori_axiom":  "Ko te rerekētanga he tohu.",
+                       "chakra_level":  7,
+                       "chakra_name":  "07. THROAT (VISHUD.)",
+                       "node_hash":  "0x2540af24a40548ba7463e0ee81f316f8cdd8e3098fc0eb1e06a08219ccca2324"
+                   },
+                   {
+                       "layer_id":  8,
+                       "english_name":  "THRESHOLD",
+                       "japanese_layer":  "閾値層",
+                       "japanese_axiom":  "基準は明示し、隠さない。",
+                       "maori_axiom":  "He ture mārama, he ture tika.",
+                       "chakra_level":  8,
+                       "chakra_name":  "08. ZEAL / MEDULLA",
+                       "node_hash":  "0xfbf80b9ed956745ee2a2dd859ad2318d22bc8651a074e3b55e6a946f6b660bcf"
+                   },
+                   {
+                       "layer_id":  9,
+                       "english_name":  "RISK",
+                       "japanese_layer":  "危険度層",
+                       "japanese_axiom":  "判断は説明可能であること。",
+                       "maori_axiom":  "He whakatau e taea te whakamārama.",
+                       "chakra_level":  9,
+                       "chakra_name":  "09. BROW (AJNA)",
+                       "node_hash":  "0xfce412f42973341097391d2b4df43b1b35c04739731b1886db0a9a942cf82f66"
+                   },
+                   {
+                       "layer_id":  10,
+                       "english_name":  "REASON",
+                       "japanese_layer":  "理由層",
+                       "japanese_axiom":  "物語ではなく、事実を残す。",
+                       "maori_axiom":  "Ko te pūrongo he pono.",
+                       "chakra_level":  10,
+                       "chakra_name":  "10. SOMA / ALTA MAJ",
+                       "node_hash":  "0x79b57393203250d66893f97d47a4825ac7e6c315bd686d6efaaf53d49ddc0dd1"
+                   },
+                   {
+                       "layer_id":  11,
+                       "english_name":  "DECISION",
+                       "japanese_layer":  "決定層",
+                       "japanese_axiom":  "道具は導かず。",
+                       "maori_axiom":  "Ehara te taputapu i te rangatira.",
+                       "chakra_level":  11,
+                       "chakra_name":  "11. CROWN (SAHASR.)",
+                       "node_hash":  "0x5681f6360ba34539717a8b6cb4f1710e9ba2895b39b4159b29d6149ed88e2f1e"
+                   },
+                   {
+                       "layer_id":  12,
+                       "english_name":  "DISPATCH",
+                       "japanese_layer":  "分配層",
+                       "japanese_axiom":  "伝えるだけ、支配しない。",
+                       "maori_axiom":  "He karere, ehara i te mana whakahaere.",
+                       "chakra_level":  12,
+                       "chakra_name":  "12. CAUSAL / CROWN",
+                       "node_hash":  "0xa56a9e7a75771de737678b28130544a8c10414e9172cf36994657e97b7ea3613"
+                   },
+                   {
+                       "layer_id":  13,
+                       "english_name":  "PATTE
+",
+                       "japanese_layer":  "パターン層",
+                       "japanese_axiom":  "表現は柔らかく、過度に驚かせず。",
+                       "maori_axiom":  "He āwhina, he manaaki.",
+                       "chakra_level":  13,
+                       "chakra_name":  "13. SOUL STAR",
+                       "node_hash":  "0xe56af3e0d191eb8447b69deaa79c295cd456503026f8c2740ff4b89c2e35428d"
+                   },
+                   {
+                       "layer_id":  14,
+                       "english_name":  "ASSISTIVE",
+                       "japanese_layer":  "補助層",
+                       "japanese_axiom":  "補助はしても、代理はしない。",
+                       "maori_axiom":  "Kāore e tango i te mana o te tangata.",
+                       "chakra_level":  14,
+                       "chakra_name":  "14. STELLAR GATEWAY",
+                       "node_hash":  "0x8bed8a67faec6672e059335813be1afe0e3effe0e2ce640e5bc63bf162ae5a5a"
+                   },
+                   {
+                       "layer_id":  15,
+                       "english_name":  "LOCAL STATE",
+                       "japanese_layer":  "局所層",
+                       "japanese_axiom":  "必要最小限のみ保持。",
+                       "maori_axiom":  "He iti, he tika.",
+                       "chakra_level":  1,
+                       "chakra_name":  "01. ROOT \u0026 EARTH *",
+                       "node_hash":  "0xb83c4dfb87f3085268d089925c3c7e6500268f39fa48217833dd788275cfc388"
+                   },
+                   {
+                       "layer_id":  16,
+                       "english_name":  "OVERRIDE",
+                       "japanese_layer":  "拒否権層",
+                       "japanese_axiom":  "人の主体は奪わず。",
+                       "maori_axiom":  "Ko te mana o te tangata, kaua rawa e tangohia.",
+                       "chakra_level":  2,
+                       "chakra_name":  "02. SACRAL (SVADH.)",
+                       "node_hash":  "0xbfe49460563cf7fa0c61407df7e39499e2d00a294a73a9ae292b97ef53d1cf8f"
+                   },
+                   {
+                       "layer_id":  17,
+                       "english_name":  "HEALTH",
+                       "japanese_layer":  "健全層",
+                       "japanese_axiom":  "健康を知らせるのみ。",
+                       "maori_axiom":  "He tohu ora.",
+                       "chakra_level":  3,
+                       "chakra_name":  "03. NAVEL / DAN TIEN",
+                       "node_hash":  "0xdde31049d82cf644b01a5604a0046b26399bb2fdc8c7697e604dc903e48ac455"
+                   },
+                   {
+                       "layer_id":  18,
+                       "english_name":  "PSEUDONYMITY",
+                       "japanese_layer":  "匿名層",
+                       "japanese_axiom":  "個を守る。",
+                       "maori_axiom":  "Tiakina te tangata.",
+                       "chakra_level":  4,
+                       "chakra_name":  "04. SOLAR PLEXUS",
+                       "node_hash":  "0x1e183daf0deb72c5edbe727d32f500b51edcfc49a3e413bd0b0b1a8b61faf2c9"
+                   },
+                   {
+                       "layer_id":  19,
+                       "english_name":  "ERASURE",
+                       "japanese_layer":  "削除層",
+                       "japanese_axiom":  "忘れる権利を尊重する。",
+                       "maori_axiom":  "He mana ki te muku.",
+                       "chakra_level":  5,
+                       "chakra_name":  "05. HEART (ANAHATA)",
+                       "node_hash":  "0xb8ba00593a3c4472a59d499212b02e1cc2aa05260d15f30947dc4a0bbf104492"
+                   },
+                   {
+                       "layer_id":  20,
+                       "english_name":  "TIME",
+                       "japanese_layer":  "時間層",
+                       "japanese_axiom":  "時は一本の川。",
+                       "maori_axiom":  "He awa kōrero.",
+                       "chakra_level":  6,
+                       "chakra_name":  "06. HIGH HEART/THYM",
+                       "node_hash":  "0x67721f9a8623e02e9cefd56a06ee060c30a9070bb656e91b86dba9474486dced"
+                   },
+                   {
+                       "layer_id":  21,
+                       "english_name":  "SYNC",
+                       "japanese_layer":  "同期層",
+                       "japanese_axiom":  "整合は信頼の基。",
+                       "maori_axiom":  "Ko te kotahitanga.",
+                       "chakra_level":  7,
+                       "chakra_name":  "07. THROAT (VISHUD.)",
+                       "node_hash":  "0x04ac913cea60e3b5269198aa62ddd547ad72a25ed7297ef00c8c2236fa90efb4"
+                   },
+                   {
+                       "layer_id":  22,
+                       "english_name":  "UNCERTAINTY",
+                       "japanese_layer":  "誤差層",
+                       "japanese_axiom":  "不確実性は自然の息。",
+                       "maori_axiom":  "Ko te ao hurihuri.",
+                       "chakra_level":  8,
+                       "chakra_name":  "08. ZEAL / MEDULLA",
+                       "node_hash":  "0xaa6736b5e51d31cb48f75cc3fc814a74cccd81ad78d867f1f6c311dc63dd16ed"
+                   },
+                   {
+                       "layer_id":  23,
+                       "english_name":  "EXPLAINABILITY",
+                       "japanese_layer":  "説明層",
+                       "japanese_axiom":  "隠さず、語れる構造。",
+                       "maori_axiom":  "He kōrero mārama.",
+                       "chakra_level":  9,
+                       "chakra_name":  "09. BROW (AJNA)",
+                       "node_hash":  "0x73b176adf6f3713850e71a2dcd1ebbbf1bc03224861b318f77785535836ae8ab"
+                   },
+                   {
+                       "layer_id":  24,
+                       "english_name":  "RULE EVOLUTION",
+                       "japanese_layer":  "更新層",
+                       "japanese_axiom":  "変化は whakapapa の一部。",
+                       "maori_axiom":  "He whanaketanga.",
+                       "chakra_level":  10,
+                       "chakra_name":  "10. SOMA / ALTA MAJ",
+                       "node_hash":  "0x6c710d76f5df86b7edf2be955655363d7452f366097bef4b15d2b3cbbfc3f7da"
+                   },
+                   {
+                       "layer_id":  25,
+                       "english_name":  "TESTING",
+                       "japanese_layer":  "検証層",
+                       "japanese_axiom":  "過去に戻り、未来を守る。",
+                       "maori_axiom":  "He hoki ki te pūtake.",
+                       "chakra_level":  11,
+                       "chakra_name":  "11. CROWN (SAHASR.)",
+                       "node_hash":  "0x42e402b65a9aaa2c70192f3660e1d4d75f15c4ea5216c79c8113a89f1bdc960d"
+                   },
+                   {
+                       "layer_id":  26,
+                       "english_name":  "FAIL MODES",
+                       "japanese_layer":  "失敗層",
+                       "japanese_axiom":  "危険に向かわず、静けさへ戻る。",
+                       "maori_axiom":  "He hoki ki te noa.",
+                       "chakra_level":  12,
+                       "chakra_name":  "12. CAUSAL / CROWN",
+                       "node_hash":  "0x1dadae05390b4a392b33ec39e439e9887fa80ffdb1ecd103639adb17234f0411"
+                   },
+                   {
+                       "layer_id":  27,
+                       "english_name":  "QUIET DEFAULT",
+                       "japanese_layer":  "静穏層",
+                       "japanese_axiom":  "静けさは安全。",
+                       "maori_axiom":  "Ko te marino te haumaru.",
+                       "chakra_level":  13,
+                       "chakra_name":  "13. SOUL STAR",
+                       "node_hash":  "0x5239cdd7e2a93957066857dba762357bf7493108814d132a4178134824111194"
+                   },
+                   {
+                       "layer_id":  28,
+                       "english_name":  "RATE LIMIT",
+                       "japanese_layer":  "過負荷層",
+                       "japanese_axiom":  "過ぎたるは及ばざるが如し。",
+                       "maori_axiom":  "He āta haere.",
+                       "chakra_level":  14,
+                       "chakra_name":  "14. STELLAR GATEWAY",
+                       "node_hash":  "0x6e057cd28267481cacd1a8c461337826910d6cc8e7ae7b09d924de7e94370e0f"
+                   },
+                   {
+                       "layer_id":  29,
+                       "english_name":  "CHILD",
+                       "japanese_layer":  "子ども層",
+                       "japanese_axiom":  "子どもの世界を守る。",
+                       "maori_axiom":  "Tiakina te tamaiti.",
+                       "chakra_level":  1,
+                       "chakra_name":  "01. ROOT \u0026 EARTH *",
+                       "node_hash":  "0x6b386c94e7f7977c70f174eca286cf94642f1f699bbb97e5bf841e0de8b2c1e7"
+                   },
+                   {
+                       "layer_id":  30,
+                       "english_name":  "CAREGIVER",
+                       "japanese_layer":  "保護者層",
+                       "japanese_axiom":  "whanaungatanga を尊重する。",
+                       "maori_axiom":  "He mahi ngātahi.",
+                       "chakra_level":  2,
+                       "chakra_name":  "02. SACRAL (SVADH.)",
+                       "node_hash":  "0xd9f4197d7481cc697433202825dfbf7aca7ced697cb5e8c5276273bbd15ae712"
+                   },
+                   {
+                       "layer_id":  31,
+                       "english_name":  "TRANSPARENCY",
+                       "japanese_layer":  "透明層",
+                       "japanese_axiom":  "隠しごとを作らない。",
+                       "maori_axiom":  "He mārama, he pono.",
+                       "chakra_level":  3,
+                       "chakra_name":  "03. NAVEL / DAN TIEN",
+                       "node_hash":  "0xa39057a79a1ea0723f387a660c3648af903b784f584343dbe4f8cb077169f091"
+                   },
+                   {
+                       "layer_id":  32,
+                       "english_name":  "DOCUMENTATION",
+                       "japanese_layer":  "文書層",
+                       "japanese_axiom":  "知識は共有されるべき。",
+                       "maori_axiom":  "He taonga tuku iho.",
+                       "chakra_level":  4,
+                       "chakra_name":  "04. SOLAR PLEXUS",
+                       "node_hash":  "0x29f8a8cc23f50ff7e68ee1d68765a1178e5a524c8412d3f7d9d3c30109467693"
+                   },
+                   {
+                       "layer_id":  33,
+                       "english_name":  "AUDIT",
+                       "japanese_layer":  "監査層",
+                       "japanese_axiom":  "道のりを残す。",
+                       "maori_axiom":  "He ara kōrero.",
+                       "chakra_level":  5,
+                       "chakra_name":  "05. HEART (ANAHATA)",
+                       "node_hash":  "0xc36a6d215b8d53fb38165ebd7270e08200c2bd440546ab973d7caffaca792178"
+                   },
+                   {
+                       "layer_id":  34,
+                       "english_name":  "MINIMALISM",
+                       "japanese_layer":  "最小層",
+                       "japanese_axiom":  "余計な力を持たせない。",
+                       "maori_axiom":  "Kia iti, kia tika.",
+                       "chakra_level":  6,
+                       "chakra_name":  "06. HIGH HEART/THYM",
+                       "node_hash":  "0xf911dfcbbc3e3ba20af4398e7eda898780ef87654e25ad96150f3b64206e572c"
+                   },
+                   {
+                       "layer_id":  35,
+                       "english_name":  "NO LEA
+ING",
+                       "japanese_layer":  "非学習層",
+                       "japanese_axiom":  "勝手に変わらない。",
+                       "maori_axiom":  "Kāore he huringa pokanoa.",
+                       "chakra_level":  7,
+                       "chakra_name":  "07. THROAT (VISHUD.)",
+                       "node_hash":  "0x498d8ff633a5867e8d97150371d033eb4c1bcb6c11c53174e0ec623623ee4e5c"
+                   },
+                   {
+                       "layer_id":  36,
+                       "english_name":  "UPDATE PATH",
+                       "japanese_layer":  "更新経路層",
+                       "japanese_axiom":  "更新は tapu の儀礼。",
+                       "maori_axiom":  "He kawa, he tikanga.",
+                       "chakra_level":  8,
+                       "chakra_name":  "08. ZEAL / MEDULLA",
+                       "node_hash":  "0xdb78140cc8dbf313618682a4e47c30feef6e6f1b79911579d2a64d1aeaa06a05"
+                   },
+                   {
+                       "layer_id":  37,
+                       "english_name":  "BOUNDARY REVIEW",
+                       "japanese_layer":  "境界再確認層",
+                       "japanese_axiom":  "tapu/noa の線を常に見直す。",
+                       "maori_axiom":  "He tirohanga anō.",
+                       "chakra_level":  9,
+                       "chakra_name":  "09. BROW (AJNA)",
+                       "node_hash":  "0x7aa8e1023cd4fc256cb91ebf3ebbfd45c862a7b576caf24d3392097d7d6b2873"
+                   },
+                   {
+                       "layer_id":  38,
+                       "english_name":  "EXTE
+AL REVIEW",
+                       "japanese_layer":  "第三者層",
+                       "japanese_axiom":  "他者の目は manaaki。",
+                       "maori_axiom":  "He tirohanga tuatoru.",
+                       "chakra_level":  10,
+                       "chakra_name":  "10. SOMA / ALTA MAJ",
+                       "node_hash":  "0x262ada5bde4305fdc10f5a5799ae3f312b77ad84ba39c90f73af693120a81e12"
+                   },
+                   {
+                       "layer_id":  39,
+                       "english_name":  "CULTURE",
+                       "japanese_layer":  "文化層",
+                       "japanese_axiom":  "土地の tikanga を尊重する。",
+                       "maori_axiom":  "He hononga ki te whenua.",
+                       "chakra_level":  11,
+                       "chakra_name":  "11. CROWN (SAHASR.)",
+                       "node_hash":  "0x2d4e8adea22ce043f4778f95da5fae56dc4e0f64b26f0602bea3d31006a7db80"
+                   },
+                   {
+                       "layer_id":  40,
+                       "english_name":  "LANGUAGE",
+                       "japanese_layer":  "言語層",
+                       "japanese_axiom":  "言葉は橋。",
+                       "maori_axiom":  "He ara kōrero.",
+                       "chakra_level":  12,
+                       "chakra_name":  "12. CAUSAL / CROWN",
+                       "node_hash":  "0x0591b5a5f88b9b9da03c979f66b889ce6e05b837a418d120feb79f32b1d22551"
+                   },
+                   {
+                       "layer_id":  41,
+                       "english_name":  "MISUSE",
+                       "japanese_layer":  "誤用層",
+                       "japanese_axiom":  "道具を he へ使わせない。",
+                       "maori_axiom":  "Kaua e tukino.",
+                       "chakra_level":  13,
+                       "chakra_name":  "13. SOUL STAR",
+                       "node_hash":  "0xbafbd6669748ff4db0c9243e68bf5e42f1dc75813addca60a4d31f626c74fb41"
+                   },
+                   {
+                       "layer_id":  42,
+                       "english_name":  "ACCOUNTABILITY",
+                       "japanese_layer":  "責任層",
+                       "japanese_axiom":  "責任は人にある。",
+                       "maori_axiom":  "Ko te kawenga kei te tangata.",
+                       "chakra_level":  14,
+                       "chakra_name":  "14. STELLAR GATEWAY",
+                       "node_hash":  "0x03474440ea0998e4fa988056b1bdaeed3b2a661c55e30de9d0d795097c750141"
+                   },
+                   {
+                       "layer_id":  43,
+                       "english_name":  "SCOPE",
+                       "japanese_layer":  "境界宣言層",
+                       "japanese_axiom":  "やらないことを明確に。",
+                       "maori_axiom":  "He rārangi tapu.",
+                       "chakra_level":  1,
+                       "chakra_name":  "01. ROOT \u0026 EARTH *",
+                       "node_hash":  "0xecc6d07c81277ad74a4aa891d85bb9bbe44e3dbf3fbf26ddebde7491ec6e8606"
+                   },
+                   {
+                       "layer_id":  44,
+                       "english_name":  "DATA LIFETIME",
+                       "japanese_layer":  "寿命層",
+                       "japanese_axiom":  "データにも生と死がある。",
+                       "maori_axiom":  "He oranga raraunga.",
+                       "chakra_level":  2,
+                       "chakra_name":  "02. SACRAL (SVADH.)",
+                       "node_hash":  "0xdde732efdf4e50ba58e42aeae1837c82e1671496768046b0fd78a805daec460b"
+                   },
+                   {
+                       "layer_id":  45,
+                       "english_name":  "CHILD FEEDBACK",
+                       "japanese_layer":  "子どもの声層",
+                       "japanese_axiom":  "tamaiti の声を聴く。",
+                       "maori_axiom":  "Whakarongo.",
+                       "chakra_level":  3,
+                       "chakra_name":  "03. NAVEL / DAN TIEN",
+                       "node_hash":  "0x2d152d5de3677d1fdf960857b48df57347138b529f184676b55510b401a3e60b"
+                   },
+                   {
+                       "layer_id":  46,
+                       "english_name":  "INCIDENT",
+                       "japanese_layer":  "失敗学層",
+                       "japanese_axiom":  "失敗は tohu、学びの源。",
+                       "maori_axiom":  "He akoranga.",
+                       "chakra_level":  4,
+                       "chakra_name":  "04. SOLAR PLEXUS",
+                       "node_hash":  "0xdf4a5c5266d616f3c353f46dc15c5a94eb366b528aa4356980292a75332feff5"
+                   },
+                   {
+                       "layer_id":  47,
+                       "english_name":  "STATIC CHECK",
+                       "japanese_layer":  "静的解析層",
+                       "japanese_axiom":  "構造の歪みを早期に知る。",
+                       "maori_axiom":  "He tirohanga hōhonu.",
+                       "chakra_level":  5,
+                       "chakra_name":  "05. HEART (ANAHATA)",
+                       "node_hash":  "0x5fd3fa1823983eddb0be8633b53845b249be9983fdbf84414039f01c4f9bcc5d"
+                   },
+                   {
+                       "layer_id":  48,
+                       "english_name":  "LOAD",
+                       "japanese_layer":  "負荷試験層",
+                       "japanese_axiom":  "嵐に耐える構造。",
+                       "maori_axiom":  "He tū pakari.",
+                       "chakra_level":  6,
+                       "chakra_name":  "06. HIGH HEART/THYM",
+                       "node_hash":  "0x95d425a9f16a32175c6e924e31ddc32b0cf87d06deb0e498c41df3d428aa8e0e"
+                   },
+                   {
+                       "layer_id":  49,
+                       "english_name":  "SAFE",
+                       "japanese_layer":  "フェイルセーフ層",
+                       "japanese_axiom":  "危険に向かわず、静けさへ戻る。",
+                       "maori_axiom":  "He hoki ki te noa.",
+                       "chakra_level":  7,
+                       "chakra_name":  "07. THROAT (VISHUD.)",
+                       "node_hash":  "0x57988567101bd9a644f560c2941f3843ab7f37ee295b814205d1674eb18aadfb"
+                   },
+                   {
+                       "layer_id":  50,
+                       "english_name":  "EDUCATION",
+                       "japanese_layer":  "教育層",
+                       "japanese_axiom":  "理解は manaaki。",
+                       "maori_axiom":  "He mātauranga.",
+                       "chakra_level":  8,
+                       "chakra_name":  "08. ZEAL / MEDULLA",
+                       "node_hash":  "0xb4e3e2d6c055aebecd25a80f39aea5157b3db945ec366a769704cad989f6cbe8"
+                   },
+                   {
+                       "layer_id":  51,
+                       "english_name":  "EXPECTATION",
+                       "japanese_layer":  "期待層",
+                       "japanese_axiom":  "万能ではないと伝える。",
+                       "maori_axiom":  "He pono.",
+                       "chakra_level":  9,
+                       "chakra_name":  "09. BROW (AJNA)",
+                       "node_hash":  "0xf9cd750b4ca45a26b44aa5da5c5d222b9a08606575b2e1f4415fc4fefe1871c9"
+                   },
+                   {
+                       "layer_id":  52,
+                       "english_name":  "NO SURVEILLANCE",
+                       "japanese_layer":  "比較禁止層",
+                       "japanese_axiom":  "人を比べない。",
+                       "maori_axiom":  "Kaua e whakataurite.",
+                       "chakra_level":  10,
+                       "chakra_name":  "10. SOMA / ALTA MAJ",
+                       "node_hash":  "0x9169e10aaccca60452febd71339175dc6a9bcf0b455a29834d546c302ef9c9e3"
+                   },
+                   {
+                       "layer_id":  53,
+                       "english_name":  "NO EXPLOITATION",
+                       "japanese_layer":  "商業境界層",
+                       "japanese_axiom":  "mana を売らない。",
+                       "maori_axiom":  "Kaua e hoko i te tangata.",
+                       "chakra_level":  11,
+                       "chakra_name":  "11. CROWN (SAHASR.)",
+                       "node_hash":  "0xef5e46b1af2832156b2ba0bd598e44780b95c25afa7cddeb397578de2948f4d6"
+                   },
+                   {
+                       "layer_id":  54,
+                       "english_name":  "OFFLINE",
+                       "japanese_layer":  "オフライン層",
+                       "japanese_axiom":  "孤立しても安全。",
+                       "maori_axiom":  "He motuhake haumaru.",
+                       "chakra_level":  12,
+                       "chakra_name":  "12. CAUSAL / CROWN",
+                       "node_hash":  "0x377ca76504505406dbbc5659e45bb1658261a3bd5c0b305ff04266d48ff87989"
+                   },
+                   {
+                       "layer_id":  55,
+                       "english_name":  "PHYSICAL",
+                       "japanese_layer":  "物理層",
+                       "japanese_axiom":  "身体を守る設計。",
+                       "maori_axiom":  "Tiakina te tinana.",
+                       "chakra_level":  13,
+                       "chakra_name":  "13. SOUL STAR",
+                       "node_hash":  "0x981d38d5b45f9dbdad341930d62149baf73940eda863cadd2aa65436a21dc421"
+                   },
+                   {
+                       "layer_id":  56,
+                       "english_name":  "POWER",
+                       "japanese_layer":  "電源層",
+                       "japanese_axiom":  "誤魔化さず知らせる。",
+                       "maori_axiom":  "He pono.",
+                       "chakra_level":  14,
+                       "chakra_name":  "14. STELLAR GATEWAY",
+                       "node_hash":  "0x4abde1454294f8b20a98824e0431bacce3832fe0a81ad174f0e36cf35b682264"
+                   },
+                   {
+                       "layer_id":  57,
+                       "english_name":  "NON INTRUSIVE",
+                       "japanese_layer":  "非侵入層",
+                       "japanese_axiom":  "存在は静かに。",
+                       "maori_axiom":  "He noho māhaki.",
+                       "chakra_level":  1,
+                       "chakra_name":  "01. ROOT \u0026 EARTH *",
+                       "node_hash":  "0x79ff85d048157161d1c9fbb65943d86b40e7d4df70a7bb64bbf2b8fb90f368ec"
+                   },
+                   {
+                       "layer_id":  58,
+                       "english_name":  "NIGHT",
+                       "japanese_layer":  "夜層",
+                       "japanese_axiom":  "夜は tapu、静けさを守る。",
+                       "maori_axiom":  "He pō marino.",
+                       "chakra_level":  2,
+                       "chakra_name":  "02. SACRAL (SVADH.)",
+                       "node_hash":  "0xb31aafc949ee3b0c80b25067a3db6dac9dfc1c4931d78c5fd60098bb833b12ba"
+                   },
+                   {
+                       "layer_id":  59,
+                       "english_name":  "MAINTAIN",
+                       "japanese_layer":  "保守層",
+                       "japanese_axiom":  "直せることは manaaki。",
+                       "maori_axiom":  "He tiaki.",
+                       "chakra_level":  3,
+                       "chakra_name":  "03. NAVEL / DAN TIEN",
+                       "node_hash":  "0xcc1c659158725bfbadd071670fc0962a68bd55fd15c32fd7667ba3885f248b66"
+                   },
+                   {
+                       "layer_id":  60,
+                       "english_name":  "LONGEVITY",
+                       "japanese_layer":  "長期層",
+                       "japanese_axiom":  "長く支える構造。",
+                       "maori_axiom":  "He toitū.",
+                       "chakra_level":  4,
+                       "chakra_name":  "04. SOLAR PLEXUS",
+                       "node_hash":  "0x8221c90e5c1eb97d29c5f82df67d93d22c7cfb15c22bb144c9f62cc272c9b5ba"
+                   },
+                   {
+                       "layer_id":  61,
+                       "english_name":  "VERSION",
+                       "japanese_layer":  "版層",
+                       "japanese_axiom":  "whakapapa を残す。",
+                       "maori_axiom":  "He aho kōrero.",
+                       "chakra_level":  5,
+                       "chakra_name":  "05. HEART (ANAHATA)",
+                       "node_hash":  "0x62bc98f993cbb8d38f01d7c8e14dc5c302d867a1e0f24fefea5101f54f0cb4e9"
+                   },
+                   {
+                       "layer_id":  62,
+                       "english_name":  "LANGUAGE OF CARE",
+                       "japanese_layer":  "境界言語層",
+                       "japanese_axiom":  "支配の言葉を使わない。",
+                       "maori_axiom":  "He kupu manaaki.",
+                       "chakra_level":  6,
+                       "chakra_name":  "06. HIGH HEART/THYM",
+                       "node_hash":  "0x0f09023522ed1d9862ca831dc69eeac2111a3f47cc00df532aa0820eea714d39"
+                   },
+                   {
+                       "layer_id":  63,
+                       "english_name":  "DESIGNER",
+                       "japanese_layer":  "設計者層",
+                       "japanese_axiom":  "設計者もまた責任ある tangata。",
+                       "maori_axiom":  "He tangata, he kawenga.",
+                       "chakra_level":  7,
+                       "chakra_name":  "07. THROAT (VISHUD.)",
+                       "node_hash":  "0xb3528e498c2483074ba699796e2b986928399cd5f07a3ee7a68563c7f902e4bb"
+                   },
+                   {
+                       "layer_id":  64,
+                       "english_name":  "CHILD WORLD",
+                       "japanese_layer":  "子どもの世界層",
+                       "japanese_axiom":  "tamaiti の ao を侵さず。",
+                       "maori_axiom":  "Kaua e takahi.",
+                       "chakra_level":  8,
+                       "chakra_name":  "08. ZEAL / MEDULLA",
+                       "node_hash":  "0xee8f69ea7fcb58a51f8f955464f2ed3ebe9b258bd7c20ad77b186947f4e571ea"
+                   },
+                   {
+                       "layer_id":  65,
+                       "english_name":  "PARENTAL TRUST",
+                       "japanese_layer":  "親層",
+                       "japanese_axiom":  "whānau の安心を守る。",
+                       "maori_axiom":  "He whakawhirinaki.",
+                       "chakra_level":  9,
+                       "chakra_name":  "09. BROW (AJNA)",
+                       "node_hash":  "0xc07c166c6064b0072b874166caed25647c2ac4c4e226fefc2317f32e92d4ead4"
+                   },
+                   {
+                       "layer_id":  66,
+                       "english_name":  "CO-DESIGN",
+                       "japanese_layer":  "共同層",
+                       "japanese_axiom":  "whanaungatanga で作る。",
+                       "maori_axiom":  "He mahi tahi.",
+                       "chakra_level":  10,
+                       "chakra_name":  "10. SOMA / ALTA MAJ",
+                       "node_hash":  "0xdc27e6246ee1dabf985d855cf30c46df6021c1fb2b1eb2fd71bde776e5ac1f32"
+                   },
+                   {
+                       "layer_id":  67,
+                       "english_name":  "REASSERT",
+                       "japanese_layer":  "境界再宣言層",
+                       "japanese_axiom":  "tapu/noa を再確認する。",
+                       "maori_axiom":  "He whakahoki ki te pūtake.",
+                       "chakra_level":  11,
+                       "chakra_name":  "11. CROWN (SAHASR.)",
+                       "node_hash":  "0x46fa78713a4c6c021493b09f210bbb800cde50eacfa8d95db5abfa31f6267c79"
+                   },
+                   {
+                       "layer_id":  68,
+                       "english_name":  "ETHICS",
+                       "japanese_layer":  "倫理層",
+                       "japanese_axiom":  "tikanga を越えない。",
+                       "maori_axiom":  "He tika.",
+                       "chakra_level":  12,
+                       "chakra_name":  "12. CAUSAL / CROWN",
+                       "node_hash":  "0xa5e94fed096f9062685f287172245cef76479e65d38184c02429ba449291f296"
+                   },
+                   {
+                       "layer_id":  69,
+                       "english_name":  "SHARED LEA
+ING",
+                       "japanese_layer":  "共有層",
+                       "japanese_axiom":  "学びは共有される taonga。",
+                       "maori_axiom":  "He koha.",
+                       "chakra_level":  13,
+                       "chakra_name":  "13. SOUL STAR",
+                       "node_hash":  "0x45982b2a0b4c4d98ae2b9814b1896ec33c02ef761ffe87439dcacd21635b58cb"
+                   },
+                   {
+                       "layer_id":  70,
+                       "english_name":  "FUTURE",
+                       "japanese_layer":  "未来層",
+                       "japanese_axiom":  "tamaiti の未来を損なわない。",
+                       "maori_axiom":  "He oranga.",
+                       "chakra_level":  14,
+                       "chakra_name":  "14. STELLAR GATEWAY",
+                       "node_hash":  "0xf6859d044b8419938ecbbe994d460e85e5c3456d39f2538030221d141e8ebecb"
+                   },
+                   {
+                       "layer_id":  71,
+                       "english_name":  "QUIET LANTE
+",
+                       "japanese_layer":  "灯層",
+                       "japanese_axiom":  "世界を変えず、世界を知らせる灯。",
+                       "maori_axiom":  "He rama tohu.",
+                       "chakra_level":  1,
+                       "chakra_name":  "01. ROOT \u0026 EARTH *",
+                       "node_hash":  "0x6ce105bf028b63067c5d97bad26885df68fdc1fb0b5043e95c2ccaf99cfb0813"
+                   },
+                   {
+                       "layer_id":  72,
+                       "english_name":  "FINAL INVARIANT",
+                       "japanese_layer":  "総括層",
+                       "japanese_axiom":  "観測と介入を混ぜず。mana を奪わず。tapu を守り、noa へ戻し、人を中心に置く。",
+                       "maori_axiom":  "Ko te mana o te tangata, koia te pūtake.",
+                       "chakra_level":  2,
+                       "chakra_name":  "02. SACRAL (SVADH.)",
+                       "node_hash":  "0xe73ea92cd8af005a48b9526f2717d254037a2bfdea0f016f8636feafe556e097"
+                   }
+               ]
+}
