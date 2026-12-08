@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-12-03T16:43:21.011555+11:00",
+  "protocol": "PBFT-Lite-3f+1",
+  "entity": "Robdoe Pty Tld",
+  "portfolio_id": "robdoe.com+1.com",
+  "round": 15,
+  "n_validators": 8,
+  "max_byzantine_faults_f": 2,
+  "quorum_required": 5,
+  "approvals": 8,
+  "quorum_reached": true,
+  "bft_state_root_sha256": "bd1ae69411ea58837c08bad29cd11a94c2ca1a3f109ac2fd810b3d686e571b8c",
+  "prev_bft_sha256": "dcf430587780c99e6513cc25b633d300ebe0e5dc8f6f8d67d544a55551455da8",
+  "artifacts": {
+    "ledger_sha256": "167f2ce78e074dc5b4a6db96e5506315befcdd10738977d66f7da477e8ad9fbb",
+    "manifest_sha256": "7cae59bfcb9bbf8f58c65d85c48096501301a0595e5a89226f928bf7710dc92e",
+    "domains_sha256": "0bebd91cf7ff4fcf46de4334a83019dd3c16a0ca4b716a72a92a8f2d6cec85e8",
+    "portfolio_sha256": "66d67e0d161d98ef2f2617933414a7e2af514acc64746e7a60563d63c443280a",
+    "kaggle_games_sha256": "48e60c30a979c961cd447888169cbac9f9ad5e634fdfef1bb9358aed28faca17",
+    "robdoe_scraper_sha256": "903055142c608a59e0a4c4003ce3529570cff671c709fc36709bd7b2ed0dd525",
+    "seven_chakras_sha256": "cdc2824c4af9be39ef60df2add7b87ae2a949d036ed861b99f4686e1ba1f275c",
+    "resonance_resistance_sha256": "63f9cf2a357092173b64e1ceabee3966601b0922b9f1c66dd26e3309911aff2a"
+  },
+  "votes": [
+    {
+      "id": "V1_LEDGER_CRYPTO",
+      "vote": "APPROVE",
+      "entries": 149,
+      "malformed": 0,
+      "broken_links": 0,
+      "head_sha256": "0e1a43440897a3d51c6b15826d1af1354c5ade0124dcef43297f144f647034f1",
+      "sidecars_ok": true
+    },
+    {
+      "id": "V2_IPFS_DAG",
+      "vote": "APPROVE",
+      "manifest_cid_v0": "QmSYWjVpgqde6AkeauHwZ1x36q531YF9GZVzcr2nsRGXxz",
+      "ledger_cid_v0": "QmaGyrYZyL1yVU7QB55wXgv7LTp4wsRbvN6Naah1EcBcCN",
+      "pinned_verified": true
+    },
+    {
+      "id": "V3_DNS_WEB3",
+      "vote": "APPROVE",
+      "resolved": "16/16",
+      "deed_key_active": true
+    },
+    {
+      "id": "V4_PORTFOLIO_ENTROPY",
+      "vote": "APPROVE",
+      "sub_total_usd": 54960720916.12,
+      "token_total_usd": 52037921530.64,
+      "normalized_entropy": 0.251959
+    },
+    {
+      "id": "V5_KAGGLE_GAMES",
+      "vote": "APPROVE",
+      "mode": "local_registry_fallback",
+      "tracked_games": 4,
+      "sha256_verified": true
+    },
+    {
+      "id": "V6_CIRCADIAN_BIOELECTRIC",
+      "vote": "APPROVE",
+      "cycle_mode": "light_pulse",
+      "coherence_index": 0.5564,
+      "reachable": "4/4",
+      "sha256_verified": true
+    },
+    {
+      "id": "V7_SEVEN_CHAKRAS",
+      "vote": "APPROVE",
+      "aligned": "7/7",
+      "mean_alignment": 0.9242,
+      "balance_index": 0.8469,
+      "sha256_verified": true
+    },
+    {
+      "id": "V8_RESONANCE_RESISTANCE",
+      "vote": "APPROVE",
+      "external_resonance": 0.93,
+      "internal_resistance": 0.2942,
+      "net_resonance": 0.6358,
+      "q_factor": 1.0,
+      "regime": "external_resonance_dominant",
+      "sha256_verified": true
+    }
+  ]
+}

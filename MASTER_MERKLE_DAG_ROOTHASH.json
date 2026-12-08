@@ -1,0 +1,1685 @@
+{
+    "protocol":  "BioMerkleOracle-Master-Merkle-DAG-v2.0",
+    "timestamp_utc":  "2026-12-08T09:56:51.1744194Z",
+    "location_anchor":  "City of Parramatta Council, Sydney NSW (AEDT UTC+11)",
+    "repository":  "LadbotOneLad/BioMerkleOracle",
+    "total_sealed_artifacts":  335,
+    "master_merkle_roothash":  "0x3625f994f29c513456961ec68cec8a4c1e40030ac511236180d583cb1b4f97d4",
+    "artifacts":  [
+                      {
+                          "path":  "BioMerkleGenesisNFT.sol",
+                          "sha256":  "0x15cc6221e44f109727e9c5c5a848f265ee1d9ab68dd787c6c3863202cf684371",
+                          "size_bytes":  2355
+                      },
+                      {
+                          "path":  "BioMerkleGenesisRoot.sol",
+                          "sha256":  "0x8deb2160d883210507fbf096630258e0b242742d1b632ae99720661fefad616c",
+                          "size_bytes":  2166
+                      },
+                      {
+                          "path":  "BioMerkleOracle_Cockpit.html",
+                          "sha256":  "0xc101e932f5de4f64437679753766898f502ddd048919f3ec9da3004d194cb66a",
+                          "size_bytes":  14762
+                      },
+                      {
+                          "path":  "Chon72_Roothash_Seal.json",
+                          "sha256":  "0xaca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe",
+                          "size_bytes":  35254
+                      },
+                      {
+                          "path":  "dag_objects/03f746b2cc772464640eda8d9e2302ad91a2f9d4",
+                          "sha256":  "0x32d6182a75dcdf613444d9f05efd2bea53c302bfb1379333fb413b1c79e02ca5",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/0499dece14a32f598c014eaa8b32dea87d996872",
+                          "sha256":  "0x27147e385f4f99e4fa7bc7a9ade9220d28bca1b716118f4bdcf53ff2af9f3712",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/1c089010627202f8dab3785c3415c267fe80aa4c",
+                          "sha256":  "0x5003630d13ca3068117d5852c6cdeee76736f6944a6961392c4e63305e4d2c94",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/3ec06f9f8c222d8b348abd9e06b2ff19e5daef30",
+                          "sha256":  "0x728a7181a258b53e1941145cf369584dc1c70d2af3a24224f3a2284eb71f23fa",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/41330a05280d35e274538f0635fe5ec51b05ea71",
+                          "sha256":  "0x465d23462943b030dd667a3914d222ad420815685233e643fcc1fcf14ffb63b9",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/45a7d314f19f8b7dda6b7855d8945b1487304c0d",
+                          "sha256":  "0xb23a43bd6fbf8c714df927c2d359d7f8db4d0fe4dff33021ae565925b0b8d602",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/611cb161859b027042288aa4e405e0495287a63d",
+                          "sha256":  "0xf4fc5d6d0f3eda50fc28354835ae9f053f653cb5801b9bea813d4df01dcb0579",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/63b9e926a900c4a18fa295c584b25fecd01a596d",
+                          "sha256":  "0xc1d2df56af924c037f06a94e897c788566c74c7bff0ab90f4d77b96b2bb55abd",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/651384c2153294d95f1dfbbb1fad96f33ddc9ee1",
+                          "sha256":  "0x37f8ee388f467598bd0148ed1255627c85e886ea918e617c205b0005ec718835",
+                          "size_bytes":  262
+                      },
+                      {
+                          "path":  "dag_objects/6782c77f72acb19be4c73a8582a3cb59b5234d42",
+                          "sha256":  "0x37cae8ffcb567d0aee383bdbf395bcf423a7923b8434a690381a74d7e2903346",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/75fe759a8b42c5dcf1ab621e8252295c89cc4e94",
+                          "sha256":  "0xd8f90372bf6b6b7037b7ef24d0555faaaa736194ec5df08d3f2e6e7f0e17cee4",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/77ebdcba535e54bea146ad59728cacf117e15d5e",
+                          "sha256":  "0x83207a2481c50336092a996a7fd5feaf7707a762cda534e8f57870a53b9ae471",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/86224e41542a2112d0f3fbb0d002b8f648de6348",
+                          "sha256":  "0x00803096e4b2ba2b9d01a587bb2cfde649dfeb36141ac7585a3ecc87b3297e9a",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/88e039dcc102ea45cccb9bd1f3bdcb3443fd77a1",
+                          "sha256":  "0x0a8a271e89128aa4d0e40f3d2c8edac7c2ad39b4960fa5a09d48c7cdc5daccd0",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/89641363ab637fa0041c5196349d7249cac19136",
+                          "sha256":  "0x7b5d4aa14fdfe080fac415bd180d2a933c577ce441a4fdfbd3340241e9318f30",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/8ac38279df04923c9be3131a0bc9b82e1d169a56",
+                          "sha256":  "0xd502048a23409f861c5d20ab7ddb5ec5989d6fa562f97e22c2253361249a3368",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/8df2a96b97ebcc6f7bbcf3c45f60fbe9f3d50cd7",
+                          "sha256":  "0x35a9de8723c8999da1f9a49a78fbab60cfcc142e87bd69803f28321363dc7b32",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/9032050a5c6a38a25f7a5e94366cd5d24a895555",
+                          "sha256":  "0x95ba852227fa94b104295832446f8be29d2c92f17c1ee66f11c99e11b620fd82",
+                          "size_bytes":  214
+                      },
+                      {
+                          "path":  "dag_objects/9f4309d14997d73ddb8f7f90b3123f7637edd5fb",
+                          "sha256":  "0x9d664cf111bd7577cd82814f2079eaad0980291f21d082b6e002fa53c9b187ba",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/c78142e82e4fd42d3e159629cf3c6130273ed4f8",
+                          "sha256":  "0x9b39d6d35a75df6a05987fa346997eea692bf4bc80e8bfb7b2907dd49471f436",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/dbf8ca15fa8b11876b8374372688ca2b00638b8d",
+                          "sha256":  "0x0c8a336c3b6a8f0e222fe3fd39836ca1f15f266d3e234910f75b4844b1cc6a81",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/dee03cc8013d879d6f6626f64abd88a15342e782",
+                          "sha256":  "0xfcb81e55586e7107a9747efe690233e91a6938e6a8d4c19a43b0de963d3e1cd9",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/e2e0a82390f97456b2caa5ced89b4da672baee0c",
+                          "sha256":  "0x7db133ecb488cb834f021688df8ac14a12fe2c738afb07f6b00f82aaec2aa3bd",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/ec541c0011bc41b3f2f47403dbe1a481c65a968a",
+                          "sha256":  "0x030e59bbed6ecdd1aa4961b3f76c447f35e361ef4cfa214ccaaf0c5e5061581a",
+                          "size_bytes":  945
+                      },
+                      {
+                          "path":  "dag_objects/f1d98bb2128eb7f4e27878141db61deb4aaddac0",
+                          "sha256":  "0x748fecf17fd43e698763ebbfe0a741d0a1dddd43b7536b62e1fdad3b806a6ea6",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/f9e7ba8d889dce0c98ab2d8efe0d6eaf80cb04f2",
+                          "sha256":  "0x5b7088d0da9dbeeb5ad94c643ce450a070b694346db242156c97f8abf464a321",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "dag_objects/ff704ed7d033a6e3aa020d972b6dcd32d02c1ceb",
+                          "sha256":  "0xd30b801ccd2b5b3a96d169efa1a397c198b512a52218d07074f73a845d940356",
+                          "size_bytes":  59
+                      },
+                      {
+                          "path":  "EvmStateProof.json",
+                          "sha256":  "0x5312c5e0cf43fafc9ba254e1cf239e2addbadbe95414634beb890367d542451a",
+                          "size_bytes":  926
+                      },
+                      {
+                          "path":  "GENESIS_MINT_ROOTHASH.json",
+                          "sha256":  "0x5549f6b9736e1ec2297d0c3cd6e193254eca2368d1c6e5d29ab1574fec754d7c",
+                          "size_bytes":  1366
+                      },
+                      {
+                          "path":  "Invoke-17SatXyoPixelWitness.ps1",
+                          "sha256":  "0x72d168580f16a3385bf1349a53bf0a16859aab1363bae4da2f7bb3a69f1a0df1",
+                          "size_bytes":  5927
+                      },
+                      {
+                          "path":  "Invoke-247CircadianBftMagneticOracle.ps1",
+                          "sha256":  "0x83c45b621b1efc016019b91c661b4b65ab19109eb7bbaeb9b63631da3d51d4a0",
+                          "size_bytes":  9272
+                      },
+                      {
+                          "path":  "Invoke-72QiDueLymphSeal.ps1",
+                          "sha256":  "0x6919ffc44c2b3c806e9d2cebe7cfbe643134017783f67f341fa43a50ce1f7cef",
+                          "size_bytes":  15045
+                      },
+                      {
+                          "path":  "Invoke-EvmMerkleStateEngine.ps1",
+                          "sha256":  "0x7da91f5aaf50a1ece95932bcf8d34889cf59225c3598b094b56a242b8fca044e",
+                          "size_bytes":  7028
+                      },
+                      {
+                          "path":  "Invoke-GenesisRootMintSeal.ps1",
+                          "sha256":  "0x96fac5b18886e90f03afe99423a7ce9929ed43e1cf35035c6082db91ca792e01",
+                          "size_bytes":  11871
+                      },
+                      {
+                          "path":  "Invoke-GitDagBTreeOracle.ps1",
+                          "sha256":  "0x64cf2d49aab16cc2857dfa8681a1dbee6a507877866db701558ccdbff1a4528c",
+                          "size_bytes":  10622
+                      },
+                      {
+                          "path":  "Invoke-MandelbrotMotionSensorNft.ps1",
+                          "sha256":  "0x5e8599de7b6976cf9ce55aff90fa4e8e8a112d87420d769cbb991a3187150020",
+                          "size_bytes":  6413
+                      },
+                      {
+                          "path":  "Invoke-MasterMerkleDagSeal.ps1",
+                          "sha256":  "0x172f90a0195481ae66f8279cc2b554dfd30071dd14847457073e5edbb60a25df",
+                          "size_bytes":  5242
+                      },
+                      {
+                          "path":  "LICENSE-APACHE",
+                          "sha256":  "0xba4bb6fc7bef431b447d1ecfe73935907df7ef442a6a46cc68937e16c8f56252",
+                          "size_bytes":  11078
+                      },
+                      {
+                          "path":  "LICENSE-MIT",
+                          "sha256":  "0xb2e3c66e8db4f45f92cf3d2fd0606fda69abb5ddefc19e9b68a809015ce5249a",
+                          "size_bytes":  1085
+                      },
+                      {
+                          "path":  "licenses_baked/.env.lock",
+                          "sha256":  "0xc30b575999726d31449b3967cf58854aedf1276dfa6a59f005240908be6ced43",
+                          "size_bytes":  513
+                      },
+                      {
+                          "path":  "licenses_baked/.gitattributes",
+                          "sha256":  "0x90d286789bd68ba1b8104c7ad26cb527c05e2a685ee95731ad1ba612ce32c794",
+                          "size_bytes":  230
+                      },
+                      {
+                          "path":  "licenses_baked/.github/workflows/generator-generic-ossf-slsa3-publish.yml",
+                          "sha256":  "0x291d0ca204b835f4344d48c94e15bdd181176e766fc9381c2c5fcd7a6681ef99",
+                          "size_bytes":  2494
+                      },
+                      {
+                          "path":  "licenses_baked/.github/workflows/jekyll-docker.yml",
+                          "sha256":  "0x29b82d5cc24f93dd583c7260b7a3b51b6793e42983a5d1006f088633dde3b8d9",
+                          "size_bytes":  496
+                      },
+                      {
+                          "path":  "licenses_baked/.github/workflows/lattice-ci.yml",
+                          "sha256":  "0x92e89ae999b67d04abf96e29892666361e5ab9bc48066381024a2e495f8a0d78",
+                          "size_bytes":  931
+                      },
+                      {
+                          "path":  "licenses_baked/.last_local_seal.json",
+                          "sha256":  "0xec9e8c8f17c0815cfa9215765048c2ff6add878f37483b436515e9d69d9d7ff5",
+                          "size_bytes":  21406
+                      },
+                      {
+                          "path":  "licenses_baked/.last_root_hex_tag.json",
+                          "sha256":  "0x26c03bf44d2991be0e6929282b1f2accb9d330de12df44c6624af69b42b8144e",
+                          "size_bytes":  534
+                      },
+                      {
+                          "path":  "licenses_baked/.merkle_anchor.csv",
+                          "sha256":  "0xdc542384eddac3a70d9e599f6f3f9a1d890a204e506d7942d70bcba77f4543c9",
+                          "size_bytes":  230
+                      },
+                      {
+                          "path":  "licenses_baked/12_cycle_grid_runner.py",
+                          "sha256":  "0x6d8b3afcc6b41d4bd781c1e7febd90212a02da16eaf896a406322fe71d20c2d5",
+                          "size_bytes":  5829
+                      },
+                      {
+                          "path":  "licenses_baked/80yr_durability_seal.json",
+                          "sha256":  "0xdeb187bdd7d61dc85d9e8d5e7d5331820701ad840955567e6c61d97e7310cd27",
+                          "size_bytes":  574
+                      },
+                      {
+                          "path":  "licenses_baked/ANCHOR.json",
+                          "sha256":  "0xb5c2df3033b3879a43b544dc72ae645819ea3af211a44b3f54a1dcc3cb2f55b5",
+                          "size_bytes":  295
+                      },
+                      {
+                          "path":  "licenses_baked/ARCHITECTURE.md",
+                          "sha256":  "0xefa7596df8abd61b9dd0d6bba1df94cb13995b730f42220688dd1b108817f997",
+                          "size_bytes":  28994
+                      },
+                      {
+                          "path":  "licenses_baked/atmospheric_entity_manifest.json",
+                          "sha256":  "0x0f8716390cafb2a060f76dc74797a840bb535e77292f20a99f7a8ef26df8595f",
+                          "size_bytes":  767
+                      },
+                      {
+                          "path":  "licenses_baked/ATMOSPHERIC_TRUTH_STATE.json",
+                          "sha256":  "0x2b1baeafcb78dbe249a0c36354852d5e8c84170569743b8abd5d7deb7f9231bf",
+                          "size_bytes":  352
+                      },
+                      {
+                          "path":  "licenses_baked/atmospheric_truth_state.jsonl",
+                          "sha256":  "0x50fd9e806b5a297c1f2be1347b07d2acc3c6db6d71173b52e1f9de07a6abfb48",
+                          "size_bytes":  263
+                      },
+                      {
+                          "path":  "licenses_baked/atmospheric_truth_stream.jsonl",
+                          "sha256":  "0x0a818551e9ccecc9d5be57813a026bf08b4e861c6f0760b4ef5905709db5ada4",
+                          "size_bytes":  14740
+                      },
+                      {
+                          "path":  "licenses_baked/atmospheric_truth_telemetry.log",
+                          "sha256":  "0x7770d0bfef9aaf2078caf9325a7609d3216dadb206e269c1640993fab7044677",
+                          "size_bytes":  177381502
+                      },
+                      {
+                          "path":  "licenses_baked/atmospheric-entropy-log.json",
+                          "sha256":  "0xdea43f453ea45378efb081ad34788d5e461bf2e9cadacf9f13f8026a3c2d3c03",
+                          "size_bytes":  298
+                      },
+                      {
+                          "path":  "licenses_baked/AU_ATO_COMPLIANCE_LEDGER.md",
+                          "sha256":  "0xf4ce8da68d9c023f9c4f8b2d835c82f43ea62a503830ce1821f11d7a1bb3be39",
+                          "size_bytes":  1581
+                      },
+                      {
+                          "path":  "licenses_baked/BFT_CONVERSION_MANIFEST.md",
+                          "sha256":  "0x01aa67d9292d69266e46b1595cee48053d17a4b111dc7d60984117b20a4cba5f",
+                          "size_bytes":  1228
+                      },
+                      {
+                          "path":  "licenses_baked/bft_quorum_engine.py",
+                          "sha256":  "0xb1bd9638fc20b517f8de147674cf755f270e27c60ded6959d4fe9481877fc6af",
+                          "size_bytes":  12342
+                      },
+                      {
+                          "path":  "licenses_baked/bft_quorum_log.jsonl",
+                          "sha256":  "0x0752b8fb6007a0834a206f1bccd29c10808d50eda32316323f3e691c792e49b3",
+                          "size_bytes":  146816
+                      },
+                      {
+                          "path":  "licenses_baked/bft_quorum_state.json",
+                          "sha256":  "0x034fce854d268e0ae0c3b56b726bcdef854ead39b9aa58d10d7c43f640a1c2c8",
+                          "size_bytes":  2997
+                      },
+                      {
+                          "path":  "licenses_baked/bioelectric_circadian_ledger.json",
+                          "sha256":  "0x91b62bcc72548a6c446b5ec2358181ead1e15f2a3d9e312e663c41f0f1da6be0",
+                          "size_bytes":  323
+                      },
+                      {
+                          "path":  "licenses_baked/bio-magnetic-delta-ledger.json",
+                          "sha256":  "0x6814034d671405dba34ac7e014b17ab332f185c99bc57e80b6fafb4849b0c038",
+                          "size_bytes":  441
+                      },
+                      {
+                          "path":  "licenses_baked/bonsai_merkle_state.json",
+                          "sha256":  "0x7416f8a9261ad350436a2936fe207aee56211860943cbc3100e8cf9cf6723ea7",
+                          "size_bytes":  278
+                      },
+                      {
+                          "path":  "licenses_baked/btree-root-ledger.json",
+                          "sha256":  "0x99898b8c9b4639023e3fbbf5a91e2de139d02830389232d960d5f2a32c97673c",
+                          "size_bytes":  2070
+                      },
+                      {
+                          "path":  "licenses_baked/build_licence_stack.py",
+                          "sha256":  "0x16dd98ab1060f3e8e004ed03254d2d09bb9bfee27b72d03096db42f983ab05fa",
+                          "size_bytes":  5856
+                      },
+                      {
+                          "path":  "licenses_baked/C_DRIVE_ABSOLUTE_SOVEREIGN_ANCHOR.json",
+                          "sha256":  "0xf94074fb7bbbde2fa4fd9b3ddf7a1fce9dbfce3e07d11356d267629907ecf2d0",
+                          "size_bytes":  388
+                      },
+                      {
+                          "path":  "licenses_baked/C_ROOT_ARTIFACT_MESH.json",
+                          "sha256":  "0x7f34d85e703b9b13a40e3e58dea99cb1dc180337bd859dcc68c3ca956c008a50",
+                          "size_bytes":  2361
+                      },
+                      {
+                          "path":  "licenses_baked/C_SECONDARY_ROOT_ARTIFACT_MESH.json",
+                          "sha256":  "0xd56789a7187327b6e9a5bdcb756ad716c5075748ef1abb8c46c5b78b0b7d45a7",
+                          "size_bytes":  2520
+                      },
+                      {
+                          "path":  "licenses_baked/C_TERTIARY_ROOT_ARTIFACT_MESH.json",
+                          "sha256":  "0x6229fe3aa6511081dcceec2a4c76a15c7ed618b591ab4ed2605c33c72ac19e26",
+                          "size_bytes":  1361
+                      },
+                      {
+                          "path":  "licenses_baked/CAPITAL_POSITIONS_LEDGER.md",
+                          "sha256":  "0x20a4b3e14daba29551b16c0551e16a9dd920098cc29d6d8cd9ff66aec7b57b1b",
+                          "size_bytes":  1522
+                      },
+                      {
+                          "path":  "licenses_baked/chain.truth",
+                          "sha256":  "0x3a75055cc4df62893451d84c83ddfdc436d2fc0afe4403d3c7db752d271d5a69",
+                          "size_bytes":  1565
+                      },
+                      {
+                          "path":  "licenses_baked/chain_ledger.jsonl",
+                          "sha256":  "0x1407aad37d7e588b3cfda20f32411e74db0603b3768cbce762b44ea11ddda66d",
+                          "size_bytes":  300861
+                      },
+                      {
+                          "path":  "licenses_baked/chakra_mesh_audit.log",
+                          "sha256":  "0x8c94edcf8afc26e5c555b03ae88b95cef1ca64e6f50ecfa3d424c3f5b8c9b3c4",
+                          "size_bytes":  140
+                      },
+                      {
+                          "path":  "licenses_baked/chakra-damp-sync-ledger.json",
+                          "sha256":  "0xb0fbab10ae6903eb8b0c86ca1e07cd116be2cf9cb415fa5cd88ea945058f2a6b",
+                          "size_bytes":  4571
+                      },
+                      {
+                          "path":  "licenses_baked/CHANGELOG.md",
+                          "sha256":  "0x2f81a679ee03e6d4f76cf7acc0b6739f77af5c581b237ee7145256cb52d3f3ae",
+                          "size_bytes":  4415
+                      },
+                      {
+                          "path":  "licenses_baked/check_grid.sh",
+                          "sha256":  "0x5481a3a622cb72bc76941416d2010da2a2710251ae8f1cbc4109f378673b81c9",
+                          "size_bytes":  3215
+                      },
+                      {
+                          "path":  "licenses_baked/check_grid.sh.bak",
+                          "sha256":  "0x5d092b3d72a2ea5d4a5e49fd627be60183aaca8ad1f6257c7431495f565e9cc5",
+                          "size_bytes":  361
+                      },
+                      {
+                          "path":  "licenses_baked/chon-darkmatter-ledger.json",
+                          "sha256":  "0xeb4aab27b5dace47fae9db3ff619933a1e6913d7424cd6a25b60bcb8447f53c4",
+                          "size_bytes":  368
+                      },
+                      {
+                          "path":  "licenses_baked/chon-river-flow-ledger.json",
+                          "sha256":  "0x258dedf1b8c94bc739296bf2bf094c7336112ed637ce30e07637809b2c63a498",
+                          "size_bytes":  424
+                      },
+                      {
+                          "path":  "licenses_baked/CODE_OF_CONDUCT.md",
+                          "sha256":  "0x586c91b61c022e36035b0dc72cbb8dd1b02853b092f09afed00299286e091440",
+                          "size_bytes":  1233
+                      },
+                      {
+                          "path":  "licenses_baked/config/postgres/init.sql",
+                          "sha256":  "0x204f165b5ffb8092211b544fa5086df99ee6b05fe492c13e5c2ed8d53e627416",
+                          "size_bytes":  6527
+                      },
+                      {
+                          "path":  "licenses_baked/CONTRIBUTING.md",
+                          "sha256":  "0x981b4306ef1feb1403d4de019e1935de50a1c5c51f930365c0dbf15766a8ed6c",
+                          "size_bytes":  2934
+                      },
+                      {
+                          "path":  "licenses_baked/dns_monitor.ps1",
+                          "sha256":  "0x9394b9ba13fd82ff1a84a4aae75e9dfa53a48ebc860b453d7e6dfd85456480bc",
+                          "size_bytes":  1462
+                      },
+                      {
+                          "path":  "licenses_baked/DNS_SOVEREIGN_ZONE_MANIFEST.json",
+                          "sha256":  "0x363106a83072bcb90b7ad7fcc12a85db015f038d116eb0f81fc29a331b2fb78f",
+                          "size_bytes":  1849
+                      },
+                      {
+                          "path":  "licenses_baked/docker-compose.yml",
+                          "sha256":  "0x10c6404d85292addbc59d565a97c0c763fc4308fc96da690374dcb67e9dba1e1",
+                          "size_bytes":  5980
+                      },
+                      {
+                          "path":  "licenses_baked/domain_grid_sync.sh",
+                          "sha256":  "0x5df6818927f31449c67b9865a026467fb56a8318891689bae2894e8bf79339ae",
+                          "size_bytes":  5936
+                      },
+                      {
+                          "path":  "licenses_baked/domain_ownership_history.jsonl",
+                          "sha256":  "0x9463fcf526f1d48df994526dd804e143833d24053b75e88ad35d9b08e500faba",
+                          "size_bytes":  17553
+                      },
+                      {
+                          "path":  "licenses_baked/domain_ownership_snapshot.json",
+                          "sha256":  "0x024c6ad020a185c0fcfabadb17da844ff01a1b26bf0b6dc54dd0f3bad2a0945b",
+                          "size_bytes":  7334
+                      },
+                      {
+                          "path":  "licenses_baked/domain_ownership_snapshot.sha256",
+                          "sha256":  "0x88d615078d37bff77282a5843a9f85bd090d48cd426d381174da00d79df1b135",
+                          "size_bytes":  98
+                      },
+                      {
+                          "path":  "licenses_baked/engine-365-days-anchor.json",
+                          "sha256":  "0x271287764a7c30f9fb92eacdeb13aebc486d2c543d96aa8095331111864e8e0c",
+                          "size_bytes":  1265
+                      },
+                      {
+                          "path":  "licenses_baked/ENHANCED_BTREE_DAG_LOCK.json",
+                          "sha256":  "0x8b73ef79cbe973db1676040c59bc43e5761892fa3de59ea2ea7080a5a0174f51",
+                          "size_bytes":  1178
+                      },
+                      {
+                          "path":  "licenses_baked/ENHANCED_RADIATION_SPECTRUM_TELEMETRY.json",
+                          "sha256":  "0x01f5f8bad21c15873eb22653dbf8e43808e20aecb282076fdce4c05d7285c5ce",
+                          "size_bytes":  1578
+                      },
+                      {
+                          "path":  "licenses_baked/ENTERPRISE_EULA.txt",
+                          "sha256":  "0x07a8933f353dad7582c3054f2c6d1f4407dd25cbd912633dccf34fe0427843c3",
+                          "size_bytes":  1369
+                      },
+                      {
+                          "path":  "licenses_baked/ENTERPRISE_SYSTEM_MANIFEST.md",
+                          "sha256":  "0xe692a0c174c2035e7c6d8eb8115b53d0135dd24ae45b1268b393bd64455ea82c",
+                          "size_bytes":  1821
+                      },
+                      {
+                          "path":  "licenses_baked/entity-alignment-ledger.json",
+                          "sha256":  "0x1b6ea52c3db424d981953ce39011802d09672a7a87ce0de6aa53500c92b95b4f",
+                          "size_bytes":  830
+                      },
+                      {
+                          "path":  "licenses_baked/erc721_domains/blake-kakura.truth.json",
+                          "sha256":  "0xd3bdd7f0d2cb1554ab3934084359cf10fa2c4ff6dfbb1901dcc7f1616bb8321f",
+                          "size_bytes":  203
+                      },
+                      {
+                          "path":  "licenses_baked/erc721_domains/eric-hadfield.truth.json",
+                          "sha256":  "0x9c5c436e6988c81a00b97cde51bdc62bb5c4a1e5717b1bdeca99b1c658a7ee83",
+                          "size_bytes":  205
+                      },
+                      {
+                          "path":  "licenses_baked/erc721_domains/james-britton.truth.json",
+                          "sha256":  "0xff9a3185a430c4e53c9c66a3a35db32591fd41cfb4c1100e8b4faa259cbaf8ad",
+                          "size_bytes":  205
+                      },
+                      {
+                          "path":  "licenses_baked/erc721_domains/jason-slade.truth.json",
+                          "sha256":  "0x209875ab75dcfbb8b19b8447c52625b8eaec15c571f11526299513954831d668",
+                          "size_bytes":  201
+                      },
+                      {
+                          "path":  "licenses_baked/erc721_domains/michael-deering.truth.json",
+                          "sha256":  "0x9b6778a292a0df849c772ea2debd216a4c1025c16ad9a873483551786c081ba6",
+                          "size_bytes":  209
+                      },
+                      {
+                          "path":  "licenses_baked/ERC721_SOVEREIGN_DOMAINS.md",
+                          "sha256":  "0x3205ef320163912ca561228efae3a05c8411c298984309b2628b17c626aa63a7",
+                          "size_bytes":  1425
+                      },
+                      {
+                          "path":  "licenses_baked/eula_entity_license.json",
+                          "sha256":  "0x8d64e0960ad88b7c12fcf2639112535217ef5621b1a9d1e3449594162e6a5164",
+                          "size_bytes":  2052
+                      },
+                      {
+                          "path":  "licenses_baked/EULA_ENTITY_LICENSE.md",
+                          "sha256":  "0x6e7bea52f47169a0987de592642b44c4734d101db4be4d89f7b492091ab1f074",
+                          "size_bytes":  1504
+                      },
+                      {
+                          "path":  "licenses_baked/eula_entity_license.sha256",
+                          "sha256":  "0x608df8445e5dd6e880a73bc40effe378634f22a1653edfa0964353cef3e55e08",
+                          "size_bytes":  182
+                      },
+                      {
+                          "path":  "licenses_baked/evm_anchors.jsonl",
+                          "sha256":  "0xd7bd66f6d973a50f5c76cf3901b3620985947b59d01cf8bbebd1ab18e983eba6",
+                          "size_bytes":  19716
+                      },
+                      {
+                          "path":  "licenses_baked/evm_anchors.seal.json",
+                          "sha256":  "0xffabec36fdbafdef31188ec5a8c8a352977a8e15d7d0ccb8c6e7f562c49a991f",
+                          "size_bytes":  3478
+                      },
+                      {
+                          "path":  "licenses_baked/evm_anchors.seal.sha256",
+                          "sha256":  "0xead15a796cfc416b721ef4eab8a3596a317848b0e8c4262abc83617373ac0246",
+                          "size_bytes":  89
+                      },
+                      {
+                          "path":  "licenses_baked/evm_tx_ledger.jsonl",
+                          "sha256":  "0x0d99dde25306ed61b34766eb77ac6a84ea66f9d9dc967cddb5db107091ff99d4",
+                          "size_bytes":  346043
+                      },
+                      {
+                          "path":  "licenses_baked/fourteen-chakra-unified-ledger.json",
+                          "sha256":  "0xf716d0b844f65b2209bab946135fcc1be3e553738a7043b5e23a7ec99c51dec7",
+                          "size_bytes":  4903
+                      },
+                      {
+                          "path":  "licenses_baked/fractal_merkle_seal.log",
+                          "sha256":  "0x83a2ca6444b9662ce3ab246b49f0aaaed1d8ed4e6113fa9dd332cc53b65b87e4",
+                          "size_bytes":  1447
+                      },
+                      {
+                          "path":  "licenses_baked/generate_entity_eula.py",
+                          "sha256":  "0x03eb153dd1545db9b2c7f4206fa269da1a41d05a20fe34937c71827462a3074a",
+                          "size_bytes":  5456
+                      },
+                      {
+                          "path":  "licenses_baked/GENESIS_ANCHOR.json",
+                          "sha256":  "0x4d5d3d80312af38fabbad59bfceb96410ea2a954d653ab41ff67680f558a02cc",
+                          "size_bytes":  587
+                      },
+                      {
+                          "path":  "licenses_baked/GENESIS_BTREE_INDEX.json",
+                          "sha256":  "0x15ddc787a5334a22102f23897be050d37180d8c612927e93ef55020f51d745e7",
+                          "size_bytes":  7865
+                      },
+                      {
+                          "path":  "licenses_baked/genesis_mint_archive/bft_firewall_quorum.jsonl",
+                          "sha256":  "0x99ba17cda76f410412e24a203bf9fc4a468adcdd9ff352f203ba1057563a42ad",
+                          "size_bytes":  501
+                      },
+                      {
+                          "path":  "licenses_baked/genesis_mint_archive/dormammu_timeloop_ledger.jsonl",
+                          "sha256":  "0x3b6313c20f06ec85daf33ea2d2a2db581f1afaac9b844422cf8a9fab263cc994",
+                          "size_bytes":  1609
+                      },
+                      {
+                          "path":  "licenses_baked/genesis_mint_archive/GENESIS_MINT_SEAL.json",
+                          "sha256":  "0x4692adcad71faab9e8ea6a5342000b8e7dacc67f32deab76ef491576b47497d9",
+                          "size_bytes":  248
+                      },
+                      {
+                          "path":  "licenses_baked/genesis_mint_archive/momentum_session_20261116_200304.json",
+                          "sha256":  "0x45ff25b74afc6e9ba291bae3eb5b7061377055ef76682b75383e18ba718ee904",
+                          "size_bytes":  876
+                      },
+                      {
+                          "path":  "licenses_baked/genesis_mint_archive/robdoenet_alignment_matrix.jsonl",
+                          "sha256":  "0xa06f6cc6f7a492a2dd1d314da827c2557a058ed2a1f47904c8bf4db86b66b360",
+                          "size_bytes":  291
+                      },
+                      {
+                          "path":  "licenses_baked/genesis_mint_archive/UNIFIED_SOVEREIGN_MASTER_INDEX.json",
+                          "sha256":  "0x0cc3a177dc224bc4f0e1ddd5c967bafcbc2e6a6def537296b38405370f0bbff1",
+                          "size_bytes":  840
+                      },
+                      {
+                          "path":  "licenses_baked/genesis_mint_archive/wushu_resonance_log.jsonl",
+                          "sha256":  "0xf145afb9d49f2507286aa7cd6a260905a00ea8221df78cd7366e208d16a94a90",
+                          "size_bytes":  340
+                      },
+                      {
+                          "path":  "licenses_baked/genesis_mint_archive/wushu_root_ingestion.jsonl",
+                          "sha256":  "0xa04c51ddb22c6d0fb55ef52ff9be659d4b144175df19fd24a744a14159455159",
+                          "size_bytes":  297
+                      },
+                      {
+                          "path":  "licenses_baked/GENESIS_MINT_RECORD.json",
+                          "sha256":  "0x26a7ff3b02c91d900be287114ffdabf31d0018ea2b77ae7f033d0b1612ff3aca",
+                          "size_bytes":  415
+                      },
+                      {
+                          "path":  "licenses_baked/GHOST_PROFILE_SHIRE_ILLARWARRA.json",
+                          "sha256":  "0x8d8f9a7f74a48931ae8bc3b9992b2befd9f79d8619f61b17e3be9289e8dc31ce",
+                          "size_bytes":  404
+                      },
+                      {
+                          "path":  "licenses_baked/git-tag-verification-report.json",
+                          "sha256":  "0x3e9335c39414e347da04d40d0fc4f5118a6423d0f05058a1c827c8286ccb418a",
+                          "size_bytes":  8917
+                      },
+                      {
+                          "path":  "licenses_baked/grand-root-chakra-ledger.json",
+                          "sha256":  "0xe75a1a919f54c2539c612fe925674f7f035f0c5e531ea26f694f43c2e39d10c5",
+                          "size_bytes":  4807
+                      },
+                      {
+                          "path":  "licenses_baked/grid_full_hardening_audit.py",
+                          "sha256":  "0x695c458cf79909efe75f18ac529ac669aed29e2ec9e8317d3050f78f679f75a8",
+                          "size_bytes":  6664
+                      },
+                      {
+                          "path":  "licenses_baked/grid_master_history.jsonl",
+                          "sha256":  "0x8e8600640d43759daf16c4ed0f520bbb9d602c1c096534a605f1ab383d721b04",
+                          "size_bytes":  19514
+                      },
+                      {
+                          "path":  "licenses_baked/grid_master_snapshot.json",
+                          "sha256":  "0xdd5d96f6371b6496c4cbc57fdd2f98a2e677892b724887a07c5fffbacf0780d2",
+                          "size_bytes":  12562
+                      },
+                      {
+                          "path":  "licenses_baked/grid_master_snapshot.md",
+                          "sha256":  "0x8bc9f773a490b07a60ca2d4907ac229c86429dc2193922f61353959c0dcb3754",
+                          "size_bytes":  942
+                      },
+                      {
+                          "path":  "licenses_baked/grid_master_snapshot.sha256",
+                          "sha256":  "0xf9e86efe6f7a491483f160ebb8c598efdf211b8abdfa0f5429f7ab468e8f2d08",
+                          "size_bytes":  93
+                      },
+                      {
+                          "path":  "licenses_baked/grid_master_sync.sh",
+                          "sha256":  "0xa1c829efcf7d8f1c7702f0bdb617a244579e2f2cc7fdba8989bd548eb26b81bc",
+                          "size_bytes":  10680
+                      },
+                      {
+                          "path":  "licenses_baked/grid_pulse_watch.sh",
+                          "sha256":  "0xc8924418443ce621eea9b53d2c601b5cb4c0bb2d1283e6238516db90d24e9644",
+                          "size_bytes":  1143
+                      },
+                      {
+                          "path":  "licenses_baked/grid_quick_status.sh",
+                          "sha256":  "0xe11568b38d1d80648a95e876121fe835a9df17470e672942e6190de75532ed8c",
+                          "size_bytes":  318
+                      },
+                      {
+                          "path":  "licenses_baked/grid_run_tracker.jsonl",
+                          "sha256":  "0x72a7d143ec03e10d31bb0ad3e370723611d68db35db97f253101c964aa5c43bf",
+                          "size_bytes":  2486
+                      },
+                      {
+                          "path":  "licenses_baked/grid_status.py",
+                          "sha256":  "0xf615b16b7071be49dd252e6c17237d3e2bd7f690825b0eb00584d8cef6c2fc45",
+                          "size_bytes":  4212
+                      },
+                      {
+                          "path":  "licenses_baked/hardening_audit_report.json",
+                          "sha256":  "0xf2cfd04d895a8c6cf144f571ca3ebb5a510e9a20bad74ae11cab5bfa88df33be",
+                          "size_bytes":  3719
+                      },
+                      {
+                          "path":  "licenses_baked/high-entropy-thermodynamics-ledger.json",
+                          "sha256":  "0xc8a888013f07dafb2cbe77d83271c159d1a21c0ba9c2defd7c4af49cea1dcfe3",
+                          "size_bytes":  485
+                      },
+                      {
+                          "path":  "licenses_baked/ICANN_ROOT_ZONE_TLD.md",
+                          "sha256":  "0xcd2d797429fb08477f57e5ca28d606cea1b3101dbd1a1e449ab02912f20f1b57",
+                          "size_bytes":  1578
+                      },
+                      {
+                          "path":  "licenses_baked/ILLAWARRA_SHAREHOLDER_LEDGER.json",
+                          "sha256":  "0xd4e7fb1f5b5f063eeae27ee4f548060a674610eeb307f7bef8bb222d8edaea4d",
+                          "size_bytes":  3824
+                      },
+                      {
+                          "path":  "licenses_baked/impossible_seal_log.jsonl",
+                          "sha256":  "0x547a0643718b5928400cb67c3b7aa97efd5b69201793b8c06d55361e46d46ee5",
+                          "size_bytes":  2492
+                      },
+                      {
+                          "path":  "licenses_baked/index.html",
+                          "sha256":  "0x3c13f6be1ba0a442f04b0409dc93d99d62a88ec81e4bcaecdccf9dc65f642145",
+                          "size_bytes":  4374
+                      },
+                      {
+                          "path":  "licenses_baked/internal-clarity-somatic-ledger.json",
+                          "sha256":  "0xb33ec6370c2c2f8628915cb842ac730bccff47487d10b7831b0e39f3594ce268",
+                          "size_bytes":  415
+                      },
+                      {
+                          "path":  "licenses_baked/kaggle_games_bft.py",
+                          "sha256":  "0x34bea297bb9770b955b18f2c8557084482fd3f1317408c8ea943481400cb26f5",
+                          "size_bytes":  3615
+                      },
+                      {
+                          "path":  "licenses_baked/kaggle_games_registry.json",
+                          "sha256":  "0x111d58f12abdaf05443c5fa878b2088d9cffec00f171d2c6fbb1d1b2429e47e8",
+                          "size_bytes":  690
+                      },
+                      {
+                          "path":  "licenses_baked/kaggle_games_state.json",
+                          "sha256":  "0xb3fa8eddae95a969795916b89c6a187e533d7366c9f9101819482cbadab36d7b",
+                          "size_bytes":  881
+                      },
+                      {
+                          "path":  "licenses_baked/kaggle_games_state.sha256",
+                          "sha256":  "0xde34edc3d700c3ca622354cfb1c87d52a8be2b289ab7413b14534c1b681bf3a7",
+                          "size_bytes":  91
+                      },
+                      {
+                          "path":  "licenses_baked/kinetic_friction_matrix.json",
+                          "sha256":  "0x3f2f8993f16dccf53597f2665f8eca990a9b7bf14523917d659d37189f4bfa84",
+                          "size_bytes":  532
+                      },
+                      {
+                          "path":  "licenses_baked/kinetic_momentum_commit.py",
+                          "sha256":  "0x928cba51fcc62493018c43654cd4a8789cf3f18ebf2b245a1d965bb58c3a3f3f",
+                          "size_bytes":  15851
+                      },
+                      {
+                          "path":  "licenses_baked/kinetic_momentum_commit.py.bak",
+                          "sha256":  "0xa620151b792859a4aaad3ead8d3b47dcd09e66bd7dea98eede0602c820d8e2dd",
+                          "size_bytes":  11669
+                      },
+                      {
+                          "path":  "licenses_baked/kuramoto_coupling_state.json",
+                          "sha256":  "0x36e2b287199e4a070b626d8e9dc66d4ea7abc82dc6492efadc15c7aaa67aca37",
+                          "size_bytes":  12281
+                      },
+                      {
+                          "path":  "licenses_baked/latest_grid_tracker.json",
+                          "sha256":  "0xcc18a4f07033c3d6dea1be3e5a346a399b5e70672fe9b77a0b13b21fc7de4655",
+                          "size_bytes":  708
+                      },
+                      {
+                          "path":  "licenses_baked/ledger_integrity_manifest.json",
+                          "sha256":  "0xae7b73b41a99e267f89d0484d104f02388265f147d26de0c47f163b74406462d",
+                          "size_bytes":  43067
+                      },
+                      {
+                          "path":  "licenses_baked/licence-stack.erc.json",
+                          "sha256":  "0x320153c9fb773ec16c7b1dfa3744380288864afb1e4250c659d8fd450be53a94",
+                          "size_bytes":  4866
+                      },
+                      {
+                          "path":  "licenses_baked/LICENSE",
+                          "sha256":  "0x895269b6dd8a77110cc397bd516c25ee4b0a1b05b75629983c811b5d7d23b12b",
+                          "size_bytes":  1092
+                      },
+                      {
+                          "path":  "licenses_baked/LICENSE.md",
+                          "sha256":  "0x698f72fffa533750156c61bcdce1b04d5715160404b4ee8d69ae2ca2682541d7",
+                          "size_bytes":  643
+                      },
+                      {
+                          "path":  "licenses_baked/LICENSE_BUREAUCRACY_TAX.md",
+                          "sha256":  "0xf5ef719a946da10725ed0af238261394598baff31d1dce8f6b604455e9705a97",
+                          "size_bytes":  1077
+                      },
+                      {
+                          "path":  "licenses_baked/LICENSE_FAIR_SCALE.md",
+                          "sha256":  "0x1605e0f5429580fe9e6975b3bbe44e36d71622d630387adbaed5c80fcfab44a4",
+                          "size_bytes":  449
+                      },
+                      {
+                          "path":  "licenses_baked/LICENSE_LIQUIDITY_TAX.md",
+                          "sha256":  "0x9df2ec6e8ad2f61777cf897f9f63e57ccb1c611237e87e94e6f0c0137e035bfa",
+                          "size_bytes":  883
+                      },
+                      {
+                          "path":  "licenses_baked/LICENSE_PS_GATEWAY.md",
+                          "sha256":  "0x49a6ccfc835a54def331d7ffe31229ab0e9a14bedf8e6a8d3501eea1c5bfd0b8",
+                          "size_bytes":  467
+                      },
+                      {
+                          "path":  "licenses_baked/LICENSE_SHAMEWARE.md",
+                          "sha256":  "0xaee2a2ddff903d99a08bc4d270d5378d81487fea23ab57acd2c3527ae7a2db7a",
+                          "size_bytes":  817
+                      },
+                      {
+                          "path":  "licenses_baked/liquidity_manifest.json",
+                          "sha256":  "0x0a4725f9f14bd9c02d37b28a8b6a0b1cab3bad26ed4225ba3964eb779c2fc6f1",
+                          "size_bytes":  126
+                      },
+                      {
+                          "path":  "licenses_baked/live_ledger_audit.json",
+                          "sha256":  "0x2167e15d0e4b058a41a6336a5cdb083f4aa716961baee964f3ffdd122aba09e6",
+                          "size_bytes":  301
+                      },
+                      {
+                          "path":  "licenses_baked/live_liquidity_state.json",
+                          "sha256":  "0xaa78b07ca25fe3b4362faae5a47621cd76c926c31e3f40485a7e6b2462f6e8e1",
+                          "size_bytes":  2132
+                      },
+                      {
+                          "path":  "licenses_baked/live_portfolio_history.jsonl",
+                          "sha256":  "0x1e39f333b82793a7794c24b8bb84a1f5b9a783e9c045bcb0400c2f25a398ce18",
+                          "size_bytes":  26265
+                      },
+                      {
+                          "path":  "licenses_baked/live_portfolio_snapshot.json",
+                          "sha256":  "0xf766797c5d4554abc956b26ea8edf4a8556554d5db275134e56bf6b816c12cbc",
+                          "size_bytes":  3390
+                      },
+                      {
+                          "path":  "licenses_baked/live_portfolio_snapshot.md",
+                          "sha256":  "0x7700053e894d0614a6421f80c5472d9a0684e70904201f934cd58b999efc9b2a",
+                          "size_bytes":  1091
+                      },
+                      {
+                          "path":  "licenses_baked/live_portfolio_snapshot.sh",
+                          "sha256":  "0xddd29cb22cb727809c0489b971b02faee4c278bd73a55892891605d16af6dd08",
+                          "size_bytes":  9063
+                      },
+                      {
+                          "path":  "licenses_baked/live_portfolio_snapshot.sha256",
+                          "sha256":  "0xb4ec64f94ee2adc3828c2b619924538beb5e5480576bd392305b9a4f55a6a165",
+                          "size_bytes":  96
+                      },
+                      {
+                          "path":  "licenses_baked/LOCAL_CONTRACT_INITIALIZATION.md",
+                          "sha256":  "0x12e71cdf53f97cf410d628b0017f83a4516153e3ddba9f7ec4a0b48a147225f5",
+                          "size_bytes":  1074
+                      },
+                      {
+                          "path":  "licenses_baked/log_pool_deposit.sh",
+                          "sha256":  "0xadfa85a2439ca53464f3038435c0b90d9afd735c64ca849dae099746756e6249",
+                          "size_bytes":  3000
+                      },
+                      {
+                          "path":  "licenses_baked/mach10-pelvic-sync.json",
+                          "sha256":  "0x88a33c9bbc87d567e4bf2dd3a5f4070bd61bd35670f82679499028e2df5ea93d",
+                          "size_bytes":  446
+                      },
+                      {
+                          "path":  "licenses_baked/mana_sovereign_anchor.json",
+                          "sha256":  "0x2384ded98a6445b54b84691aea11e6b0ba340f5c875fc68bb8965ec7cb3c3ef2",
+                          "size_bytes":  322
+                      },
+                      {
+                          "path":  "licenses_baked/manifest.json",
+                          "sha256":  "0xaa063421b85351581be97334e7a16d58efce127a049abefb268323355530149c",
+                          "size_bytes":  61
+                      },
+                      {
+                          "path":  "licenses_baked/master_lattice_manifest.json",
+                          "sha256":  "0xc342d443b6f71943891faca0bfbdf4142693cd52b5252f5e9faa08fc574834a5",
+                          "size_bytes":  45089
+                      },
+                      {
+                          "path":  "licenses_baked/MASTER_SOVEREIGN_MONOLITH_PROOF.json",
+                          "sha256":  "0xad5896a605de0da5b615d4d90565e23e6186ce38dbf386fce71aab0a4f2fe08c",
+                          "size_bytes":  1064
+                      },
+                      {
+                          "path":  "licenses_baked/master-1qunit-bridge-ledger.json",
+                          "sha256":  "0x0085dad6d9971889872bfdb3ba34a52801b45084d212b55c54ea8965babf5e9c",
+                          "size_bytes":  782
+                      },
+                      {
+                          "path":  "licenses_baked/merkle_audit_manifest.csv",
+                          "sha256":  "0x8222ad5fd96064616ad65ec088cc6020e157760022ab10c07ab70096d3a1b93c",
+                          "size_bytes":  132
+                      },
+                      {
+                          "path":  "licenses_baked/merkle_dag_state.log",
+                          "sha256":  "0xe0f3ebc153200342c0d4255d58bf475a3ee92e2e92fd6e867b89d11316f3d2d3",
+                          "size_bytes":  71837
+                      },
+                      {
+                          "path":  "licenses_baked/merkle_root_state.json",
+                          "sha256":  "0x9af593edd2d57394914cfa20e2dc1804d585cdcbb62638327348aed334e61eb2",
+                          "size_bytes":  624
+                      },
+                      {
+                          "path":  "licenses_baked/merkle_root_state.sha256",
+                          "sha256":  "0x2a9e063ba0f252b5a59725931f39cb983e37f5fc24c5e3fde79a791df4b99446",
+                          "size_bytes":  90
+                      },
+                      {
+                          "path":  "licenses_baked/mesh_enterprise_vault.log",
+                          "sha256":  "0x83f4f272bf3da2b1501c08e56df443744e65b48938f9778bab24bbbc9344cf00",
+                          "size_bytes":  405
+                      },
+                      {
+                          "path":  "licenses_baked/mesh_ps_registry.log",
+                          "sha256":  "0xe1305ee967375e62af1de5f7c60289329c2936c4f509e477ba2e54a770f33d1f",
+                          "size_bytes":  526
+                      },
+                      {
+                          "path":  "licenses_baked/MINTED.md",
+                          "sha256":  "0x4084e66cf257c503c7d9e0608863c592afe8425ccd4e615e82d4be962649af8c",
+                          "size_bytes":  10362
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/bft_quorum_state.json",
+                          "sha256":  "0xd6908fd133c3a4c46f081fdc80a24017bb81fe849b44d658334206ce061ef5e9",
+                          "size_bytes":  2996
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/domain_ownership_snapshot.json",
+                          "sha256":  "0xfa0e2a724b73b1cd25cfb7f0868bdce187862478f28e30bc8d7eb30731e24958",
+                          "size_bytes":  7334
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/eula_entity_license.json",
+                          "sha256":  "0x8d64e0960ad88b7c12fcf2639112535217ef5621b1a9d1e3449594162e6a5164",
+                          "size_bytes":  2052
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/EULA_ENTITY_LICENSE.md",
+                          "sha256":  "0x6e7bea52f47169a0987de592642b44c4734d101db4be4d89f7b492091ab1f074",
+                          "size_bytes":  1504
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/eula_entity_license.sha256",
+                          "sha256":  "0x608df8445e5dd6e880a73bc40effe378634f22a1653edfa0964353cef3e55e08",
+                          "size_bytes":  182
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/evm_tx_ledger.jsonl",
+                          "sha256":  "0xa7dbef45a9ef08ad0db5f1e67e75121a7119a45935957ea9fa21426788313366",
+                          "size_bytes":  133704
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/grid_master_snapshot.json",
+                          "sha256":  "0xebd9432c19c3526a6620328e43b650149ea73ade07611c42e34b21ea4f63e623",
+                          "size_bytes":  12570
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/impossible_seal_log.jsonl",
+                          "sha256":  "0x547a0643718b5928400cb67c3b7aa97efd5b69201793b8c06d55361e46d46ee5",
+                          "size_bytes":  2492
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/kaggle_games_state.json",
+                          "sha256":  "0x4ee7f014088cdb27cdd08509ac6d2143ce5f3e884739b474612a3f1863c0374e",
+                          "size_bytes":  881
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/live_portfolio_snapshot.json",
+                          "sha256":  "0xe7515bded2e974fce48e03b862fdffb2ae71a1181be0c1dec01d6a9b3e783bae",
+                          "size_bytes":  3383
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/merkle_root_state.json",
+                          "sha256":  "0x288229c97670b5a41aac5f68b48c4dfe4a32da0f20166a845b176d1e182c1088",
+                          "size_bytes":  425
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/parallel_mirror_manifest.json",
+                          "sha256":  "0x1040f3af269a5f79755056b6f4ccbcf1e4d2e2403d8fe5236ce841c8e933d492",
+                          "size_bytes":  1975
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/parallel_mirror_manifest.json.bak.1796277428",
+                          "sha256":  "0xe154f6cd84e5ad923b7631db6581d538efbbeb00263b6b3f90584b10eb34522d",
+                          "size_bytes":  1874
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/resonance_resistance_state.json",
+                          "sha256":  "0x99ae2f5c06dcc19c6a458179cf137b03914dc4040741ff5286599e4261bd478a",
+                          "size_bytes":  585
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/robdoe_scraper_state.json",
+                          "sha256":  "0xd128a5756a4078678bb97e5e6f39fa890d1dd4806c4950aa20e3c8b757841566",
+                          "size_bytes":  3623
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/seven_chakras_state.json",
+                          "sha256":  "0xe10f48db51f3be8d5534612fcbb7121da0896b38fa97123a0e0e8f9c1eee45e0",
+                          "size_bytes":  1717
+                      },
+                      {
+                          "path":  "licenses_baked/mirror_bundle/seven_stations_state.json",
+                          "sha256":  "0xa052aa5d125a9ce8584c77c413e3001ab7b39b5047c974035d114447e43b29e4",
+                          "size_bytes":  1633
+                      },
+                      {
+                          "path":  "licenses_baked/monolithic_ledger_archive_20261031_132201.zip",
+                          "sha256":  "0xe9ddf544978ca0e2581437b05a1e54128f1b457173397cf33b61a84c3e57ad8b",
+                          "size_bytes":  669300
+                      },
+                      {
+                          "path":  "licenses_baked/monolithic_ledger_archive_20261115_180639.zip",
+                          "sha256":  "0x5ff0831dd01379db631a41f0c726a77ae7c08e8be7ecab8c4386315fc108dde5",
+                          "size_bytes":  46815291
+                      },
+                      {
+                          "path":  "licenses_baked/monolithic_ledger_archive_20261115_180729.zip",
+                          "sha256":  "0xf41d778fb8762001febd1f70d5013c54fa97928d1132404ac26a485a69507e8c",
+                          "size_bytes":  1713902
+                      },
+                      {
+                          "path":  "licenses_baked/mystique_pincer.py",
+                          "sha256":  "0x7810d6c07a562dab59a5963a44df68baf59ee597d9b9099b4792194fbf9f8395",
+                          "size_bytes":  18628
+                      },
+                      {
+                          "path":  "licenses_baked/nexus-sync.js",
+                          "sha256":  "0xbee76d6325e04fd234917402ed74f60de2b74d1c2058c37471a179b0d99d2d0b",
+                          "size_bytes":  5008
+                      },
+                      {
+                          "path":  "licenses_baked/NGAPUHI_SPIRAL_DAG_LOCK.json",
+                          "sha256":  "0x48bf9e937fd2543847ab5843e4536694c92126763801fdf57fca18a745d2dc55",
+                          "size_bytes":  628
+                      },
+                      {
+                          "path":  "licenses_baked/node_daemon_state.json",
+                          "sha256":  "0x743bc59c94fe424fd4fc6a85cd0ff80326b91f9b248c9196a8612e766e171c66",
+                          "size_bytes":  317
+                      },
+                      {
+                          "path":  "licenses_baked/node_distribution_map.json",
+                          "sha256":  "0x534c5e630a702c9a66c2463168bd66c81c212c83cb35d09dfa0bb954c66b7bae",
+                          "size_bytes":  922
+                      },
+                      {
+                          "path":  "licenses_baked/node_distribution_sealed.json",
+                          "sha256":  "0xca6569c95de2c5cbf76903593d9d7e44657145f6d190c43d85248061246d6cbd",
+                          "size_bytes":  1005
+                      },
+                      {
+                          "path":  "licenses_baked/node_manifest.json",
+                          "sha256":  "0x57d9f40b638e43ab851177ea927805d8e6087e0ed4e23ab91b7ab97a05dbae16",
+                          "size_bytes":  145
+                      },
+                      {
+                          "path":  "licenses_baked/Nodes/AU-EAST-02/node_manifest.json",
+                          "sha256":  "0xd682cdffda98fcdcbddc98b608086a8739d2771b0e4eda9b25030e84c66d190e",
+                          "size_bytes":  318
+                      },
+                      {
+                          "path":  "licenses_baked/OLLAMA_ORCHESTRATION_PROOF.md",
+                          "sha256":  "0x559cbf4da0a17dcca3d30cd33eab51c0ff05ecdc4172604b277c1f0ab34672fb",
+                          "size_bytes":  1139
+                      },
+                      {
+                          "path":  "licenses_baked/omni_asset_compound_ledger.json",
+                          "sha256":  "0x6d73275001f9d37c2a4ee2c59f58a90381353e971b65b891baa649ec5ffeca32",
+                          "size_bytes":  312
+                      },
+                      {
+                          "path":  "licenses_baked/OMNI_COMBINED_ENGINE_SOVEREIGN_MANIFEST.md",
+                          "sha256":  "0x4456991479df3e74d354e059470fec7ab1e9ece3d3e292c9ecd14ed011a265a9",
+                          "size_bytes":  2233
+                      },
+                      {
+                          "path":  "licenses_baked/onchain_anchor_payload_3aaf483.json",
+                          "sha256":  "0xce8b918343289cc9d5cbcbce3b94678180d19e78f3f409bafd912674272515ea",
+                          "size_bytes":  538
+                      },
+                      {
+                          "path":  "licenses_baked/owned_domains.json",
+                          "sha256":  "0x6ca0da9d01317c4be1c66f220104e3e78ecb258b9c33d9050c831ad958d8618f",
+                          "size_bytes":  1752
+                      },
+                      {
+                          "path":  "licenses_baked/ownership.meta",
+                          "sha256":  "0xcf7f741a54b5ea1c7cec997efc01789e002c01cd24cf8ac53fad90095705adb4",
+                          "size_bytes":  737
+                      },
+                      {
+                          "path":  "licenses_baked/package.json",
+                          "sha256":  "0x63939cf76324a99c6426d76ac86a31037d92792d15330e49554bc9b4791cf4a2",
+                          "size_bytes":  23
+                      },
+                      {
+                          "path":  "licenses_baked/parallel_multi_mirror.py",
+                          "sha256":  "0x82589d1125c05fef238b79e8b002e9ef98fde721a63d522d9cef32823e86ce89",
+                          "size_bytes":  4325
+                      },
+                      {
+                          "path":  "licenses_baked/parallel_multi_mirror.py.bak.1796277209",
+                          "sha256":  "0x4b4c9eb199c0b4a0dc1cd5813330b23631d51808d3e0ce53808ca6a5e73b67ca",
+                          "size_bytes":  5602
+                      },
+                      {
+                          "path":  "licenses_baked/partnership.ledger",
+                          "sha256":  "0xeb7a080e6e90d55249b4b71088498f1870fe7d29afb1c958abd0c2f65bce563e",
+                          "size_bytes":  172
+                      },
+                      {
+                          "path":  "licenses_baked/passion_ledger.json",
+                          "sha256":  "0xe5c9a9f953ef97ba1d5e4ee6fdbd1aa7dbef3af8102669e3a31e4e413de887b9",
+                          "size_bytes":  297
+                      },
+                      {
+                          "path":  "licenses_baked/pelvic-force-ledger.json",
+                          "sha256":  "0x2b435954333c27d6292a627c6ab99477aea3ff3553b4a59acbc12e1638c3389c",
+                          "size_bytes":  296
+                      },
+                      {
+                          "path":  "licenses_baked/portfolio_audit.json",
+                          "sha256":  "0x7e7c49c7cd09a7e2d6da787aacc10d0b6a5e23e608e2c4f71f05f42837c20f1e",
+                          "size_bytes":  5900
+                      },
+                      {
+                          "path":  "licenses_baked/portfolio_holdings.json",
+                          "sha256":  "0x90a46c444373262b8a162ba1611a5a7f4c7b2cfc5db98fc05889f0c7418f8172",
+                          "size_bytes":  2281
+                      },
+                      {
+                          "path":  "licenses_baked/PORTFOLIO_LEDGER.json",
+                          "sha256":  "0x3d914a8696a113ba0a3162ce5cc9d36450012d4dc6e5c5add9fb517f921ee5ef",
+                          "size_bytes":  2704
+                      },
+                      {
+                          "path":  "licenses_baked/port-niranda-glitch-ledger.json",
+                          "sha256":  "0xda325d43d6e2d7a6e6e43514cc91b01bfc931e7d0a2d26c328c5dd6203cb460f",
+                          "size_bytes":  320
+                      },
+                      {
+                          "path":  "licenses_baked/PROFILE_README.md",
+                          "sha256":  "0xc01b1fe68d29cb6e5957ac4ec79190cf97ad74f31c6e33c4fc72451d270f63b0",
+                          "size_bytes":  11730
+                      },
+                      {
+                          "path":  "licenses_baked/qunit_ledger.json",
+                          "sha256":  "0x3c385e3c34fc6136c12e17a5799449a3027ca06804b3ee03cee61b87e746fec8",
+                          "size_bytes":  2144
+                      },
+                      {
+                          "path":  "licenses_baked/README.md",
+                          "sha256":  "0xf31883d703fd6d02238fc11d281db67928eb02960edb72c89c24c0e85da3b3b5",
+                          "size_bytes":  20472
+                      },
+                      {
+                          "path":  "licenses_baked/REALITY_BOUNDARY_AUDIT.md",
+                          "sha256":  "0xb44aefb6072cfa9b20edf93259ebe86b0383fc622cfed4ced20706a8e21d2f6e",
+                          "size_bytes":  1494
+                      },
+                      {
+                          "path":  "licenses_baked/requirements.engine365.txt",
+                          "sha256":  "0x1fe844f96774f496be09a43a8cf9db1453c4db0c5940fafe2625d1260d90f6eb",
+                          "size_bytes":  67
+                      },
+                      {
+                          "path":  "licenses_baked/requirements.gateway.txt",
+                          "sha256":  "0xc30d99d641c1a904ca5f3443390be5455a96bb0daabbd99077ab4124dcac4091",
+                          "size_bytes":  84
+                      },
+                      {
+                          "path":  "licenses_baked/requirements.tenet.txt",
+                          "sha256":  "0x09a6283eab69e1252558f7359eee8a7953074b7e9d40ca958ffe96eef4501017",
+                          "size_bytes":  52
+                      },
+                      {
+                          "path":  "licenses_baked/requirements.ultimate.txt",
+                          "sha256":  "0x09a6283eab69e1252558f7359eee8a7953074b7e9d40ca958ffe96eef4501017",
+                          "size_bytes":  52
+                      },
+                      {
+                          "path":  "licenses_baked/requirements.xyo.txt",
+                          "sha256":  "0xd711b345f085e754301058785bb6b2181ad4591243ea5b70c78dc8dd22c27c7f",
+                          "size_bytes":  104
+                      },
+                      {
+                          "path":  "licenses_baked/resonance_resistance_engine.py",
+                          "sha256":  "0x2aef3597c1897e64984ada1b8dca1d73e04f2ce4fd4c6203e5742022b2c4fec3",
+                          "size_bytes":  5378
+                      },
+                      {
+                          "path":  "licenses_baked/resonance_resistance_log.jsonl",
+                          "sha256":  "0x7ed526e5398f1252dc01eabf251afebdded7d75ae7174e68b5e47469468a8ab1",
+                          "size_bytes":  15571
+                      },
+                      {
+                          "path":  "licenses_baked/resonance_resistance_state.json",
+                          "sha256":  "0xb0509c3b28d6f9434348753f5437f8150752734d2818afe09b8c6a789b49752b",
+                          "size_bytes":  585
+                      },
+                      {
+                          "path":  "licenses_baked/resonance_resistance_state.sha256",
+                          "sha256":  "0x3594b1b20bfa1f471619e50f20b6f91b605c912e10c58660aa21b8679b17ac64",
+                          "size_bytes":  99
+                      },
+                      {
+                          "path":  "licenses_baked/RobDoe.Franchise.json",
+                          "sha256":  "0x8fe08d2090b70c5391f9bc8b9a55a968cae466eb1b729b209569b26dc14e2a76",
+                          "size_bytes":  756
+                      },
+                      {
+                          "path":  "licenses_baked/robdoe_circadian_bioelectric_scraper.py",
+                          "sha256":  "0x4b690c41ea17d634cc7324fd41d1a096c1dc73a743c55e023d93fc25afea8084",
+                          "size_bytes":  7018
+                      },
+                      {
+                          "path":  "licenses_baked/robdoe_scraper_cycle_log.jsonl",
+                          "sha256":  "0x0d369e5ec80bbc5f7bebc282f1e87a9f17f215c3cbaa505d6509c3212a4aedbd",
+                          "size_bytes":  16010
+                      },
+                      {
+                          "path":  "licenses_baked/robdoe_scraper_state.json",
+                          "sha256":  "0x08145c723e736f3fbfc4460d6f7b22031966786952563e927c1ffb82469b38d5",
+                          "size_bytes":  3624
+                      },
+                      {
+                          "path":  "licenses_baked/robdoe_scraper_state.sha256",
+                          "sha256":  "0x42158742fc75b2850f46e85cb038adfd06d7041801fb1e2bba9f71a750dc472c",
+                          "size_bytes":  93
+                      },
+                      {
+                          "path":  "licenses_baked/ROYAL_BTREE_MERKLE_DAG_GENESIS.json",
+                          "sha256":  "0xa2dcf56d53f6d00c01889d063d94449111c80161c9d47e1bf93d8390ce050c5c",
+                          "size_bytes":  2174
+                      },
+                      {
+                          "path":  "licenses_baked/rpc_sink.log",
+                          "sha256":  "0x0958e9db04e5a2f54dee6d0ce106533b4fc6be6954c0c2d0b6edb37a6fc242eb",
+                          "size_bytes":  32697
+                      },
+                      {
+                          "path":  "licenses_baked/seal_pin_manifest.json",
+                          "sha256":  "0xd1d58ab8c1c9950c75973553fa2a2d32e1355bb324ae26aae6dd8b3c184533e8",
+                          "size_bytes":  1993
+                      },
+                      {
+                          "path":  "licenses_baked/SECTION_146_EVIDENCE_CERTIFICATE.txt",
+                          "sha256":  "0x0304a9d81d2110ce3f77b010a633529aab453fbd8fecd92a27e4f5d5886930d5",
+                          "size_bytes":  1406
+                      },
+                      {
+                          "path":  "licenses_baked/SECURITY.md",
+                          "sha256":  "0x9421f277bb1444a7477f0fff9286ac0f8650513a5919318ef58cdf04d71a703d",
+                          "size_bytes":  3973
+                      },
+                      {
+                          "path":  "licenses_baked/SERIES_A_PITCH.md",
+                          "sha256":  "0x0f425640ec91a22f10aa4b94882cc8d167251f5b1f3b450a81f76c27c674b57b",
+                          "size_bytes":  16290
+                      },
+                      {
+                          "path":  "licenses_baked/SETTLEMENT_LEDGER.json",
+                          "sha256":  "0x847c8f0d9293ef2cdaca9b2e763d37747b19661bc65697258cee8fc085453b28",
+                          "size_bytes":  2800
+                      },
+                      {
+                          "path":  "licenses_baked/seven_chakras_grid.py",
+                          "sha256":  "0x8fbb0a4a85310da73598b82a8ffc283516da16f0bda9c5119197d917a29540fa",
+                          "size_bytes":  6187
+                      },
+                      {
+                          "path":  "licenses_baked/seven_chakras_log.jsonl",
+                          "sha256":  "0x20ec4b2d88b4a6e20eb4de747d29decc79c2ae65abeade1edfbfbe201a01dd46",
+                          "size_bytes":  11683
+                      },
+                      {
+                          "path":  "licenses_baked/seven_chakras_state.json",
+                          "sha256":  "0xbc57e544f09a2b04f2a223a53ae4ff331b1efe5db842d880d5abece4f9f7800a",
+                          "size_bytes":  1718
+                      },
+                      {
+                          "path":  "licenses_baked/seven_chakras_state.sha256",
+                          "sha256":  "0x7c985bb0ea78b900b4ca7005e622f0083b7bae6360c961ff1fe12c1a6f73a7ff",
+                          "size_bytes":  92
+                      },
+                      {
+                          "path":  "licenses_baked/seven_stations_state.json",
+                          "sha256":  "0xa052aa5d125a9ce8584c77c413e3001ab7b39b5047c974035d114447e43b29e4",
+                          "size_bytes":  1633
+                      },
+                      {
+                          "path":  "licenses_baked/seven_stations_state.sha256",
+                          "sha256":  "0xa03aa997764e826b15e1dd8bcd0f292cea367a6ffd6142eaee73663e89029331",
+                          "size_bytes":  93
+                      },
+                      {
+                          "path":  "licenses_baked/SOVEREIGN_AUDIT_LEDGER.md",
+                          "sha256":  "0x65c9ffa722b755f650ca9be379137d792201455c33b9e9bcb544c76e9c99b3d5",
+                          "size_bytes":  1002
+                      },
+                      {
+                          "path":  "licenses_baked/SOVEREIGN_FREQUENCY_ATTAL.md",
+                          "sha256":  "0xa8c4bc34089560fd9a58b5753715e3ef4e8dfaf4a939fc8367d08622b396084e",
+                          "size_bytes":  1510
+                      },
+                      {
+                          "path":  "licenses_baked/SOVEREIGN_HYBRID_OMNI_MANIFEST.md",
+                          "sha256":  "0xe2878032b7ba6bab9669a263eb067030b4b85d820a3b082b36eb50a413b781ba",
+                          "size_bytes":  1033
+                      },
+                      {
+                          "path":  "licenses_baked/SOVEREIGN_MASTER_MANIFEST.md",
+                          "sha256":  "0x451c4ecd4df23423b3dfe4a11f3b9582ae4f1cad1495b69e9f85a71d298fc1e4",
+                          "size_bytes":  1801
+                      },
+                      {
+                          "path":  "licenses_baked/sovereign_state.thuth",
+                          "sha256":  "0xd145994820a5b1953107300eee16ddfccf151037520f3b7dc0baef832bd3b253",
+                          "size_bytes":  464
+                      },
+                      {
+                          "path":  "licenses_baked/sovereign_witness_bundle.json",
+                          "sha256":  "0x32ff9d45678df0e4eee76de4764eff4fce078d2db00a545dfc462e872c15d0be",
+                          "size_bytes":  1552
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/chain_ledger_atmospheric.jsonl",
+                          "sha256":  "0x7f6a2502c716eb35e02ba571d437bf9dee2e29daf9fc04d78d3eaec7f21eafeb",
+                          "size_bytes":  745
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/erc721_master_dag_20261031_122600.json",
+                          "sha256":  "0xd3a6fc949bf3a0a5947d8bf50afa7d1160fe44e4b0db9674f038b37935f70da5",
+                          "size_bytes":  744
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/GenesisMintTaneLedger_20261031_120212.json",
+                          "sha256":  "0xae0f6d3a610e4231f078e52848e1d13bb0486cd367f3b335ed73d5c813e56cfd",
+                          "size_bytes":  21874
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/mana_ingestion.log",
+                          "sha256":  "0xe62fdf065257f749a924daff4e75f0ba20db525aea79c03fc54cb34659affd4e",
+                          "size_bytes":  132
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/monolithic_btree_dag_20261031_131303.json",
+                          "sha256":  "0x452675ae94dddee49f893c2b9aa4c2da1d0145729511fac01c8bc9e3945a0587",
+                          "size_bytes":  11077
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/monolithic_ledger_archive_20261031.zip",
+                          "sha256":  "0xfdf5a345ff4ed6dfa1b854f8d7b17efa6c9f0f363d2326939512b6dc9b89d823",
+                          "size_bytes":  9689
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/monolithic_ledger_archive_20261031_132125.zip",
+                          "sha256":  "0x9f93b6a935dda0d409f7b81c5af205cbd9b30672c15bfeefe542bafffbc11ffa",
+                          "size_bytes":  19329
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/npp_sealed_manifest_20261031_151237.json",
+                          "sha256":  "0x72bf9224c5b5a8f2b46fbb980be08c6f2af03129761c0701f51cbbf4135e6731",
+                          "size_bytes":  1007
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/robdoe_grounded_manifest_20261031_150107.json",
+                          "sha256":  "0xd3faaa86e82f5c71a495f34e0b6ca33395d2a6a770a0acc02e992b20e815445f",
+                          "size_bytes":  9528
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/SovereignBridge_96_4_TrueRatio_20261031_021456.log",
+                          "sha256":  "0x707638d5d6aacae95203ab02687d5a26b9d5544bcd30638053e95d0bf91beec6",
+                          "size_bytes":  1420
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/SovereignBridge_DualGitHub_RootHashes_20261031_021037.log",
+                          "sha256":  "0xdd18e70aa0dcda1b1623bf927ec9f60d8e836d9328488aae8c4979b5af3cd5d5",
+                          "size_bytes":  2058
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/SovereignBridge_ThanosSnap_MasterBalance_20261031_021154.log",
+                          "sha256":  "0xb4ca35f75aa82a7084fef93e2e1020d0a324a9affa800ff0d8934de673f22bce",
+                          "size_bytes":  2999
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/TaneMerkleLedger_20261031_123920.json",
+                          "sha256":  "0xb9d20a01e7ce9054cea24b2ebc79ab993a2755dee0275ea7a301de88a2959f40",
+                          "size_bytes":  21819
+                      },
+                      {
+                          "path":  "licenses_baked/SovereignLedgerLogs/WholeDriveVaultLedger_20261031_125808.json",
+                          "sha256":  "0x628a37d34969b7819d2637bbca87922ae56c2f8c0a8fa932e82c2713809c23cd",
+                          "size_bytes":  1688329
+                      },
+                      {
+                          "path":  "licenses_baked/SPIDER_WEB_C_DRIVE_INDEX.json",
+                          "sha256":  "0x5a80ffcb03bb2df1fa83a7643ae21aa60e700ea4d39efc8344821a0ff967d3a4",
+                          "size_bytes":  60482
+                      },
+                      {
+                          "path":  "licenses_baked/src/api/main.py",
+                          "sha256":  "0x94bfefa8acc3adb1501dcdc651c31440f2bcad6f06b93b9222c03893ca06284b",
+                          "size_bytes":  13495
+                      },
+                      {
+                          "path":  "licenses_baked/src/engines/Dockerfile.engine365",
+                          "sha256":  "0xa68e73191d1b549e6e066d7a376bd16e2cb1072cebf087a9497f4df30ea513a7",
+                          "size_bytes":  728
+                      },
+                      {
+                          "path":  "licenses_baked/src/engines/Dockerfile.tenet",
+                          "sha256":  "0x4312a77689305308e9260209df6617ab1ec090359e91baa93315018c633f6784",
+                          "size_bytes":  545
+                      },
+                      {
+                          "path":  "licenses_baked/src/engines/Dockerfile.ultimate",
+                          "sha256":  "0xc25dc22768a4bed37d5f2f86ef168c962758ca9ca027f5ad081984a8ca245b2c",
+                          "size_bytes":  570
+                      },
+                      {
+                          "path":  "licenses_baked/src/engines/engine_365_days.py",
+                          "sha256":  "0x16e322eb1823ff873643c0b0abb885e12b244ee7b9fc74be7b1d08916e9ce37c",
+                          "size_bytes":  16550
+                      },
+                      {
+                          "path":  "licenses_baked/src/engines/tenet_agency_101.py",
+                          "sha256":  "0xf61966d181c51cfcdf818352da3dc679a243b6428ca06307c409861b1f2321fa",
+                          "size_bytes":  5578
+                      },
+                      {
+                          "path":  "licenses_baked/src/engines/ultimate_engine.py",
+                          "sha256":  "0xc01c0063522e6566fe1ac4e2554810ef2232f586fc79f23ae925504ca4951b0a",
+                          "size_bytes":  7161
+                      },
+                      {
+                          "path":  "licenses_baked/src/witness/Dockerfile",
+                          "sha256":  "0x0653d71bdd1b431f1854809fd15143d9c9804b0beb50fd0d216ff4c76e31c86d",
+                          "size_bytes":  915
+                      },
+                      {
+                          "path":  "licenses_baked/src/witness/xyo_sympy.py",
+                          "sha256":  "0x2db4e7172ca169254398c7ae5bdc2004d48aa084ecd96f569140e447a5342b61",
+                          "size_bytes":  12644
+                      },
+                      {
+                          "path":  "licenses_baked/state_manifest.json",
+                          "sha256":  "0x0b465743eaa440693a0864f7f2c221e3b9a8e73b7cb734c4a313338a310de4a3",
+                          "size_bytes":  1096
+                      },
+                      {
+                          "path":  "licenses_baked/suncorp_spatial_ledger.json",
+                          "sha256":  "0x458f73dd22303e7a251b89812fe4d5a9b7a3b506ec44c08128c4cc86fca0e3f3",
+                          "size_bytes":  316
+                      },
+                      {
+                          "path":  "licenses_baked/SUPREME_ATMOSPHERIC_TRUTH_GENESIS.json",
+                          "sha256":  "0xf2a670dd2b823d7f4a70d175c8a541fa51aaab785508171bd13f4d2854959a11",
+                          "size_bytes":  1500
+                      },
+                      {
+                          "path":  "licenses_baked/SUPREME_LEGAL_SAFETY_INTEGRATION_MANIFEST.json",
+                          "sha256":  "0x421432bff3bfde3e452fe442365f6d3b57ef5264cda2890534865e58135aa741",
+                          "size_bytes":  848
+                      },
+                      {
+                          "path":  "licenses_baked/SWISS_VAULT_SHA512_18_MANIFEST.json",
+                          "sha256":  "0x26e4092d4c2a6aeddb6e9541a870d439612530a7103a7ba4e948914d85234da1",
+                          "size_bytes":  1682
+                      },
+                      {
+                          "path":  "licenses_baked/SYDNEY_WORKSPACE_INDEX.md",
+                          "sha256":  "0x48fd200be4fd1d9b2f7c59e2d564f184ee33b15d6a14623c64d0d5c156c82011",
+                          "size_bytes":  1459
+                      },
+                      {
+                          "path":  "licenses_baked/SYSTEM_BTREE_LOCK.json",
+                          "sha256":  "0x22e092fd2c4d6de17b0c15827608c7de93be345066edddfbb1fe03101eb3ec32",
+                          "size_bytes":  521
+                      },
+                      {
+                          "path":  "licenses_baked/SYSTEM_QUARTZ_LOCK.json",
+                          "sha256":  "0xd339f7532929699fac831078354e16ed6bd9dafa1535a05d2d6f44ef4da36287",
+                          "size_bytes":  683
+                      },
+                      {
+                          "path":  "licenses_baked/t800_sentinel_core.ps1",
+                          "sha256":  "0xfcb7f09e8f105cabac8c2024e951c2ddc37f991f06542d857dbd005e41561c0c",
+                          "size_bytes":  1637
+                      },
+                      {
+                          "path":  "licenses_baked/telemetry/radio_mesh_bridge.log",
+                          "sha256":  "0xebc084f2caa577b475d15f94a5462b31e8a3a275a02b00635b7f915d0b2d36d1",
+                          "size_bytes":  325
+                      },
+                      {
+                          "path":  "licenses_baked/TENET_MASTER_SEAL.md",
+                          "sha256":  "0x24107ba3652ad3f4b1154cd2ee4ccd2be24e4c72bc5933a0817e5a30a433df93",
+                          "size_bytes":  1697
+                      },
+                      {
+                          "path":  "licenses_baked/tenetaiagency-101-anchor.json",
+                          "sha256":  "0x6bca9f337b79826ac6c232e72aae11378a6211234bb2175c368f729f9cdac104",
+                          "size_bytes":  942
+                      },
+                      {
+                          "path":  "licenses_baked/tenet-gravity-ledger.json",
+                          "sha256":  "0x998c548557e04978ab7d1e004220ebb810a08958c6ae74c51c5c2be062161eaf",
+                          "size_bytes":  299
+                      },
+                      {
+                          "path":  "licenses_baked/TOKENIZED_WEB3_LEDGER.json",
+                          "sha256":  "0xc7f0e0ea90d06df0c81c6fc53812c8567fd16b513e353adb542b7bbfb12cd5af",
+                          "size_bytes":  10997
+                      },
+                      {
+                          "path":  "licenses_baked/tools/Build-MonolithicBTreeMerkleDag.ps1",
+                          "sha256":  "0x12bc14a089d763a72cb8e8f21316843beba6ec7e14daff75eab9cce02d511194",
+                          "size_bytes":  5174
+                      },
+                      {
+                          "path":  "licenses_baked/tools/RobDoe.Franchise.psm1",
+                          "sha256":  "0x379312d7e9e1d87001d64db7093cbbf9faa4e151a0c2d3a7b5774817790255f9",
+                          "size_bytes":  993
+                      },
+                      {
+                          "path":  "licenses_baked/tron_grid_toolkit.sh",
+                          "sha256":  "0x163b831417124036d3eec70faa0770b9a4ba3ef2f409b5a8cbf59d7ffe6e28e2",
+                          "size_bytes":  3612
+                      },
+                      {
+                          "path":  "licenses_baked/ultimate-engine-anchor.json",
+                          "sha256":  "0x8e11de3bb4e7eb7a8d0a218b033b70a0101c3ad574a2f9100ff772b472024657",
+                          "size_bytes":  980
+                      },
+                      {
+                          "path":  "licenses_baked/unified_energy_ledger.json",
+                          "sha256":  "0x6552732a08d365dbeec19ce004d721db57414b35563c6003311a4d8d0acde300",
+                          "size_bytes":  268
+                      },
+                      {
+                          "path":  "licenses_baked/verify_ledger_chain.py",
+                          "sha256":  "0x65b29f4f8054ca91a198738a8967fbb7bce1dd5ca9560023bc59085613a57ad9",
+                          "size_bytes":  10126
+                      },
+                      {
+                          "path":  "licenses_baked/WALLETS.json",
+                          "sha256":  "0x618fc807cbf29635ee63e1fe4d03b26bbb68d4f1dc104c4ba7a350637f4dcbfd",
+                          "size_bytes":  849
+                      },
+                      {
+                          "path":  "licenses_baked/water_flow_kuramoto_state.json",
+                          "sha256":  "0x38cda0641c283e66b8153668110c168cc73be63f932498025e2d5e8c6572598d",
+                          "size_bytes":  1766
+                      },
+                      {
+                          "path":  "licenses_baked/wave_yield_ledger.json",
+                          "sha256":  "0x91addfd16be059bd18809caa00d67e658c477194c0312c3f6029135ec0562abb",
+                          "size_bytes":  251
+                      },
+                      {
+                          "path":  "licenses_baked/witness_stack.py",
+                          "sha256":  "0xab7492f4a163d175072e2483d8f748434f9f9e223defe41d082b9c6bd56eef53",
+                          "size_bytes":  8348
+                      },
+                      {
+                          "path":  "licenses_baked/WITNESS-ANCHORS.md",
+                          "sha256":  "0x8f24c0227e279e18958d53203dd2da7bc22195cbdf7795aeba5aab90a1d4b38d",
+                          "size_bytes":  2056
+                      },
+                      {
+                          "path":  "licenses_baked/wushu_fractal_ledger.json",
+                          "sha256":  "0x69332f37fa840cfb63588f7452817d788684fb675c645587507a494db3238b77",
+                          "size_bytes":  274
+                      },
+                      {
+                          "path":  "MAGNETIC_247_BFT_ORACLE.json",
+                          "sha256":  "0x9bb79fe4a22920dbe0380358d86004765a88c785e76a4c9e27ecf6e305be3bde",
+                          "size_bytes":  2659
+                      },
+                      {
+                          "path":  "mandelbrot_merkle_root.json",
+                          "sha256":  "0x4e280d46016e73fd9224712834f5e348296302407c8395b5ce1e80a6ac3f7983",
+                          "size_bytes":  212
+                      },
+                      {
+                          "path":  "MANDELBROT_MOTION_SENSOR_NFT.json",
+                          "sha256":  "0x3fc73be3e82af0b6b7c163eaf0ada15b0c5d2aa25d651fa9390b2b6397aca115",
+                          "size_bytes":  44903
+                      },
+                      {
+                          "path":  "New-Licenses.ps1",
+                          "sha256":  "0xcadc3f370339b83a6026f23dca84d435f8c39437ddc40d4b62e81b3ffe6212ab",
+                          "size_bytes":  1606
+                      },
+                      {
+                          "path":  "QIDUE_72_LYMPH_SEAL.json",
+                          "sha256":  "0x51fd7ca8d7cd1e70167e5483e1d3467d3e42bab8c3e88c1018fc5a2d75c55c46",
+                          "size_bytes":  40648
+                      },
+                      {
+                          "path":  "query_hours_08_to_16.csv",
+                          "sha256":  "0xc66637e4c764ae77bb8b343d20ff7cad72f3c5ce652c0ba286086d01583a1ec0",
+                          "size_bytes":  790
+                      },
+                      {
+                          "path":  "ROOT_AUTHORITY_BRIDGE.json",
+                          "sha256":  "0x966364db98f081ec18a1fa89e78699f30675ddd59e6c65e0f6cf0bc5aa725ec4",
+                          "size_bytes":  658
+                      },
+                      {
+                          "path":  "SOVEREIGN_HEPTAD_GODEL_NEM.json",
+                          "sha256":  "0x74cc6137ec6079f235a7305efc45c1df1b816fd3acd55d1e59d38d25b14669e1",
+                          "size_bytes":  2339
+                      },
+                      {
+                          "path":  "SOVEREIGN_PENTAD_PROVMARK3.json",
+                          "sha256":  "0x58fe5fe285a8c0f4512dd574544eef1bb1a20da1469e2a8aa1d90a0539464f47",
+                          "size_bytes":  1430
+                      },
+                      {
+                          "path":  "SOVEREIGN_QUAD_WITNESS.json",
+                          "sha256":  "0x79490ada2f55866c1c2cd37ecd3dbfe04d1338d53d663940bc3df06f13127013",
+                          "size_bytes":  2317249
+                      },
+                      {
+                          "path":  "SOVEREIGN_TRIAD_WITNESS.json",
+                          "sha256":  "0x66e11b4a59ec9577fe575cf32cde21cc5e5a5df63b38188ecc6a75f38219caf0",
+                          "size_bytes":  1785
+                      },
+                      {
+                          "path":  "trinity_dag_btree_state.json",
+                          "sha256":  "0x947deb30c5f9389f44d3a267545849a188416d9770fc2daa5fd8d011d37fd488",
+                          "size_bytes":  35017
+                      },
+                      {
+                          "path":  "TRINITY_GENESIS_MINT.json",
+                          "sha256":  "0x58689703c209c8eb946f30e8c77a81cea0ca269415c00b324175f168cf34986e",
+                          "size_bytes":  1034
+                      },
+                      {
+                          "path":  "trinity_witness_state.json",
+                          "sha256":  "0xe989e8f1fca37175609b0eb77af452f8d9751764e879fddf24cfca6c9d4a630b",
+                          "size_bytes":  5340
+                      },
+                      {
+                          "path":  "XYO_17Sat_PixelWitness.json",
+                          "sha256":  "0xec9ccd5d67b65a679be32ac4355593be9615a9f2313a5e2894482b71283000b7",
+                          "size_bytes":  14800
+                      }
+                  ]
+}

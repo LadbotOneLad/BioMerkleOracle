@@ -1,0 +1,30 @@
+﻿[
+    {
+        "Timestamp":  "2026-11-16T20:01:17.9647144+11:00",
+        "Stage":  "WUSHU",
+        "Mode":  "External Kinetic Output",
+        "DurationS":  30,
+        "Breath":  "2s In / 2s Out"
+    },
+    {
+        "Timestamp":  "2026-11-16T20:01:53.3286570+11:00",
+        "Stage":  "TAI CHI",
+        "Mode":  "Circular Momentum Redirection",
+        "DurationS":  30,
+        "Breath":  "4s In / 4s Out"
+    },
+    {
+        "Timestamp":  "2026-11-16T20:02:28.6778408+11:00",
+        "Stage":  "QIGONG",
+        "Mode":  "Internal Breath Cultivation",
+        "DurationS":  30,
+        "Breath":  "4s In / 6s Out"
+    },
+    {
+        "Timestamp":  "2026-11-16T20:03:03.7754316+11:00",
+        "Stage":  "REIKI",
+        "Mode":  "Pure Stillness \u0026 Recovery",
+        "DurationS":  30,
+        "Breath":  "5s In / 7s Out"
+    }
+]

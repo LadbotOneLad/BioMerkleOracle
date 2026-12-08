@@ -1,0 +1,138 @@
+{
+  "timestamp": "2026-12-03T17:18:59.296204+11:00",
+  "entity": "Robdoe Pty Tld",
+  "portfolio_id": "robdoe.com+1.com",
+  "cycle": {
+    "circadian_radians": 4.5334,
+    "circadian_drive": 0.8701,
+    "bioelectric_potential": 0.9856,
+    "coherence_index": 0.8582,
+    "cycle_mode": "deep_sweep",
+    "recommended_pause_sec": 1.2
+  },
+  "targets_probed": 11,
+  "reachable_count": 11,
+  "scrapes": [
+    {
+      "domain": "robdoe.com",
+      "url": "https://robdoe.com",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 878.2,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "robertdoe.pw",
+      "url": "https://robertdoe.pw",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 1090.4,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "aiagency101.pw",
+      "url": "https://aiagency101.pw",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 844.4,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "web3io.pw",
+      "url": "https://web3io.pw",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 884.8,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "orchardappletree.com",
+      "url": "https://orchardappletree.com",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 967.4,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "theonlyio.com",
+      "url": "https://theonlyio.com",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 1042.1,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "soakdoe.pw",
+      "url": "https://soakdoe.pw",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 969.4,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "surchargedoe.pw",
+      "url": "https://surchargedoe.pw",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 998.3,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "romanticio.link",
+      "url": "https://romanticio.link",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 1086.4,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "bundlco.bio",
+      "url": "https://bundlco.bio",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 992.0,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    },
+    {
+      "domain": "fleecedoe.pw",
+      "url": "https://fleecedoe.pw",
+      "reachable": true,
+      "status_code": 200,
+      "latency_ms": 1084.7,
+      "content_type": "text/html",
+      "server": null,
+      "title": "Client Challenge",
+      "description": null
+    }
+  ]
+}

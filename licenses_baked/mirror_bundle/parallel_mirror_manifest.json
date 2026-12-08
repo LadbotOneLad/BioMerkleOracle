@@ -1,0 +1,54 @@
+{
+  "updated_utc": "2026-12-03T06:22:02.611784+00:00",
+  "entity": "Robdoe Pty Tld",
+  "artifacts": {
+    "domain_ownership_snapshot.json": {
+      "sha256": "8529daf1f9c7604a35798c174a16c45cce8c95ded851477398c1a0fa589d457a",
+      "size_bytes": 7034
+    },
+    "eula_entity_license.json": {
+      "sha256": "53b1fc7a7da0b2fbcd27431f55fbc8e838e0446d023958709fd1750c38c1f25e",
+      "size_bytes": 2004
+    },
+    "EULA_ENTITY_LICENSE.md": {
+      "sha256": "5d9d126f63d99429cd28fa8d396cff1846074763d909f944f76a476ff9742bf6",
+      "size_bytes": 1484
+    },
+    "grid_master_snapshot.json": {
+      "sha256": "0bc1127db30dc12c80ae9292e3fa468f97ec469a56f3fc4b50b9b2e797ac4c9a",
+      "size_bytes": 12112
+    },
+    "kaggle_games_state.json": {
+      "sha256": "aaf0bfcfb46cc63530f9a97b24d0ea514124486184964672ab446743d4666aec",
+      "size_bytes": 845
+    },
+    "live_portfolio_snapshot.json": {
+      "sha256": "92cab2f38ebdc1e908f929615f6b91a4627cd08549933e6cbb930c3f84663e0b",
+      "size_bytes": 3256
+    },
+    "resonance_resistance_state.json": {
+      "sha256": "f1be5bf66dff39dd1562f8844f9b7e4b6abc3e7856fc4c2d4b83617fb6b01861",
+      "size_bytes": 562
+    },
+    "robdoe_scraper_state.json": {
+      "sha256": "10018a308c423bc0797c8c4874af1fb65742269ded16eba1ed114ffab0989f40",
+      "size_bytes": 3485
+    },
+    "seven_chakras_state.json": {
+      "sha256": "532e213fb19fe3ad445835b076e5dc6653c9bbbc54747d88aa79a3adb2e072fd",
+      "size_bytes": 1642
+    },
+    "seven_stations_state.json": {
+      "sha256": "9db54fe221f475a2bcb3bb8451c5212042fffcc38895253739d10e86195524d6",
+      "size_bytes": 1568
+    },
+    "merkle_root_state.json": {
+      "sha256": "10b99153926e083b2ca2f4a08dce14e708cab3891381c25a1d4e72ab000c40f2",
+      "size_bytes": 414
+    },
+    "impossible_seal_log.jsonl": {
+      "sha256": "61dec3c4174ce8d1068f112e1424832392658067d5726169c709d1d83e570663",
+      "size_bytes": 2487
+    }
+  }
+}

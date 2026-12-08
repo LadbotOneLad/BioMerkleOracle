@@ -1,0 +1,35 @@
+﻿{
+    "liquidity_data":  {
+                           "invariant_base":  932808725,
+                           "timestamp":  "2026-10-31T01:32:30.652801Z",
+                           "pools":  {
+                                         "BTC":  {
+                                                     "volume":  79.08,
+                                                     "anchor":  76,
+                                                     "status":  "SECURED_LEDGER"
+                                                 },
+                                         "HYPE":  {
+                                                      "volume":  10600,
+                                                      "status":  "ACTIVE_YIELD"
+                                                  },
+                                         "BNB":  {
+                                                     "volume":  500,
+                                                     "status":  "LIQUID_RESERVE"
+                                                 },
+                                         "CHECK":  {
+                                                       "volume":  753,
+                                                       "status":  "VERIFIED_ATTESTATION"
+                                                   },
+                                         "GECKO":  {
+                                                       "volume":  10000,
+                                                       "status":  "POOL_SYNC"
+                                                   },
+                                         "ECHO":  {
+                                                      "volume":  500,
+                                                      "status":  "MOVEVM_STAKED"
+                                                  }
+                                     },
+                           "system_status":  "ABSOLUTE_EQUILIBRIUM"
+                       },
+    "hyper_seal":  "9369b347d24be5072bb810eefa582552569be5fa5298e29a685310d084a5660a205847bd58f69d7f9f907762a3738673cae7ead4de4485a992585a76b3cb4801"
+}

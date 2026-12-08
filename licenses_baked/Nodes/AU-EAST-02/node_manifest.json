@@ -1,0 +1,9 @@
+﻿{
+    "node_id":  "d79cec28-2bda-47a0-9522-4b95471789a6",
+    "region":  "AU-EAST-02",
+    "fqdn":  "au-east2.robdoe.com",
+    "invariant_base":  "932808725",
+    "hyper_seal":  "0x7270e_node_817296834",
+    "lattice_status":  "100% Symmetric Alignment",
+    "provisioned_at":  "2026-10-31 16:33:06.432"
+}

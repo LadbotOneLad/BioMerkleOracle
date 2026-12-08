@@ -1,0 +1,458 @@
+{
+  "timestamp": "2026-12-03T17:16:44.324651+11:00",
+  "entity": "Robdoe Pty Tld",
+  "portfolio_id": "robdoe.com+1.com",
+  "prev_master_sha256": "1343133752dba71ad3941d6a4cf859cd758a1c2378915e505ef151ec256599c1",
+  "ledger_health": {
+    "total_entries": 210,
+    "malformed_entries": 0,
+    "last_entry_type": "bft_quorum_attestation",
+    "manifest_exists": true
+  },
+  "ipfs_pin_verification": {
+    "daemon_online": true,
+    "latest_pin_ledger_idx": 208,
+    "artifacts": {
+      "state_manifest.json": {
+        "sha256": "f002904c0e7fccda12c0b67428e7ff914283ea1463815f44ff25f8a6fa908b41",
+        "cid_v0": "QmXJditcG5NLCFnvvsM3eearR7x1KKaUWenP2AGrjEzwGa",
+        "cid_v0_pinned": true,
+        "cid_v0_bytes": 1086,
+        "cid_v1": "bafkreihqakieydt7ztnbfqfwoquop74rikb6ufddqfpuj7zf7ctpveelie",
+        "cid_v1_pinned": true,
+        "cid_v1_bytes": 1075,
+        "dag_pb_overhead_bytes": 11
+      },
+      "evm_tx_ledger.jsonl": {
+        "sha256": "5d57b64c3de6bc12894995e34286522a669bb7627031e319a28afdbb046cc1fa",
+        "cid_v0": "QmPYUQRHeoTC5zms19a8rwL5g18HC5yjagk54mZUtP9CV6",
+        "cid_v0_pinned": true,
+        "cid_v0_bytes": 182863,
+        "cid_v1": "bafkreic5k63eyppgxqjissmv4nbimurkm2n3oytqghrrtiuk7w5qi3gb7i",
+        "cid_v1_pinned": true,
+        "cid_v1_bytes": 182849,
+        "dag_pb_overhead_bytes": 14
+      }
+    }
+  },
+  "domains_summary": {
+    "resolved_count": 16,
+    "total_tracked_domains": 16,
+    "domains": [
+      {
+        "domain": "robdoe.com",
+        "kind": "web2",
+        "role": "primary",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [
+          "\"v=spf1 include:_spf.google.com ~all\""
+        ],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "robertdoe.pw",
+        "kind": "web2",
+        "role": "alias",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "aiagency101.xyo",
+        "kind": "web3",
+        "role": "agency",
+        "ns": [],
+        "a": [],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": false,
+        "web3": {
+          "resolved_web3": true,
+          "token_id": "106882524317300097649384631753419054503142916164344132210638454153252329860915",
+          "owner": null,
+          "blockchain": "unstoppable-registry",
+          "ipfs_hash": null
+        },
+        "resolves": true
+      },
+      {
+        "domain": "aiagency101.pw",
+        "kind": "web2",
+        "role": "agency",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [
+          "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+        ],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "orchardappletree.com",
+        "kind": "web2",
+        "role": "project",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "theonlyio.com",
+        "kind": "web2",
+        "role": "project",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "soakdoe.pw",
+        "kind": "web2",
+        "role": "project",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [
+          "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+        ],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "surchargedoe.pw",
+        "kind": "web2",
+        "role": "project",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [
+          "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+        ],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "web3io.pw",
+        "kind": "web2",
+        "role": "web3-gateway",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "romanticio.link",
+        "kind": "web2",
+        "role": "project",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "bundlco.bio",
+        "kind": "web2",
+        "role": "project",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [
+          "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+        ],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "fleecedoe.pw",
+        "kind": "web2",
+        "role": "project",
+        "ns": [
+          "ns1.unstoppabledomains.com.",
+          "ns2.unstoppabledomains.com."
+        ],
+        "a": [
+          "34.68.218.70"
+        ],
+        "aaaa": [],
+        "txt": [
+          "\"identity=robdoetenetaiagency101@robdoe.com; deed=robdoe.com; persona=AiAgency101\""
+        ],
+        "dns_resolves": true,
+        "web3": null,
+        "resolves": true
+      },
+      {
+        "domain": "robdoe.brave",
+        "kind": "web3",
+        "role": "identity",
+        "ns": [],
+        "a": [],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": false,
+        "web3": {
+          "resolved_web3": true,
+          "token_id": "21147661695031608703727238050924248000547021142779313082107278932323025545391",
+          "owner": null,
+          "blockchain": "unstoppable-registry",
+          "ipfs_hash": null
+        },
+        "resolves": true
+      },
+      {
+        "domain": "fleecedoe.brave",
+        "kind": "web3",
+        "role": "project",
+        "ns": [],
+        "a": [],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": false,
+        "web3": {
+          "resolved_web3": true,
+          "token_id": "39935827105087587391650914637669675970408916755056102481483426292473629670573",
+          "owner": null,
+          "blockchain": "unstoppable-registry",
+          "ipfs_hash": null
+        },
+        "resolves": true
+      },
+      {
+        "domain": "soakdoe.her",
+        "kind": "web3",
+        "role": "project",
+        "ns": [],
+        "a": [],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": false,
+        "web3": {
+          "resolved_web3": true,
+          "token_id": "94783688974692694720550030654743164145832093231737412555226349234016725388941",
+          "owner": null,
+          "blockchain": "unstoppable-registry",
+          "ipfs_hash": null
+        },
+        "resolves": true
+      },
+      {
+        "domain": "surchargedoe.her",
+        "kind": "web3",
+        "role": "project",
+        "ns": [],
+        "a": [],
+        "aaaa": [],
+        "txt": [],
+        "dns_resolves": false,
+        "web3": {
+          "resolved_web3": true,
+          "token_id": "105169375993963141564275106841313582477694579785422004424678274628855828408878",
+          "owner": null,
+          "blockchain": "unstoppable-registry",
+          "ipfs_hash": null
+        },
+        "resolves": true
+      }
+    ]
+  },
+  "portfolio_summary": {
+    "price_source": "coingecko_live",
+    "sub_portfolios_summary": {
+      "total_usd": 54960720916.12,
+      "est_24h_change_usd": 636885816.17,
+      "est_24h_change_pct": 1.1588,
+      "items": [
+        {
+          "name": "My Main Portfolio",
+          "usd": 35337225938.34,
+          "change_24h_pct": 1.1
+        },
+        {
+          "name": "Portfolio 2",
+          "usd": 4316311760.39,
+          "change_24h_pct": 1.77
+        },
+        {
+          "name": "Portfolio 3",
+          "usd": 517609928.79,
+          "change_24h_pct": 2.07
+        },
+        {
+          "name": "Portfolio 4",
+          "usd": 14137257474.18,
+          "change_24h_pct": 1.08
+        },
+        {
+          "name": "robdoe.com infur...",
+          "usd": 0.0,
+          "change_24h_pct": 0.0
+        },
+        {
+          "name": "Robdoe.Operator",
+          "usd": 0.0,
+          "change_24h_pct": 0.0
+        },
+        {
+          "name": "Portfolio 7",
+          "usd": 9716046.56,
+          "change_24h_pct": 0.92
+        },
+        {
+          "name": "Portfolio 8",
+          "usd": 341195521.62,
+          "change_24h_pct": 0.84
+        },
+        {
+          "name": "Portfolio 9",
+          "usd": 301404246.24,
+          "change_24h_pct": 1.8
+        }
+      ]
+    },
+    "token_positions_summary": {
+      "total_usd": 51134614424.43,
+      "shannon_entropy_bits": 0.585094,
+      "normalized_entropy": 0.251986,
+      "positions": [
+        {
+          "symbol": "BTC",
+          "amount": 814540.0,
+          "price_usd": 56457.0,
+          "change_24h_pct": -5.612465760411737,
+          "value_usd": 45986484780.0,
+          "price_source": "live",
+          "weight_pct": 89.9322020858476
+        },
+        {
+          "symbol": "BNB",
+          "amount": 6850000.0,
+          "price_usd": 539.44,
+          "change_24h_pct": -4.903654311270343,
+          "value_usd": 3695164000.0000005,
+          "price_source": "live",
+          "weight_pct": 7.226345679130403
+        },
+        {
+          "symbol": "ETH",
+          "amount": 555286.0,
+          "price_usd": 1580.05,
+          "change_24h_pct": -5.213369581051393,
+          "value_usd": 877379644.3,
+          "price_source": "live",
+          "weight_pct": 1.715823330586754
+        },
+        {
+          "symbol": "SOL",
+          "amount": 8550000.0,
+          "price_usd": 67.32,
+          "change_24h_pct": -6.905062799652391,
+          "value_usd": 575586000.0,
+          "price_source": "live",
+          "weight_pct": 1.1256289041752818
+        },
+        {
+          "symbol": "TRX",
+          "amount": 0.0,
+          "price_usd": 0.28803,
+          "change_24h_pct": -0.7989518362589657,
+          "value_usd": 0.0,
+          "price_source": "live",
+          "weight_pct": 0.0
+        },
+        {
+          "symbol": "XYO",
+          "amount": 60.71394,
+          "price_usd": 0.00218934,
+          "change_24h_pct": -4.908088018129029,
+          "value_usd": 0.13292345739960001,
+          "price_source": "live",
+          "weight_pct": 2.599480975769069e-10
+        }
+      ]
+    },
+    "limit_order_check": {
+      "pair": "XYO -> mUSD",
+      "to_address_short": "0xacaA9...35DA",
+      "target_musd_per_xyo": 0.00233946,
+      "ui_approx_usd": 0.002341,
+      "ui_vs_market_pct": 0.57,
+      "current_xyo_spot_usd": 0.00218934,
+      "implied_vs_spot_pct": 6.8569
+    }
+  }
+}

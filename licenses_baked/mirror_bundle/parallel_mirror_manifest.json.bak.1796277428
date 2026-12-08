@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-03T16:44:26.112942+11:00",
+  "entity": "Robdoe Pty Tld",
+  "portfolio_id": "robdoe.com+1.com",
+  "pillars": [
+    "Ben Wolfe",
+    "H\u014dne Heke",
+    "Ned Kelly"
+  ],
+  "matter_ratio": "96% CHON matter / 4%",
+  "workers": 8,
+  "missing_artifacts": [
+    "merkle_root_state.json",
+    "merkle_root_state.sha256"
+  ],
+  "artifacts": {
+    "bft_quorum_state.json": {
+      "sha256": "27a8dde9fadac5c536c74799d24e184c6623c3f261d0d214d0dc45fac14d92a8",
+      "bytes": 2908
+    },
+    "evm_tx_ledger.jsonl": {
+      "sha256": "a2203a9229290ed44904994303b5e678f825057cfc9435ba0070cc085b578439",
+      "bytes": 133554
+    },
+    "EULA_ENTITY_LICENSE.md": {
+      "sha256": "5d9d126f63d99429cd28fa8d396cff1846074763d909f944f76a476ff9742bf6",
+      "bytes": 1484
+    },
+    "seven_chakras_state.json": {
+      "sha256": "cdc2824c4af9be39ef60df2add7b87ae2a949d036ed861b99f4686e1ba1f275c",
+      "bytes": 1643
+    },
+    "resonance_resistance_state.json": {
+      "sha256": "63f9cf2a357092173b64e1ceabee3966601b0922b9f1c66dd26e3309911aff2a",
+      "bytes": 562
+    },
+    "eula_entity_license.sha256": {
+      "sha256": "513ac9ce2d682c2de7f7b8345fc0b9d2b3a608e66ae9ef404685ea7223c88226",
+      "bytes": 180
+    },
+    "eula_entity_license.json": {
+      "sha256": "53b1fc7a7da0b2fbcd27431f55fbc8e838e0446d023958709fd1750c38c1f25e",
+      "bytes": 2004
+    }
+  },
+  "mirrors": [
+    {
+      "mirror": "/data/data/com.termux/files/home/Tron-grid-mirror-alpha",
+      "status": "synced",
+      "files_count": 7
+    },
+    {
+      "mirror": "/data/data/com.termux/files/home/Tron-grid/mirror_bundle",
+      "status": "synced",
+      "files_count": 7
+    },
+    {
+      "mirror": "/data/data/com.termux/files/home/Tron-grid-mirror-beta",
+      "status": "synced",
+      "files_count": 7
+    }
+  ]
+}

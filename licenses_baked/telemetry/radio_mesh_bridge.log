@@ -1,0 +1,1 @@
+﻿{"Timestamp":"2026-11-16 06:59:06","PrimaryComPort":"COM6 (nRF24L01+ RF Transceiver)","SecondaryComPort":"COM10 (ESP32-C6 Wi-Fi/BLE/Thread Mesh)","BandwidthMhz":"2,400.00","BaudRate":"115,200.00","ActiveNodes":"18","MatrixBypass":"SSH BLOCKED -\u003e RF AIR-GAP BRIDGE ENGAGED","SystemStatus":"MESH_TRANSMISSION_ACTIVE"}
