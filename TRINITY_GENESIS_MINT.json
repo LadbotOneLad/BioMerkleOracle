@@ -1,0 +1,16 @@
+{
+    "collection":  "BioMerkleOracle Trinity Genesis (LadbotOneLads)",
+    "token_id":  1,
+    "status":  "GENESIS_MINT_SEALED",
+    "minted_utc":  "2026-12-08T08:57:28.1024003Z",
+    "license":  "MIT OR Apache-2.0",
+    "trinity_pillars":  {
+                            "pillar_1_chon72_14chakra":  "0xa730caad0b3b0e17306cb8c65758f916e8019933b9f0d8f5abece88fe81c8b56",
+                            "pillar_2_wushu720_bft520":  "0xb3a897ff061165db7139b90bb5d493f9d67be1521e539b0768fab48a19a77139",
+                            "pillar_3_evm256_storage":  "0x3063cdedc7d09b4ca3f485f8395ee909db9ad9c725b5f83aa06df9115cfdbf9a"
+                        },
+    "trinity_witness_root":  "0x1d0a58ac5005726f9348cf7d7c3d72d7c5a1c3adf89e91017b5840b72bdd77c9",
+    "genesis_mint_hash":  "0x08530966ed7c358f99943b3ac845374c54cf131c772dadc826fbe72dbcbb9a72",
+    "base_entropy_3n7":  "0x0e0a311f57c8f26550642e9c70affc7da42f4572c8bce64e1353f556bed88011",
+    "chon72_roothash":  "0xe9463c075fda528568b85564abf32ca56f5ef08c21f67e345f71c2a758d0799c"
+}

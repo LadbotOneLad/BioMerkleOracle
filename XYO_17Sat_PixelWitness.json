@@ -1,0 +1,283 @@
+{
+    "origin_parramatta_nsw":  {
+                                  "lat":  -33.815,
+                                  "lon":  151.0011
+                              },
+    "jacobian_det":  -4.4577885512405864,
+    "xyo_17sat_merkle_root":  "ffa5c1661422f39cebbb20cdd9c1bd9b418bd7a0f9d66c27cbfbafa9d8a898aa",
+    "xyo_trinity_pixel_seal":  "bb82ff4a21cb660ffeed62725b9541bb0c048da374d871e32dfce601731f03c6",
+    "satellites":  [
+                       {
+                           "witness_index":  1,
+                           "satellite_id":  "GPS-PRN03",
+                           "constellation":  "GPS",
+                           "sub_lat":  9.62123,
+                           "sub_lon":  198.074199,
+                           "pixel_xy":  [
+                                            840.1649,
+                                            283.8887
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  79,
+                                                  14
+                                              ],
+                           "xyo_bound_witness_hash":  "f170def4f3ba487a95dea3b9343113b29057761af107c2fda1218032830a5941"
+                       },
+                       {
+                           "witness_index":  2,
+                           "satellite_id":  "GPS-PRN14",
+                           "constellation":  "GPS",
+                           "sub_lat":  -42.187028,
+                           "sub_lon":  172.610432,
+                           "pixel_xy":  [
+                                            783.5787,
+                                            377.6898
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  78,
+                                                  18
+                                              ],
+                           "xyo_bound_witness_hash":  "2a98d8ad001f97cc81f4e1d5a5795966eb6c9606f401f6ba06fa4e74d27f0ce8"
+                       },
+                       {
+                           "witness_index":  3,
+                           "satellite_id":  "GPS-PRN22",
+                           "constellation":  "GPS",
+                           "sub_lat":  -24.154454,
+                           "sub_lon":  117.232499,
+                           "pixel_xy":  [
+                                            660.5167,
+                                            341.5058
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  66,
+                                                  17
+                                              ],
+                           "xyo_bound_witness_hash":  "17f159eaabd9a4bc897cb1ce52b280e1c294e55b40afa02ad69ae237bb2b2688"
+                       },
+                       {
+                           "witness_index":  4,
+                           "satellite_id":  "GPS-PRN31",
+                           "constellation":  "GPS",
+                           "sub_lat":  -45.793733,
+                           "sub_lon":  146.316525,
+                           "pixel_xy":  [
+                                            725.1478,
+                                            386.049
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  72,
+                                                  19
+                                              ],
+                           "xyo_bound_witness_hash":  "bc8d0d0a2468c6676c4751db7ad8026975ac1449c96d5888918c7c6ba9e0f164"
+                       },
+                       {
+                           "witness_index":  5,
+                           "satellite_id":  "GAL-E04",
+                           "constellation":  "Galileo",
+                           "sub_lat":  -19.246116,
+                           "sub_lon":  188.605354,
+                           "pixel_xy":  [
+                                            819.123,
+                                            332.6977
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  79,
+                                                  16
+                                              ],
+                           "xyo_bound_witness_hash":  "dab8812ac0e7edbf8af5ee6d4dd820dab5b330309566c5ed60f4c372e1a6a378"
+                       },
+                       {
+                           "witness_index":  6,
+                           "satellite_id":  "GAL-E11",
+                           "constellation":  "Galileo",
+                           "sub_lat":  -29.084242,
+                           "sub_lon":  144.677324,
+                           "pixel_xy":  [
+                                            721.5052,
+                                            350.7005
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  72,
+                                                  17
+                                              ],
+                           "xyo_bound_witness_hash":  "da95f43ca49f5f2df1d993f6f146ca74d5432c78c59092767df0e2127288933b"
+                       },
+                       {
+                           "witness_index":  7,
+                           "satellite_id":  "GAL-E19",
+                           "constellation":  "Galileo",
+                           "sub_lat":  -74.43389,
+                           "sub_lon":  174.845866,
+                           "pixel_xy":  [
+                                            788.5464,
+                                            490.0406
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  78,
+                                                  24
+                                              ],
+                           "xyo_bound_witness_hash":  "4a22f35153cb3343b380f2ae0daea5a723900cfa1f0d1e96ad3399ceb1c4324c"
+                       },
+                       {
+                           "witness_index":  8,
+                           "satellite_id":  "GAL-E27",
+                           "constellation":  "Galileo",
+                           "sub_lat":  -44.224725,
+                           "sub_lon":  128.397869,
+                           "pixel_xy":  [
+                                            685.3286,
+                                            382.3498
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  68,
+                                                  19
+                                              ],
+                           "xyo_bound_witness_hash":  "a6a00ecb8ff00511762e665046ae84f6131c23939c7c525f08568b7581f6be3c"
+                       },
+                       {
+                           "witness_index":  9,
+                           "satellite_id":  "GLO-R05",
+                           "constellation":  "GLONASS",
+                           "sub_lat":  -32.440481,
+                           "sub_lon":  198.376216,
+                           "pixel_xy":  [
+                                            840.836,
+                                            357.2118
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  79,
+                                                  17
+                                              ],
+                           "xyo_bound_witness_hash":  "c64e76c484bdd9ec79760589d10ef0815a3b58ecfaa11b595c9ec9a5de0d8681"
+                       },
+                       {
+                           "witness_index":  10,
+                           "satellite_id":  "GLO-R12",
+                           "constellation":  "GLONASS",
+                           "sub_lat":  -50.0983,
+                           "sub_lon":  152.37157,
+                           "pixel_xy":  [
+                                            738.6035,
+                                            396.7683
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  73,
+                                                  19
+                                              ],
+                           "xyo_bound_witness_hash":  "8b1a79a97f7dd7e2cecb4bd0fd30aa122a67a1c9cab63227daa51a0808781a33"
+                       },
+                       {
+                           "witness_index":  11,
+                           "satellite_id":  "GLO-R21",
+                           "constellation":  "GLONASS",
+                           "sub_lat":  -10.639088,
+                           "sub_lon":  134.896148,
+                           "pixel_xy":  [
+                                            699.7692,
+                                            317.8346
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  69,
+                                                  15
+                                              ],
+                           "xyo_bound_witness_hash":  "14d7b2c5e4b6169fb87ff4100ac0c98273741fb374e0dc64055ccdf0b586bab5"
+                       },
+                       {
+                           "witness_index":  12,
+                           "satellite_id":  "BDS-C08",
+                           "constellation":  "BeiDou",
+                           "sub_lat":  -10.445376,
+                           "sub_lon":  158.014135,
+                           "pixel_xy":  [
+                                            751.1425,
+                                            317.5062
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  75,
+                                                  15
+                                              ],
+                           "xyo_bound_witness_hash":  "a0b9a6ab296f81e92aacaec56f85dbf396edb0db2fc7bc6155a54b5ff3cb2566"
+                       },
+                       {
+                           "witness_index":  13,
+                           "satellite_id":  "BDS-C19",
+                           "constellation":  "BeiDou",
+                           "sub_lat":  -40.101454,
+                           "sub_lon":  160.685643,
+                           "pixel_xy":  [
+                                            757.0792,
+                                            373.0734
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  75,
+                                                  18
+                                              ],
+                           "xyo_bound_witness_hash":  "87bbccc521134357711546bfca9299212e981f37812c6aba04aa48cb4954fd8a"
+                       },
+                       {
+                           "witness_index":  14,
+                           "satellite_id":  "BDS-C33",
+                           "constellation":  "BeiDou",
+                           "sub_lat":  -35.714463,
+                           "sub_lon":  107.377816,
+                           "pixel_xy":  [
+                                            638.6174,
+                                            363.8014
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  63,
+                                                  18
+                                              ],
+                           "xyo_bound_witness_hash":  "3a41b6598bbf768783a3228a96aa10a3205e84f08da1da19476c9df6be0eb0ea"
+                       },
+                       {
+                           "witness_index":  15,
+                           "satellite_id":  "BDS-C41",
+                           "constellation":  "BeiDou",
+                           "sub_lat":  -16.340107,
+                           "sub_lon":  146.912732,
+                           "pixel_xy":  [
+                                            726.4727,
+                                            327.6104
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  72,
+                                                  16
+                                              ],
+                           "xyo_bound_witness_hash":  "52e7a0e7508876a3bdc7665e0aa2db203d13a0082ab8adde69d49824dff2b1f5"
+                       },
+                       {
+                           "witness_index":  16,
+                           "satellite_id":  "QZS-J01",
+                           "constellation":  "QZSS",
+                           "sub_lat":  -2.65659,
+                           "sub_lon":  153.952599,
+                           "pixel_xy":  [
+                                            742.1169,
+                                            304.4292
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  74,
+                                                  15
+                                              ],
+                           "xyo_bound_witness_hash":  "2b9394a7daca5648396f1ae172ed0d7d47cc95b0e463b9dbf6613b7798f6b582"
+                       },
+                       {
+                           "witness_index":  17,
+                           "satellite_id":  "QZS-J04",
+                           "constellation":  "QZSS",
+                           "sub_lat":  1.232307,
+                           "sub_lon":  148.051374,
+                           "pixel_xy":  [
+                                            729.0031,
+                                            297.946
+                                        ],
+                           "ascii_80x30_xy":  [
+                                                  72,
+                                                  14
+                                              ],
+                           "xyo_bound_witness_hash":  "c390b66a791332295e263cb9b5c291d463c32c9e9f51c5704aabe9e593e98667"
+                       }
+                   ]
+}

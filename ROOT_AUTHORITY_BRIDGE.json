@@ -1,0 +1,12 @@
+{
+    "timestamp_utc":  "2026-12-08T09:12:53.5688764Z",
+    "source_repo":  "LadbotOneLad/robdoerootauthority",
+    "local_clone_path":  "C:\\Users\\xyoai\\robdoerootauthority",
+    "git_branch":  "main",
+    "git_commit_oid":  "4f1cb966b7dd5a64b479d2b88826e3d3d1995f63",
+    "git_tree_oid":  "9ced92ad43a7708d0bf378cc34c0ff82627c7f52",
+    "file_count":  15,
+    "robdoe_merkle_root":  "0x36722816c62a46a5005df045306d9bc6629e95163ee52a8258ffc855a5e42c7f",
+    "biomerkle_genesis_root":  "0xece7d5acd361c226fac6f9b3b1138a7fa965eecc7c3d83ba6d5bde627811bc3e",
+    "authority_bridge_seal":  "0xf58f29f0ed5dd0d2239f4240e7c59200c2c8b200c1daba3c356f8860850238f4"
+}

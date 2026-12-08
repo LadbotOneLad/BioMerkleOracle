@@ -1,0 +1,375 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BioMerkleOracle :: Sovereign Water-Spiral BFT Cockpit</title>
+<style>
+  :root {
+    --bg: #04080d;
+    --panel: #08121c;
+    --border: #13384c;
+    --paua: #00f5d4;
+    --ocean: #00bbf9;
+    --ochre: #f59e0b;
+    --green: #10b981;
+    --crimson: #ef4444;
+    --text: #cbd5e1;
+    --dim: #64748b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Consolas', 'Courier New', monospace;
+    padding: 14px;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 12px;
+    min-height: 100vh;
+  }
+  header {
+    background: linear-gradient(90deg, #071926, #0a2233, #071926);
+    border: 1px solid var(--paua);
+    padding: 10px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0 18px rgba(0, 245, 212, 0.15);
+  }
+  header h1 {
+    font-size: 14px;
+    color: var(--paua);
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+  }
+  .badge {
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid var(--green);
+    color: var(--green);
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: bold;
+  }
+  .cockpit-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 12px;
+  }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .panel-title {
+    font-size: 11px;
+    color: var(--ochre);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  #ascii-viewport {
+    background: #020508;
+    border: 1px solid #0e2d3d;
+    color: var(--paua);
+    font-size: 12px;
+    line-height: 1.15;
+    padding: 10px;
+    overflow: hidden;
+    white-space: pre;
+    text-shadow: 0 0 6px rgba(0, 245, 212, 0.45);
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  button {
+    background: #0b2536;
+    color: var(--paua);
+    border: 1px solid var(--paua);
+    padding: 6px 12px;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  button:hover { background: var(--paua); color: #02060a; font-weight: bold; }
+  button.ochre { border-color: var(--ochre); color: var(--ochre); }
+  button.ochre:hover { background: var(--ochre); color: #02060a; }
+  button.green { border-color: var(--green); color: var(--green); }
+  button.green:hover { background: var(--green); color: #02060a; }
+  .telemetry-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .gauge {
+    background: #050c14;
+    border: 1px solid var(--border);
+    padding: 8px;
+    text-align: center;
+  }
+  .gauge .val { font-size: 15px; font-weight: bold; color: var(--ocean); margin-top: 4px; }
+  .gauge .lbl { font-size: 10px; color: var(--dim); text-transform: uppercase; }
+  .bft-matrix {
+    display: grid;
+    grid-template-columns: repeat(26, 1fr);
+    gap: 2px;
+    background: #03070c;
+    padding: 6px;
+    border: 1px solid var(--border);
+  }
+  .node { height: 7px; background: var(--green); border-radius: 1px; }
+  .node.byzantine { background: var(--crimson); box-shadow: 0 0 4px var(--crimson); }
+  .hash-table { display: flex; flex-direction: column; gap: 6px; font-size: 11px; }
+  .hash-item {
+    background: #040a10;
+    border-left: 3px solid var(--ocean);
+    padding: 6px 8px;
+    word-break: break-all;
+  }
+  .hash-item span { display: block; color: var(--dim); font-size: 10px; margin-bottom: 2px; }
+  .hash-item.master {
+    border-left-color: var(--green);
+    background: rgba(16, 185, 129, 0.08);
+    color: var(--green);
+    font-weight: bold;
+  }
+  .slider-wrap { display: flex; align-items: center; gap: 8px; font-size: 11px; }
+  input[type=range] { accent-color: var(--ochre); }
+  #server-log { font-size: 11px; color: var(--green); min-height: 16px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>BioMerkleOracle // Ngāpuhi Koru × Koori/Murri Water-Spiral × Julia-Mandelbrot Cockpit</h1>
+  <div class="badge" id="quorum-badge">BFT QUORUM: 370 / 520 COMMITTED</div>
+</header>
+
+<div class="cockpit-grid">
+  <div class="panel">
+    <div class="panel-title">
+      <span>Live Harmonic Water-Spiral ASCII Terminal Viewport (80×30)</span>
+      <span id="frame-hud">FRAME 01/24</span>
+    </div>
+    <pre id="ascii-viewport">Booting Fractal Manifold &amp; SHA-256 Engine...</pre>
+    <div class="controls">
+      <button id="btn-toggle">PAUSE MOTION</button>
+      <button id="btn-reseal" class="ochre">RE-SEAL SWARM</button>
+      <button id="btn-save-ps" class="green">SAVE SEAL TO DISK (PS5.1)</button>
+      <button id="btn-export">DOWNLOAD JSON</button>
+      <div class="slider-wrap">
+        <label for="byz-slider">Byzantine Faults (f ≤ 173):</label>
+        <input type="range" id="byz-slider" min="0" max="200" value="150">
+        <span id="byz-val" style="color:var(--ochre);font-weight:bold;">150</span>
+      </div>
+    </div>
+    <div id="server-log">Connected to PowerShell 5.1 BioMerkleOracle Host on Port __8090__</div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-title">
+      <span>Swarm &amp; Consensus Telemetry (1,240 Active Engines)</span>
+      <span>N=520 | 2f+1=347</span>
+    </div>
+    <div class="telemetry-row">
+      <div class="gauge"><div class="lbl">Wushu Swarm</div><div class="val" style="color:var(--ochre);">720 AGENTS</div></div>
+      <div class="gauge"><div class="lbl">Hex / Triad Split</div><div class="val" id="stance-split">-- / --</div></div>
+      <div class="gauge"><div class="lbl">BFT Quorum</div><div class="val" id="bft-ratio" style="color:var(--green);">370 / 520</div></div>
+    </div>
+    <div class="panel-title">
+      <span>520 BFT Validator Matrix (Green = Honest | Crimson = Byzantine)</span>
+      <span id="bft-status-txt" style="color:var(--green);">SAFE (f ≤ 173)</span>
+    </div>
+    <div class="bft-matrix" id="bft-matrix"></div>
+    <div class="panel-title"><span>Cryptographic SHA-256 Merkle Seal Lineage</span></div>
+    <div class="hash-table">
+      <div class="hash-item"><span>1. 3n+7 ENTROPY SEED ROOT (n=1..25)</span>__0e0a311f57c8f26550642e9c70affc7da42f4572c8bce64e1353f556bed88011__</div>
+      <div class="hash-item" style="border-left-color:var(--paua);"><span>2. MOTION WATER-SPIRAL MANIFOLD ROOT</span><div id="root-manifold">Computing...</div></div>
+      <div class="hash-item" style="border-left-color:var(--ochre);"><span>3. WUSHU 720 SWARM ROOT</span><div id="root-wushu">Computing...</div></div>
+      <div class="hash-item" style="border-left-color:#a855f7;"><span>4. BFT 520 CONSENSUS ROOT</span><div id="root-bft">Computing...</div></div>
+      <div class="hash-item master"><span>5. SOVEREIGN MASTER NFT SEAL</span><div id="root-master">Sealing...</div></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const 0e0a311f57c8f26550642e9c70affc7da42f4572c8bce64e1353f556bed88011 = "__0e0a311f57c8f26550642e9c70affc7da42f4572c8bce64e1353f556bed88011__";
+const WIDTH = 80, HEIGHT = 30, MAX_ITER = 34, TOTAL_FRAMES = 24;
+const FRACTAL_CHARS = " .:-=+*#%@";
+let frames = [], currentFrame = 0, playing = true, latestNftPayload = null;
+
+async function sha256Hex(str) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function merkleRoot(leaves) {
+  if (!leaves.length) return sha256Hex("");
+  let layer = await Promise.all(leaves.map(l => sha256Hex(l)));
+  while (layer.length > 1) {
+    const next = [];
+    for (let i = 0; i < layer.length; i += 2) {
+      const left = layer[i];
+      const right = (i + 1 < layer.length) ? layer[i + 1] : left;
+      next.push(sha256Hex(left + right));
+    }
+    layer = await Promise.all(next);
+  }
+  return layer[0];
+}
+
+function generateMotionFrames() {
+  const minRe = -1.85, maxRe = 1.45, minIm = -1.15, maxIm = 1.15;
+  const generated = [];
+  for (let f = 0; f < TOTAL_FRAMES; f++) {
+    const phase = (2 * Math.PI * f) / TOTAL_FRAMES;
+    const juliaRe = -0.745 + 0.115 * Math.cos(phase);
+    const juliaIm =  0.113 + 0.115 * Math.sin(phase);
+    const lines = [];
+    for (let y = 0; y < HEIGHT; y++) {
+      const cIm = maxIm - (y / (HEIGHT - 1)) * (maxIm - minIm);
+      const ny = ((y / (HEIGHT - 1)) * 2) - 1;
+      let row = "";
+      for (let x = 0; x < WIDTH; x++) {
+        const cRe = minRe + (x / (WIDTH - 1)) * (maxRe - minRe);
+        const nx = ((x / (WIDTH - 1)) * 2) - 1;
+        let mRe = 0, mIm = 0, mIter = 0;
+        while ((mRe * mRe + mIm * mIm) <= 4 && mIter < MAX_ITER) {
+          const nRe = (mRe * mRe) - (mIm * mIm) + cRe;
+          mIm = (2 * mRe * mIm) + cIm; mRe = nRe; mIter++;
+        }
+        let jRe = cRe * 0.92, jIm = cIm * 0.92, jIter = 0;
+        while ((jRe * jRe + jIm * jIm) <= 4 && jIter < MAX_ITER) {
+          const nRe = (jRe * jRe) - (jIm * jIm) + juliaRe;
+          jIm = (2 * jRe * jIm) + juliaIm; jRe = nRe; jIter++;
+        }
+        const dx1 = (nx + 0.36) * 1.45, dy1 = ny * 1.15;
+        const r1 = Math.sqrt(dx1 * dx1 + dy1 * dy1) + 0.0001;
+        const koruFlow = Math.sin(3 * Math.atan2(dy1, dx1) + 11 * Math.log(r1) - 2 * phase);
+
+        const dx2 = (nx - 0.36) * 1.45, dy2 = ny * 1.15;
+        const r2 = Math.sqrt(dx2 * dx2 + dy2 * dy2) + 0.0001;
+        const kooriFlow = Math.cos(2 * Math.atan2(dy2, dx2) - 15 * r2 + 2 * phase);
+
+        const water = koruFlow * 0.52 + kooriFlow * 0.48;
+        const blend = Math.floor(mIter * 0.45 + jIter * 0.55);
+        let ch;
+Use code with caution.
+if (mIter === MAX_ITER && jIter === MAX_ITER) ch = water > 0.25 ? "@" : "#";
+else if (jIter === MAX_ITER) ch = water > 0 ? "S" : "%";
+else if (mIter === MAX_ITER) ch = water > 0 ? "O" : "*";
+else if (water > 0.58) ch = "@";
+else if (water > 0.28) ch = "~";
+else ch = FRACTAL_CHARS[Math.min(FRACTAL_CHARS.length - 1, Math.floor((blend / MAX_ITER) * (FRACTAL_CHARS.length - 1)))];
+row += ch;
+}
+lines.push(row);
+}
+generated.push({ index: f, juliaC: ${juliaRe.toFixed(4)} ${juliaIm >= 0 ? "+" : "-"} ${Math.abs(juliaIm).toFixed(4)}i, art: lines.join("\n") });
+}
+return generated;
+}
+async function runSwarmAndBft() {
+const faultyCount = parseInt(document.getElementById("byz-slider").value, 10);
+document.getElementById("byz-val").textContent = faultyCount;
+const manifoldRoot = await merkleRoot(frames.map(f => ${f.index}:${f.art}));
+document.getElementById("root-manifold").textContent = manifoldRoot;
+const fused = await sha256Hex(0e0a311f57c8f26550642e9c70affc7da42f4572c8bce64e1353f556bed88011 + manifoldRoot);
+const offset = BigInt("0x" + fused.slice(0, 12));
+const wushuLeaves = [];
+let hexCount = 0, triadCount = 0;
+for (let id = 1; id <= 720; id++) {
+let n = ((offset + BigInt(id)) % 1000003n) + 1n;
+const startN = n;
+let steps = 0, peak = n;
+const visited = new Set();
+while (!visited.has(n)) {
+visited.add(n);
+if (n > peak) peak = n;
+n = (n % 2n === 0n) ? (n / 2n) : (3n * n + 7n);
+steps++;
+}
+if (n === 7n || n === 14n || n === 28n) triadCount++; else hexCount++;
+wushuLeaves.push(${id}:${startN}:${n}:${steps}:${peak});
+}
+document.getElementById("stance-split").textContent = ${hexCount} / ${triadCount};
+const wushuRoot = await merkleRoot(wushuLeaves);
+document.getElementById("root-wushu").textContent = wushuRoot;
+const candidateSeal = await merkleRoot([0e0a311f57c8f26550642e9c70affc7da42f4572c8bce64e1353f556bed88011, manifoldRoot, wushuRoot]);
+const bftLeaves = [];
+const matrixEl = document.getElementById("bft-matrix");
+matrixEl.innerHTML = "";
+for (let node = 1; node <= 520; node++) {
+const isByz = node <= faultyCount;
+const div = document.createElement("div");
+div.className = "node" + (isByz ? " byzantine" : "");
+matrixEl.appendChild(div);
+bftLeaves.push(${node}:${isByz ? "CORRUPT:" + node : candidateSeal});
+}
+const honestVotes = 520 - faultyCount;
+const committed = honestVotes >= 347;
+const bftRoot = await merkleRoot(bftLeaves);
+const masterSeal = await merkleRoot([0e0a311f57c8f26550642e9c70affc7da42f4572c8bce64e1353f556bed88011, manifoldRoot, wushuRoot, bftRoot]);
+document.getElementById("root-bft").textContent = bftRoot;
+document.getElementById("root-master").textContent = masterSeal;
+document.getElementById("bft-ratio").textContent = ${honestVotes} / 520;
+document.getElementById("bft-ratio").style.color = committed ? "var(--green)" : "var(--crimson)";
+const badge = document.getElementById("quorum-badge");
+const statusTxt = document.getElementById("bft-status-txt");
+badge.textContent = committed ? BFT QUORUM: ${honestVotes} / 520 COMMITTED : BFT HALTED: ${honestVotes} / 520 (< 347 QUORUM);
+badge.style.borderColor = badge.style.color = statusTxt.style.color = committed ? "var(--green)" : "var(--crimson)";
+statusTxt.textContent = committed ? "SAFE (f ≤ 173)" : "BYZANTINE THRESHOLD EXCEEDED";
+latestNftPayload = {
+name: "Ngapuhi Koru x Koori/Murri Water-Spiral x Julia-Mandelbrot Motion #001",
+sovereign_master_seal: masterSeal,
+merkle_roots: { seed_3n7: 0e0a311f57c8f26550642e9c70affc7da42f4572c8bce64e1353f556bed88011, motion_manifold: manifoldRoot, wushu_720: wushuRoot, bft_520: bftRoot },
+consensus: { total_nodes: 520, honest_votes: honestVotes, faulty_nodes: faultyCount, quorum_required: 347, committed },
+frames
+};
+}
+document.getElementById("btn-toggle").onclick = () => {
+playing = !playing;
+document.getElementById("btn-toggle").textContent = playing ? "PAUSE MOTION" : "RESUME MOTION";
+};
+document.getElementById("btn-reseal").onclick = runSwarmAndBft;
+document.getElementById("byz-slider").oninput = runSwarmAndBft;
+document.getElementById("btn-export").onclick = () => {
+if (!latestNftPayload) return;
+const a = document.createElement("a");
+a.href = URL.createObjectURL(new Blob([JSON.stringify(latestNftPayload, null, 2)], { type: "application/json" }));
+a.download = "JuliaMandelKooriNgapuhi_MotionNFT.json";
+a.click();
+};
+document.getElementById("btn-save-ps").onclick = async () => {
+if (!latestNftPayload) return;
+const res = await fetch("/save-seal", {
+method: "POST",
+headers: { "Content-Type": "application/json" },
+body: JSON.stringify(latestNftPayload, null, 2)
+});
+const msg = await res.text();
+document.getElementById("server-log").textContent = msg;
+};
+(async () => {
+frames = generateMotionFrames();
+await runSwarmAndBft();
+setInterval(() => {
+if (!playing) return;
+const fr = frames[currentFrame];
+document.getElementById("ascii-viewport").textContent = fr.art;
+document.getElementById("frame-hud").textContent = FRAME ${String(fr.index + 1).padStart(2, "0")}/${TOTAL_FRAMES} | c = ${fr.juliaC};
+currentFrame = (currentFrame + 1) % TOTAL_FRAMES;
+}, 95);
+})();
+
+
+

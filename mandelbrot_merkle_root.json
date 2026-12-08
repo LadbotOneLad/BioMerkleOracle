@@ -1,0 +1,7 @@
+﻿{
+    "grid_size":  "80x30",
+    "max_iterations":  40,
+    "bounded_cells":  532,
+    "divergent_cells":  1868,
+    "merkle_root":  "7991a2f50eb763ac365b39d917434b59f543d39b19e939ce4b59af96191e8138"
+}

@@ -1,0 +1,324 @@
+﻿{
+    "protocol":  "git-dag-btree-trinity-ps51-v1",
+    "generated_utc":  "2026-12-08T08:17:43Z",
+    "trinity_seal":  "674086dd7b054960d2977b8f377a8d14c77dae3702f0dda62abc8759f0d87ab6",
+    "git_merkle_dag":  {
+                           "commit_oid":  "651384c2153294d95f1dfbbb1fad96f33ddc9ee1",
+                           "parent_oid":  "9032050a5c6a38a25f7a5e94366cd5d24a895555",
+                           "tree_oid":  "ec541c0011bc41b3f2f47403dbe1a481c65a968a",
+                           "blob_count":  24,
+                           "object_dir":  "C:\\Users\\xyoai\\BioMerkleOracle\\dag_objects"
+                       },
+    "btree_index":  {
+                        "order":  4,
+                        "btree_root_sha":  "4e7fbce720c018c6e0741f9d6bcb47907106731b848760e1a1ce4535e4468125",
+                        "root_node":  {
+                                          "IsLeaf":  false,
+                                          "Keys":  [
+                                                       {
+                                                           "hour_key":  7,
+                                                           "timestamp":  "2026-12-07T20:00:00Z",
+                                                           "bio_mag_uV":  39.5821,
+                                                           "git_blob_id":  "6782c77f72acb19be4c73a8582a3cb59b5234d42"
+                                                       }
+                                                   ],
+                                          "Children":  [
+                                                           {
+                                                               "IsLeaf":  false,
+                                                               "Keys":  [
+                                                                            {
+                                                                                "hour_key":  3,
+                                                                                "timestamp":  "2026-12-07T16:00:00Z",
+                                                                                "bio_mag_uV":  23.4431,
+                                                                                "git_blob_id":  "611cb161859b027042288aa4e405e0495287a63d"
+                                                                            }
+                                                                        ],
+                                                               "Children":  [
+                                                                                {
+                                                                                    "IsLeaf":  false,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "hour_key":  1,
+                                                                                                     "timestamp":  "2026-12-07T14:00:00Z",
+                                                                                                     "bio_mag_uV":  23.2077,
+                                                                                                     "git_blob_id":  "9f4309d14997d73ddb8f7f90b3123f7637edd5fb"
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  0,
+                                                                                                                          "timestamp":  "2026-12-07T13:00:00Z",
+                                                                                                                          "bio_mag_uV":  26.7644,
+                                                                                                                          "git_blob_id":  "1c089010627202f8dab3785c3415c267fe80aa4c"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  2,
+                                                                                                                          "timestamp":  "2026-12-07T15:00:00Z",
+                                                                                                                          "bio_mag_uV":  21.2556,
+                                                                                                                          "git_blob_id":  "86224e41542a2112d0f3fbb0d002b8f648de6348"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     }
+                                                                                                 ]
+                                                                                },
+                                                                                {
+                                                                                    "IsLeaf":  false,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "hour_key":  5,
+                                                                                                     "timestamp":  "2026-12-07T18:00:00Z",
+                                                                                                     "bio_mag_uV":  28.7978,
+                                                                                                     "git_blob_id":  "75fe759a8b42c5dcf1ab621e8252295c89cc4e94"
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  4,
+                                                                                                                          "timestamp":  "2026-12-07T17:00:00Z",
+                                                                                                                          "bio_mag_uV":  26.7422,
+                                                                                                                          "git_blob_id":  "f9e7ba8d889dce0c98ab2d8efe0d6eaf80cb04f2"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  6,
+                                                                                                                          "timestamp":  "2026-12-07T19:00:00Z",
+                                                                                                                          "bio_mag_uV":  32.5498,
+                                                                                                                          "git_blob_id":  "f1d98bb2128eb7f4e27878141db61deb4aaddac0"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     }
+                                                                                                 ]
+                                                                                }
+                                                                            ]
+                                                           },
+                                                           {
+                                                               "IsLeaf":  false,
+                                                               "Keys":  [
+                                                                            {
+                                                                                "hour_key":  11,
+                                                                                "timestamp":  "2026-12-08T00:00:00Z",
+                                                                                "bio_mag_uV":  61.5302,
+                                                                                "git_blob_id":  "c78142e82e4fd42d3e159629cf3c6130273ed4f8"
+                                                                            },
+                                                                            {
+                                                                                "hour_key":  15,
+                                                                                "timestamp":  "2026-12-08T04:00:00Z",
+                                                                                "bio_mag_uV":  67.5463,
+                                                                                "git_blob_id":  "e2e0a82390f97456b2caa5ced89b4da672baee0c"
+                                                                            }
+                                                                        ],
+                                                               "Children":  [
+                                                                                {
+                                                                                    "IsLeaf":  false,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "hour_key":  9,
+                                                                                                     "timestamp":  "2026-12-07T22:00:00Z",
+                                                                                                     "bio_mag_uV":  50.3082,
+                                                                                                     "git_blob_id":  "0499dece14a32f598c014eaa8b32dea87d996872"
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  8,
+                                                                                                                          "timestamp":  "2026-12-07T21:00:00Z",
+                                                                                                                          "bio_mag_uV":  46.1619,
+                                                                                                                          "git_blob_id":  "77ebdcba535e54bea146ad59728cacf117e15d5e"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  10,
+                                                                                                                          "timestamp":  "2026-12-07T23:00:00Z",
+                                                                                                                          "bio_mag_uV":  55.1367,
+                                                                                                                          "git_blob_id":  "dee03cc8013d879d6f6626f64abd88a15342e782"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     }
+                                                                                                 ]
+                                                                                },
+                                                                                {
+                                                                                    "IsLeaf":  false,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "hour_key":  13,
+                                                                                                     "timestamp":  "2026-12-08T02:00:00Z",
+                                                                                                     "bio_mag_uV":  66.0135,
+                                                                                                     "git_blob_id":  "88e039dcc102ea45cccb9bd1f3bdcb3443fd77a1"
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  12,
+                                                                                                                          "timestamp":  "2026-12-08T01:00:00Z",
+                                                                                                                          "bio_mag_uV":  65.5403,
+                                                                                                                          "git_blob_id":  "03f746b2cc772464640eda8d9e2302ad91a2f9d4"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  14,
+                                                                                                                          "timestamp":  "2026-12-08T03:00:00Z",
+                                                                                                                          "bio_mag_uV":  66.5132,
+                                                                                                                          "git_blob_id":  "63b9e926a900c4a18fa295c584b25fecd01a596d"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     }
+                                                                                                 ]
+                                                                                },
+                                                                                {
+                                                                                    "IsLeaf":  false,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "hour_key":  17,
+                                                                                                     "timestamp":  "2026-12-08T06:00:00Z",
+                                                                                                     "bio_mag_uV":  60.0111,
+                                                                                                     "git_blob_id":  "8df2a96b97ebcc6f7bbcf3c45f60fbe9f3d50cd7"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "hour_key":  19,
+                                                                                                     "timestamp":  "2026-12-08T08:00:00Z",
+                                                                                                     "bio_mag_uV":  51.8002,
+                                                                                                     "git_blob_id":  "ff704ed7d033a6e3aa020d972b6dcd32d02c1ceb"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "hour_key":  21,
+                                                                                                     "timestamp":  "2026-12-08T10:00:00Z",
+                                                                                                     "bio_mag_uV":  38.1307,
+                                                                                                     "git_blob_id":  "3ec06f9f8c222d8b348abd9e06b2ff19e5daef30"
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  16,
+                                                                                                                          "timestamp":  "2026-12-08T05:00:00Z",
+                                                                                                                          "bio_mag_uV":  65.3957,
+                                                                                                                          "git_blob_id":  "41330a05280d35e274538f0635fe5ec51b05ea71"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  18,
+                                                                                                                          "timestamp":  "2026-12-08T07:00:00Z",
+                                                                                                                          "bio_mag_uV":  55.4247,
+                                                                                                                          "git_blob_id":  "89641363ab637fa0041c5196349d7249cac19136"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  20,
+                                                                                                                          "timestamp":  "2026-12-08T09:00:00Z",
+                                                                                                                          "bio_mag_uV":  45.7331,
+                                                                                                                          "git_blob_id":  "dbf8ca15fa8b11876b8374372688ca2b00638b8d"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "IsLeaf":  true,
+                                                                                                         "Keys":  [
+                                                                                                                      {
+                                                                                                                          "hour_key":  22,
+                                                                                                                          "timestamp":  "2026-12-08T11:00:00Z",
+                                                                                                                          "bio_mag_uV":  33.1156,
+                                                                                                                          "git_blob_id":  "45a7d314f19f8b7dda6b7855d8945b1487304c0d"
+                                                                                                                      },
+                                                                                                                      {
+                                                                                                                          "hour_key":  23,
+                                                                                                                          "timestamp":  "2026-12-08T12:00:00Z",
+                                                                                                                          "bio_mag_uV":  30.1959,
+                                                                                                                          "git_blob_id":  "8ac38279df04923c9be3131a0bc9b82e1d169a56"
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                         "Children":  [
+
+                                                                                                                      ]
+                                                                                                     }
+                                                                                                 ]
+                                                                                }
+                                                                            ]
+                                                           }
+                                                       ]
+                                      }
+                    },
+    "witness_anchors":  {
+                            "robdoe_com":  {
+                                               "domain":  "robdoe.com",
+                                               "dns_state":  "34.68.218.70",
+                                               "anchor_hash":  "88ffffec4a50e9af89417bcfa8020ec095a14f7c7fc33c040e94510f558c49a3"
+                                           },
+                            "aiagency101_pw":  {
+                                                   "domain":  "aiagency101.pw",
+                                                   "dns_state":  "34.68.218.70",
+                                                   "anchor_hash":  "34892bdeb8e0ceb6abf455565933a0c9675a0bd8abe4f66b76edd19220ec2e0f"
+                                               }
+                        }
+}

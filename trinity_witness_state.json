@@ -1,0 +1,70 @@
+﻿{
+    "oracle_protocol":  "trinity-witness-ps51-v1",
+    "timestamp_utc":  "2026-12-08T08:13:02Z",
+    "trinity_seal":  "956bd19c7a81661cbf1bb1c921130712510ced4316dbd2b7c8b459daf16e40c6",
+    "pillars":  {
+                    "pillar_1_bio_merkle_root":  "f67e0b16e9d98edfacad7916508f356db7c8af71e9968c9d796a2f2705603d28",
+                    "pillar_2_robdoe_witness":  {
+                                                    "domain":  "robdoe.com",
+                                                    "dns_state":  "34.68.218.70",
+                                                    "anchor_hash":  "88ffffec4a50e9af89417bcfa8020ec095a14f7c7fc33c040e94510f558c49a3"
+                                                },
+                    "pillar_3_domain_witness":  {
+                                                    "domain":  "aiagency101.pw",
+                                                    "dns_state":  "34.68.218.70",
+                                                    "anchor_hash":  "34892bdeb8e0ceb6abf455565933a0c9675a0bd8abe4f66b76edd19220ec2e0f"
+                                                }
+                },
+    "merkle_inclusion_witness":  {
+                                     "leaf_index":  0,
+                                     "leaf_payload":  "2026-12-07T13:00:00Z|cycle_hr:00|bio_mag_uV:26.7644",
+                                     "sibling_path":  [
+                                                          {
+                                                              "position":  "right",
+                                                              "hash":  "e4d80c5f7585377345bfbc1202dc357e9450faa918e58bb854cb7fa92f516093"
+                                                          },
+                                                          {
+                                                              "position":  "right",
+                                                              "hash":  "e6843c123457cbd094e361662bdbb05085c14558e636a1cae792de8f8ec3a6d1"
+                                                          },
+                                                          {
+                                                              "position":  "right",
+                                                              "hash":  "eb466c73320b78f71894d5eb7c61e5b45e837f0e58a234398ef212a9e87bc328"
+                                                          },
+                                                          {
+                                                              "position":  "right",
+                                                              "hash":  "26fc02ecc7e1f0792b8878308633ed0ab30c036653427ad66298694996748b9f"
+                                                          },
+                                                          {
+                                                              "position":  "right",
+                                                              "hash":  "2c26c3830553f86f64f0aff242943deddcb0c8fa19e0991893a294ebe5c292b5"
+                                                          }
+                                                      ]
+                                 },
+    "circadian_leaves":  [
+                             "2026-12-07T13:00:00Z|cycle_hr:00|bio_mag_uV:26.7644",
+                             "2026-12-07T14:00:00Z|cycle_hr:01|bio_mag_uV:23.2077",
+                             "2026-12-07T15:00:00Z|cycle_hr:02|bio_mag_uV:21.2556",
+                             "2026-12-07T16:00:00Z|cycle_hr:03|bio_mag_uV:23.4431",
+                             "2026-12-07T17:00:00Z|cycle_hr:04|bio_mag_uV:26.7422",
+                             "2026-12-07T18:00:00Z|cycle_hr:05|bio_mag_uV:28.7978",
+                             "2026-12-07T19:00:00Z|cycle_hr:06|bio_mag_uV:32.5498",
+                             "2026-12-07T20:00:00Z|cycle_hr:07|bio_mag_uV:39.5821",
+                             "2026-12-07T21:00:00Z|cycle_hr:08|bio_mag_uV:46.1619",
+                             "2026-12-07T22:00:00Z|cycle_hr:09|bio_mag_uV:50.3082",
+                             "2026-12-07T23:00:00Z|cycle_hr:10|bio_mag_uV:55.1367",
+                             "2026-12-08T00:00:00Z|cycle_hr:11|bio_mag_uV:61.5302",
+                             "2026-12-08T01:00:00Z|cycle_hr:12|bio_mag_uV:65.5403",
+                             "2026-12-08T02:00:00Z|cycle_hr:13|bio_mag_uV:66.0135",
+                             "2026-12-08T03:00:00Z|cycle_hr:14|bio_mag_uV:66.5132",
+                             "2026-12-08T04:00:00Z|cycle_hr:15|bio_mag_uV:67.5463",
+                             "2026-12-08T05:00:00Z|cycle_hr:16|bio_mag_uV:65.3957",
+                             "2026-12-08T06:00:00Z|cycle_hr:17|bio_mag_uV:60.0111",
+                             "2026-12-08T07:00:00Z|cycle_hr:18|bio_mag_uV:55.4247",
+                             "2026-12-08T08:00:00Z|cycle_hr:19|bio_mag_uV:51.8002",
+                             "2026-12-08T09:00:00Z|cycle_hr:20|bio_mag_uV:45.7331",
+                             "2026-12-08T10:00:00Z|cycle_hr:21|bio_mag_uV:38.1307",
+                             "2026-12-08T11:00:00Z|cycle_hr:22|bio_mag_uV:33.1156",
+                             "2026-12-08T12:00:00Z|cycle_hr:23|bio_mag_uV:30.1959"
+                         ]
+}
