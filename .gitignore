@@ -1,0 +1,4 @@
+*.log
+*.tmp
+.env
+local.config.json
