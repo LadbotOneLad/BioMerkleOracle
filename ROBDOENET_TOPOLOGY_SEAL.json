@@ -1,0 +1,84 @@
+{
+    "Timestamp_AEDT":  "2026-12-09T00:46:08.888+11:00",
+    "Network_Name":  "RobDoeNet",
+    "Operator_Entity":  "RobDoe Pty TLD",
+    "DNS_Auto_Mint_OnChain":  true,
+    "Custody_Wallets":  {
+                            "Self_Custody_Primary":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                            "Self_Custody_Secondary":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                            "Custody_Lite_Resolver":  {
+                                                          "Resolves_To":  "aiagency101.xyo",
+                                                          "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"
+                                                      },
+                            "EHF_Settlement_Node":  "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11"
+                        },
+    "Master_Genesis_Mint_Root":  "0x35b824082f0df87ec3af7b87ff1214034fd5e0e73bd9a736fd2bcd42c721fa57",
+    "Chakra_14_Bioelectric_Root":  "0xc571638dd7e9437f52237c22b3e181ca3aa35034796ea085a8067efa0ee7e63e",
+    "RobDoeNet_Topology_SHA256":  "0xec1a21eb85c944d7e1993bc3a55dc6b546398b598f0f36ce0fa914bab468c0eb",
+    "Routing_Planes":  [
+                           {
+                               "Plane_ID":  "PLANE-01-CORE-WEB2",
+                               "Role":  "Primary Sovereign Gateway",
+                               "Nodes":  [
+                                             "robdoe.com",
+                                             "robertdoe.pw"
+                                         ],
+                               "Target_Fabric":  "34.68.218.70 (Auto-Mint DNS ON)",
+                               "Plane_SHA256":  "0x14276e542985a634e81a058fefc529e3a251129e9bccd3ca987c09c55c26e60c"
+                           },
+                           {
+                               "Plane_ID":  "PLANE-02-WEB3-TLDS",
+                               "Role":  "Perpetual Deed Resolution",
+                               "Nodes":  [
+                                             "aiagency101.xyo",
+                                             "robertdoe.zil",
+                                             "soakdoe.her",
+                                             "surchargedoe.her"
+                                         ],
+                               "Target_Fabric":  "Polygon / Unstoppable On-Chain",
+                               "Plane_SHA256":  "0xc1ec3b4eabcc301447316f5084bf3df527b616aa788f56f16c378adc4b401f8c"
+                           },
+                           {
+                               "Plane_ID":  "PLANE-03-CUSTODY-MESH",
+                               "Role":  "Primary Self-Custody Vaults",
+                               "Nodes":  [
+                                             "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                             "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD"
+                                         ],
+                               "Target_Fabric":  "Self-Custody Hardware/Key Vaults",
+                               "Plane_SHA256":  "0x3df6a5ea82948dde6fd2490ae3431dafb8ff778786b348b37a88fc064d24210a"
+                           },
+                           {
+                               "Plane_ID":  "PLANE-04-XYO-RESOLVER",
+                               "Role":  "aiagency101.xyo Primary Target",
+                               "Nodes":  [
+                                             "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c -\u003e aiagency101.xyo"
+                                         ],
+                               "Target_Fabric":  "Custody Lite Reverse-Resolution",
+                               "Plane_SHA256":  "0xfa0bad16c85f87d6e5807658c728097de7250e12421cbd301a19ffb31fd60c58"
+                           },
+                           {
+                               "Plane_ID":  "PLANE-05-BRAND-MESH",
+                               "Role":  "Protected Commercial Edge",
+                               "Nodes":  [
+                                             "RomanTicio.com",
+                                             "SoakDoe.pw",
+                                             "SurchargeDoe.pw",
+                                             "Theonlyio.com",
+                                             "Web3Io.pw"
+                                         ],
+                               "Target_Fabric":  "34.68.218.70 (Auto-Renew ON)",
+                               "Plane_SHA256":  "0x413e2b3a926ff70d96939b7153f6910254aa6aae5ff32aaa8d21ac18b75cfd26"
+                           },
+                           {
+                               "Plane_ID":  "PLANE-06-FLOW-EVM",
+                               "Role":  "EHF Settlement \u0026 Local Silicon",
+                               "Nodes":  [
+                                             "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+                                             "127.0.0.1:11434"
+                                         ],
+                               "Target_Fabric":  "mainnet.evm.nodes.onflow.org:747",
+                               "Plane_SHA256":  "0xcea9c9305586e877cee5766afb3046e5436448f9146930484e4af4a035c39866"
+                           }
+                       ]
+}
