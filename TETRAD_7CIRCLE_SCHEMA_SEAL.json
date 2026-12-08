@@ -1,0 +1,313 @@
+{
+    "schema":  "TETRAD_7CIRCLE_HEXAGONAL_SCHEMA_v2.0.0",
+    "timestamp_local":  "2026-12-08T22:21:24+11:00",
+    "timestamp_utc":  "2026-12-08T11:21:24Z",
+    "upstream_source":  "VPN_DNS_IPFS_WUSHU_OBFUSCATION.json",
+    "upstream_network_seal":  "0x638534c3106648276ad05164750b2a3cc845bdc76d1e8a13f7fc4b4120276d48",
+    "merkle_roots":  {
+                         "tetrad_root":  "0x4f1b732c72786025866640972b886d25aecfb4bf5753fff5d001b7a23f1030b3",
+                         "clock_train_root":  "0x423df47ba70fd0204d585e3840b8ad848744802275c5fc58dacf4e02b3af9fae",
+                         "seven_circle_root":  "0x9292c7546686eaaccfe0e02bcc6cd5fe25dc53a8a6b3c7b6f6b86d3dae69a6a9",
+                         "master_schema_seal":  "0xfbff7d412055ca811e3f85d616fb07bfd5390594fdc27ccd581499c8149cd327"
+                     },
+    "tetrad_foundations":  [
+                               {
+                                   "quadrant":  1,
+                                   "maori_realm":  "Te Kore (Potential)",
+                                   "maori_wind":  "Hau Raki (North)",
+                                   "element":  "Hydrogen (H)",
+                                   "valence_bonds":  1,
+                                   "ion_channel":  "Na+",
+                                   "system_pillar":  "Identity",
+                                   "tolerance_ref":  0.034,
+                                   "quadrant_seal":  "0x59b2d4f6d1ed380541b80a6a6adf8fb339f3845e4c3b6e7fc21649d7fd06f079"
+                               },
+                               {
+                                   "quadrant":  2,
+                                   "maori_realm":  "Te Po (Becoming)",
+                                   "maori_wind":  "Hau Rawhiti (East)",
+                                   "element":  "Oxygen (O)",
+                                   "valence_bonds":  2,
+                                   "ion_channel":  "K+",
+                                   "system_pillar":  "Network",
+                                   "tolerance_ref":  0.052,
+                                   "quadrant_seal":  "0x7b0047a2cb6d7b69e4f34e0ee6bb7fb67c76a77949a87d65316c2f705a3628a9"
+                               },
+                               {
+                                   "quadrant":  3,
+                                   "maori_realm":  "Te Ao (Form)",
+                                   "maori_wind":  "Hau Tonga (South)",
+                                   "element":  "Nitrogen (N)",
+                                   "valence_bonds":  3,
+                                   "ion_channel":  "Ca2+",
+                                   "system_pillar":  "Silicon",
+                                   "tolerance_ref":  0.075,
+                                   "quadrant_seal":  "0xe74d7803a5066f05c33f92109f952e8ee96fb5aa04f5045decd1f5a73d6e609c"
+                               },
+                               {
+                                   "quadrant":  4,
+                                   "maori_realm":  "Te Ao Marama (Illumination)",
+                                   "maori_wind":  "Hau Hauauru (West)",
+                                   "element":  "Carbon (C)",
+                                   "valence_bonds":  4,
+                                   "ion_channel":  "Cl-",
+                                   "system_pillar":  "Memory",
+                                   "tolerance_ref":  0.15,
+                                   "quadrant_seal":  "0xe9dc57a8e148e1dd45b0a8f7190cf8dd841ae48bccbfe4a4f6c227a111e308a1"
+                               }
+                           ],
+    "grid_inverter_control":  {
+                                  "nominal_hz":  50,
+                                  "measured_hz":  50.02,
+                                  "freq_deviation_hz":  0.02,
+                                  "df_dt":  0.005,
+                                  "kf_inertia":  12,
+                                  "kp_droop":  25,
+                                  "power_injection_mw":  -0.56,
+                                  "wobble_band_hz":  0.052,
+                                  "within_wobble_band":  true,
+                                  "pll_lock_state":  "PHASE_LOCKED_WITHIN_0.052",
+                                  "sampling_divisor":  7200,
+                                  "clock_train_24":  [
+                                                         {
+                                                             "step":  1,
+                                                             "chon_idx":  3,
+                                                             "tau_sec":  0.00013889,
+                                                             "arc_deg":  15,
+                                                             "theta_rad":  0.043651,
+                                                             "cos_phi":  0.999047,
+                                                             "sin_phi":  0.043637
+                                                         },
+                                                         {
+                                                             "step":  2,
+                                                             "chon_idx":  6,
+                                                             "tau_sec":  0.00027778,
+                                                             "arc_deg":  30,
+                                                             "theta_rad":  0.087302,
+                                                             "cos_phi":  0.996192,
+                                                             "sin_phi":  0.087191
+                                                         },
+                                                         {
+                                                             "step":  3,
+                                                             "chon_idx":  9,
+                                                             "tau_sec":  0.00041667,
+                                                             "arc_deg":  45,
+                                                             "theta_rad":  0.130953,
+                                                             "cos_phi":  0.991438,
+                                                             "sin_phi":  0.130579
+                                                         },
+                                                         {
+                                                             "step":  4,
+                                                             "chon_idx":  12,
+                                                             "tau_sec":  0.00055556,
+                                                             "arc_deg":  60,
+                                                             "theta_rad":  0.174604,
+                                                             "cos_phi":  0.984795,
+                                                             "sin_phi":  0.173718
+                                                         },
+                                                         {
+                                                             "step":  5,
+                                                             "chon_idx":  15,
+                                                             "tau_sec":  0.00069444,
+                                                             "arc_deg":  75,
+                                                             "theta_rad":  0.218252,
+                                                             "cos_phi":  0.976277,
+                                                             "sin_phi":  0.216523
+                                                         },
+                                                         {
+                                                             "step":  6,
+                                                             "chon_idx":  18,
+                                                             "tau_sec":  0.00083333,
+                                                             "arc_deg":  90,
+                                                             "theta_rad":  0.261903,
+                                                             "cos_phi":  0.965899,
+                                                             "sin_phi":  0.258919
+                                                         },
+                                                         {
+                                                             "step":  7,
+                                                             "chon_idx":  21,
+                                                             "tau_sec":  0.00097222,
+                                                             "arc_deg":  105,
+                                                             "theta_rad":  0.305554,
+                                                             "cos_phi":  0.95368,
+                                                             "sin_phi":  0.300822
+                                                         },
+                                                         {
+                                                             "step":  8,
+                                                             "chon_idx":  24,
+                                                             "tau_sec":  0.00111111,
+                                                             "arc_deg":  120,
+                                                             "theta_rad":  0.349205,
+                                                             "cos_phi":  0.939645,
+                                                             "sin_phi":  0.342151
+                                                         },
+                                                         {
+                                                             "step":  9,
+                                                             "chon_idx":  27,
+                                                             "tau_sec":  0.00125,
+                                                             "arc_deg":  135,
+                                                             "theta_rad":  0.392856,
+                                                             "cos_phi":  0.923819,
+                                                             "sin_phi":  0.382828
+                                                         },
+                                                         {
+                                                             "step":  10,
+                                                             "chon_idx":  30,
+                                                             "tau_sec":  0.00138889,
+                                                             "arc_deg":  150,
+                                                             "theta_rad":  0.436507,
+                                                             "cos_phi":  0.906234,
+                                                             "sin_phi":  0.422777
+                                                         },
+                                                         {
+                                                             "step":  11,
+                                                             "chon_idx":  33,
+                                                             "tau_sec":  0.00152778,
+                                                             "arc_deg":  165,
+                                                             "theta_rad":  0.480158,
+                                                             "cos_phi":  0.886922,
+                                                             "sin_phi":  0.461919
+                                                         },
+                                                         {
+                                                             "step":  12,
+                                                             "chon_idx":  36,
+                                                             "tau_sec":  0.00166667,
+                                                             "arc_deg":  180,
+                                                             "theta_rad":  0.523809,
+                                                             "cos_phi":  0.86592,
+                                                             "sin_phi":  0.500182
+                                                         },
+                                                         {
+                                                             "step":  13,
+                                                             "chon_idx":  39,
+                                                             "tau_sec":  0.00180556,
+                                                             "arc_deg":  195,
+                                                             "theta_rad":  0.56746,
+                                                             "cos_phi":  0.843269,
+                                                             "sin_phi":  0.537492
+                                                         },
+                                                         {
+                                                             "step":  14,
+                                                             "chon_idx":  42,
+                                                             "tau_sec":  0.00194444,
+                                                             "arc_deg":  210,
+                                                             "theta_rad":  0.611108,
+                                                             "cos_phi":  0.819013,
+                                                             "sin_phi":  0.573775
+                                                         },
+                                                         {
+                                                             "step":  15,
+                                                             "chon_idx":  45,
+                                                             "tau_sec":  0.00208333,
+                                                             "arc_deg":  225,
+                                                             "theta_rad":  0.654759,
+                                                             "cos_phi":  0.793195,
+                                                             "sin_phi":  0.608968
+                                                         },
+                                                         {
+                                                             "step":  16,
+                                                             "chon_idx":  48,
+                                                             "tau_sec":  0.00222222,
+                                                             "arc_deg":  240,
+                                                             "theta_rad":  0.69841,
+                                                             "cos_phi":  0.765866,
+                                                             "sin_phi":  0.643001
+                                                         },
+                                                         {
+                                                             "step":  17,
+                                                             "chon_idx":  51,
+                                                             "tau_sec":  0.00236111,
+                                                             "arc_deg":  255,
+                                                             "theta_rad":  0.742061,
+                                                             "cos_phi":  0.737077,
+                                                             "sin_phi":  0.675808
+                                                         },
+                                                         {
+                                                             "step":  18,
+                                                             "chon_idx":  54,
+                                                             "tau_sec":  0.0025,
+                                                             "arc_deg":  270,
+                                                             "theta_rad":  0.785712,
+                                                             "cos_phi":  0.706885,
+                                                             "sin_phi":  0.707329
+                                                         },
+                                                         {
+                                                             "step":  19,
+                                                             "chon_idx":  57,
+                                                             "tau_sec":  0.00263889,
+                                                             "arc_deg":  285,
+                                                             "theta_rad":  0.829363,
+                                                             "cos_phi":  0.675346,
+                                                             "sin_phi":  0.737501
+                                                         },
+                                                         {
+                                                             "step":  20,
+                                                             "chon_idx":  60,
+                                                             "tau_sec":  0.00277778,
+                                                             "arc_deg":  300,
+                                                             "theta_rad":  0.873014,
+                                                             "cos_phi":  0.64252,
+                                                             "sin_phi":  0.766269
+                                                         },
+                                                         {
+                                                             "step":  21,
+                                                             "chon_idx":  63,
+                                                             "tau_sec":  0.00291667,
+                                                             "arc_deg":  315,
+                                                             "theta_rad":  0.916665,
+                                                             "cos_phi":  0.60847,
+                                                             "sin_phi":  0.793577
+                                                         },
+                                                         {
+                                                             "step":  22,
+                                                             "chon_idx":  66,
+                                                             "tau_sec":  0.00305556,
+                                                             "arc_deg":  330,
+                                                             "theta_rad":  0.960316,
+                                                             "cos_phi":  0.573261,
+                                                             "sin_phi":  0.819373
+                                                         },
+                                                         {
+                                                             "step":  23,
+                                                             "chon_idx":  69,
+                                                             "tau_sec":  0.00319444,
+                                                             "arc_deg":  345,
+                                                             "theta_rad":  1.003964,
+                                                             "cos_phi":  0.536962,
+                                                             "sin_phi":  0.843606
+                                                         },
+                                                         {
+                                                             "step":  24,
+                                                             "chon_idx":  72,
+                                                             "tau_sec":  0.00333333,
+                                                             "arc_deg":  360,
+                                                             "theta_rad":  1.047615,
+                                                             "cos_phi":  0.499638,
+                                                             "sin_phi":  0.866234
+                                                         }
+                                                     ]
+                              },
+    "seven_circle_geometry":  {
+                                  "layout":  "2-3-2_HEXAGONAL_SEED_OF_LIFE",
+                                  "top_row":  [
+                                                  "Node_1_Electrons_Compute",
+                                                  "Node_2_Photons_Optics"
+                                              ],
+                                  "middle_row":  [
+                                                     "Node_3_Tetrad_Taxonomy",
+                                                     "Node_4_Core_Merkle_Hub",
+                                                     "Node_5_Grid_PLL_Clock"
+                                                 ],
+                                  "bottom_row":  [
+                                                     "Node_6_13Wk_0.052_Wobble",
+                                                     "Node_7_Chon72_ELUA_Root"
+                                                 ],
+                                  "cycle_weeks":  13,
+                                  "wobble_band":  0.052,
+                                  "arc_seconds_ref":  1296000,
+                                  "compressed_sec":  24,
+                                  "chon_harmonic_steps":  72,
+                                  "topology_root":  "0x9292c7546686eaaccfe0e02bcc6cd5fe25dc53a8a6b3c7b6f6b86d3dae69a6a9"
+                              },
+    "tetrad_7circle_seal":  "0xfbff7d412055ca811e3f85d616fb07bfd5390594fdc27ccd581499c8149cd327"
+}
