@@ -1,0 +1,74 @@
+{
+    "Timestamp_AEDT":  "2026-12-09T00:31:11.985+11:00",
+    "Jurisdiction":  "Australia (ATO / ASIC)",
+    "Financial_Year":  "FY2026-2027",
+    "Entity":  "RobDoe Pty TLD",
+    "Beneficiary_Node":  "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+    "GST_Rate":  0.1,
+    "Total_CostBase_AUD":  80,
+    "Total_GST_AUD":  8,
+    "Master_Genesis_Mint_Root":  "0x35b824082f0df87ec3af7b87ff1214034fd5e0e73bd9a736fd2bcd42c721fa57",
+    "ATO_Tax_Ledger_SHA256":  "0x9cb4644bbfbddd0f89efbd575fbc3c242d2cf0423dbec30a4507259bae8cc195",
+    "Records":  [
+                    {
+                        "Asset":  "robdoe.com",
+                        "Category":  "ICANN_Domain_IP",
+                        "Network":  "DNS/ICANN",
+                        "CostBase_AUD":  25,
+                        "GST_Component_AUD":  2.5,
+                        "Acquired_Date":  "2024-06-01",
+                        "Days_Held":  921,
+                        "CGT_12M_Eligible":  true,
+                        "Status":  "HELD_LONG_TERM_CGT_ELIGIBLE",
+                        "Record_SHA256":  "0x9eef85e7a848244cf52dc9ee9f9c30beffc77ddb54ff74ff9609404b8e60813f"
+                    },
+                    {
+                        "Asset":  "robertdoe.pw",
+                        "Category":  "ICANN_Domain_IP",
+                        "Network":  "DNS/ICANN",
+                        "CostBase_AUD":  15,
+                        "GST_Component_AUD":  1.5,
+                        "Acquired_Date":  "2024-06-01",
+                        "Days_Held":  921,
+                        "CGT_12M_Eligible":  true,
+                        "Status":  "HELD_LONG_TERM_CGT_ELIGIBLE",
+                        "Record_SHA256":  "0xf4afe13e15f07f7361bebf62bf38ebaa5847814f35e386625dccd914b5870a10"
+                    },
+                    {
+                        "Asset":  "aiagency101.xyo",
+                        "Category":  "Web3_NFT_Domain",
+                        "Network":  "Polygon/ETH",
+                        "CostBase_AUD":  40,
+                        "GST_Component_AUD":  4,
+                        "Acquired_Date":  "2024-07-15",
+                        "Days_Held":  877,
+                        "CGT_12M_Eligible":  true,
+                        "Status":  "HELD_LONG_TERM_CGT_ELIGIBLE",
+                        "Record_SHA256":  "0x769fc39b9636d772181a9fa6ffe917c9b2980ee2b35f8f73cf2f8a7fee9fbf4b"
+                    },
+                    {
+                        "Asset":  "RDOEG / RDOED",
+                        "Category":  "ERC721_Deed_Mesh",
+                        "Network":  "Flow_EVM_747",
+                        "CostBase_AUD":  0,
+                        "GST_Component_AUD":  0,
+                        "Acquired_Date":  "2026-12-09",
+                        "Days_Held":  0,
+                        "CGT_12M_Eligible":  false,
+                        "Status":  "PRE_DEPLOYMENT_SOURCE_ASSET",
+                        "Record_SHA256":  "0x7ad67440674d7000ba1c88831bda7c8f6e64e573bb00cef4041aedfab4671643"
+                    },
+                    {
+                        "Asset":  "RDOEL_VAULT",
+                        "Category":  "ERC1155_20_Bridge",
+                        "Network":  "Flow_EVM_747",
+                        "CostBase_AUD":  0,
+                        "GST_Component_AUD":  0,
+                        "Acquired_Date":  "2026-12-09",
+                        "Days_Held":  0,
+                        "CGT_12M_Eligible":  false,
+                        "Status":  "PRE_DEPLOYMENT_SOURCE_ASSET",
+                        "Record_SHA256":  "0x0da73c544cc65e7d18ea7f35c1e4da453bc7a4963e874d04f659e503616449d5"
+                    }
+                ]
+}
