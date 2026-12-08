@@ -1,116 +1,146 @@
 {
-    "Timestamp":  "2026-12-09T00:17:02.179+11:00",
+    "Timestamp":  "2026-12-09T00:22:13.548+11:00",
     "Entity":  "RobDoe Pty TLD",
-    "Activation_Mode":  "DIRECT_CONSOLE_SPILLWAY",
-    "Trigger_Phrase":  "release the dam",
+    "Activation_Mode":  "CONSOLE_BIOELECTRIC_SPILLWAY",
+    "Trigger_Phrase":  "align bioelectric magnitude",
+    "Geomagnetic_Baseline_uT":  50,
     "Chakra_Gates_Count":  14,
-    "Chakra_14_Merkle_Root":  "0x652ce18fdc2c2c0a41daa41bc75976e3addcde797dd4fe051f87207b47a6ee19",
+    "Chakra_14_Bioelectric_Root":  "0xc571638dd7e9437f52237c22b3e181ca3aa35034796ea085a8067efa0ee7e63e",
     "Chakras_14_Roothashes":  [
                                   {
                                       "Gate_Number":  14,
                                       "Chakra_Name":  "Stellar Gateway",
                                       "Color_Band":  "Gold-White",
                                       "Harmonic_Hz":  1074,
-                                      "Roothash":  "0x9960c3037134a68d7c27a0940c6ddae26b19af06898da06d3bc85a6dcc1ad04c"
+                                      "Bioelectric_mV":  95,
+                                      "Biomagnetic_Flux_pT":  1.44,
+                                      "Roothash":  "0x8f5a5be65ea5a96d7a66886d9f27d684370b4168306cb3f2e80112245a2e21b3"
                                   },
                                   {
                                       "Gate_Number":  13,
                                       "Chakra_Name":  "Universal Logos",
                                       "Color_Band":  "Platinum",
                                       "Harmonic_Hz":  963,
-                                      "Roothash":  "0x691f6b1a845cc4ed29aa284602270ab9f8af176dae9ec6c2dea7638e70ca9b37"
+                                      "Bioelectric_mV":  92,
+                                      "Biomagnetic_Flux_pT":  1.38,
+                                      "Roothash":  "0xcb4def5a66296d20729f35abbf36baa4431b549664f3496437df980cda73de3d"
                                   },
                                   {
                                       "Gate_Number":  12,
                                       "Chakra_Name":  "Galactic Aperture",
                                       "Color_Band":  "Silver-Violet",
                                       "Harmonic_Hz":  888,
-                                      "Roothash":  "0x2a9edf6589650fd9d28d8bb62fdb520f9a1d416fbf80c9e700bdfbc9bdb87c31"
+                                      "Bioelectric_mV":  89,
+                                      "Biomagnetic_Flux_pT":  1.32,
+                                      "Roothash":  "0xa6d2c0aa77d5c929b084dd974cccbed9f939e70529eeaf763fd318bfac3932ba"
                                   },
                                   {
                                       "Gate_Number":  11,
                                       "Chakra_Name":  "Soul Star (Avatar)",
                                       "Color_Band":  "Magenta-Pink",
                                       "Harmonic_Hz":  852,
-                                      "Roothash":  "0x02cd7691c212479bec0081095b80b84ce13b63837ff0d453fed5ddd3f69e0ef6"
+                                      "Bioelectric_mV":  86,
+                                      "Biomagnetic_Flux_pT":  1.26,
+                                      "Roothash":  "0xd5577650ad18c19ad9492604028798a5b64a73cf203a46d646f5da1dd047ab53"
                                   },
                                   {
                                       "Gate_Number":  10,
                                       "Chakra_Name":  "Causal / Zeal",
                                       "Color_Band":  "Pearl-Blue",
                                       "Harmonic_Hz":  777,
-                                      "Roothash":  "0x6b3900eb85716792838a493e843eeddcc69c5f210b58fd31900c0cb71f3d3dcf"
+                                      "Bioelectric_mV":  84,
+                                      "Biomagnetic_Flux_pT":  1.2,
+                                      "Roothash":  "0x5eb31e8cf997a38d702f3deb314d7de7c0d5e1cb846128ed6a100926fd1cbd07"
                                   },
                                   {
                                       "Gate_Number":  9,
                                       "Chakra_Name":  "Alta Major",
                                       "Color_Band":  "Turquoise",
                                       "Harmonic_Hz":  741,
-                                      "Roothash":  "0x1f0c6a98ff65a9487e354f7330dfa4c0b16a8c3742c91459c4ae875a8408dfde"
+                                      "Bioelectric_mV":  81,
+                                      "Biomagnetic_Flux_pT":  1.15,
+                                      "Roothash":  "0x0f54ab8a9450214c5edfddcd2e8418cc3f7433b69c2db437e1d27ad0011427cc"
                                   },
                                   {
                                       "Gate_Number":  8,
                                       "Chakra_Name":  "Crown (Sahasrara)",
                                       "Color_Band":  "Violet-Crown",
                                       "Harmonic_Hz":  720,
-                                      "Roothash":  "0x07fd2b9328444abab64571e6723fdfd9f00b3c3c0c65b2cb80a74d1465dbe57d"
+                                      "Bioelectric_mV":  78,
+                                      "Biomagnetic_Flux_pT":  1.1,
+                                      "Roothash":  "0x03a907b33a69baa25f3aeed5a47ff05da09327f466c4775756b507a1b1ac03a4"
                                   },
                                   {
                                       "Gate_Number":  7,
                                       "Chakra_Name":  "Third Eye (Ajna)",
                                       "Color_Band":  "Indigo",
                                       "Harmonic_Hz":  639,
-                                      "Roothash":  "0xad71e6eaaf3c9ff817171443ea1c8800b3f921c6a84c29f76a238246f6fd061e"
+                                      "Bioelectric_mV":  76,
+                                      "Biomagnetic_Flux_pT":  1.05,
+                                      "Roothash":  "0xc4e2e215e273bec791fe9100e4fe9efbdcac929b8bf5be69ec04a12bc06eee37"
                                   },
                                   {
                                       "Gate_Number":  6,
                                       "Chakra_Name":  "Throat (Vishuddha)",
                                       "Color_Band":  "Sky-Blue",
                                       "Harmonic_Hz":  528,
-                                      "Roothash":  "0x70f348e10a5dfdd42002eab6a517c019bde82bc0eb16ecaee2624064479e550a"
+                                      "Bioelectric_mV":  74,
+                                      "Biomagnetic_Flux_pT":  0.98,
+                                      "Roothash":  "0xff0d23c91eb05826c32f521d4cd7c95fd3e271cf7f647f2825735e2cb5827501"
                                   },
                                   {
                                       "Gate_Number":  5,
                                       "Chakra_Name":  "Higher Heart",
                                       "Color_Band":  "Seafoam-Aqua",
                                       "Harmonic_Hz":  492,
-                                      "Roothash":  "0x60faba33933b747d4f3bbb943669fb182bc166c4615dfd0cce50fbf69ed59ea3"
+                                      "Bioelectric_mV":  72,
+                                      "Biomagnetic_Flux_pT":  0.92,
+                                      "Roothash":  "0x48f4cb87983619cf2a8bf029bf77d820ac4134941208abbf854c5a919fbf0c83"
                                   },
                                   {
                                       "Gate_Number":  4,
                                       "Chakra_Name":  "Heart (Anahata)",
                                       "Color_Band":  "Emerald-Green",
                                       "Harmonic_Hz":  432,
-                                      "Roothash":  "0xb57c3574c679da39d31df6dbf31517eb50501a6bbd98fafbbfd24dbae88e6bdb"
+                                      "Bioelectric_mV":  70,
+                                      "Biomagnetic_Flux_pT":  0.88,
+                                      "Roothash":  "0x4d512018efa0445dde44ddacc47cb8b7748df7267bb73c4197992a3701aacdb6"
                                   },
                                   {
                                       "Gate_Number":  3,
                                       "Chakra_Name":  "Solar Plexus",
                                       "Color_Band":  "Solar-Gold",
                                       "Harmonic_Hz":  396,
-                                      "Roothash":  "0xe07e49f5081bdc52ad7474b40d4a991e77a9cc77641a4d50b9f6ce4d821efead"
+                                      "Bioelectric_mV":  68,
+                                      "Biomagnetic_Flux_pT":  0.82,
+                                      "Roothash":  "0x3282bd0323552c85909b224eed53a5d5f3a88f773e5850b4c9abce444aaacae1"
                                   },
                                   {
                                       "Gate_Number":  2,
                                       "Chakra_Name":  "Sacral / Pelvic",
                                       "Color_Band":  "Tangerine",
                                       "Harmonic_Hz":  285,
-                                      "Roothash":  "0xb85f6b083af153fda3c5181cd301e1d4eec63f83bc359ba019b3f600ad21a656"
+                                      "Bioelectric_mV":  66,
+                                      "Biomagnetic_Flux_pT":  0.76,
+                                      "Roothash":  "0x7f8ef791059ed36f85196a4f5f02c32de1abe0b8c7850ed18c9a1013ad151130"
                                   },
                                   {
                                       "Gate_Number":  1,
                                       "Chakra_Name":  "Root \u0026 Earth Star",
                                       "Color_Band":  "Crimson-Ochre",
                                       "Harmonic_Hz":  174,
-                                      "Roothash":  "0x55a5101bfbb2a42f5fb6c1b30564137413f44faae8ad69fdd428c2821fd1d05d"
+                                      "Bioelectric_mV":  65,
+                                      "Biomagnetic_Flux_pT":  0.72,
+                                      "Roothash":  "0x9b7468d031af58d69cdbf4bfc45df8cfd8c5bc6b2d7b1fbbb42f94cd4d22a7a0"
                                   }
                               ],
-    "Wheel_Revolutions":  3,
+    "Wheel_Revolutions":  4,
     "Telemetry_Cycles":  [
-                             "Rev=1 | Surge=56.11L/s | RPM=113.77 | Pelvic=2.276PSI",
-                             "Rev=2 | Surge=77.87L/s | RPM=104.97 | Pelvic=2.553PSI",
-                             "Rev=3 | Surge=83.62L/s | RPM=111.29 | Pelvic=2.829PSI"
+                             "Cycle=1 | Surge=67.83L/s | RPM=120.23 | Pelvic=2.94PSI | Flux=0.5433G",
+                             "Cycle=2 | Surge=72.4L/s | RPM=144.39 | Pelvic=3.033PSI | Flux=0.5536G",
+                             "Cycle=3 | Surge=84.3L/s | RPM=124.14 | Pelvic=2.856PSI | Flux=0.5222G",
+                             "Cycle=4 | Surge=85.98L/s | RPM=119.39 | Pelvic=2.962PSI | Flux=0.5098G"
                          ],
     "Master_Genesis_Mint_Root":  "0x35b824082f0df87ec3af7b87ff1214034fd5e0e73bd9a736fd2bcd42c721fa57",
-    "Hydro_Dam_Vortex_SHA256":  "0xbfa4cea0806e63b63f9227211b207af08afec13a13f7dea8a1bf4d648391bf8e"
+    "Bioelectric_Vortex_SHA256":  "0xaa19c7455991db7127d33ff60bd22aba43ace44bc93f45d0306812f6f01bb953"
 }
