@@ -3,7 +3,7 @@ pragma solidity ^0.8.20;
 
 /**
  * @title RobDoeGenesisMint
- * @notice Sovereign ERC-721 Genesis Deed Contract anchoring RobDoe Pty Ltd,
+ * @notice Sovereign ERC-721 Genesis Deed Contract anchoring RobDoe Pty TLD,
  *         robdoe.com, robertdoe.pw, and aiagency101.xyo with immutable Merkle
  *         and SHA-256 attestation roots. Zero external dependencies.
  */
