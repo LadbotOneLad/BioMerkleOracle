@@ -1,7 +1,7 @@
 ﻿# ==============================================================================
-# ROBDOE PTY TLD / AIAGENCY101.XYO - MOTION SENSOR ASCII NFT JULIA DREAMTIME SEAL
-# Geometry : Complex Julia Set (z -> z^2 + c) x Dreamtime Logarithmic Spiral
-# Entropy  : Live HID Motion Vector Delta + Local Silicon Telemetry
+# ROBDOE PTY TLD / AIAGENCY101.XYO - MURRI WATER 5D OCEAN MIRROR JULIA NFT v2.0.0
+# Geometry : Complex Julia Set (z -> z^2 + c) x 5D Ocean Swell x Mirror Clarity
+# Currents : Murri Water Energy // Ngapuhi & Kurri Songline Spiral Harmonics
 # Output   : SHA-256 Sealed ASCII Art + ERC-721 Metadata JSON + Git Witness Push
 # ==============================================================================
 
@@ -32,9 +32,9 @@ function Invoke-DreamtimeJuliaNftSeal {
     param (
         [string]$RepoPath = "C:\Users\xyoai\BioMerkleOracle",
         [string]$CorporateBody = "RobDoe Pty TLD",
-        [int]$Width = 68,
+        [int]$Width = 70,
         [int]$Height = 28,
-        [int]$MaxIter = 36,
+        [int]$MaxIter = 40,
         [switch]$AutoPush,
         [int]$ScrollDelayMs = 14
     )
@@ -44,47 +44,60 @@ function Invoke-DreamtimeJuliaNftSeal {
         if (Test-Path $RepoPath) { Set-Location $RepoPath }
         $Timestamp = (Get-Date).ToString("yyyy-MM-ddTHH:mm:ss.fffzzz")
 
-        Write-ScrollLine "========================================================================" Magenta $ScrollDelayMs
-        Write-ScrollLine "  ROBDOE PTY TLD :: MOTION SENSOR ASCII NFT // JULIA DREAMTIME SPIRAL   " Magenta $ScrollDelayMs
-        Write-ScrollLine "  NGURRA COUNTRY // KURRI & NGAPUHI WATER SPIRAL // ERC-721 SEALED       " Cyan $ScrollDelayMs
-        Write-ScrollLine "========================================================================" Magenta $ScrollDelayMs
-        Write-ScrollLine " [*] DREAMTIME SEAL TIMELOCK : $Timestamp" Gray $ScrollDelayMs
+        Write-ScrollLine "========================================================================" Cyan $ScrollDelayMs
+        Write-ScrollLine "  ROBDOE PTY TLD :: MURRI WATER 5D OCEAN MOTION // INTERNAL CLARITY     " Cyan $ScrollDelayMs
+        Write-ScrollLine "  JULIA SET SPIRAL MIRROR NFT v2.0.0 // TRINITY DOMAIN SEALED           " White $ScrollDelayMs
+        Write-ScrollLine "========================================================================" Cyan $ScrollDelayMs
+        Write-ScrollLine " [*] MURRI WATER & OCEAN TIMELOCK : $Timestamp" Gray $ScrollDelayMs
 
-        # 1. Sample Live Motion Sensor (HID Cursor Delta + Silicon Jitter)
-        Write-ScrollLine "`n[*] Sampling live motion sensor vectors (300ms kinetic window)..." Yellow $ScrollDelayMs
+        # 1. Sample 5D Kinetic & Temporal Coordinates (x, y, vx, vy, t)
+        Write-ScrollLine "`n[*] Sampling 5D ocean motion sensor vectors (300ms kinetic window)..." Yellow $ScrollDelayMs
         $P1 = [System.Windows.Forms.Cursor]::Position
+        $T1 = (Get-Date).Ticks
         Start-Sleep -Milliseconds 300
         $P2 = [System.Windows.Forms.Cursor]::Position
+        $T2 = (Get-Date).Ticks
 
-        $DeltaX = [double]($P2.X - $P1.X)
-        $DeltaY = [double]($P2.Y - $P1.Y)
-        $KineticMag = [Math]::Sqrt(($DeltaX * $DeltaX) + ($DeltaY * $DeltaY))
+        $Vx = [double]($P2.X - $P1.X)
+        $Vy = [double]($P2.Y - $P1.Y)
+        $DtSec = [Math]::Max(0.001, ($T2 - $T1) / 10000000.0)
+        $KineticMag = [Math]::Sqrt(($Vx * $Vx) + ($Vy * $Vy))
+        $TemporalPhase = ((Get-Date).Second + ((Get-Date).Millisecond / 1000.0)) * (2.0 * [Math]::PI / 60.0)
 
-        # Bind motion delta into classic Dendrite/Spiral Julia Set neighborhood (-0.745 + 0.186i)
-        $PhaseOffset = (($DeltaX * 0.00037) + ($DeltaY * 0.00029) + ((Get-Date).Millisecond * 0.00005))
-        $C_Re = [Math]::Round(-0.74543 + (0.018 * [Math]::Cos($PhaseOffset * 12.0)), 6)
-        $C_Im = [Math]::Round(0.11301 + (0.018 * [Math]::Sin($PhaseOffset * 12.0)), 6)
-        $SpiralTwist = [Math]::Round(2.618033 + ($KineticMag * 0.0015), 6) # Golden Ratio + Kinetic Delta
+        # Complex Julia Seed modulated by 5D Ocean Swell & Murri River Harmonic
+        $PhaseOffset = (($Vx * 0.00041) + ($Vy * 0.00033) + ($TemporalPhase * 0.15))
+        $C_Re = [Math]::Round(-0.74543 + (0.021 * [Math]::Cos($PhaseOffset * 10.0)), 6)
+        $C_Im = [Math]::Round(0.11301 + (0.021 * [Math]::Sin($PhaseOffset * 10.0)), 6)
+        $MurriSpiralTwist = [Math]::Round(2.618033 + ($KineticMag * 0.0018), 6)
 
-        Write-ScrollLine ("[+] Motion Vector : dX={0}, dY={1} | Kinetic={2:N2} px | c = {3} + {4}i" -f $DeltaX, $DeltaY, $KineticMag, $C_Re, $C_Im) Green $ScrollDelayMs
+        Write-ScrollLine ("[+] 5D Vector : Vx={0}, Vy={1}, dT={2:N3}s | c = {3} + {4}i" -f $Vx, $Vy, $DtSec, $C_Re, $C_Im) Green $ScrollDelayMs
 
-        # 2. Compute Hybrid Julia Set + Dreamtime Logarithmic Spiral ASCII Matrix
-        $Palette = @(" ", ".", ":", "-", "=", "+", "*", "#", "%", "@")
-        $AsciiLines = @()
+        # 2. Compute 5D Ocean Motion + Murri Water Energy + Mirror Clarity Field
+        # Water & Crystal ASCII Palette: still water (.), ripples (~), currents (=), crests (* # @)
+        $Palette = @(" ", ".", "~", ":", "-", "=", "+", "*", "#", "@")
+        $HalfHeight = [int][Math]::Floor($Height / 2)
+        $TopHemisphere = @()
 
-        for ($py = 0; $py -lt $Height; $py++) {
+        for ($py = 0; $py -lt $HalfHeight; $py++) {
             $RowChars = New-Object System.Text.StringBuilder
-            $y0 = (($py / [double]($Height - 1)) * 2.4) - 1.2
+            # Normalized vertical coordinate mapped onto upper reflection hemisphere [-1.15 .. -0.04]
+            $y0 = -1.15 + (($py / [double]($HalfHeight - 1)) * 1.11)
 
             for ($px = 0; $px -lt $Width; $px++) {
-                $x0 = (($px / [double]($Width - 1)) * 3.2) - 1.6
+                $x0 = -1.65 + (($px / [double]($Width - 1)) * 3.30)
 
-                # Polar coordinates for Dreamtime Songline Spiral overlay
+                # Polar coordinates for Murri Water Songline Spiral
                 $r = [Math]::Sqrt(($x0 * $x0) + ($y0 * $y0))
                 $theta = [Math]::Atan2($y0, $x0)
-                $spiralWave = [Math]::Sin(($theta * 3.0) + ([Math]::Log($r + 0.08) * $SpiralTwist * 3.0))
 
-                # Julia Set iteration z = z^2 + c
+                # 5D Ocean Wave Interference (spatial x,y + kinetic Vx,Vy + temporal phase)
+                $OceanSwell5D = [Math]::Sin(($x0 * 3.2) + ($TemporalPhase * 2.0) + ($Vx * 0.02)) *
+                                [Math]::Cos(($y0 * 4.5) - ($TemporalPhase * 1.5) + ($Vy * 0.02))
+
+                # Murri Water Energy Logarithmic Spiral Harmonic
+                $MurriCurrent = [Math]::Sin(($theta * 4.0) + ([Math]::Log($r + 0.06) * $MurriSpiralTwist * 2.8) + $OceanSwell5D)
+
+                # Complex Julia Set Iteration z = z^2 + c
                 $zx = $x0
                 $zy = $y0
                 $iter = 0
@@ -95,30 +108,46 @@ function Invoke-DreamtimeJuliaNftSeal {
                     $iter++
                 }
 
-                # Fuse Julia escape depth with Dreamtime spiral harmonic
+                # Fuse Julia interior, Murri water current, and 5D ocean swell
                 if ($iter -eq $MaxIter) {
-                    if ($spiralWave -gt 0.55) {
+                    if ($MurriCurrent -gt 0.50) {
                         [void]$RowChars.Append("@")
-                    } elseif ($spiralWave -gt 0.0) {
+                    } elseif ($MurriCurrent -gt 0.0) {
                         [void]$RowChars.Append("#")
                     } else {
                         [void]$RowChars.Append("*")
                     }
                 } else {
-                    $Combined = ($iter / [double]$MaxIter) + (0.22 * $spiralWave)
+                    $Combined = ($iter / [double]$MaxIter) + (0.20 * $MurriCurrent) + (0.12 * $OceanSwell5D)
                     if ($Combined -lt 0.0) { $Combined = 0.0 }
                     if ($Combined -gt 0.99) { $Combined = 0.99 }
                     $Idx = [int][Math]::Floor($Combined * $Palette.Count)
                     [void]$RowChars.Append($Palette[$Idx])
                 }
             }
-            $AsciiLines += $RowChars.ToString()
+            $TopHemisphere += $RowChars.ToString()
         }
 
-        $AsciiArtBlock = ($AsciiLines -join "`n")
-        $AsciiSha256 = Get-Sha256Hex -InputText $AsciiArtBlock
+        # 3. Internal Clarity Mirror Horizon + Reflected Lower Ocean Hemisphere
+        $MirrorHorizon = ("~" * ([int]($Width / 2) - 9)) + "[ CLARITY MIRROR ]" + ("~" * ($Width - ([int]($Width / 2) + 9)))
+        $BottomHemisphere = @()
+        for ($i = $TopHemisphere.Count - 1; $i -ge 0; $i--) {
+            # Invert wave crests into water ripples on the reflection plane
+            $ReflectedLine = $TopHemisphere[$i].Replace("@", "*").Replace("#", "+").Replace("^", "~")
+            $BottomHemisphere += $ReflectedLine
+        }
 
-        # 3. Cross-Link to Trinity Merkle Root if present
+        $FullAsciiLines = @()
+        $FullAsciiLines += $TopHemisphere
+        $FullAsciiLines += $MirrorHorizon
+        $FullAsciiLines += $BottomHemisphere
+
+        $TopHash = Get-Sha256Hex -InputText ($TopHemisphere -join "`n")
+        $MirrorHash = Get-Sha256Hex -InputText ($BottomHemisphere -join "`n")
+        $FullAsciiBlock = ($FullAsciiLines -join "`n")
+        $AsciiSha256 = Get-Sha256Hex -InputText $FullAsciiBlock
+
+        # 4. Cross-Link to Trinity Merkle Root (robertdoe.pw | aiagency101.xyo | robdoe.com)
         $TrinityRoot = "0x0248ea5fb99e7fdddc69074ffcbbb1030df90619d1d45ce46a58c2301a130d18"
         if (Test-Path "TRINITY_MERKLE_DAG_WITNESS.json") {
             try {
@@ -127,59 +156,70 @@ function Invoke-DreamtimeJuliaNftSeal {
             } catch { }
         }
 
-        $MasterNftSeal = Get-Sha256Hex -InputText ("$AsciiSha256|$TrinityRoot|$CorporateBody|$C_Re|$C_Im")
+        $MasterNftSeal = Get-Sha256Hex -InputText ("$AsciiSha256|$TopHash|$MirrorHash|$TrinityRoot|$CorporateBody")
 
-        # 4. Render Motion-Sealed Dreamtime Julia ASCII Frame in Terminal Scroll
+        # 5. Scroll Chromatic Ocean & Mirror ASCII Frame
         Write-ScrollLine "" White 0
-        Write-ScrollLine "+-- [DREAMTIME JULIA SET SPIRAL NFT FRAME] -----------------------------" Cyan $ScrollDelayMs
-        for ($i = 0; $i -lt $AsciiLines.Count; $i++) {
-            $LineColor = if ($i % 3 -eq 0) { [ConsoleColor]::Cyan } elseif ($i % 3 -eq 1) { [ConsoleColor]::Green } else { [ConsoleColor]::Yellow }
-            Write-ScrollLine ("| " + $AsciiLines[$i] + " |") $LineColor 8
-        }
-        Write-ScrollLine "+----------------------------------------------------------------------+" Cyan $ScrollDelayMs
-        Write-ScrollLine "| [+] JULIA COMPLEX SEED   : c = $C_Re + ${C_Im}i (Spiral Twist: $SpiralTwist)" White $ScrollDelayMs
-        Write-ScrollLine "| [+] ASCII MATRIX SHA-256 : 0x$AsciiSha256" DarkCyan $ScrollDelayMs
-        Write-ScrollLine "| [+] TRINITY DOMAIN ROOT  : $TrinityRoot" Gray $ScrollDelayMs
-        Write-ScrollLine "| [+] MASTER NFT SEAL HASH : 0x$MasterNftSeal" Green $ScrollDelayMs
-        Write-ScrollLine "+----------------------------------------------------------------------+" Cyan $ScrollDelayMs
-
-        # 5. Export ERC-721 / OpenSea Compliant NFT Metadata Artifact
-        $NftMetadata = [ordered]@{
-            "name"            = "RobDoe Dreamtime Julia Spiral #001"
-            "description"     = "Motion-sensor seeded Julia Set & Dreamtime Songline Spiral ASCII NFT anchored to RobDoe Pty TLD (robdoe.com, robertdoe.pw, aiagency101.xyo)."
-            "external_url"    = "https://robdoe.com"
-            "timestamp"       = $Timestamp
-            "entity"          = $CorporateBody
-            "ascii_sha256"    = "0x$AsciiSha256"
-            "trinity_root"    = $TrinityRoot
-            "master_nft_seal" = "0x$MasterNftSeal"
-            "attributes"      = @(
-                [ordered]@{ "trait_type" = "Julia Real (c_re)";      "value" = $C_Re },
-                [ordered]@{ "trait_type" = "Julia Imaginary (c_im)"; "value" = $C_Im },
-                [ordered]@{ "trait_type" = "Dreamtime Spiral Twist"; "value" = $SpiralTwist },
-                [ordered]@{ "trait_type" = "Kinetic Motion Vector";  "value" = "$DeltaX,$DeltaY" },
-                [ordered]@{ "trait_type" = "Sovereign TLD";          "value" = "RobDoe Pty TLD" }
-            )
-            "ascii_art_lines" = $AsciiLines
-        }
-
-        $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
-        $NftJsonPath = Join-Path $PWD "DREAMTIME_JULIA_ASCII_NFT.json"
-        [System.IO.File]::WriteAllText($NftJsonPath, ($NftMetadata | ConvertTo-Json -Depth 5), $Utf8NoBom)
-        Write-ScrollLine "`n[+] ERC-721 NFT Metadata Sealed : $NftJsonPath" Green $ScrollDelayMs
-
-        # 6. Clean Git Stage, Commit & Push
-        if ($AutoPush) {
-            if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
-                $env:Path += ";C:\Program Files\Git\cmd"
+        Write-ScrollLine "+-- [MURRI WATER 5D OCEAN MOTION // INTERNAL CLARITY MIRROR NFT] -------+" Cyan $ScrollDelayMs
+        for ($i = 0; $i -lt $FullAsciiLines.Count; $i++) {
+            $Line = $FullAsciiLines[$i]
+            if ($Line -match "CLARITY MIRROR") {
+                Write-ScrollLine ("| " + $Line + " |") White 12
+            } elseif ($i -lt $HalfHeight) {
+                $C = if ($i % 2 -eq 0) { [ConsoleColor]::Cyan } else { [ConsoleColor]::Green }
+                Write-ScrollLine ("| " + $Line + " |") $C 6
+            } else {
+                $C = if ($i % 2 -eq 0) { [ConsoleColor]::DarkCyan } else { [ConsoleColor]::Blue }
+                Write-ScrollLine ("| " + $Line + " |") $C 6
             }
-            Write-ScrollLine "[*] Pushing Dreamtime Julia ASCII NFT Seal to origin main..." Yellow $ScrollDelayMs
-            git add Invoke-DreamtimeJuliaNftSeal.ps1 DREAMTIME_JULIA_ASCII_NFT.json
-            git commit -m "feat(nft): seal Motion Sensor Julia Set & Dreamtime Spiral ASCII NFT"
-            git push -u origin main
-            Write-ScrollLine "[+] Dreamtime Julia ASCII NFT pushed cleanly to origin main." Green $ScrollDelayMs
         }
-    }
-}
+        Write-ScrollLine "+------------------------------------------------------------------------+" Cyan $ScrollDelayMs
+        Write-ScrollLine "| [+] JULIA COMPLEX SEED     : c = $C_Re + ${C_Im}i | Murri Spiral: $MurriSpiralTwist" White $ScrollDelayMs
+        Write-ScrollLine "| [+] UPPER HEMISPHERE HASH  : 0x$TopHash" DarkCyan $ScrollDelayMs
+        Write-ScrollLine "| [+] MIRROR REFLECTION HASH : 0x$MirrorHash" Blue $ScrollDelayMs
+        Write-ScrollLine "| [+] TRINITY DOMAIN ROOT    : $TrinityRoot" Gray $ScrollDelayMs
+        Write-ScrollLine "| [+] MASTER 5D NFT SEAL     : 0x$MasterNftSeal" Green $ScrollDelayMs
+        Write-ScrollLine "+------------------------------------------------------------------------+" Cyan $ScrollDelayMs
 
+        # 6. Export ERC-721 / OpenSea Compliant NFT Metadata JSON
+        $NftMetadata = [ordered]@{
+            "name"                   = "RobDoe Murri Water 5D Ocean Mirror Julia #002"
+            "description"            = "5D motion-sensor seeded Julia Set & Murri Water Songline Spiral ASCII NFT with Internal Clarity Mirror reflection, anchored to RobDoe Pty TLD (robertdoe.pw, aiagency101.xyo, robdoe.com)."
+
+"external_url"           = "robdoe.com"
+"timestamp"              = $Timestamp
+"entity"                 = $CorporateBody
+"ascii_sha256"           = "0x$AsciiSha256"
+"upper_hemisphere_sha256"= "0x$TopHash"
+"mirror_clarity_sha256"  = "0x$MirrorHash"
+"trinity_root"           = $TrinityRoot
+"master_nft_seal"        = "0x$MasterNftSeal"
+"attributes"             = @(
+[ordered]@{ "trait_type" = "Water Harmonic";         "value" = "Murri Water Energy" },
+[ordered]@{ "trait_type" = "Dimensionality";         "value" = "5D Ocean Motion Tensor" },
+[ordered]@{ "trait_type" = "Symmetry";               "value" = "Internal Clarity Mirror" },
+[ordered]@{ "trait_type" = "Julia Real (c_re)";      "value" = $C_Re },
+[ordered]@{ "trait_type" = "Julia Imaginary (c_im)"; "value" = $C_Im },
+[ordered]@{ "trait_type" = "Murri Spiral Twist";     "value" = $MurriSpiralTwist },
+[ordered]@{ "trait_type" = "5D Kinetic Vector";      "value" = "$Vx,$Vy" }
+)
+"ascii_art_lines"        = $FullAsciiLines
+}
+$Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+$NftJsonPath = Join-Path $PWD "DREAMTIME_JULIA_ASCII_NFT.json"
+[System.IO.File]::WriteAllText($NftJsonPath, ($NftMetadata | ConvertTo-Json -Depth 5), $Utf8NoBom)
+Write-ScrollLine "`n[+] 5D Murri Water Mirror NFT Metadata Sealed : $NftJsonPath" Green $ScrollDelayMs
+# 7. Clean Git Stage, Commit & Push
+if ($AutoPush) {
+if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
+$env:Path += ";C:\Program Files\Git\cmd"
+}
+Write-ScrollLine "[*] Pushing Murri Water 5D Ocean Mirror NFT Seal to origin main..." Yellow $ScrollDelayMs
+git add Invoke-DreamtimeJuliaNftSeal.ps1 DREAMTIME_JULIA_ASCII_NFT.json
+git commit -m "feat(nft): add Murri Water Energy, 5D Ocean Motion & Internal Clarity Mirror Julia NFT"
+git push -u origin main
+Write-ScrollLine "[+] Murri Water 5D Ocean Mirror NFT pushed cleanly to origin main." Green $ScrollDelayMs
+}
+}
+}
 Invoke-DreamtimeJuliaNftSeal -AutoPush
