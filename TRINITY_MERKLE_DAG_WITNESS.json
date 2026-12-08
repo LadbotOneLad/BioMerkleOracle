@@ -1,0 +1,32 @@
+{
+    "Timestamp":  "2026-12-08T23:00:43.418+11:00",
+    "Entity":  "RobDoe Pty TLD",
+    "Trinity_Leaves":  [
+                           {
+                               "Index":  0,
+                               "Domain":  "robertdoe.pw",
+                               "Endpoint_State":  "HTTP_200",
+                               "Resolved_Record":  "34.68.218.70",
+                               "Leaf_Hash":  "0x7aeb6adf504f65dcf5098bd9cda41f8c761cc847840a6f834f8dd09d8650ed37"
+                           },
+                           {
+                               "Index":  1,
+                               "Domain":  "aiagency101.xyo",
+                               "Endpoint_State":  "ON_CHAIN_PERPETUAL_TLD",
+                               "Resolved_Record":  "Polygon/ETH Web3 Sovereign TLD",
+                               "Leaf_Hash":  "0xec1426ad9d8950eb4a95334d6749582eb155a65c96d0174e43ee13535cdf1722"
+                           },
+                           {
+                               "Index":  2,
+                               "Domain":  "robdoe.com",
+                               "Endpoint_State":  "HTTP_200",
+                               "Resolved_Record":  "34.68.218.70",
+                               "Leaf_Hash":  "0x84ea4f61c80f09a80ba1f77a64daa408bbe95a2a867e3a9cb96fe58bf73231d0"
+                           }
+                       ],
+    "Branch_H01":  "0xe2adfb3e54e00843e93baffae91cd10a8c6315c5e132f711544b88cfd7c8a88b",
+    "Branch_H22":  "0x812bc2ba1d3a03d511574862659748343fca7c881b9b43c1d632a953c4c5873c",
+    "Trinity_Merkle_Root":  "0x0248ea5fb99e7fdddc69074ffcbbb1030df90619d1d45ce46a58c2301a130d18",
+    "Git_DAG_Parent_Commit":  "e61b643701c9d498e7f01e00c2f7ce8c6f8e7eb3",
+    "DAG_Bound_Witness_Root":  "0xee357c6ef5b45b70792cd134feeedce96a72ffda5cf88bec737fba5cb6456b7e"
+}
