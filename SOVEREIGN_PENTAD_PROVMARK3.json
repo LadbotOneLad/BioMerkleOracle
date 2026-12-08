@@ -1,0 +1,23 @@
+{
+    "timestamp_utc":  "2026-12-08T09:44:07.5488265Z",
+    "organization":  "LadbotOneLad",
+    "pentad_provenance_seal":  "0x8460d18e94928e46ef23abef523fe1b1c3afa401987def71ffda905a25fe1989",
+    "prior_quad_seal":  "0xe9569c61e2759182cddf1f67fe47b5e1353b000926d03e9379449ae62957009e",
+    "prior_triad_seal":  "0xf99bfe1bd1b31257658af843667de31205b756b85d175f3dcf67318fa8c68ce9",
+    "provmark3_repository":  {
+                                 "repo":  "LadbotOneLad/ProvMark3-robdoe",
+                                 "local_path":  "C:\\Users\\xyoai\\ProvMark3-robdoe",
+                                 "branch":  "main",
+                                 "commit_oid":  "b2361a090d36b7a657ae38af9c6dda94db48e8cb",
+                                 "tree_oid":  "d91458e7fc7253be559a112cf90d17dc092f6136",
+                                 "git_blob_count":  15,
+                                 "merkle_root":  "0x786726868714cd1d053c1433fc665285e165cfe309533d341a4a8ab78dc1f2dc"
+                             },
+    "sovereign_5_repo_mesh":  [
+                                  "LadbotOneLad/BioMerkleOracle",
+                                  "LadbotOneLad/robdoerootauthority",
+                                  "LadbotOneLad/GOOGLE-AiAgency.101.E14Oracle.xyo",
+                                  "robdoeAiagency101/Licences",
+                                  "LadbotOneLad/ProvMark3-robdoe"
+                              ]
+}
