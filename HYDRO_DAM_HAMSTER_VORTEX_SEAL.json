@@ -1,0 +1,116 @@
+{
+    "Timestamp":  "2026-12-09T00:17:02.179+11:00",
+    "Entity":  "RobDoe Pty TLD",
+    "Activation_Mode":  "DIRECT_CONSOLE_SPILLWAY",
+    "Trigger_Phrase":  "release the dam",
+    "Chakra_Gates_Count":  14,
+    "Chakra_14_Merkle_Root":  "0x652ce18fdc2c2c0a41daa41bc75976e3addcde797dd4fe051f87207b47a6ee19",
+    "Chakras_14_Roothashes":  [
+                                  {
+                                      "Gate_Number":  14,
+                                      "Chakra_Name":  "Stellar Gateway",
+                                      "Color_Band":  "Gold-White",
+                                      "Harmonic_Hz":  1074,
+                                      "Roothash":  "0x9960c3037134a68d7c27a0940c6ddae26b19af06898da06d3bc85a6dcc1ad04c"
+                                  },
+                                  {
+                                      "Gate_Number":  13,
+                                      "Chakra_Name":  "Universal Logos",
+                                      "Color_Band":  "Platinum",
+                                      "Harmonic_Hz":  963,
+                                      "Roothash":  "0x691f6b1a845cc4ed29aa284602270ab9f8af176dae9ec6c2dea7638e70ca9b37"
+                                  },
+                                  {
+                                      "Gate_Number":  12,
+                                      "Chakra_Name":  "Galactic Aperture",
+                                      "Color_Band":  "Silver-Violet",
+                                      "Harmonic_Hz":  888,
+                                      "Roothash":  "0x2a9edf6589650fd9d28d8bb62fdb520f9a1d416fbf80c9e700bdfbc9bdb87c31"
+                                  },
+                                  {
+                                      "Gate_Number":  11,
+                                      "Chakra_Name":  "Soul Star (Avatar)",
+                                      "Color_Band":  "Magenta-Pink",
+                                      "Harmonic_Hz":  852,
+                                      "Roothash":  "0x02cd7691c212479bec0081095b80b84ce13b63837ff0d453fed5ddd3f69e0ef6"
+                                  },
+                                  {
+                                      "Gate_Number":  10,
+                                      "Chakra_Name":  "Causal / Zeal",
+                                      "Color_Band":  "Pearl-Blue",
+                                      "Harmonic_Hz":  777,
+                                      "Roothash":  "0x6b3900eb85716792838a493e843eeddcc69c5f210b58fd31900c0cb71f3d3dcf"
+                                  },
+                                  {
+                                      "Gate_Number":  9,
+                                      "Chakra_Name":  "Alta Major",
+                                      "Color_Band":  "Turquoise",
+                                      "Harmonic_Hz":  741,
+                                      "Roothash":  "0x1f0c6a98ff65a9487e354f7330dfa4c0b16a8c3742c91459c4ae875a8408dfde"
+                                  },
+                                  {
+                                      "Gate_Number":  8,
+                                      "Chakra_Name":  "Crown (Sahasrara)",
+                                      "Color_Band":  "Violet-Crown",
+                                      "Harmonic_Hz":  720,
+                                      "Roothash":  "0x07fd2b9328444abab64571e6723fdfd9f00b3c3c0c65b2cb80a74d1465dbe57d"
+                                  },
+                                  {
+                                      "Gate_Number":  7,
+                                      "Chakra_Name":  "Third Eye (Ajna)",
+                                      "Color_Band":  "Indigo",
+                                      "Harmonic_Hz":  639,
+                                      "Roothash":  "0xad71e6eaaf3c9ff817171443ea1c8800b3f921c6a84c29f76a238246f6fd061e"
+                                  },
+                                  {
+                                      "Gate_Number":  6,
+                                      "Chakra_Name":  "Throat (Vishuddha)",
+                                      "Color_Band":  "Sky-Blue",
+                                      "Harmonic_Hz":  528,
+                                      "Roothash":  "0x70f348e10a5dfdd42002eab6a517c019bde82bc0eb16ecaee2624064479e550a"
+                                  },
+                                  {
+                                      "Gate_Number":  5,
+                                      "Chakra_Name":  "Higher Heart",
+                                      "Color_Band":  "Seafoam-Aqua",
+                                      "Harmonic_Hz":  492,
+                                      "Roothash":  "0x60faba33933b747d4f3bbb943669fb182bc166c4615dfd0cce50fbf69ed59ea3"
+                                  },
+                                  {
+                                      "Gate_Number":  4,
+                                      "Chakra_Name":  "Heart (Anahata)",
+                                      "Color_Band":  "Emerald-Green",
+                                      "Harmonic_Hz":  432,
+                                      "Roothash":  "0xb57c3574c679da39d31df6dbf31517eb50501a6bbd98fafbbfd24dbae88e6bdb"
+                                  },
+                                  {
+                                      "Gate_Number":  3,
+                                      "Chakra_Name":  "Solar Plexus",
+                                      "Color_Band":  "Solar-Gold",
+                                      "Harmonic_Hz":  396,
+                                      "Roothash":  "0xe07e49f5081bdc52ad7474b40d4a991e77a9cc77641a4d50b9f6ce4d821efead"
+                                  },
+                                  {
+                                      "Gate_Number":  2,
+                                      "Chakra_Name":  "Sacral / Pelvic",
+                                      "Color_Band":  "Tangerine",
+                                      "Harmonic_Hz":  285,
+                                      "Roothash":  "0xb85f6b083af153fda3c5181cd301e1d4eec63f83bc359ba019b3f600ad21a656"
+                                  },
+                                  {
+                                      "Gate_Number":  1,
+                                      "Chakra_Name":  "Root \u0026 Earth Star",
+                                      "Color_Band":  "Crimson-Ochre",
+                                      "Harmonic_Hz":  174,
+                                      "Roothash":  "0x55a5101bfbb2a42f5fb6c1b30564137413f44faae8ad69fdd428c2821fd1d05d"
+                                  }
+                              ],
+    "Wheel_Revolutions":  3,
+    "Telemetry_Cycles":  [
+                             "Rev=1 | Surge=56.11L/s | RPM=113.77 | Pelvic=2.276PSI",
+                             "Rev=2 | Surge=77.87L/s | RPM=104.97 | Pelvic=2.553PSI",
+                             "Rev=3 | Surge=83.62L/s | RPM=111.29 | Pelvic=2.829PSI"
+                         ],
+    "Master_Genesis_Mint_Root":  "0x35b824082f0df87ec3af7b87ff1214034fd5e0e73bd9a736fd2bcd42c721fa57",
+    "Hydro_Dam_Vortex_SHA256":  "0xbfa4cea0806e63b63f9227211b207af08afec13a13f7dea8a1bf4d648391bf8e"
+}
