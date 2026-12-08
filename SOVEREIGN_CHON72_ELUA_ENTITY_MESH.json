@@ -1,0 +1,179 @@
+{
+    "entity_designation":  "ELUA_CHON72_SOVEREIGN_ENTITY_MESH",
+    "mesh_cardinality":  72,
+    "chon_cycle_alignment":  72,
+    "timestamp_utc":  "2026-12-08T10:55:22Z",
+    "spdx_license_binding":  {
+                                 "spdx_expression":  "MIT OR Apache-2.0",
+                                 "license_mit_sha256":  "0xb2e3c66e8db4f45f92cf3d2fd0606fda69abb5ddefc19e9b68a809015ce5249a",
+                                 "license_apache_sha256":  "0xba4bb6fc7bef431b447d1ecfe73935907df7ef442a6a46cc68937e16c8f56252",
+                                 "dual_license_merkle":  "0xfc3993ee6e0d779ddacfb5e71d11a3618193707951872815bc07a5d008e27cf0"
+                             },
+    "prior_54_robdoe_seal":  "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "chon72_roothash_digest":  "0xaca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe",
+    "chon72_extension_nodes":  [
+                                   {
+                                       "slot":  55,
+                                       "slug":  "WebAssembly/spec",
+                                       "chon_alignment":  "CHON_55_WASM_FORMAL_SPEC",
+                                       "head_oid":  "b07507e80210a8640b7655355714b8e931a0b807",
+                                       "object_count":  1232,
+                                       "indexed_paths":  1230,
+                                       "merkle_root":  "0x1c7e550b03432cde11a336e5b6eed5dd19a929c5d82a29616c1aed51ac890fe4"
+                                   },
+                                   {
+                                       "slot":  56,
+                                       "slug":  "bytecodealliance/wit-bindgen",
+                                       "chon_alignment":  "CHON_56_COMPONENT_ABI",
+                                       "head_oid":  "37650bbdd733d852b64df165fda174f0f09c4ad9",
+                                       "object_count":  1158,
+                                       "indexed_paths":  1156,
+                                       "merkle_root":  "0xd72119df3d22a62b541a2bdc57827f252018a3af1fa297f437f9f9449b97b878"
+                                   },
+                                   {
+                                       "slot":  57,
+                                       "slug":  "libp2p/rust-libp2p",
+                                       "chon_alignment":  "CHON_57_P2P_MESH_TRANSPORT",
+                                       "head_oid":  "3c5302e1279409e8ab41b36c3552b583e498acaa",
+                                       "object_count":  935,
+                                       "indexed_paths":  933,
+                                       "merkle_root":  "0xcf8759d3d3d7d0ad32415510cfdebd4f07bf1c70ca1ae1ed6ac9daed323e58f3"
+                                   },
+                                   {
+                                       "slot":  58,
+                                       "slug":  "quic-go/quic-go",
+                                       "chon_alignment":  "CHON_58_ZERO_RTT_QUIC",
+                                       "head_oid":  "ec52ba479e7a8ba9bbe3a5f122ddf63e6976caf6",
+                                       "object_count":  556,
+                                       "indexed_paths":  554,
+                                       "merkle_root":  "0xa8adaca2f9ef40e7e6de3a448307eaf77dda92a63ac3e2c56719f57675008d6b"
+                                   },
+                                   {
+                                       "slot":  59,
+                                       "slug":  "hyperium/tonic",
+                                       "chon_alignment":  "CHON_59_GRPC_HTTP2_PIPE",
+                                       "head_oid":  "7935ec0861cfc5740f559325870ae80280ee7b28",
+                                       "object_count":  1275,
+                                       "indexed_paths":  1273,
+                                       "merkle_root":  "0xe034686c9c79d7e50584ea5ff8be06ba024121fc48a674a91d96f3f4bfbf651a"
+                                   },
+                                   {
+                                       "slot":  60,
+                                       "slug":  "tokio-rs/tokio",
+                                       "chon_alignment":  "CHON_60_ASYNC_EVENT_LOOP",
+                                       "head_oid":  "feddb7f71e17f7506df1119f9be10f8fdff78ca6",
+                                       "object_count":  1005,
+                                       "indexed_paths":  1003,
+                                       "merkle_root":  "0x3a1f7271a5afac3f281cf7c9e45b5dfa6738ae4b82c9360908f2990d1d517b86"
+                                   },
+                                   {
+                                       "slot":  61,
+                                       "slug":  "serde-rs/serde",
+                                       "chon_alignment":  "CHON_61_ZERO_COPY_CODEC",
+                                       "head_oid":  "5be4690236e16d8a16d80f76703e59091ac3be2e",
+                                       "object_count":  399,
+                                       "indexed_paths":  397,
+                                       "merkle_root":  "0x1c883b5e2623397f446cd02b6072f2cbfa6fbaefe2d10ae24e4abaad2882e599"
+                                   },
+                                   {
+                                       "slot":  62,
+                                       "slug":  "chronotope/chrono",
+                                       "chon_alignment":  "CHON_62_TEMPORAL_CHON_CLOCK",
+                                       "head_oid":  "6adaa5240c26fecb7bd9077334a91f8f67f4f3fe",
+                                       "object_count":  98,
+                                       "indexed_paths":  96,
+                                       "merkle_root":  "0x6dbf6b98bfc174d79fe4c2a85a1635e0585e64c5d338bdb0315fb43e5741188b"
+                                   },
+                                   {
+                                       "slot":  63,
+                                       "slug":  "rayon-rs/rayon",
+                                       "chon_alignment":  "CHON_63_PARALLEL_WORK_STEAL",
+                                       "head_oid":  "599425d4a4c64714632817f48496dbc53f656a90",
+                                       "object_count":  261,
+                                       "indexed_paths":  259,
+                                       "merkle_root":  "0xdc257dcfcec488ae73e65661c7b164d98184762e5eaf0006f712dfb4f3d2d6a0"
+                                   },
+                                   {
+                                       "slot":  64,
+                                       "slug":  "crossbeam-rs/crossbeam",
+                                       "chon_alignment":  "CHON_64_LOCKFREE_RAM_CHANNEL",
+                                       "head_oid":  "166832b4ae9069945cb688e620e776c1abd50e0d",
+                                       "object_count":  203,
+                                       "indexed_paths":  201,
+                                       "merkle_root":  "0xe00c819c5128a7e4465938e0b04fee9c895aeef31137874e4b9a5c10f4a2077e"
+                                   },
+                                   {
+                                       "slot":  65,
+                                       "slug":  "briansmith/ring",
+                                       "chon_alignment":  "CHON_65_AUDITED_ASM_CRYPTO",
+                                       "head_oid":  "b287c58f1dc2764e98c7c48583c2726ded52e6c7",
+                                       "object_count":  545,
+                                       "indexed_paths":  543,
+                                       "merkle_root":  "0x656439ea53e85346dd8b6e517680e331bdf481157c726d8a0f3948e3cf48cac5"
+                                   },
+                                   {
+                                       "slot":  66,
+                                       "slug":  "RustCrypto/hashes",
+                                       "chon_alignment":  "CHON_66_SHA_BLAKE_DIGESTS",
+                                       "head_oid":  "28aaa3f36a72b8967db9ace22d102b8180dd7379",
+                                       "object_count":  551,
+                                       "indexed_paths":  549,
+                                       "merkle_root":  "0x3d98381144e739ae996d8205cfdd1e27d2e66ea6b2e75b18857e9f752ba23ca0"
+                                   },
+                                   {
+                                       "slot":  67,
+                                       "slug":  "BLAKE3-team/BLAKE3",
+                                       "chon_alignment":  "CHON_67_PARALLEL_MERKLE_HASH",
+                                       "head_oid":  "3d2992d47ca48a023da9f20dd458d1dadc3ab895",
+                                       "object_count":  137,
+                                       "indexed_paths":  135,
+                                       "merkle_root":  "0xbd5b4ad9f60a2f131a8e4beadb41f4ea40f40698b17f4a40b0e3f38e75e6fc6e"
+                                   },
+                                   {
+                                       "slot":  68,
+                                       "slug":  "dalek-cryptography/curve25519-dalek",
+                                       "chon_alignment":  "CHON_68_ED25519_CURVE_MATH",
+                                       "head_oid":  "015e476fa92ae2b12e4f4e9879ad9942ad95f2b1",
+                                       "object_count":  855,
+                                       "indexed_paths":  853,
+                                       "merkle_root":  "0x2b65d894b843e1d60b516302ec6c57d29d49bda6322b1fa3539248c8990b0b41"
+                                   },
+                                   {
+                                       "slot":  69,
+                                       "slug":  "openfheorg/openfhe-development",
+                                       "chon_alignment":  "CHON_69_HOMOMORPHIC_FHE",
+                                       "head_oid":  "b59e1f291965f14fbee5172cd83a20f5b856204f",
+                                       "object_count":  751,
+                                       "indexed_paths":  749,
+                                       "merkle_root":  "0x3e7c6f52a64fe0308e8d2b147aeec481277aa6b4349ed3607d7944f06e5284da"
+                                   },
+                                   {
+                                       "slot":  70,
+                                       "slug":  "zama-ai/tfhe-rs",
+                                       "chon_alignment":  "CHON_70_BOOLEAN_TFHE_ENGINE",
+                                       "head_oid":  "b577477b13d75c6d45e58c084595670573471c0b",
+                                       "object_count":  4031,
+                                       "indexed_paths":  4029,
+                                       "merkle_root":  "0x56073caa2088c426cf77008461d77883fcd4cd8e869e932485226f58a699cdc2"
+                                   },
+                                   {
+                                       "slot":  71,
+                                       "slug":  "open-policy-agent/opa",
+                                       "chon_alignment":  "CHON_71_DECLARATIVE_POLICY",
+                                       "head_oid":  "964d30fbd5be935e60dfdca7d449cde7349b724d",
+                                       "object_count":  8177,
+                                       "indexed_paths":  8175,
+                                       "merkle_root":  "0x745e7c3fc796718a89526a2c4722df619e38a9096f6cfaf759f287288d52fcf4"
+                                   },
+                                   {
+                                       "slot":  72,
+                                       "slug":  "spiffe/spire",
+                                       "chon_alignment":  "CHON_72_ZERO_TRUST_IDENTITY",
+                                       "head_oid":  "129d480b3b9c38cae92ef410cc010f1e1f9deaac",
+                                       "object_count":  2808,
+                                       "indexed_paths":  2806,
+                                       "merkle_root":  "0xd67a1ff7d4e88fa823d873a8126156ce198d50682e40b1ad7498b1227c500bdb"
+                                   }
+                               ],
+    "chon72_elua_master_seal":  "0xdf9476f2256dcf9bc2f980ffdf8c0fdc68b2f498b4b64c11054b040af0c5b1c9"
+}
