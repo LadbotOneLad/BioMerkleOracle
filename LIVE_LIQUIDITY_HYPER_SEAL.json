@@ -1,0 +1,43 @@
+{
+    "timestamp":  "2026-12-08T23:43:09.653+11:00",
+    "entity":  "RobDoe Pty TLD",
+    "liquidity_manifest":  {
+                               "node_id":  "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+                               "lattice_tier":  "EHF",
+                               "status":  "locked"
+                           },
+    "invariant_base":  932808725,
+    "compliance":  "AU-ATO / UK-HMRC Property Pooling Enabled",
+    "hyper_seal":  "9369b347d24be5072bb810eefa582552569be5fa5298e29a685310d084a5660a205847bd58f69d7f9f907762a3738673cae7ead4de4485a992585a76b3cb4801",
+    "trinity_root":  "0x0248ea5fb99e7fdddc69074ffcbbb1030df90619d1d45ce46a58c2301a130d18",
+    "pools":  {
+                  "BTC":  {
+                              "volume":  79.08,
+                              "anchor":  76,
+                              "status":  "SECURED_LEDGER"
+                          },
+                  "HYPE":  {
+                               "volume":  10600,
+                               "status":  "ACTIVE_YIELD"
+                           },
+                  "BNB":  {
+                              "volume":  500,
+                              "status":  "LIQUID_RESERVE"
+                          },
+                  "CHECK":  {
+                                "volume":  753,
+                                "status":  "VERIFIED_ATTESTATION"
+                            },
+                  "GECKO":  {
+                                "volume":  10000,
+                                "network":  "Solana/Base",
+                                "status":  "POOL_SYNC"
+                            },
+                  "ECHO":  {
+                               "volume":  500,
+                               "network":  "MoveVM / Bitcoin Restaking",
+                               "status":  "MOVEVM_STAKED"
+                           }
+              },
+    "system_status":  "ABSOLUTE_EQUILIBRIUM"
+}

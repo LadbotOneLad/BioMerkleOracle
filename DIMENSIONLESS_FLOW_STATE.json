@@ -1,0 +1,14 @@
+{
+    "schema":  "DIMENSIONLESS_FLOW_ROUTING_v1.0.0",
+    "timestamp_utc":  "2026-12-08T11:09:30Z",
+    "aerodynamic_ratios":  {
+                               "bypass_ratio":  5.2,
+                               "strouhal_number":  0.052002,
+                               "reference_hz":  0.2
+                           },
+    "software_mapping":  {
+                             "fast_path_weight":  5.2,
+                             "core_audit_weight":  1,
+                             "routing_mode":  "LAMINAR_ISOCHRONOUS"
+                         }
+}
