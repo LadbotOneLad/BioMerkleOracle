@@ -1,0 +1,75 @@
+{
+    "schema":  "VPN_DNS_IPFS_WUSHU_OBFUSCATION_v1.0.0",
+    "timestamp_local":  "2026-12-08T22:04:52+11:00",
+    "timestamp_utc":  "2026-12-08T11:04:52Z",
+    "upstream_anchors":  {
+                             "wushu_020ghz_seal":  "0xe594e6c63a6bde932e02f1a1b0a3509e0d00afda3c65ad8941e79f8dcfb934b3",
+                             "zha_southern_seal":  "0x829525463a96999b0958eac71fedf206584e7deefd16474c1bc5b1ef2a55ad3a"
+                         },
+    "network_stack":  {
+                          "vpn_overlay":  {
+                                              "protocol":  "WireGuard (ChaCha20-Poly1305 / Curve25519)",
+                                              "tunnel_cidr":  "10.72.0.0/24",
+                                              "listen_port_udp":  51820,
+                                              "mtu_obfuscated":  1380,
+                                              "kill_switch":  "STRICT_WAN_BLOCK_OUTSIDE_WG0"
+                                          },
+                          "dns_resolver":  {
+                                               "local_listener":  "127.0.0.1:53",
+                                               "upstream_transport":  "DoT (TLS 1.3 Port 853) + DNSSEC",
+                                               "split_horizon_tlds":  [
+                                                                          ".elua",
+                                                                          ".ipfs",
+                                                                          ".local"
+                                                                      ],
+                                               "isp_leak_protection":  true
+                                           },
+                          "ipfs_content_layer":  {
+                                                     "kubo_slot_ref":  "Slot 17 (ipfs/kubo)",
+                                                     "cid_version":  "CIDv1 (base32 / raw / sha2-256)",
+                                                     "pin_cid":  "bafkreifzlgkg2srxaef6ljvhbfcof7ypsjyg5uwntpx3uppa4bnfd2aale",
+                                                     "gateway_local":  "http://127.0.0"
+                                                 }
+                      },
+    "bioelectric_obfuscation":  {
+                                    "breath_cadence_hz":  0.1,
+                                    "delta_carrier_hz":  2,
+                                    "constant_frame_size":  256,
+                                    "timing_jitter_mode":  "ISOCHRONOUS_WUSHU_PHASE_LOCK",
+                                    "phase_schedule":  [
+                                                           {
+                                                               "phase_index":  1,
+                                                               "wushu_phase":  "WU_INHALE_DAN_TIAN",
+                                                               "harmonic_hz":  0.2,
+                                                               "padded_frame_bytes":  256,
+                                                               "ephemeral_xor_key":  "0xdcf2968f2ff8ec6c2ca124cf3c7d7e6a5a6db39744e76480301947520e041bc2",
+                                                               "whitened_frame_head":  "0x99bec3ce70aca92069ec619b6e24213a122ce0d21bd63bd765460e1c46455787"
+                                                           },
+                                                           {
+                                                               "phase_index":  2,
+                                                               "wushu_phase":  "SHU_RETENTION_LOCK",
+                                                               "harmonic_hz":  0.4,
+                                                               "padded_frame_bytes":  256,
+                                                               "ephemeral_xor_key":  "0x4a4ced132cb5703e31bc2486f88a4882c2689efb3d8223ade7e72cf7fda84631",
+                                                               "whitened_frame_head":  "0x0f00b85273e1357274f161d2aad317d28a29cdbe62b07cfeafb273a5b8fc037f"
+                                                           },
+                                                           {
+                                                               "phase_index":  3,
+                                                               "wushu_phase":  "QI_EXHALE_SINK",
+                                                               "harmonic_hz":  0.6,
+                                                               "padded_frame_bytes":  256,
+                                                               "ephemeral_xor_key":  "0x9e379a4fcebb16819a323743b9df3be868b9daba14e1e1db65e5ad501e4da664",
+                                                               "whitened_frame_head":  "0xdb7bcf0e91ef53cddf7f7217eb8664b820f889ff4bd2be8a2cbae808560cea21"
+                                                           },
+                                                           {
+                                                               "phase_index":  4,
+                                                               "wushu_phase":  "STILLNESS_ROOT",
+                                                               "harmonic_hz":  0.8,
+                                                               "padded_frame_bytes":  256,
+                                                               "ephemeral_xor_key":  "0xb33b7ee173c48f21f5b015cb0395ec81be4ce7f5a1189ab6a292671b3750f1e2",
+                                                               "whitened_frame_head":  "0xf6772ba02c90ca6db0fd509f51ccb3d1f60db4b0fe2cc5e5f6db2b577915a2b1"
+                                                           }
+                                                       ]
+                                },
+    "vpn_dns_ipfs_seal":  "0x638534c3106648276ad05164750b2a3cc845bdc76d1e8a13f7fc4b4120276d48"
+}
