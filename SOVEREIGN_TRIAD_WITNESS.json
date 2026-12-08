@@ -1,7 +1,7 @@
 {
-    "timestamp_utc":  "2026-12-08T09:17:31.4512423Z",
+    "timestamp_utc":  "2026-12-08T09:19:17.6864204Z",
     "organization":  "LadbotOneLad",
-    "triad_sovereign_seal":  "0xf99bfe1bd1b31257658af843667de31205b756b85d175f3dcf67318fa8c68ce9",
+    "triad_sovereign_seal":  "0xf88c399b4d9b293e69e937da5ed3e68d7af86c3ca67a20d14afca6b0135d121e",
     "repositories":  {
                          "biomerkle_oracle":  {
                                                   "repo":  "LadbotOneLad/BioMerkleOracle",
@@ -15,11 +15,10 @@
                          "e14_oracle_xyo":  {
                                                 "repo":  "LadbotOneLad/GOOGLE-AiAgency.101.E14Oracle.xyo",
                                                 "local_path":  "C:\\Users\\xyoai\\GOOGLE-AiAgency.101.E14Oracle.xyo",
-                                                "branch":  "main",
                                                 "commit_oid":  "9241b441b81bd7e817ca74859326fd8a6e15fd80",
                                                 "tree_oid":  "83c4572a58c0859312de235a364724048921a296",
-                                                "file_count":  0,
-                                                "merkle_root":  "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                                "git_blob_count":  380,
+                                                "merkle_root":  "0x11456dc41295bff285e2b37cad1f15bdaaf82bef9863d6aa6240611c1ba7100d"
                                             }
                      }
 }
