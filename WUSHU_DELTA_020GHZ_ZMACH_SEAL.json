@@ -1,0 +1,49 @@
+{
+    "schema":  "WUSHU_DELTA_020GHZ_ZMACH_ALIGNMENT_SEAL",
+    "timestamp_utc":  "2026-12-08T10:51:14Z",
+    "upstream_chon72_seal":  "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "upstream_magnetic_hash":  "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "telemetry_parameters":  {
+                                 "wushu_breath_bpm":  6,
+                                 "breath_period_sec":  10,
+                                 "breath_freq_hz":  0.1,
+                                 "delta_band_hz":  2,
+                                 "rf_carrier_ghz":  0.2,
+                                 "rf_carrier_hz":  200000000,
+                                 "harmonic_ratio":  100000000,
+                                 "z_axis_force_g":  1,
+                                 "z_accel_ms2":  9.80665,
+                                 "z_mach_scaled_ratio":  0.02859082
+                             },
+    "wushu_cadence_phases":  [
+                                 {
+                                     "phase":  1,
+                                     "name":  "WU_INHALE_DAN_TIAN",
+                                     "duration_sec":  3.5,
+                                     "delta_hz":  2,
+                                     "z_force_g":  1.005
+                                 },
+                                 {
+                                     "phase":  2,
+                                     "name":  "SHU_RETENTION_LOCK",
+                                     "duration_sec":  1.5,
+                                     "delta_hz":  2,
+                                     "z_force_g":  1
+                                 },
+                                 {
+                                     "phase":  3,
+                                     "name":  "QI_EXHALE_SINK",
+                                     "duration_sec":  3.5,
+                                     "delta_hz":  2,
+                                     "z_force_g":  0.995
+                                 },
+                                 {
+                                     "phase":  4,
+                                     "name":  "STILLNESS_ROOT",
+                                     "duration_sec":  1.5,
+                                     "delta_hz":  2,
+                                     "z_force_g":  1
+                                 }
+                             ],
+    "wushu_alignment_seal":  "0xe594e6c63a6bde932e02f1a1b0a3509e0d00afda3c65ad8941e79f8dcfb934b3"
+}
