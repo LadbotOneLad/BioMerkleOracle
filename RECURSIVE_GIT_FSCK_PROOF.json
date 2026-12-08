@@ -1,0 +1,18 @@
+{
+    "protocol":  "Recursive-Git-FSCK-Merkle-DAG-Verifier-v1.0",
+    "timestamp_local":  "2026-12-08T20:58:03.1943888+11:00",
+    "location_anchor":  "City of Parramatta Council, Sydney NSW (AEDT UTC+11)",
+    "git_fsck_status":  "PASS_ZERO_CORRUPTION",
+    "git_fsck_exit_code":  0,
+    "head_commit_oid":  "34a441dd120eb7b47224c1bc7e2d4107ae70d996",
+    "head_tree_oid":  "5a1d8be928b6ad517a1b2ea48fa4798e2a6c4ac7",
+    "dag_counts":  {
+                       "commits":  6,
+                       "subtrees":  18,
+                       "blobs":  336
+                   },
+    "recursive_commit_root":  "0x94820138af09ed24533596c5dbe54b1feb204342c206e27b8718a317954caadc",
+    "recursive_subtree_root":  "0xd0829229f39056cbc18b43e7016a162315125ee34d9aa22c99f6f4f4d2af1399",
+    "recursive_blob_root":  "0x1a65e47ac4075188004d7b62a2c3fbb7476e5b500740142df6a99a5609dfdab8",
+    "recursive_dag_fsck_seal":  "0xa20338735665e88860cf319a0dbb570ba47631759c860c4c95f9f0e97b622825"
+}
