@@ -1,0 +1,42 @@
+{
+    "Timestamp_AEDT":  "2026-12-09T01:01:04.320+11:00",
+    "Entity":  "RobDoe Pty TLD",
+    "Upstream_Repository":  "robdoerootauthority/atmospheric-truth-layer",
+    "Upstream_Commit":  "f8a5163",
+    "Upstream_Tag":  "v2035.10-erc721-domains-0x0e1c2bf260dc6570",
+    "Upstream_Crypto_Root":  "0x0e1c2bf260dc657007003934eecfd12533c2fcc9304b107f84536fab98d19515",
+    "BioMerkle_Genesis_Root":  "0x35b824082f0df87ec3af7b87ff1214034fd5e0e73bd9a736fd2bcd42c721fa57",
+    "Cross_Repo_Bridge_SHA256":  "0x3a63c7c5f117a5c2e11908534777a1f894715b74a2d0f3818e08ff735d69102d",
+    "CoOwner_ERC721_Domains":  [
+                                   {
+                                       "CoOwner_Name":  "Eric Hadfield",
+                                       "Truth_Domain":  "eric-hadfield.truth",
+                                       "Token_Serial":  "0x721465371",
+                                       "Leaf_SHA256":  "0x4d958a312ae6c405a33f5d7e8e80c40bfc1c25f8eb896a69d7963c50cbb4df96"
+                                   },
+                                   {
+                                       "CoOwner_Name":  "Blake Kakura",
+                                       "Truth_Domain":  "blake-kakura.truth",
+                                       "Token_Serial":  "0x721465349",
+                                       "Leaf_SHA256":  "0xd57a48710cf28b978dfb3dbfe17b2a08c3dff987a4e737863a329fc3fd16f2d8"
+                                   },
+                                   {
+                                       "CoOwner_Name":  "Michael Deering",
+                                       "Truth_Domain":  "michael-deering.truth",
+                                       "Token_Serial":  "0x721465348",
+                                       "Leaf_SHA256":  "0x0d57b2727506b0a1e6790d837e476e367c16bfb6fb06686507cfc20123f89ac5"
+                                   },
+                                   {
+                                       "CoOwner_Name":  "James Britton",
+                                       "Truth_Domain":  "james-britton.truth",
+                                       "Token_Serial":  "0x721465392",
+                                       "Leaf_SHA256":  "0x471e2a709d58d3b9dd52d9633026118e1f7bcd2af87200d6e9741c9b4a4772ba"
+                                   },
+                                   {
+                                       "CoOwner_Name":  "Jason Slade",
+                                       "Truth_Domain":  "jason-slade.truth",
+                                       "Token_Serial":  "0x721465336",
+                                       "Leaf_SHA256":  "0x0816553ff21116ea0fadb955e19062e421897cb711cf4f127d595ea4b3a0cadb"
+                                   }
+                               ]
+}
