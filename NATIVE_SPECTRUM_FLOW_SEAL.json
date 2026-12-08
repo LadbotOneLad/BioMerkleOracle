@@ -1,0 +1,24 @@
+{
+    "schema":  "AIAGENCY101.XYO",
+    "entity":  "RobDoe Pty TLD",
+    "node_identity":  "Robdoe (Emu \u0026 Kangaroo Interlock)",
+    "geometric_gate":  "3D 300 - 4D 400 - 5D 500 DRAGON-SCROLL-GATE",
+    "invariant_seal":  "gY1RhwruaEiQj/Ye7oAoTdmj9IrCSuVH4sRMCgm58jU=",
+    "robdoenet_root":  "0xec1a21eb85c944d7e1993bc3a55dc6b546398b598f0f36ce0fa914bab468c0eb",
+    "truth_erc721_bridge":  "0x3a63c7c5f117a5c2e11908534777a1f894715b74a2d0f3818e08ff735d69102d",
+    "commit_witness":  "0d0670a73dfeef78f1e12153f368e6f19ff45947",
+    "platonic_roots":  [
+                           0.034,
+                           0.052,
+                           0.075,
+                           0.15
+                       ],
+    "coherence":  "99.33%",
+    "timestamp":  "2026-12-09T01:06:37.320+11:00",
+    "status":  "TWIN_RESONANCE_FLOW_ACTIVE",
+    "port_telemetry":  {
+                           "COM6":  "STANDBY_MEMORY_BUFFER_SEALED",
+                           "COM8":  "STANDBY_MEMORY_BUFFER_SEALED"
+                       },
+    "spectrum_sha256":  "0x730aa6ce7f83f883df19cc7df14a4885a7b39c0164f4fb83abbb2160c96b22ad"
+}
