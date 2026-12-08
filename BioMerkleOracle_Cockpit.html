@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -373,3 +373,20 @@ currentFrame = (currentFrame + 1) % TOTAL_FRAMES;
 
 
 
+<div id="pubmed-telemetry-hud" style="margin:16px auto;max-width:900px;padding:16px;border:1px solid #00f5d4;border-radius:8px;background:#0a1120;color:#e0fbfc;font-family:'Courier New',monospace;">
+  <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1d3557;padding-bottom:8px;margin-bottom:10px;">
+    <strong style="color:#00f5d4;">PUBMED BIOMECHANICS &amp; RESONANCE TELEMETRY</strong>
+    <a href="BioMerkle_Resonance_Game.html" style="background:#fee440;color:#070b14;padding:4px 10px;border-radius:4px;text-decoration:none;font-weight:bold;font-size:12px;">LAUNCH RESONANCE GAME</a>
+  </div>
+  <div id="pubmed-metrics" style="font-size:13px;color:#fee440;margin-bottom:6px;">Loading BIOMECHANICS_RESEARCH_SEAL.json...</div>
+  <div id="pubmed-synthesis" style="font-size:13px;line-height:1.4;color:#a8dadc;"></div>
+  <div id="pubmed-seal" style="font-size:11px;color:#00f5d4;margin-top:8px;"></div>
+</div>
+<script>
+fetch('BIOMECHANICS_RESEARCH_SEAL.json').then(r=>r.json()).then(d=>{
+  document.getElementById('pubmed-metrics').textContent = 'BIOMARKERS: ' + d.Extracted_Metrics;
+  document.getElementById('pubmed-synthesis').textContent = d.Kinematic_Synthesis;
+  document.getElementById('pubmed-seal').textContent = 'SEAL: ' + d.SealHash + ' | ' + d.Timestamp;
+}).catch(()=>{ document.getElementById('pubmed-metrics').textContent = 'Run via local HTTP server to stream BIOMECHANICS_RESEARCH_SEAL.json'; });
+</script>
+</body>

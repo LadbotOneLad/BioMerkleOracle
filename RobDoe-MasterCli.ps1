@@ -58,3 +58,5 @@ Use code with caution.
 "Q" { Write-DeckLine "n[+] Sovereign Command Deck closed cleanly." Cyan 0; break } default { Write-DeckLine "n[!] Invalid selection." Yellow 400 }
 }
 } while ($Choice.ToUpper() -ne "Q")
+# Registered PubMed Biomechanics & Resonance Crawler
+function Invoke-BiomechanicsSync { & "C:\Users\xyoai\BioMerkleOracle\Invoke-BioMechanicsResearchCrawler.ps1" }
