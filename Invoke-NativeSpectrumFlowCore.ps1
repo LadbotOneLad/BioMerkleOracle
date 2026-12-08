@@ -157,7 +157,6 @@ function Invoke-NativeSpectrumFlowCore {
         # ----------------------------------------------------------------------
         $SpectrumSha256 = "0x" + (Get-Sha256Hex -InputText "$TelemetryJson|$GitHead")
         $PayloadObj | Add-Member -NotePropertyName "port_telemetry" -NotePropertyValue $PortStates
-Use code with caution.
 $PayloadObj | Add-Member -NotePropertyName "spectrum_sha256" -NotePropertyValue $SpectrumSha256
 $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 $JsonOutPath = Join-Path $PWD "NATIVE_SPECTRUM_FLOW_SEAL.json"
