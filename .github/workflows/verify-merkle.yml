@@ -1,0 +1,19 @@
+name: Verify BFT Merkle Seal
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  audit-dag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Strict Git Object Audit
+        run: git fsck --full --strict
+      - name: Verify BFT State JSON
+        run: |
+          test -f BFT_GIT_ORACLE_STATE.json
+          jq -e '.bft_consensus.status == "FINALIZED"' BFT_GIT_ORACLE_STATE.json
