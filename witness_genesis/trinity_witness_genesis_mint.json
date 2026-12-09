@@ -1,0 +1,26 @@
+{
+    "System":  "TRINITY_WITNESS_GENESIS_MINT",
+    "GenesisMintId":  "TRINITY-GENESIS-C310A2791FF218D92ACB",
+    "TimestampUtc":  "2026-12-09T22:43:48.5968813Z",
+    "Location":  "Beverly Hills, NSW, Australia",
+    "OperatorAddress":  "0x1ae2af702063d304f8ebac2153c91d79c62e381c",
+    "QuorumPolicy":  "3-of-3 Trinity Witness Quorum (Guard + Temporal + EVM-BFT)",
+    "Witness1_Guard":  {
+                           "Source":  "C:\\Users\\xyoai\\Guard\\mainnet_seal_ledger.jsonl",
+                           "Sha512":  "8cd468ad917767c854f77137bb93350055645c70fd747a08447bca40042366f9f67e270d481e6576a05993edaf90957ec046fe62b7ef50b8823be97f377a812b"
+                       },
+    "Witness2_Temporal":  {
+                              "TardisCsv":  "C:\\Users\\xyoai\\OneDrive\\Documents\\RobDoe\\TemporalLedger\\Temporal_Chronology.csv",
+                              "ZhaTron":  "C:\\SPACE\\deploy_package\\node_O_oxygen\\zha_tron_rhythm_state.json",
+                              "Sha512":  "eff596c6cd67eeba2b49c7675431f57ff236b149abb2f5f53b263106b9c8b1aa003a2034b376b81c5e188fca8a81c72395931de6a37641c0a716dd0271aeb6f3"
+                          },
+    "Witness3_EvmBft":  {
+                            "Mode":  "OFFLINE_DETERMINISTIC_ANCHOR",
+                            "RpcUrl":  "http://127.0.0.1:8545",
+                            "ChainId":  0,
+                            "BlockNumber":  0,
+                            "BlockHash":  "0x91b377c5d11a6ca7b7ffe5cce2b8f40ecea83461f07ccadeaa6b002c97c59050",
+                            "Sha512":  "8fe861d525794224ad9331760e2b0a8a4cabba78bb195d69b46548e8d4d0f3ae4b5147e00f5876590d51aab4b5d7c8dd0f741f93ae63f3ee0bb5b14488565550"
+                        },
+    "TrinityRootSha512":  "c310a2791ff218d92acb50d1b193afa41aba55201cbe19066179889a3e49a1cf32b9697f27e6227431d0ee84beef94cdff6915fdebfc3802fbfb07b91a9f98b3"
+}
