@@ -1,0 +1,14 @@
+{
+    "updated_utc":  "2026-12-10T06:36:15.7958326Z",
+    "currency":  "AUD",
+    "entry_count":  5,
+    "total_gross":  3000,
+    "total_withholding":  150,
+    "total_expenses":  300,
+    "total_net_after_cost":  2550,
+    "total_tax_reserve":  765.0,
+    "total_reinvest":  382.50,
+    "total_sovereign_net":  1402.50,
+    "profile_sha256":  "02BD8EBF559509BA3587DE862C5E193F618E0005CC500FFA671F4E78507FB792",
+    "ledger_sha256":  "EE5640B6E268F7BFAA43F7AB0881A8A9CA58F9917EE567CF94A73F8B1C35DB83"
+}

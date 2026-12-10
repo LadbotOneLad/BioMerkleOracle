@@ -1,0 +1,47 @@
+{
+    "generated_utc":  "2026-12-10T06:37:55.6333926Z",
+    "standards":  {
+                      "erc20":  {
+                                    "symbol":  "SOVKDP",
+                                    "mode":  "fungible_royalty_and_reserve_accounting"
+                                },
+                      "erc721":  {
+                                     "symbol":  "ROOTSEAL",
+                                     "mode":  "unique_roothash_and_trinity_seals"
+                                 },
+                      "erc1155":  {
+                                      "symbol":  "WITBATCH",
+                                      "mode":  "multi_artifact_batch_witness_set"
+                                  }
+                  },
+    "tangle_dag":  {
+                       "topology":  "directed_acyclic_witness_links",
+                       "pkg_baseline_sha":  "C7184DBEB4BF6BB314AB3508E48A3DD486E478F3EC5A6D4D146C7521B21696F7",
+                       "parent_digests":  [
+                                              {
+                                                  "artifact":  "roothash_seal.json",
+                                                  "sha256":  "6BEE0C804C5D08CAB8D13FB82C56888E3953600D68095783BB305089F93E83F5"
+                                              },
+                                              {
+                                                  "artifact":  "trinity_witness_mint.json",
+                                                  "sha256":  "21785103383C077A0A92AA95CACD93CB6EADEB635A9305F4E2A6CBD3057A16FE"
+                                              },
+                                              {
+                                                  "artifact":  "slip_payload.json",
+                                                  "sha256":  "A95102F65C16509ED6D883B5C7231663EBE1FEDC847C7832259B329E141F66A8"
+                                              },
+                                              {
+                                                  "artifact":  "kdp_ato_hmrc_ledger.jsonl",
+                                                  "sha256":  "EE5640B6E268F7BFAA43F7AB0881A8A9CA58F9917EE567CF94A73F8B1C35DB83"
+                                              },
+                                              {
+                                                  "artifact":  "sovereign_wealth_snapshot.json",
+                                                  "sha256":  "356F003F9FD200DC27C548E063F1D4722D9FCEDA7069B1005EBF72FEB1049226"
+                                              },
+                                              {
+                                                  "artifact":  "evm_audit_chain.jsonl",
+                                                  "sha256":  "A06C1E17190A6EAA2A69ECFDB618D6B4B472E1878135150BE7C4907EBAB951C8"
+                                              }
+                                          ]
+                   }
+}

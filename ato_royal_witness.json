@@ -1,0 +1,25 @@
+{
+    "generated_utc":  "2026-12-10T06:38:09.4337785Z",
+    "erc1155_batch":  "external_witness_set",
+    "tangle_role":  "external_anchor_nodes",
+    "witnesses":  [
+                      {
+                          "witness":  "ATO",
+                          "url":  "https://www.ato.gov.au/tax-rates-and-codes/tax-rates-foreign-residents",
+                          "status":  "ONLINE",
+                          "http_code":  200,
+                          "byte_length":  882133,
+                          "body_sha256":  "0DAD0C13864D8215D148C4F3C7B46F61DF47E1B6471186D373519528656E77CE",
+                          "checked_utc":  "2026-12-10T06:38:08.6369952Z"
+                      },
+                      {
+                          "witness":  "ROYAL_UK",
+                          "url":  "https://www.royal.uk/",
+                          "status":  "ONLINE",
+                          "http_code":  200,
+                          "byte_length":  61413,
+                          "body_sha256":  "B2E26A42177B247BBA1CC40139972A3320E4667B3BABCEC2DEE9C4B8A4060ACE",
+                          "checked_utc":  "2026-12-10T06:38:09.4337785Z"
+                      }
+                  ]
+}

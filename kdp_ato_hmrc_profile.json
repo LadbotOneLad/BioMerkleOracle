@@ -1,0 +1,38 @@
+{
+    "schema_version":  "1.0.0",
+    "updated_utc":  "2026-12-10T06:36:15.7174891Z",
+    "default_currency":  "AUD",
+    "marketplaces":  [
+                         "Amazon.com.au",
+                         "Amazon.co.uk",
+                         "Amazon.com"
+                     ],
+    "allocation_policy":  {
+                              "tax_reserve_rate":  0.3,
+                              "reinvest_rate":  0.15,
+                              "sovereign_rate":  0.55
+                          },
+    "ato_2026_27":  {
+                        "authority":  "Australian Taxation Office",
+                        "tax_year":  "2026-27",
+                        "foreign_tax_relief":  "Foreign Income Tax Offset (FITO) + Australia-UK DTA",
+                        "resident_bands_aud":  [
+                                                   "0-18200:0%",
+                                                   "18201-45000:15%",
+                                                   "45001-135000:30%",
+                                                   "135001-190000:37%",
+                                                   "190001+:45%"
+                                               ]
+                    },
+    "hmrc_2026_27":  {
+                         "authority":  "HM Revenue and Customs",
+                         "tax_year":  "2026-27",
+                         "personal_allowance":  "12570 GBP",
+                         "treaty_alignment":  "Australia-UK Double Taxation Agreement (DTA)",
+                         "taxable_bands_gbp":  [
+                                                   "0-37700_over_allowance:20%",
+                                                   "37701-125140_over_allowance:40%",
+                                                   "125140+_over_allowance:45%"
+                                               ]
+                     }
+}

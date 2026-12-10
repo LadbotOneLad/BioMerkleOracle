@@ -1,0 +1,31 @@
+{
+    "generated_utc":  "2026-12-10T06:38:09.4806970Z",
+    "standards":  [
+                      "ERC-20",
+                      "ERC-721",
+                      "ERC-1155"
+                  ],
+    "topology":  "TANGLE_DAG",
+    "parents":  [
+                    {
+                        "artifact":  "roothash_seal.json",
+                        "sha256":  "6BEE0C804C5D08CAB8D13FB82C56888E3953600D68095783BB305089F93E83F5"
+                    },
+                    {
+                        "artifact":  "kdp_ato_hmrc_ledger.jsonl",
+                        "sha256":  "EE5640B6E268F7BFAA43F7AB0881A8A9CA58F9917EE567CF94A73F8B1C35DB83"
+                    },
+                    {
+                        "artifact":  "sovereign_wealth_snapshot.json",
+                        "sha256":  "356F003F9FD200DC27C548E063F1D4722D9FCEDA7069B1005EBF72FEB1049226"
+                    },
+                    {
+                        "artifact":  "eco_token_tangle_manifest.json",
+                        "sha256":  "9CB6BC03B4BA1ADE09C08A195DE4F97659D9E3D2754DE59E46F9502FFC2A1CD5"
+                    },
+                    {
+                        "artifact":  "ato_royal_witness.json",
+                        "sha256":  "D29AE5EE408827C237DFC3300452E9D63696A93D6DF18D5D60A5F92ECA5053DE"
+                    }
+                ]
+}
