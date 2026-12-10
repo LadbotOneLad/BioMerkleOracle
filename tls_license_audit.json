@@ -1,1 +1,40 @@
-
+{
+    "audited_utc":  "2026-12-10T06:40:56.9858064Z",
+    "warn_days":  30,
+    "certificates":  [
+                         {
+                             "Domain":  "robdoe.com",
+                             "Port443Open":  true,
+                             "TlsProtocol":  "Tls13",
+                             "DaysRemaining":  78.7,
+                             "ExpiresUtc":  "2027-02-26T23:59:59Z",
+                             "SanMatch":  true,
+                             "ChainValid":  true,
+                             "StatusDetail":  "CN=ZeroSSL ECC DV SSL CA 2, O=ZeroSSL GmbH, C=AT"
+                         },
+                         {
+                             "Domain":  "aiagency101.pw",
+                             "Port443Open":  true,
+                             "TlsProtocol":  "Tls13",
+                             "DaysRemaining":  78.5,
+                             "ExpiresUtc":  "2027-02-26T19:15:18Z",
+                             "SanMatch":  true,
+                             "ChainValid":  true,
+                             "StatusDetail":  "CN=YE1, O=Let\u0027s Encrypt, C=US"
+                         },
+                         {
+                             "Domain":  "robertdoe.pw",
+                             "Port443Open":  false,
+                             "TlsProtocol":  "UNREACHABLE",
+                             "DaysRemaining":  0,
+                             "ExpiresUtc":  "N/A",
+                             "SanMatch":  false,
+                             "ChainValid":  false,
+                             "StatusDetail":  "No connection could be made because the target machine actively refused it 127.0.0.1:443"
+                         }
+                     ],
+    "licenses":  {
+                     "LICENSE-MIT":  "40BAE54702DD29E748DAE6E99B409A4B3C3FB6E758B439EB26506A2D742849A6",
+                     "LICENSE-APACHE-2.0":  "F8B14D2094D921E5C6E4ED853466DC3AFD9D134ED3EE2A28F3F9650FE72E3120"
+                 }
+}
