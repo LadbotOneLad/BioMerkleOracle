@@ -1,7 +1,7 @@
 ﻿{
-    "GeneratedUtc":  "2026-12-10T03:20:41.9830308Z",
+    "GeneratedUtc":  "2026-12-10T03:33:05.0351674Z",
     "TargetDir":  "C:\\Users\\xyoai\\BioMerkleOracle",
-    "FileCount":  476,
+    "FileCount":  477,
     "Files":  [
                   {
                       "RelativePath":  ".gitattributes",
@@ -59,9 +59,9 @@
                   },
                   {
                       "RelativePath":  "BFT_GIT_ORACLE_STATE.json",
-                      "SHA256":  "2A304CC3204C00AFC36279CDDD6B6EF3A20D8F3B845C295A23C4244EB3D7B484",
+                      "SHA256":  "B30E42D716157382A18F73330D76FE7A7CF532066D9D1929A93DEE160108BB7F",
                       "SizeBytes":  659,
-                      "LastWriteUtc":  "2026-12-10T03:14:55.6569320Z"
+                      "LastWriteUtc":  "2026-12-10T03:29:54.7978659Z"
                   },
                   {
                       "RelativePath":  "BIOMECHANICS_RESEARCH_SEAL.json",
@@ -248,6 +248,12 @@
                       "SHA256":  "1A65482FCA10BD2B8EEA3FB833E6033F827DFCB929839192A1712A30BCDE13DC",
                       "SizeBytes":  22707,
                       "LastWriteUtc":  "2026-12-09T17:57:21.7855117Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-BioMerklePostPushSuite.ps1",
+                      "SHA256":  "129396D306FC4807BF2036F5E46D13D69EB8F67CDBA936B26B6E6BB1F3917F2C",
+                      "SizeBytes":  4031,
+                      "LastWriteUtc":  "2026-12-10T03:24:17.6206759Z"
                   },
                   {
                       "RelativePath":  "Invoke-BioMerkleSync.ps1",

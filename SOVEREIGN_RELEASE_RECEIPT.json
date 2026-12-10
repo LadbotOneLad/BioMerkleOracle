@@ -1,0 +1,13 @@
+﻿{
+    "SealedUtc":  "2026-12-10T03:33:07.4860096Z",
+    "RepositoryPath":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "HeadCommit":  "b1559fd9d5303cb765c3d653486881bef1ff06ae",
+    "ReleaseTag":  "v1.0.0-biomerkle",
+    "TagTargetCommit":  "61894fdfb154b0ba9fa4d8753085ba91d891175c",
+    "ManifestPath":  "C:\\Users\\xyoai\\BioMerkleOracle\\biomerkle-full-manifest.json",
+    "ManifestSHA256":  "F467596976256C1CD666C0BC795842B8903572FD119FFA5E24F93EB66ED4780E",
+    "VerifiedFileCount":  477,
+    "MissingFiles":  0,
+    "HashMismatches":  0,
+    "ReceiptVersion":  "1.0.0-ps51"
+}
