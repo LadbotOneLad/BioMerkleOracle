@@ -11,13 +11,6 @@ param(
     [int]$ActiveValidators = 12,
     [int]$CrawlerCount = 72,
     [int]$BTreeOrder = 4,
-    [string]$GenesisMintRoot = "0xece7d5acd361c226fac6f9b3b1138a7fa965eecc7c3d83ba6d5bde627811bc3e",
-    [string]$AuthorityBridge = "0xf58f29f0ed5dd0d2239f4240e7c59200c2c8b200c1daba3c356f8860850238f4",
-    [string]$KdpAsin = "B0-GENESIS-KDP",
-    [int]$KdpUnitsSold = 1,
-    [double]$KdpListPriceAud = 14.99,
-    [double]$KdpRoyaltyRate = 0.70,
-    [double]$KdpPrintingCostAud = 0.00,
     [switch]$EnableLiveProbes,
     [switch]$FlipDuality,
     [string]$GitRemote = "origin",
@@ -38,23 +31,26 @@ $LF = [string][char]10
 function Get-Sha256Hex {
     param([Parameter(Mandatory)][byte[]]$Bytes)
     $Sha = [System.Security.Cryptography.SHA256]::Create()
-    try { return ([System.BitConverter]::ToString($Sha.ComputeHash($Bytes))).Replace("-", "").ToLowerInvariant() } finally { $Sha.Dispose() }
+    try { return
+ ([System.BitConverter]::ToString($Sha.ComputeHash($Bytes))).Replace("-", "").ToLowerInvariant() } finally { $Sha.Dispose() }
 }
 
 function Get-StringSha256 {
-    param([Parameter(Mandatory)][string]$Text)
-    return Get-Sha256Hex -Bytes ($Utf8NoBom.GetBytes($Text))
+    param([Parameter(Mandatory)][AllowEmptyString()][string]$Text)
+    return
+ Get-Sha256Hex -Bytes ($Utf8NoBom.GetBytes($Text))
 }
 
 function Get-GitBlobOid {
-    param([Parameter(Mandatory)][string]$Text)
+    param([Parameter(Mandatory)][AllowEmptyString()][string]$Text)
     $Bytes = $Utf8NoBom.GetBytes($Text)
     $Header = $Utf8NoBom.GetBytes("blob $($Bytes.Length)`0")
     $Combined = New-Object byte[] ($Header.Length + $Bytes.Length)
     [System.Buffer]::BlockCopy($Header, 0, $Combined, 0, $Header.Length)
     [System.Buffer]::BlockCopy($Bytes, 0, $Combined, $Header.Length, $Bytes.Length)
     $Sha1 = [System.Security.Cryptography.SHA1]::Create()
-    try { return ([System.BitConverter]::ToString($Sha1.ComputeHash($Combined))).Replace("-", "").ToLowerInvariant() } finally { $Sha1.Dispose() }
+    try { return
+ ([System.BitConverter]::ToString($Sha1.ComputeHash($Combined))).Replace("-", "").ToLowerInvariant() } finally { $Sha1.Dispose() }
 }
 
 function Compress-Utf8Gzip {
@@ -65,7 +61,8 @@ function Compress-Utf8Gzip {
     try { $GzipStream.Write($RawBytes, 0, $RawBytes.Length) } finally { $GzipStream.Dispose() }
     $CompressedBytes = $MemStream.ToArray()
     $MemStream.Dispose()
-    return [ordered]@{
+    return
+ [PSCustomObject]@{
         raw_bytes        = $RawBytes.Length
         compressed_bytes = $CompressedBytes.Length
         ratio_pct        = [Math]::Round((1.0 - ($CompressedBytes.Length / [double]$RawBytes.Length)) * 100.0, 2)
@@ -76,10 +73,12 @@ function Compress-Utf8Gzip {
 
 function Get-BinaryMerkleRoot {
     param([Parameter(Mandatory)][string[]]$LeafHashes)
-    if ($LeafHashes.Count -eq 0) { return "0x" + ("0" * 64) }
-    $Layer = @($LeafHashes | ForEach-Object { $_.Replace("0x", "") })
+    if ($LeafHashes.Count -eq 0) { return
+ "0x" + ("0" * 64) }
+    [string[]]$Layer = @()
+    foreach ($Item in $LeafHashes) { $Layer += $Item.Replace("0x", "") }
     while ($Layer.Count -gt 1) {
-        $NextLayer = @()
+        [string[]]$NextLayer = @()
         for ($i = 0; $i -lt $Layer.Count; $i += 2) {
             $Left = $Layer[$i]
             $Right = if (($i + 1) -lt $Layer.Count) { $Layer[$i + 1] } else { $Left }
@@ -87,7 +86,8 @@ function Get-BinaryMerkleRoot {
         }
         $Layer = $NextLayer
     }
-    return "0x" + $Layer[0]
+    return
+ "0x" + $Layer[0]
 }
 
 function Build-BTreeMerkleDag {
@@ -98,7 +98,7 @@ function Build-BTreeMerkleDag {
         $Val = [string]$KeyValues[$K]
         $GitOid = Get-GitBlobOid -Text "$K=$Val"
         $LeafSha = "0x" + (Get-StringSha256 -Text "$K|$Val|$GitOid")
-        $Entries += [ordered]@{ key = $K; value_hash = $Val; git_blob_oid = $GitOid; node_seal = $LeafSha }
+        $Entries += [PSCustomObject]@{ key = $K; value_hash = $Val; git_blob_oid = $GitOid; node_seal = $LeafSha }
     }
     $MaxKeys = [Math]::Max($Order - 1, 2)
     $CurrentLevel = @($Entries)
@@ -109,18 +109,21 @@ function Build-BTreeMerkleDag {
         for ($i = 0; $i -lt $CurrentLevel.Count; $i += $MaxKeys) {
             $EndIdx = [Math]::Min($i + $MaxKeys - 1, $CurrentLevel.Count - 1)
             $Chunk = @($CurrentLevel[$i..$EndIdx])
-            $ChunkSeals = ($Chunk | ForEach-Object { $_.node_seal }) -join "|"
-            $ChunkKeys = ($Chunk | ForEach-Object { $_.key }) -join ","
+            $SealList = @(); $KeyList = @()
+            foreach ($Item in $Chunk) { $SealList += $Item.node_seal; $KeyList += $Item.key }
+            $ChunkSeals = $SealList -join "|"
+            $ChunkKeys = $KeyList -join ","
             $ParentSha = "0x" + (Get-StringSha256 -Text "BTREE_L${Depth}|$ChunkKeys|$ChunkSeals")
-            $NextLevel += [ordered]@{ key = "NODE_L${Depth}_$($NextLevel.Count)"; children = @($Chunk | ForEach-Object { $_.key }); node_seal = $ParentSha }
+            $NextLevel += [PSCustomObject]@{ key = "NODE_L${Depth}_$($NextLevel.Count)"; children = $KeyList; node_seal = $ParentSha }
         }
-        $DagLevels += [ordered]@{ level = $Depth; node_count = $CurrentLevel.Count; nodes = $CurrentLevel }
+        $DagLevels += [PSCustomObject]@{ level = $Depth; node_count = $CurrentLevel.Count; nodes = $CurrentLevel }
         $CurrentLevel = $NextLevel
         $Depth++
     }
     $RootNode = $CurrentLevel[0]
-    $DagLevels += [ordered]@{ level = $Depth; node_count = 1; nodes = @($RootNode) }
-    return [ordered]@{
+    $DagLevels += [PSCustomObject]@{ level = $Depth; node_count = 1; nodes = @($RootNode) }
+    return
+ [PSCustomObject]@{
         btree_order        = $Order
         max_keys_per_node  = $MaxKeys
         tree_depth         = $Depth + 1
@@ -133,38 +136,12 @@ function Build-BTreeMerkleDag {
 
 $UpstreamSeal = "0x" + ("0" * 64)
 $UpstreamSource = "GENESIS_FALLBACK"
-if (Test-Path -LiteralPath ".\VPN_DNS_IPFS_WUSHU_OBFUSCATION.json") {
-    $NetJson = Get-Content -LiteralPath ".\VPN_DNS_IPFS_WUSHU_OBFUSCATION.json" -Raw | ConvertFrom-Json
-    if ($NetJson.PSObject.Properties["vpn_dns_ipfs_seal"]) {
-        $UpstreamSeal = $NetJson.vpn_dns_ipfs_seal
-        $UpstreamSource = "VPN_DNS_IPFS_WUSHU_OBFUSCATION.json"
+if (Test-Path -LiteralPath ".\ERC721_REPO_WITNESS.json") {
+    $ErcJson = Get-Content -LiteralPath ".\ERC721_REPO_WITNESS.json" -Raw | ConvertFrom-Json
+    if ($ErcJson.PSObject.Properties["file_tree_sha"]) {
+        $UpstreamSeal = $ErcJson.file_tree_sha
+        $UpstreamSource = "ERC721_REPO_WITNESS.json ($($ErcJson.head_commit.Substring(0,8)))"
     }
-}
-
-$GenesisMintSeal = "0x" + (Get-StringSha256 -Text "$GenesisMintRoot|$AuthorityBridge|$UpstreamSeal")
-$GenesisMintBlock = [ordered]@{
-    genesis_mint_root = $GenesisMintRoot
-    authority_bridge  = $AuthorityBridge
-    upstream_source   = $UpstreamSource
-    upstream_seal     = $UpstreamSeal
-    genesis_mint_seal = $GenesisMintSeal
-}
-
-$KdpNetUnitRoyalty = [Math]::Max(0.0, [Math]::Round(($KdpListPriceAud * $KdpRoyaltyRate) - $KdpPrintingCostAud, 4))
-$KdpTotalRoyaltyAud = [Math]::Round($KdpNetUnitRoyalty * $KdpUnitsSold, 2)
-$KdpCanonical = "$KdpAsin|$KdpUnitsSold|$KdpListPriceAud|$KdpRoyaltyRate|$KdpPrintingCostAud|$KdpTotalRoyaltyAud|$GenesisMintRoot"
-$KdpRoyaltySeal = "0x" + (Get-StringSha256 -Text $KdpCanonical)
-
-$KdpRoyaltyLedger = [ordered]@{
-    asin                 = $KdpAsin
-    currency             = "AUD"
-    units_sold           = $KdpUnitsSold
-    list_price_aud       = $KdpListPriceAud
-    royalty_rate         = $KdpRoyaltyRate
-    printing_cost_aud    = $KdpPrintingCostAud
-    net_unit_royalty_aud = $KdpNetUnitRoyalty
-    total_royalty_aud    = $KdpTotalRoyaltyAud
-    kdp_royalty_seal     = $KdpRoyaltySeal
 }
 
 $PolaritySign = if ($FlipDuality) { -1 } else { 1 }
@@ -179,10 +156,11 @@ $TetradRaw = @(
 if ($FlipDuality) { [array]::Reverse($TetradRaw) }
 
 $TetradMatrix = @()
-$TetradHashes = @()
+[string[]]$TetradHashes = @()
 foreach ($Q in $TetradRaw) {
     $Q["polarity_sign"] = $PolaritySign
-    $QHash = "0x" + (Get-StringSha256 -Text ($Q | ConvertTo-Json -Compress))
+    $QCanonical = ($Q | ConvertTo-Json -Compress)
+    $QHash = "0x" + (Get-StringSha256 -Text $QCanonical)
     $Q["quadrant_seal"] = $QHash
     $TetradMatrix += $Q
     $TetradHashes += $QHash
@@ -196,100 +174,152 @@ $WithinWobbleBand = ([Math]::Abs($FreqDelta) -le $WobbleBand)
 $GridState = if ($WithinWobbleBand) { "PHASE_LOCKED_WITHIN_0.052" } else { "DROOP_COMPENSATING" }
 
 $ClockTrain = @()
-$ClockHashes = @()
 $TwoPi = 2.0 * [Math]::PI
 for ($m = 1; $m -le 24; $m++) {
     $Tau = [Math]::Round($m / 7200.0, 8)
     $ThetaRad = [Math]::Round($PolaritySign * $TwoPi * $MeasuredFreqHz * $Tau, 6)
-    $StepObj = [ordered]@{ step = $m; chon_idx = ($m * 3); tau_sec = $Tau; arc_deg = ($m * 15); theta_rad = $ThetaRad }
-    $StepHash = "0x" + (Get-StringSha256 -Text ($StepObj | ConvertTo-Json -Compress))
-    $StepObj["step_seal"] = $StepHash
-    $ClockTrain += $StepObj
-    $ClockHashes += $StepHash
+    $ClockTrain += [ordered]@{ step = $m; chon_idx = ($m * 3); tau_sec = $Tau; arc_deg = ($m * 15); phase_rad = $ThetaRad }
 }
-$ClockMerkleRoot = Get-BinaryMerkleRoot -LeafHashes $ClockHashes
+$ClockTrainSeal = "0x" + (Get-StringSha256 -Text ($ClockTrain | ConvertTo-Json -Compress))
 
-$QuorumMet = ($ActiveValidators -ge $BftQuorumThreshold)
-$BftState = if ($QuorumMet) { "BFT_QUORUM_LOCKED ($ActiveValidators/$BftValidators)" } else { "BFT_DEGRADED ($ActiveValidators/$BftValidators)" }
+$SevenCircleNodes = @(
+    [ordered]@{ node_id = 1; row = "TOP"; name = "Node_1_Electrons_Compute"; role = "Silicon & BFT Execution" },
+    [ordered]@{ node_id = 2; row = "TOP"; name = "Node_2_Photons_Optics"; role = "Optical & Spectrum Bus" },
+    [ordered]@{ node_id = 3; row = "MIDDLE"; name = "Node_3_Tetrad_Taxonomy"; role = "H-O-N-C / Maori-Elemental Matrix" },
+    [ordered]@{ node_id = 4; row = "MIDDLE"; name = "Node_4_Core_Merkle_Hub"; role = "Central B-Tree Merkle DAG Root" },
+    [ordered]@{ node_id = 5; row = "MIDDLE"; name = "Node_5_Grid_PLL_Clock"; role = "m/7200 Digital Inverter Droop PLL" },
+    [ordered]@{ node_id = 6; row = "BOTTOM"; name = "Node_6_13Wk_0.052_Wobble"; role = "13-Week Circadian Tolerance Band" },
+    [ordered]@{ node_id = 7; row = "BOTTOM"; name = "Node_7_Chon72_ELUA_Root"; role = "72-Crawler Sovereign Consensus" }
+)
+[string[]]$NodeLeaves = @()
+foreach ($N in $SevenCircleNodes) {
+    $NHash = "0x" + (Get-StringSha256 -Text ($N | ConvertTo-Json -Compress))
+    $N["node_seal"] = $NHash
+    $NodeLeaves += $NHash
+}
+$SevenCircleMerkleRoot = Get-BinaryMerkleRoot -LeafHashes $NodeLeaves
 
-$ValidatorVotes = @()
-$VoteHashes = @()
+$SevenCircleTopology = [ordered]@{
+    layout            = "2-3-2_HEXAGONAL_SEED_OF_LIFE"
+    top_row           = @("Node_1_Electrons_Compute", "Node_2_Photons_Optics")
+    middle_row        = @("Node_3_Tetrad_Taxonomy", "Node_4_Core_Merkle_Hub", "Node_5_Grid_PLL_Clock")
+    bottom_row        = @("Node_6_13Wk_0.052_Wobble", "Node_7_Chon72_ELUA_Root")
+    cycle_weeks       = 13
+    wobble_band       = $WobbleBand
+    arc_seconds_ref   = 1296000
+    compressed_sec    = 24
+    nodes             = $SevenCircleNodes
+    seven_circle_root = $SevenCircleMerkleRoot
+}
+
+$MaxFaulty = [Math]::Floor(($BftValidators - 1) / 3.0)
+$BftQuorumMet = ($ActiveValidators -ge $BftQuorumThreshold) -and ($ActiveValidators -le $BftValidators)
+if (-not $BftQuorumMet) { throw "BFT QUORUM FAILED: Active=$ActiveValidators < Threshold=$BftQuorumThreshold" }
+[string[]]$BftCommitLeaves = @()
 for ($v = 1; $v -le $BftValidators; $v++) {
-    $IsActive = ($v -le $ActiveValidators)
-    $AngleDeg = [Math]::Round(($v - 1) * (360.0 / $BftValidators), 2)
-    $VoteHash = "0x" + (Get-StringSha256 -Text "VAL_$v|$IsActive|$AngleDeg|$GenesisMintSeal|$KdpRoyaltySeal|$TetradMerkleRoot|$ClockMerkleRoot")
-    $ValidatorVotes += [ordered]@{ validator_id = $v; active = $IsActive; phase_angle_deg = $AngleDeg; vote_seal = $VoteHash }
-    if ($IsActive) { $VoteHashes += $VoteHash }
+$Voted = ($v -le $ActiveValidators)
+$VoteMsg = "VAL_${v}|QUORUM_${BftQuorumThreshold}/${BftValidators}|TETRAD_${TetradMerkleRoot}|7C_${SevenCircleMerkleRoot}|VOTED_${Voted}"
+$BftCommitLeaves += "0x" + (Get-StringSha256 -Text $VoteMsg)
 }
-$BftQuorumRoot = Get-BinaryMerkleRoot -LeafHashes $VoteHashes
-
-$ProbeData = [ordered]@{ enabled = [bool]$EnableLiveProbes; git_head = "SKIPPED"; cpu_load_pct = $null }
+$BftCommitRoot = Get-BinaryMerkleRoot -LeafHashes $BftCommitLeaves
+$CrawlersPerCircle = [Math]::Floor($CrawlerCount / 6.0)
+$CrawlerRegistry = @()
+[string[]]$CrawlerLeaves = @()
+for ($c = 1; $c -le $CrawlerCount; $c++) {
+$CircleIdx = (($c - 1) % 6) + 1
+$ChonDeg = $c * 5
+$CSeal = "0x" + (Get-StringSha256 -Text "CRAWLER_${c}|PETAL_${CircleIdx}|DEG_${ChonDeg}|${TetradMerkleRoot}")
+$CrawlerRegistry += [ordered]@{ crawler_id = $c; petal_circle = $CircleIdx; arc_deg = $ChonDeg; crawler_seal = $CSeal }
+$CrawlerLeaves += $CSeal
+}
+$CrawlerRoot = Get-BinaryMerkleRoot -LeafHashes $CrawlerLeaves
+$LiveProbeResult = [ordered]@{ enabled = [bool]$EnableLiveProbes; status = "SIMULATED_DETERMINISTIC" }
 if ($EnableLiveProbes) {
-    $GitHead = "UNINITIALIZED"; try { $GitHead = (git rev-parse HEAD 2>$null).Trim() } catch {}
-    $CpuPct = $null; try { $CpuPct = (Get-CimInstance Win32_Processor | Measure-Object -Property LoadPercentage -Average).Average } catch {}
-    $ProbeData = [ordered]@{ enabled = $true; git_head = $GitHead; cpu_load_pct = $CpuPct }
+try {
+$Slash = [char]47
+$IpResp = Invoke-RestMethod -Uri "https:${Slash}${Slash}api.ipify.org?format=json" -TimeoutSec 5
+$LiveProbeResult["status"] = "VERIFIED_LIVE"
+$LiveProbeResult["egress_ip_sha256"] = "0x" + (Get-StringSha256 -Text $IpResp.ip)
+} catch {
+$LiveProbeResult["status"] = "PROBE_DEGRADED_FALLBACK"
 }
-
-$DagKeyValues = [ordered]@{
-    "01_upstream_seal"      = $UpstreamSeal
-    "02_genesis_mint_seal"  = $GenesisMintSeal
-    "03_kdp_royalty_seal"   = $KdpRoyaltySeal
-    "04_duality_mode"       = $DualityMode
-    "05_tetrad_merkle_root" = $TetradMerkleRoot
-    "06_clock_merkle_root"  = $ClockMerkleRoot
-    "07_bft_quorum_root"    = $BftQuorumRoot
-    "08_grid_state"         = "$GridState|P_inj=$PowerInjMw"
-    "09_crawler_lattice"    = "CHON_$CrawlerCount"
 }
-$BTreeDag = Build-BTreeMerkleDag -KeyValues $DagKeyValues -Order $BTreeOrder
-
-$MasterCanonical = "$GenesisMintSeal|$KdpRoyaltySeal|$TetradMerkleRoot|$ClockMerkleRoot|$BftQuorumRoot|$($BTreeDag.btree_dag_roothash)"
-$MasterSeal = "0x" + (Get-StringSha256 -Text $MasterCanonical)
-
-$CorePayload = [ordered]@{
-    schema                = "TETRAD_7CIRCLE_GENESIS_KDP_ORACLE_v2.1.0"
-    timestamp_local       = (Get-Date).ToString("yyyy-MM-ddTHH:mm:sszzz")
-    timestamp_utc         = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
-    genesis_mint          = $GenesisMintBlock
-    kdp_royalties         = $KdpRoyaltyLedger
-    duality_mode          = $DualityMode
-    tetrad_merkle_root    = $TetradMerkleRoot
-    tetrad_foundations    = $TetradMatrix
-    grid_inverter_control = [ordered]@{
-        nominal_hz         = $NominalFreqHz
-        measured_hz        = $MeasuredFreqHz
-        freq_deviation_hz  = $FreqDelta
-        df_dt              = $DfDt
-        power_injection_mw = $PowerInjMw
-        grid_state         = $GridState
-        clock_merkle_root  = $ClockMerkleRoot
-        clock_train_24     = $ClockTrain
-    }
-    bft_consensus         = [ordered]@{
-        validators_total  = $BftValidators
-        quorum_threshold  = $BftQuorumThreshold
-        active_validators = $ActiveValidators
-        quorum_met        = $QuorumMet
-        bft_state         = $BftState
-        bft_quorum_root   = $BftQuorumRoot
-        votes             = $ValidatorVotes
-    }
-    live_probes           = $ProbeData
-    btree_merkle_dag      = $BTreeDag
-    master_oracle_seal    = $MasterSeal
+$DagKv = [ordered]@{
+"01_upstream_erc721_seal"    = $UpstreamSeal
+"02_tetrad_merkle_root"     = $TetradMerkleRoot
+"03_clock_train_24_seal"    = $ClockTrainSeal
+"04_seven_circle_root"      = $SevenCircleMerkleRoot
+"05_bft_quorum_commit_root" = $BftCommitRoot
+"06_crawler_72_mesh_root"   = $CrawlerRoot
+"07_duality_mode"           = $DualityMode
+"08_grid_state"             = $GridState
 }
-
-$CorePayload["gzip_archive"] = Compress-Utf8Gzip -Text ($CorePayload | ConvertTo-Json -Depth 8 -Compress)
-$OutFile = Join-Path $OracleRepo "TETRAD_7CIRCLE_SCHEMA_SEAL.json"
-$FinalJson = ($CorePayload | ConvertTo-Json -Depth 8) -replace "`r`n", $LF
-[System.IO.File]::WriteAllText($OutFile, ($FinalJson + $LF), $Utf8NoBom)
-
-Write-Host "MASTER SEAL: $MasterSeal" -ForegroundColor Green
-Write-Host "KDP ROYALTY: `$$KdpTotalRoyaltyAud AUD ($KdpRoyaltySeal)" -ForegroundColor Cyan
-
+$BTreeDag = Build-BTreeMerkleDag -KeyValues $DagKv -Order $BTreeOrder
+$MasterSchemaSeal = $BTreeDag.btree_dag_roothash
+$Payload = [ordered]@{
+schema                  = "TETRAD_7CIRCLE_BFT_BTREE_DAG_v2.0.0"
+timestamp_local         = (Get-Date).ToString("yyyy-MM-ddTHH:mm:sszzz")
+timestamp_utc           = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
+duality_polarity        = [ordered]@{ mode = $DualityMode; sign = $PolaritySign; flipped = [bool]$FlipDuality }
+upstream_erc721_repo    = [ordered]@{ source = $UpstreamSource; seal = $UpstreamSeal }
+tetrad_foundations      = [ordered]@{ quadrants = $TetradMatrix; tetrad_merkle_root = $TetradMerkleRoot }
+grid_inverter_control   = [ordered]@{
+nominal_hz         = $NominalFreqHz
+measured_hz        = $MeasuredFreqHz
+freq_deviation_hz  = $FreqDelta
+wobble_band_hz     = $WobbleBand
+within_wobble_band = $WithinWobbleBand
+grid_state         = $GridState
+df_dt              = $DfDt
+power_injection_mw = $PowerInjMw
+sampling_divisor   = 7200
+clock_train_seal   = $ClockTrainSeal
+clock_train_24     = $ClockTrain
+}
+seven_circle_geometry   = $SevenCircleTopology
+bft_consensus           = [ordered]@{
+validators_total   = $BftValidators
+quorum_threshold   = $BftQuorumThreshold
+active_validators  = $ActiveValidators
+max_byzantine_f    = $MaxFaulty
+quorum_verified    = $BftQuorumMet
+bft_commit_root    = $BftCommitRoot
+}
+crawler_72_mesh         = [ordered]@{
+total_crawlers      = $CrawlerCount
+crawlers_per_petal  = $CrawlersPerCircle
+crawler_merkle_root = $CrawlerRoot
+crawlers            = $CrawlerRegistry
+}
+live_probes             = $LiveProbeResult
+btree_merkle_dag        = $BTreeDag
+tetrad_7circle_seal     = $MasterSchemaSeal
+}
+$OutFile = Join-Path $OracleRepo "TETRAD_7CIRCLE_BFT_DAG_SEAL.json"
+$JsonText = ($Payload | ConvertTo-Json -Depth 10) -replace "
+", $LF
+[System.IO.File]::WriteAllText($OutFile, ($JsonText + $LF), $Utf8NoBom)
+$GzStats = Compress-Utf8Gzip -Text ($JsonText + $LF)
+$GzFile = Join-Path $OracleRepo "TETRAD_7CIRCLE_BFT_DAG_SEAL.json.gz"
+[System.IO.File]::WriteAllBytes($GzFile, [System.Convert]::FromBase64String($GzStats.base64_blob))
+Write-Host "+================================================================================+" -ForegroundColor Green
+Write-Host "|  TETRAD & 7-CIRCLE BFT B-TREE MERKLE DAG (2-3-2) v2.0 :: SEALED                |" -ForegroundColor Green
+Write-Host "+================================================================================+" -ForegroundColor Green
+Write-Host "| Upstream ERC721-  : $UpstreamSource -> $($UpstreamSeal.Substring(0,18))..."
+Write-Host "| Duality Polarity  : $DualityMode"
+Write-Host "| Tetrad Root       : $TetradMerkleRoot"
+Write-Host "| Inverter Droop    : f=$MeasuredFreqHz Hz (df=$FreqDelta Hz) -> P_inj=$PowerInjMw MW [$GridState]"
+Write-Host "| 7-Circle Root     : $SevenCircleMerkleRoot (2-3-2 Seed of Life)"
+Write-Host "| BFT Quorum (8/12) : $BftCommitRoot [VERIFIED ($ActiveValidators/$BftValidators, f_max=$MaxFaulty)]"
+Write-Host "| 72-Crawler Mesh   : $CrawlerRoot ($CrawlersPerCircle crawlers x 6 outer petals)"
+Write-Host "| B-Tree DAG Depth  : $($BTreeDag.tree_depth) levels (Order=$($BTreeDag.btree_order), Keys=$($BTreeDag.total_sorted_keys))"
+Write-Host "| GZip Compression  : $($GzStats.raw_bytes)B -> $($GzStats.compressed_bytes)B ($($GzStats.ratio_pct)% saved) | SHA=$($GzStats.compressed_sha.Substring(0,18))..."
+Write-Host "| MASTER DAG SEAL   : $MasterSchemaSeal" -ForegroundColor Cyan
+Write-Host "+================================================================================+" -ForegroundColor Green
 if ($AutoCommit) {
-    if (-not $QuorumMet) { throw "Refusing AutoCommit: BFT Quorum not met." }
-    git add Invoke-Tetrad7CircleSeal.ps1 TETRAD_7CIRCLE_SCHEMA_SEAL.json
-    git commit -m "feat(oracle-v2.1): seal genesis mint & kdp royalties [$($MasterSeal.Substring(0,14))]"
-    if ($AutoPush) { git push $GitRemote $GitBranch }
+git add Invoke-Tetrad7CircleSeal.ps1 ERC721_REPO_WITNESS.json TETRAD_7CIRCLE_BFT_DAG_SEAL.json TETRAD_7CIRCLE_BFT_DAG_SEAL.json.gz
+git commit -m "feat(tetrad-7circle): v2.0 bind ERC721- witness, BFT quorum & B-Tree DAG seal [$($MasterSchemaSeal.Substring(0,14))]"
+if ($AutoPush) {
+git push $GitRemote $GitBranch
+}
 }

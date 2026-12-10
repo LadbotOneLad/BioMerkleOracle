@@ -1,0 +1,2863 @@
+﻿{
+    "GeneratedUtc":  "2026-12-10T03:20:07.8607093Z",
+    "TargetDir":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "FileCount":  476,
+    "Files":  [
+                  {
+                      "RelativePath":  ".gitattributes",
+                      "SHA256":  "8F864D0A0A5972A6C44963AEFED225BAAEC8243E976AAFB4F9DAFA58DB1C96DD",
+                      "SizeBytes":  101,
+                      "LastWriteUtc":  "2026-12-09T21:09:22.5054541Z"
+                  },
+                  {
+                      "RelativePath":  ".gitignore",
+                      "SHA256":  "73F1FC17E3374F0022E5CA40E611B2E5B407614288DABFF079EADC5CA9FFFDC5",
+                      "SizeBytes":  177,
+                      "LastWriteUtc":  "2026-12-10T01:21:22.8451768Z"
+                  },
+                  {
+                      "RelativePath":  "ACOUSTIC_WUSHU_TELEMETRY.json",
+                      "SHA256":  "E620E47C95D98342E94343A0795D14F9A038406EB6AD1ED7F831FB863AA9C9EC",
+                      "SizeBytes":  4700,
+                      "LastWriteUtc":  "2026-12-08T12:25:08.2096530Z"
+                  },
+                  {
+                      "RelativePath":  "AiAgency101_IntegratedMatrix.log",
+                      "SHA256":  "5D2C57D4F68CDDC8C33AC6C38D9B0C8CDDBC9481DD67C6995622D1141B9520DB",
+                      "SizeBytes":  247,
+                      "LastWriteUtc":  "2026-12-08T14:06:38.0103774Z"
+                  },
+                  {
+                      "RelativePath":  "AiAgency101_Supreme_Presence.json",
+                      "SHA256":  "48801A553736260007464B0F685B25EEDE035D0256EA830F60476D6D1AA18017",
+                      "SizeBytes":  2341,
+                      "LastWriteUtc":  "2026-12-08T11:57:41.1885906Z"
+                  },
+                  {
+                      "RelativePath":  "AiAgency101_Supreme_Presence.log",
+                      "SHA256":  "580D7C8F06172E64DEDF838A9B28034F8DE8E037CE3ED9728F56D8CB4F24E77B",
+                      "SizeBytes":  638,
+                      "LastWriteUtc":  "2026-12-08T11:57:41.1885906Z"
+                  },
+                  {
+                      "RelativePath":  "asset_tracker.py",
+                      "SHA256":  "89BA7A29D960FB2B8E106295380DA8D346FC687FC4F1990B42F9BE0485D806BA",
+                      "SizeBytes":  1524,
+                      "LastWriteUtc":  "2026-12-08T13:59:10.4272952Z"
+                  },
+                  {
+                      "RelativePath":  "ATO_TAX_COMPLIANCE_LEDGER.csv",
+                      "SHA256":  "E17C04ABE9F11F855AED9986CCA3C10DE668D6D074AE446F47F500B5B315B616",
+                      "SizeBytes":  1076,
+                      "LastWriteUtc":  "2026-12-08T13:31:12.2836398Z"
+                  },
+                  {
+                      "RelativePath":  "ATO_TAX_COMPLIANCE_LEDGER.json",
+                      "SHA256":  "6546D6346FB3B451F903A3AC8C5DE06314C56A783DC835408CD55C961561D426",
+                      "SizeBytes":  3754,
+                      "LastWriteUtc":  "2026-12-08T13:31:12.3148356Z"
+                  },
+                  {
+                      "RelativePath":  "BFT_GIT_ORACLE_STATE.json",
+                      "SHA256":  "2A304CC3204C00AFC36279CDDD6B6EF3A20D8F3B845C295A23C4244EB3D7B484",
+                      "SizeBytes":  659,
+                      "LastWriteUtc":  "2026-12-10T03:14:55.6569320Z"
+                  },
+                  {
+                      "RelativePath":  "BIOMECHANICS_RESEARCH_SEAL.json",
+                      "SHA256":  "AC0B204FB3366B5209D9DBE2397BAF32C968172180ED104F1851C3584C732EF7",
+                      "SizeBytes":  1311,
+                      "LastWriteUtc":  "2026-12-08T15:44:47.8647583Z"
+                  },
+                  {
+                      "RelativePath":  "BioMerkleGenesisNFT.sol",
+                      "SHA256":  "15CC6221E44F109727E9C5C5A848F265EE1D9AB68DD787C6C3863202CF684371",
+                      "SizeBytes":  2355,
+                      "LastWriteUtc":  "2026-12-08T08:57:28.1024003Z"
+                  },
+                  {
+                      "RelativePath":  "BioMerkleGenesisRoot.sol",
+                      "SHA256":  "8DEB2160D883210507FBF096630258E0B242742D1B632AE99720661FEFAD616C",
+                      "SizeBytes":  2166,
+                      "LastWriteUtc":  "2026-12-08T09:01:26.7047047Z"
+                  },
+                  {
+                      "RelativePath":  "BioMerkleOracle_Cockpit.html",
+                      "SHA256":  "747A60E56BCEA9BCFD00156C5265E1BACE12AEDBAEB5D8076406AD76C4847E27",
+                      "SizeBytes":  16239,
+                      "LastWriteUtc":  "2026-12-08T15:44:55.9210373Z"
+                  },
+                  {
+                      "RelativePath":  "BioMerkle_Resonance_Game.html",
+                      "SHA256":  "886B3EC2452D29CAC9E616F0C9260421FC63395AEED532B97A7CA0B31A5A1E3A",
+                      "SizeBytes":  5000,
+                      "LastWriteUtc":  "2026-12-08T15:33:18.5074004Z"
+                  },
+                  {
+                      "RelativePath":  "Check-AiAgencyWallets.ps1",
+                      "SHA256":  "8C0C4F0ED7439D1EA9BA93D6CBF43B282556DC83B4DF28991FDA74709FCB31AE",
+                      "SizeBytes":  4739,
+                      "LastWriteUtc":  "2026-12-09T18:53:00.3649301Z"
+                  },
+                  {
+                      "RelativePath":  "Check-OnChainBalance.ps1",
+                      "SHA256":  "DC2106D367CD5219F199C6467F55CF017C63D09087CF944BAFBF5F9575B12418",
+                      "SizeBytes":  4430,
+                      "LastWriteUtc":  "2026-12-09T18:49:40.0029077Z"
+                  },
+                  {
+                      "RelativePath":  "Chon72_Roothash_Seal.json",
+                      "SHA256":  "ACA1A8EB7888F215A7F426870E3C1C3A46DC43716C1ADF14CBACF6147BE958FE",
+                      "SizeBytes":  35254,
+                      "LastWriteUtc":  "2026-12-08T08:44:08.8379340Z"
+                  },
+                  {
+                      "RelativePath":  "COM5_TELEMETRY_CHAIN.jsonl",
+                      "SHA256":  "E622B7B8C4DDE3B7469F2FFFB12BAEB2D0F8A9489AC3FAB0BA2D89970EAB73DF",
+                      "SizeBytes":  48044,
+                      "LastWriteUtc":  "2026-12-10T01:32:11.0513702Z"
+                  },
+                  {
+                      "RelativePath":  "COOWNER_ERC721_TRUTH_BRIDGE.json",
+                      "SHA256":  "1D7B6B4ED09805BD9593FF2E64B6867F5AAAEF6DDFEFF2D22AA7B8997BA2CAA6",
+                      "SizeBytes":  2786,
+                      "LastWriteUtc":  "2026-12-08T14:01:04.5708013Z"
+                  },
+                  {
+                      "RelativePath":  "DIMENSIONLESS_FLOW_STATE.json",
+                      "SHA256":  "C2ACE3DB089DEB82B5E85FFA6E09554F7E1D48205B801D1E1E5423498A7C7C0C",
+                      "SizeBytes":  558,
+                      "LastWriteUtc":  "2026-12-08T11:09:30.1946597Z"
+                  },
+                  {
+                      "RelativePath":  "DOMAIN_PORTFOLIO_AUDIT.json",
+                      "SHA256":  "895CCE565F6F41EDFD0C23F1F2322694FDF66B120CA38AB6BD2C870BF76E2DAB",
+                      "SizeBytes":  5544,
+                      "LastWriteUtc":  "2026-12-10T01:27:09.5177902Z"
+                  },
+                  {
+                      "RelativePath":  "DOMAIN_PORTFOLIO_MERKLE_SEAL.json",
+                      "SHA256":  "50B7F0282F1365C67BC7384D6419D0D2D52C5D1F6FBDAC315A9C075978A9EAA7",
+                      "SizeBytes":  5846,
+                      "LastWriteUtc":  "2026-12-10T01:25:57.4942913Z"
+                  },
+                  {
+                      "RelativePath":  "DREAMTIME_JULIA_ASCII_NFT.json",
+                      "SHA256":  "C61C290790358D0A8B7B5D26005619F8D934A958EA5B574E63E9811A2734EE6F",
+                      "SizeBytes":  5154,
+                      "LastWriteUtc":  "2026-12-08T12:07:08.2807197Z"
+                  },
+                  {
+                      "RelativePath":  "ECOSYSTEM_ALIGNED_CHAIN.jsonl",
+                      "SHA256":  "42EC9351824B0E2A0D6A2C9653E97C3A14FA27491541D9725A101538D27F6E5C",
+                      "SizeBytes":  173073,
+                      "LastWriteUtc":  "2026-12-10T02:17:49.5142874Z"
+                  },
+                  {
+                      "RelativePath":  "EHF_INTEGRATION_GUIDE.md",
+                      "SHA256":  "CEB830FC42295DD2A963FD69F4CB5DADAAF61DD23364A2E92974C2035D6DFC84",
+                      "SizeBytes":  3197,
+                      "LastWriteUtc":  "2026-12-08T10:52:57.8027188Z"
+                  },
+                  {
+                      "RelativePath":  "EHF_TRON_ALIGNMENT_STATE.json",
+                      "SHA256":  "2436F905226B7CD77C172F07CB4DCC9D19A46D102BD53BE693E6B253D56EEEA7",
+                      "SizeBytes":  1720,
+                      "LastWriteUtc":  "2026-12-08T10:54:00.8845559Z"
+                  },
+                  {
+                      "RelativePath":  "ENERGY_EQUIVALENCE_SEAL.json",
+                      "SHA256":  "428FA96C8D0B0E4BFDCC3A10D551ADE4E63D4D11492B7663B0BFBF7E776D7D9D",
+                      "SizeBytes":  1990,
+                      "LastWriteUtc":  "2026-12-08T14:11:40.4720237Z"
+                  },
+                  {
+                      "RelativePath":  "ERC721_REPO_WITNESS.json",
+                      "SHA256":  "7E29E3C68B5E368BE0A53CB25DC5D4C3A74C4EF9731198832A0871B272550B42",
+                      "SizeBytes":  301,
+                      "LastWriteUtc":  "2026-12-09T04:50:37.7939795Z"
+                  },
+                  {
+                      "RelativePath":  "EvmStateProof.json",
+                      "SHA256":  "5312C5E0CF43FAFC9BA254E1CF239E2ADDBADBE95414634BEB890367D542451A",
+                      "SizeBytes":  926,
+                      "LastWriteUtc":  "2026-12-08T08:55:15.6806151Z"
+                  },
+                  {
+                      "RelativePath":  "FRACTAL_COLLATZ_NETWORK_20261209_184108Z.json",
+                      "SHA256":  "C676C54459E19A2223FD9AB899B00B8EA3813832A920AAC463782199A50B157D",
+                      "SizeBytes":  7711,
+                      "LastWriteUtc":  "2026-12-09T18:41:08.0794140Z"
+                  },
+                  {
+                      "RelativePath":  "GENESIS_MINT_ROOTHASH.json",
+                      "SHA256":  "5549F6B9736E1EC2297D0C3CD6E193254ECA2368D1C6E5D29AB1574FEC754D7C",
+                      "SizeBytes":  1366,
+                      "LastWriteUtc":  "2026-12-08T09:01:26.7047047Z"
+                  },
+                  {
+                      "RelativePath":  "HYDRO_DAM_HAMSTER_VORTEX_SEAL.json",
+                      "SHA256":  "6167D164FEEFDCDD53358867D332A51EA32C8B775608DC0C4D58A24EC1A63296",
+                      "SizeBytes":  9382,
+                      "LastWriteUtc":  "2026-12-08T13:22:35.5332984Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-17SatXyoPixelWitness.ps1",
+                      "SHA256":  "72D168580F16A3385BF1349A53BF0A16859AAB1363BAE4DA2F7BB3A69F1A0DF1",
+                      "SizeBytes":  5927,
+                      "LastWriteUtc":  "2026-12-08T09:00:00.9600397Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-247CircadianBftMagneticOracle.ps1",
+                      "SHA256":  "83C45B621B1EFC016019B91C661B4B65AB19109EB7BBAEB9B63631DA3D51D4A0",
+                      "SizeBytes":  9272,
+                      "LastWriteUtc":  "2026-12-08T09:37:19.4234965Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-72QiDueLymphSeal.ps1",
+                      "SHA256":  "6919FFC44C2B3C806E9D2CEBE7CFBE643134017783F67F341FA43A50CE1F7CEF",
+                      "SizeBytes":  15045,
+                      "LastWriteUtc":  "2026-12-08T09:23:03.2974507Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-AcousticTelemetryMatrix.ps1",
+                      "SHA256":  "BEA49F9055F81554E93B342C19F40C2DE2DEF70A1F0B75B147ED65E5EAFDA5D3",
+                      "SizeBytes":  11495,
+                      "LastWriteUtc":  "2026-12-08T12:27:36.5560376Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-AtoTaxComplianceLedger.ps1",
+                      "SHA256":  "66F547370072D1E2B947772DB6DAC51198EB288BA03A7E2C21220D2AA193321E",
+                      "SizeBytes":  8847,
+                      "LastWriteUtc":  "2026-12-08T13:31:11.7667081Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-BioMechanicsResearchCrawler.ps1",
+                      "SHA256":  "9226BAD68A3B48DF051FBF11B67CB955F1A26ABA95FF99FB73464067CCE9DF1E",
+                      "SizeBytes":  4192,
+                      "LastWriteUtc":  "2026-12-08T15:43:38.4303275Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-BioMerkleInventory.ps1",
+                      "SHA256":  "60304E4E00A4B4CA0DD4B74F69DB9C32D8FC0272BF59FA8108957B38FC97C8FC",
+                      "SizeBytes":  2726,
+                      "LastWriteUtc":  "2026-12-10T03:19:32.5166847Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-BioMerkleMonolith.ps1",
+                      "SHA256":  "1A65482FCA10BD2B8EEA3FB833E6033F827DFCB929839192A1712A30BCDE13DC",
+                      "SizeBytes":  22707,
+                      "LastWriteUtc":  "2026-12-09T17:57:21.7855117Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-BioMerkleSync.ps1",
+                      "SHA256":  "052E316D68F6B92FC9606F057237A299E53BF5BD6BF0CA6AF00F129EB6EC0FFF",
+                      "SizeBytes":  2972,
+                      "LastWriteUtc":  "2026-12-10T03:20:05.2752560Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-BlackHoleCrawlerCockpit.ps1",
+                      "SHA256":  "10DEA50689327CB86B43AD6A49C50B137DFE78D2B3A0A98A1987937175EE13D6",
+                      "SizeBytes":  15260,
+                      "LastWriteUtc":  "2026-12-09T18:41:10.9644135Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-Chon72EluaEntitySeal.ps1",
+                      "SHA256":  "CD0CD4256D8A50CF3ED8570CB5135DFAB5B244E22BD7EA3CB870224A0BBF73B3",
+                      "SizeBytes":  8940,
+                      "LastWriteUtc":  "2026-12-08T10:48:44.2888009Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-CircadianTrinityGenesis.ps1",
+                      "SHA256":  "E023F3E17E0E4355BC015D327E6EA26B156153BEC22A8A21FEC5595D7607DEDA",
+                      "SizeBytes":  12865,
+                      "LastWriteUtc":  "2026-12-09T18:32:32.3138865Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-CoOwnerErc721TruthBridge.ps1",
+                      "SHA256":  "EDE308D5DCF8C9923862DFEFEB00EF3EBD5D3ECD66F187E846BB606931618793",
+                      "SizeBytes":  6713,
+                      "LastWriteUtc":  "2026-12-08T14:01:04.1019122Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-DreamtimeJuliaNftSeal.ps1",
+                      "SHA256":  "11870DA3A724C3B187EE76D434B06F0F7BE888CBE996FA5A016EC9C74420C951",
+                      "SizeBytes":  11800,
+                      "LastWriteUtc":  "2026-12-08T12:07:06.7956093Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-EhfMainnetBroadcast.ps1",
+                      "SHA256":  "238D729B1E25B75446A7DA37C8016C37F6B7C0573DEAC51EDC9BCAC9C8AD18B7",
+                      "SizeBytes":  8476,
+                      "LastWriteUtc":  "2026-12-08T12:41:44.5846027Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-EhfTronAlignmentOracle.ps1",
+                      "SHA256":  "DA6DB04BD4E9886CE06BEC2A6738CE195554454832CA7E26F95DF50CA64DC6F1",
+                      "SizeBytes":  6445,
+                      "LastWriteUtc":  "2026-12-08T10:54:00.7595478Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-EvmMerkleStateEngine.ps1",
+                      "SHA256":  "7DA91F5AAF50A1ECE95932BCF8D34889CF59225C3598B094B56A242B8FCA044E",
+                      "SizeBytes":  7028,
+                      "LastWriteUtc":  "2026-12-08T08:55:15.1649951Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-FlowMainnetDeploy.ps1",
+                      "SHA256":  "ED7720273FA3AEA98D427317764BFD0A3042FDD8281C34ED0B6BE80047051DE9",
+                      "SizeBytes":  7236,
+                      "LastWriteUtc":  "2026-12-08T13:00:53.5410427Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-FractalCollatzCockpit.ps1",
+                      "SHA256":  "AECCCE542C9F3B6C037C10132A939F6E7570E79E5A4C98E0FF3CAFEB024E48E9",
+                      "SizeBytes":  13856,
+                      "LastWriteUtc":  "2026-12-09T18:19:31.8719189Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-GenesisRootMintSeal.ps1",
+                      "SHA256":  "96FAC5B18886E90F03AFE99423A7CE9929ED43E1CF35035C6082DB91CA792E01",
+                      "SizeBytes":  11871,
+                      "LastWriteUtc":  "2026-12-08T09:02:15.4182816Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-GitDagBTreeOracle.ps1",
+                      "SHA256":  "64CF2D49AAB16CC2857DFA8681A1DBEE6A507877866DB701558CCDBFF1A4528C",
+                      "SizeBytes":  10622,
+                      "LastWriteUtc":  "2026-12-08T08:17:43.1918019Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-HexadecadTop3MerkleSeal.ps1",
+                      "SHA256":  "05FE3B930F9B65051021F4D0B218E8BF9323B4CDF41315A5DE79E86025505DF6",
+                      "SizeBytes":  5952,
+                      "LastWriteUtc":  "2026-12-08T10:20:19.0453175Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-Icosakaitriad23TenetSeal.ps1",
+                      "SHA256":  "B01FAC029FB9A400D9B03FD1E7D0D89204302B492B61A4FECA36F98E56625D9A",
+                      "SizeBytes":  8164,
+                      "LastWriteUtc":  "2026-12-08T10:21:44.9338688Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-KuramotoBlackHoleCockpit.ps1",
+                      "SHA256":  "7BD8680316FBB43374E60BF01E65A4D19DDE0E86404E13A7C2C16120C667009A",
+                      "SizeBytes":  16068,
+                      "LastWriteUtc":  "2026-12-09T18:44:18.3973919Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-LiquidityBlackHoleCockpit.ps1",
+                      "SHA256":  "A746BAC4AA624768B9AE6406A6273B627F0C0D2AD2FAA1E61297C4773977404F",
+                      "SizeBytes":  18469,
+                      "LastWriteUtc":  "2026-12-09T18:46:42.6026200Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-MandelbrotMotionSensorNft.ps1",
+                      "SHA256":  "5E8599DE7B6976CF9CE55AFF90FA4E8E8A112D87420D769CBB991A3187150020",
+                      "SizeBytes":  6413,
+                      "LastWriteUtc":  "2026-12-08T09:33:11.9944542Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-MandelbrotTrinityGenesis.ps1",
+                      "SHA256":  "B62B58CD1F4211844B4EDE6AD2183891E1A5BF94356F18164D7C17FA479B6C7B",
+                      "SizeBytes":  12003,
+                      "LastWriteUtc":  "2026-12-09T18:08:01.2975593Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-MasterGenesisMintPush.ps1",
+                      "SHA256":  "44E4C4A55C47C6015993ED602ECF97D03850F88C75EE457E3BC98D2ECCA381FA",
+                      "SizeBytes":  7214,
+                      "LastWriteUtc":  "2026-12-08T13:11:45.4750425Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-MasterMerkleDagSeal.ps1",
+                      "SHA256":  "172F90A0195481AE66F8279CC2B554DFD30071DD14847457073E5EDBB60A25DF",
+                      "SizeBytes":  5242,
+                      "LastWriteUtc":  "2026-12-08T09:56:37.6187673Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-NativeSpectrumFlowCore.ps1",
+                      "SHA256":  "6C7D09ABB129CCB3DD80381694D8839F053EE83801920DA63F0B991C145329BC",
+                      "SizeBytes":  11769,
+                      "LastWriteUtc":  "2026-12-08T14:07:51.4104589Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-Pentacontatetrad54RobdoeSeal.ps1",
+                      "SHA256":  "1D0BF36EFA1E05218DD5E37FE54A20CE217B8339CE0BA5500D15F810D5A103C0",
+                      "SizeBytes":  6813,
+                      "LastWriteUtc":  "2026-12-08T10:43:05.7172083Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-PieQuartz86400Seal.ps1",
+                      "SHA256":  "AD7E794F0457030E20A1235B8B90CEB68EF5A8600E38E00A7E74A6F33BE0F0FA",
+                      "SizeBytes":  6899,
+                      "LastWriteUtc":  "2026-12-08T12:19:53.2133239Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-PureMathMerkleVerifier.ps1",
+                      "SHA256":  "CD69B79CCB2BE072F7623F958EC09DC028254C1EDDBAEFA4C72F39F86B5B043C",
+                      "SizeBytes":  4760,
+                      "LastWriteUtc":  "2026-12-09T18:24:55.3231550Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-QiGongChannelIrrigation.ps1",
+                      "SHA256":  "BA81BB4FB2824C24E97E0F0321E7ACBFF7DA3A6ED3719D93487D4F455F501897",
+                      "SizeBytes":  9313,
+                      "LastWriteUtc":  "2026-12-08T12:17:01.7793286Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-RealEvmJuliaSigner.ps1",
+                      "SHA256":  "192503935A668B3CF06F3747A6B5EC739DE44E71CD5B0078864A7EE7C31FD89B",
+                      "SizeBytes":  8453,
+                      "LastWriteUtc":  "2026-12-09T18:35:49.4169201Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-RecursiveGitFsckMerkle.ps1",
+                      "SHA256":  "6B0304355DE36699D43CB43E4C4B74DBBE30D3485CF16960920484AB72319AB1",
+                      "SizeBytes":  5777,
+                      "LastWriteUtc":  "2026-12-08T09:57:59.0203565Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-RobDoeNetMesh.ps1",
+                      "SHA256":  "DE85F106897BBCD21880E83657FCF8F50AD95C2B665BF87D8B22AF565C52AAF9",
+                      "SizeBytes":  8298,
+                      "LastWriteUtc":  "2026-12-08T13:46:08.6857884Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-SelfSufficientBftGitMachine.ps1",
+                      "SHA256":  "64DF83AEFDB0D43E5723D9A1872E802A6318CF44ACDAA71D6D24F712133CC01B",
+                      "SizeBytes":  4239,
+                      "LastWriteUtc":  "2026-12-08T12:39:32.9951092Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-SupremePresenceGuard.ps1",
+                      "SHA256":  "F457028577CEFB2E2083CDA1690C2C6B45862DD1EBABD81B30809E4137591D13",
+                      "SizeBytes":  14016,
+                      "LastWriteUtc":  "2026-12-08T11:57:37.3135032Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-Tetracontatetrad44MerkleSeal.ps1",
+                      "SHA256":  "4F78B89F988A0188E19958E72AED35FDAAD83B6BA28E6C5B5A3725CDC4D0C2D2",
+                      "SizeBytes":  6603,
+                      "LastWriteUtc":  "2026-12-08T10:41:35.9911050Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-Tetrad7CircleSeal.ps1",
+                      "SHA256":  "766A6CC189475E1A96F0B52750051B232DAD7D434D1DC65EAAD64C558135643B",
+                      "SizeBytes":  15662,
+                      "LastWriteUtc":  "2026-12-09T04:52:50.5733604Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-Triacontahexad36GordonSeal.ps1",
+                      "SHA256":  "79961EE5B02977ECAB89BC65EEB9AC59A3249947EAC5058643ED5F96AC6288A5",
+                      "SizeBytes":  6999,
+                      "LastWriteUtc":  "2026-12-08T10:38:13.1604820Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-TridecadEluaMeshSeal.ps1",
+                      "SHA256":  "4C0889A0FB2F08DBDB5A9899649210FCA179503F43B2D2E9FFD3AB88CED20209",
+                      "SizeBytes":  5255,
+                      "LastWriteUtc":  "2026-12-08T10:17:26.4710568Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-TrinityMerkleDagWitness.ps1",
+                      "SHA256":  "3C0688DABDDEA0C3E7F6B966F702CA39921A6576CEFA75D91DBC9A3F9856D6D1",
+                      "SizeBytes":  7849,
+                      "LastWriteUtc":  "2026-12-08T12:00:43.1528849Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-VoiceHydroDamVortex.ps1",
+                      "SHA256":  "BE3C270490CC778EAEF3B89210ABF2C54B2F436C86B2C6B34090E87F7E55FA90",
+                      "SizeBytes":  12240,
+                      "LastWriteUtc":  "2026-12-08T13:22:13.0157974Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-VpnDnsIpfsWushuObfuscationSeal.ps1",
+                      "SHA256":  "DAC061A8A3F8AC2FC3FF34289AF6924CAC88CAB394BE4F391A4E2B31E30E582C",
+                      "SizeBytes":  7462,
+                      "LastWriteUtc":  "2026-12-08T11:04:51.9486695Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-WushuDelta020GhzZMachSeal.ps1",
+                      "SHA256":  "55E7C286F486422F5F36009DA568826BA6FBB79A7EBBA6BBEF021B096F317A96",
+                      "SizeBytes":  5149,
+                      "LastWriteUtc":  "2026-12-08T10:51:13.8950877Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-ZhaTronGridSeal.ps1",
+                      "SHA256":  "BD4520651E341969339DE10A399B6476468FC3602CD4BB53DC111A7493132E6D",
+                      "SizeBytes":  6437,
+                      "LastWriteUtc":  "2026-12-08T10:55:36.9229975Z"
+                  },
+                  {
+                      "RelativePath":  "Invoke-ZhaUnifiedSouthernHemisphereSeal.ps1",
+                      "SHA256":  "5B08AD71B0B0E81F947C7300A80A807A71F933235D37B7689D88A8764CD12FDC",
+                      "SizeBytes":  7165,
+                      "LastWriteUtc":  "2026-12-08T11:00:38.0690823Z"
+                  },
+                  {
+                      "RelativePath":  "JARVIS_NEXUS_FUSION_SEAL.json",
+                      "SHA256":  "61D4BC22BD095A38E526E293B59F3C02221517F774120612AE852028629F218A",
+                      "SizeBytes":  425,
+                      "LastWriteUtc":  "2026-12-08T14:12:32.0287877Z"
+                  },
+                  {
+                      "RelativePath":  "LICENSE-APACHE",
+                      "SHA256":  "BA4BB6FC7BEF431B447D1ECFE73935907DF7EF442A6A46CC68937E16C8F56252",
+                      "SizeBytes":  11078,
+                      "LastWriteUtc":  "2026-12-08T09:08:56.3735570Z"
+                  },
+                  {
+                      "RelativePath":  "LICENSE-MIT",
+                      "SHA256":  "B2E3C66E8DB4F45F92CF3D2FD0606FDA69ABB5DDEFC19E9B68A809015CE5249A",
+                      "SizeBytes":  1085,
+                      "LastWriteUtc":  "2026-12-08T08:48:41.3448481Z"
+                  },
+                  {
+                      "RelativePath":  "LIVE_DOMAIN_CIRCULATION.json",
+                      "SHA256":  "C0DCE57672B2D50228F47892E3D230B4D2B222D564B0D3B6996AFB4C92DB2C90",
+                      "SizeBytes":  678,
+                      "LastWriteUtc":  "2026-12-10T01:31:24.0686181Z"
+                  },
+                  {
+                      "RelativePath":  "LIVE_LIQUIDITY_HYPER_SEAL.json",
+                      "SHA256":  "030CE9E515E81DBFEA2DB4D53F1AEECC62450AAB3050DB686084415CE175E4D2",
+                      "SizeBytes":  1971,
+                      "LastWriteUtc":  "2026-12-08T12:43:09.7473553Z"
+                  },
+                  {
+                      "RelativePath":  "live_liquidity_state.json",
+                      "SHA256":  "A4A3A9928DB9F83969C188AB8C7EEA31955E74751754E134E26739BBF5F6D2E0",
+                      "SizeBytes":  1067,
+                      "LastWriteUtc":  "2026-12-08T13:59:10.6184526Z"
+                  },
+                  {
+                      "RelativePath":  "LUCY_COM6_RESONANCE_SEAL.json",
+                      "SHA256":  "9AFB09D758A946B299F74FE1C5ADCBF3D3A0B81DA0428AD125D533A89FA6539A",
+                      "SizeBytes":  609,
+                      "LastWriteUtc":  "2026-12-09T04:56:51.0085090Z"
+                  },
+                  {
+                      "RelativePath":  "MAGNETIC_247_BFT_ORACLE.json",
+                      "SHA256":  "9BB79FE4A22920DBE0380358D86004765A88C785E76A4C9E27ECF6E305BE3BDE",
+                      "SizeBytes":  2659,
+                      "LastWriteUtc":  "2026-12-08T09:37:19.7515034Z"
+                  },
+                  {
+                      "RelativePath":  "mandelbrot_merkle_root.json",
+                      "SHA256":  "4E280D46016E73FD9224712834F5E348296302407C8395B5CE1E80A6AC3F7983",
+                      "SizeBytes":  212,
+                      "LastWriteUtc":  "2026-12-08T08:23:16.8889717Z"
+                  },
+                  {
+                      "RelativePath":  "MANDELBROT_MOTION_SENSOR_NFT.json",
+                      "SHA256":  "3FC73BE3E82AF0B6B7C163EAF0ADA15B0C5D2AA25D651FA9390B2B6397ACA115",
+                      "SizeBytes":  44903,
+                      "LastWriteUtc":  "2026-12-08T09:33:16.5656022Z"
+                  },
+                  {
+                      "RelativePath":  "MASTER_GENESIS_MINT_WITNESS.json",
+                      "SHA256":  "396FD03B1458CEF68B35EFB969D890C537BCA32201CEEF5DA5167DEE2D3DD936",
+                      "SizeBytes":  2582,
+                      "LastWriteUtc":  "2026-12-08T13:11:46.1940914Z"
+                  },
+                  {
+                      "RelativePath":  "MASTER_MERKLE_DAG_ROOTHASH.json",
+                      "SHA256":  "02CFD1A29CA866A53314943A3F85B6777633081DEAD0E442681BD3A7DEF6B9B5",
+                      "SizeBytes":  95406,
+                      "LastWriteUtc":  "2026-12-08T09:56:51.1861467Z"
+                  },
+                  {
+                      "RelativePath":  "MATH_MERKLE_VERIFICATION_773eba63a206.json",
+                      "SHA256":  "3792E5DC61AAE123D49533BD90A4F3F989E0E79B98E4F515BD20270521307D06",
+                      "SizeBytes":  35555,
+                      "LastWriteUtc":  "2026-12-09T18:24:56.1879566Z"
+                  },
+                  {
+                      "RelativePath":  "MIRABELLA_52_CRAWLER_COGNITION.json",
+                      "SHA256":  "BAF74FC043ABC3B51DCCDF334B8176A916305A86FB87B96446F71D29FC5F2AFD",
+                      "SizeBytes":  28976,
+                      "LastWriteUtc":  "2026-12-08T12:30:25.4267770Z"
+                  },
+                  {
+                      "RelativePath":  "NATIVE_SPECTRUM_FLOW_SEAL.json",
+                      "SHA256":  "82A5ADBF38FD5984B9FC8C5C42C85B096A81A2F6A13B1D01C2DA17E5758C721B",
+                      "SizeBytes":  1144,
+                      "LastWriteUtc":  "2026-12-08T14:06:37.9934484Z"
+                  },
+                  {
+                      "RelativePath":  "New-Licenses.ps1",
+                      "SHA256":  "CADC3F370339B83A6026F23DCA84D435F8C39437DDC40D4B62E81B3FFE6212AB",
+                      "SizeBytes":  1606,
+                      "LastWriteUtc":  "2026-12-08T08:51:43.6698688Z"
+                  },
+                  {
+                      "RelativePath":  "ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185038Z.json",
+                      "SHA256":  "F9E0C2E4C81E534F426B0A11090A1595ED58399B6EF1CFAB0C793B5F99BF3D75",
+                      "SizeBytes":  228268,
+                      "LastWriteUtc":  "2026-12-09T18:50:38.3480715Z"
+                  },
+                  {
+                      "RelativePath":  "ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185049Z.json",
+                      "SHA256":  "B6F4DD5FA056BFD0AA2BD4298B60CFC2E38D7F1428A9E1CE272F03B66AFED384",
+                      "SizeBytes":  228268,
+                      "LastWriteUtc":  "2026-12-09T18:50:49.0955526Z"
+                  },
+                  {
+                      "RelativePath":  "ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185135Z.json",
+                      "SHA256":  "CF6697ED5B407731C668D624ED232E8F2CD8006DC3BDFD6528DF18CEAD4067FE",
+                      "SizeBytes":  228268,
+                      "LastWriteUtc":  "2026-12-09T18:51:35.7561186Z"
+                  },
+                  {
+                      "RelativePath":  "ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185335Z.json",
+                      "SHA256":  "7020DFB965FF1EF61BC8E8BBDE60A817381CBF5F2C4CA7C040E8C99FC32E97C7",
+                      "SizeBytes":  1769,
+                      "LastWriteUtc":  "2026-12-09T18:53:35.4311803Z"
+                  },
+                  {
+                      "RelativePath":  "PIEQUARTZ_86400_ROTATIONAL_SEAL.json",
+                      "SHA256":  "DD3A623F882EE51A2729BD0C1802601D50C955C0F9546302026F72722D739075",
+                      "SizeBytes":  794,
+                      "LastWriteUtc":  "2026-12-08T12:19:59.9778133Z"
+                  },
+                  {
+                      "RelativePath":  "PRESENCE_WORKSPACE_AUDIT.json",
+                      "SHA256":  "246C887940C39218A6EF3751B11003A972467AE0FE53274035EC2E80D762A1CF",
+                      "SizeBytes":  522,
+                      "LastWriteUtc":  "2026-12-10T01:14:14.7979771Z"
+                  },
+                  {
+                      "RelativePath":  "QIDUE_72_LYMPH_SEAL.json",
+                      "SHA256":  "51FD7CA8D7CD1E70167E5483E1D3467D3E42BAB8C3E88C1018FC5A2D75C55C46",
+                      "SizeBytes":  40648,
+                      "LastWriteUtc":  "2026-12-08T09:23:03.6411980Z"
+                  },
+                  {
+                      "RelativePath":  "QIGONG_PELVIC_IRRIGATION_SEAL.json",
+                      "SHA256":  "649B7B4E9A71FBB6F016C3C3C074D0588BC7EE1704067C9EBE9AC51770D48D99",
+                      "SizeBytes":  2143,
+                      "LastWriteUtc":  "2026-12-08T12:17:51.3753399Z"
+                  },
+                  {
+                      "RelativePath":  "query_hours_08_to_16.csv",
+                      "SHA256":  "C66637E4C764AE77BB8B343D20FF7CAD72F3C5CE652C0BA286086D01583A1EC0",
+                      "SizeBytes":  790,
+                      "LastWriteUtc":  "2026-12-08T08:21:26.0531267Z"
+                  },
+                  {
+                      "RelativePath":  "RECURSIVE_GIT_FSCK_PROOF.json",
+                      "SHA256":  "246016CD9EE028871F3C2638995E38640CC715D97AA144478A02BBC055019C93",
+                      "SizeBytes":  978,
+                      "LastWriteUtc":  "2026-12-08T09:58:03.1943888Z"
+                  },
+                  {
+                      "RelativePath":  "RobDoe-MasterCli.ps1",
+                      "SHA256":  "7DC47536C3A4247DEE4E76C1DCE0480904CB6156F3D1F36A712D9DEAA97D7659",
+                      "SizeBytes":  3770,
+                      "LastWriteUtc":  "2026-12-08T15:44:55.9054208Z"
+                  },
+                  {
+                      "RelativePath":  "ROBDOENET_LIVE_PROBE.json",
+                      "SHA256":  "41D46F2507D86AEF190FB9E591B831C5D2EAE4D323D01AEB907ACC1248F6D980",
+                      "SizeBytes":  608,
+                      "LastWriteUtc":  "2026-12-08T15:30:17.1245875Z"
+                  },
+                  {
+                      "RelativePath":  "ROBDOENET_TOPOLOGY_SEAL.json",
+                      "SHA256":  "9DF766E99CD2FE9BAFE11B5E7783C26BF57831060CEC84DE5D16122FEE567CE3",
+                      "SizeBytes":  5322,
+                      "LastWriteUtc":  "2026-12-08T13:46:09.3110017Z"
+                  },
+                  {
+                      "RelativePath":  "ROOT_AUTHORITY_BRIDGE.json",
+                      "SHA256":  "966364DB98F081EC18A1FA89E78699F30675DDD59E6C65E0F6CF0BC5AA725EC4",
+                      "SizeBytes":  658,
+                      "LastWriteUtc":  "2026-12-08T09:12:53.5688764Z"
+                  },
+                  {
+                      "RelativePath":  "SECURITY.md",
+                      "SHA256":  "BFE5BA4642594982A870AC5A7864A1C33BA5D970361D0B8055075B0330C84226",
+                      "SizeBytes":  273,
+                      "LastWriteUtc":  "2026-12-08T10:15:59.9276632Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_CHON72_ELUA_ENTITY_MESH.json",
+                      "SHA256":  "BF95BB2AB834020F6130C2E34C58BF3305D0A4E08D4018882703EF0AC2BFC209",
+                      "SizeBytes":  12372,
+                      "LastWriteUtc":  "2026-12-08T10:55:22.1426002Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_HEPTAD_GODEL_NEM.json",
+                      "SHA256":  "74CC6137EC6079F235A7305EFC45C1DF1B816FD3ACD55D1E59D38D25B14669E1",
+                      "SizeBytes":  2339,
+                      "LastWriteUtc":  "2026-12-08T09:46:37.5240923Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_HEXADECAD_16_MESH.json",
+                      "SHA256":  "483DA198CD3ECC4A57ED02365915CB4F6B68C193015D611DB3A04B181F5A88B5",
+                      "SizeBytes":  2416,
+                      "LastWriteUtc":  "2026-12-08T10:20:26.5898874Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_ICOSAKAITRIAD_23_TENET_MESH.json",
+                      "SHA256":  "9376DB9FB869603159039B792B9B4590F7E72AB1B704F0DD4364D2968930FB45",
+                      "SizeBytes":  13315,
+                      "LastWriteUtc":  "2026-12-08T10:24:54.9822323Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_LIVE_SHOWCASE.html",
+                      "SHA256":  "EEC12A83E795273EEF7E0EECD312BCDBF3CFC3E9D70E95765B0DB1F3486A413F",
+                      "SizeBytes":  6136,
+                      "LastWriteUtc":  "2026-12-10T02:20:24.5106565Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_PENTACONTATETRAD_54_ROBDOE_MESH.json",
+                      "SHA256":  "545081647C14415877773FDE87C8571A2187A68C7E3555409595B31C425C4753",
+                      "SizeBytes":  6627,
+                      "LastWriteUtc":  "2026-12-08T11:00:52.7429463Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_PENTAD_PROVMARK3.json",
+                      "SHA256":  "58FE5FE285A8C0F4512DD574544EEF1BB1A20DA1469E2A8AA1D90A0539464F47",
+                      "SizeBytes":  1430,
+                      "LastWriteUtc":  "2026-12-08T09:44:07.5508059Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_QUAD_WITNESS.json",
+                      "SHA256":  "79490ADA2F55866C1C2CD37ECD3DBFE04D1338D53D663940BC3DF06F13127013",
+                      "SizeBytes":  2317249,
+                      "LastWriteUtc":  "2026-12-08T09:45:47.6738836Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_TETRACONTATETRAD_44_MESH.json",
+                      "SHA256":  "F0527872C5D2BB2CCEEC20C9449ECDB8F550D6A0AC10380C46F7F968D176A746",
+                      "SizeBytes":  5414,
+                      "LastWriteUtc":  "2026-12-08T10:45:47.7795563Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_TRIACONTAHEXAD_36_GORDON_MESH.json",
+                      "SHA256":  "2A38B412A6B67BED2E1416E939FC313FF614E3B0956B77539FE57F545D72AD74",
+                      "SizeBytes":  7888,
+                      "LastWriteUtc":  "2026-12-08T13:03:07.4347539Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_TRIAD_WITNESS.json",
+                      "SHA256":  "66E11B4A59EC9577FE575CF32CDE21CC5E5A5DF63B38188ECC6A75F38219CAF0",
+                      "SizeBytes":  1785,
+                      "LastWriteUtc":  "2026-12-08T09:19:17.6864204Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_TRIDECAD_ELUA_MESH.json",
+                      "SHA256":  "6F969735A6418D1181FDDDE743B0F1FB6B439878287A581D5F0D4C0CD06EBDEB",
+                      "SizeBytes":  1523,
+                      "LastWriteUtc":  "2026-12-08T10:17:27.9256180Z"
+                  },
+                  {
+                      "RelativePath":  "SOVEREIGN_UNDECAD_MESH.json",
+                      "SHA256":  "09D3028CAD74A2D2E28E32A4B3C1D66C00789856769664B1DCADC17AD8C61917",
+                      "SizeBytes":  3899,
+                      "LastWriteUtc":  "2026-12-08T10:01:45.7194048Z"
+                  },
+                  {
+                      "RelativePath":  "status_log.json",
+                      "SHA256":  "E06A05FBEAC930CD9770AF3777B1756A6057CA43B50A6920C452FF7007786ADF",
+                      "SizeBytes":  140,
+                      "LastWriteUtc":  "2026-12-09T05:26:34.8371122Z"
+                  },
+                  {
+                      "RelativePath":  "TENET_RESONANCE_SEAL.json",
+                      "SHA256":  "0E75A3F6CF8B99F83E2B2785B525CB5FC6B656C59D4DCB9E8BAB5B307D729392",
+                      "SizeBytes":  491,
+                      "LastWriteUtc":  "2026-12-10T01:32:11.1319423Z"
+                  },
+                  {
+                      "RelativePath":  "TETRAD_7CIRCLE_BFT_DAG_SEAL.json",
+                      "SHA256":  "96F5D776E6B4F1DF44498870858A807BDC7C2D17F41E46773AB04701AE9397C2",
+                      "SizeBytes":  64512,
+                      "LastWriteUtc":  "2026-12-09T04:50:38.9543533Z"
+                  },
+                  {
+                      "RelativePath":  "TETRAD_7CIRCLE_SCHEMA_SEAL.json",
+                      "SHA256":  "F0F9CEAD633E68DD6A45488FF1518FE039EDEBEED84214672DFFC775C26109E6",
+                      "SizeBytes":  49640,
+                      "LastWriteUtc":  "2026-12-08T15:51:53.4292478Z"
+                  },
+                  {
+                      "RelativePath":  "tetrahedron_upstream.json",
+                      "SHA256":  "B220BC05BACC99B6A465F7BA32DA0FE3583B6D831E7432C6F2AB8886C3887759",
+                      "SizeBytes":  1177,
+                      "LastWriteUtc":  "2026-12-09T05:38:47.1995100Z"
+                  },
+                  {
+                      "RelativePath":  "trinity_dag_btree_state.json",
+                      "SHA256":  "947DEB30C5F9389F44D3A267545849A188416D9770FC2DAA5FD8D011D37FD488",
+                      "SizeBytes":  35017,
+                      "LastWriteUtc":  "2026-12-08T08:17:43.8058455Z"
+                  },
+                  {
+                      "RelativePath":  "TRINITY_GENESIS_MINT.json",
+                      "SHA256":  "58689703C209C8EB946F30E8C77A81CEA0CA269415C00B324175F168CF34986E",
+                      "SizeBytes":  1034,
+                      "LastWriteUtc":  "2026-12-08T08:57:28.2601677Z"
+                  },
+                  {
+                      "RelativePath":  "TRINITY_MERKLE_DAG_WITNESS.json",
+                      "SHA256":  "F18548D0E02AB4719022A7022590FB4DA6DD2ADAAE379D9445C6A4B091D37DD3",
+                      "SizeBytes":  1863,
+                      "LastWriteUtc":  "2026-12-08T12:00:48.1897229Z"
+                  },
+                  {
+                      "RelativePath":  "trinity_witness_state.json",
+                      "SHA256":  "E989E8F1FCA37175609B0EB77AF452F8D9751764E879FDDF24CFCA6C9D4A630B",
+                      "SizeBytes":  5340,
+                      "LastWriteUtc":  "2026-12-08T08:13:02.3577060Z"
+                  },
+                  {
+                      "RelativePath":  "VPN_DNS_IPFS_WUSHU_OBFUSCATION.json",
+                      "SHA256":  "1F9184FD139A778BDC8ACBA578AACAE5CC71BE8B25B22F6CE8678244F9C33275",
+                      "SizeBytes":  5993,
+                      "LastWriteUtc":  "2026-12-08T11:04:52.3086561Z"
+                  },
+                  {
+                      "RelativePath":  "WUSHU_DELTA_020GHZ_ZMACH_SEAL.json",
+                      "SHA256":  "3EFAB30174D8E743C4290C1C00AF1A40F06E13FBD9AB53F01377470E36C9E647",
+                      "SizeBytes":  2537,
+                      "LastWriteUtc":  "2026-12-08T10:51:14.2399652Z"
+                  },
+                  {
+                      "RelativePath":  "WUSHU_QIGONG_RESONANCE_SEAL.json",
+                      "SHA256":  "5E72028BE8D3141C62B233EB00D7669627F19ACDF111565FAC632597BCC16EC5",
+                      "SizeBytes":  1685,
+                      "LastWriteUtc":  "2026-12-08T15:39:08.1799026Z"
+                  },
+                  {
+                      "RelativePath":  "XYO_17Sat_PixelWitness.json",
+                      "SHA256":  "EC9CCD5D67B65A679BE32AC4355593BE9615A9F2313A5E2894482B71283000B7",
+                      "SizeBytes":  14800,
+                      "LastWriteUtc":  "2026-12-08T09:00:01.3991858Z"
+                  },
+                  {
+                      "RelativePath":  "ZHA_TRON_GRID_STATE.json",
+                      "SHA256":  "B352CE32F1522C4D35E32FC83E1DC087A9A521EF35D83AD32B9BC83B4EE23AC5",
+                      "SizeBytes":  6137,
+                      "LastWriteUtc":  "2026-12-08T10:55:37.1106422Z"
+                  },
+                  {
+                      "RelativePath":  "ZHA_TRON_INTEGRATION_GUIDE.md",
+                      "SHA256":  "27B1FD1CAAE95E8C78A8193B363FC67E7705D34537E2572A74B9CD05FAE0732E",
+                      "SizeBytes":  1187,
+                      "LastWriteUtc":  "2026-12-08T10:55:36.9074605Z"
+                  },
+                  {
+                      "RelativePath":  "ZHA_UNIFIED_SOUTHERN_HEMISPHERE_GUIDE.md",
+                      "SHA256":  "253F481BE422B82C192FE67A6948629BC9094F9F4DFAF35AAA89A02BCEB183EC",
+                      "SizeBytes":  2250,
+                      "LastWriteUtc":  "2026-12-08T11:00:38.0690823Z"
+                  },
+                  {
+                      "RelativePath":  "ZHA_UNIFIED_SOUTHERN_SECURITY_STATE.json",
+                      "SHA256":  "1301B7E0FAC906E85FE6EEB23711D1EA1890F71CFAF1798F319FBDB1E8724F3F",
+                      "SizeBytes":  5099,
+                      "LastWriteUtc":  "2026-12-08T11:00:38.2565867Z"
+                  },
+                  {
+                      "RelativePath":  ".github\\workflows\\verify-merkle.yml",
+                      "SHA256":  "2904F5BDA58F36BBE8B32E88F20EB95A01A2D5FF37B20DAE6B9D9CEEEF0AC186",
+                      "SizeBytes":  449,
+                      "LastWriteUtc":  "2026-12-08T10:14:03.9789676Z"
+                  },
+                  {
+                      "RelativePath":  "contracts\\RobDoeGenesisMint.sol",
+                      "SHA256":  "6746336675F53724AF589660C03CF70FD7F29D0F618D94D9CF4D8F214A9C3C5C",
+                      "SizeBytes":  5627,
+                      "LastWriteUtc":  "2026-12-08T11:56:10.7594266Z"
+                  },
+                  {
+                      "RelativePath":  "contracts\\RobDoeLiquidityVault.sol",
+                      "SHA256":  "E99FA5075DA2159C640FEAD33FFFAF93FD3215C7FF1E98482107763129B7FEDE",
+                      "SizeBytes":  8610,
+                      "LastWriteUtc":  "2026-12-08T11:56:10.7750430Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\03f746b2cc772464640eda8d9e2302ad91a2f9d4",
+                      "SHA256":  "32D6182A75DCDF613444D9F05EFD2BEA53C302BFB1379333FB413B1C79E02CA5",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6563184Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\0499dece14a32f598c014eaa8b32dea87d996872",
+                      "SHA256":  "27147E385F4F99E4FA7BC7A9ADE9220D28BCA1B716118F4BDCF53FF2AF9F3712",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6415089Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\1c089010627202f8dab3785c3415c267fe80aa4c",
+                      "SHA256":  "5003630D13CA3068117D5852C6CDEEE76736F6944A6961392C4E63305E4D2C94",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.4400341Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\3ec06f9f8c222d8b348abd9e06b2ff19e5daef30",
+                      "SHA256":  "728A7181A258B53E1941145CF369584DC1C70D2AF3A24224F3A2284EB71F23FA",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.7099674Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\41330a05280d35e274538f0635fe5ec51b05ea71",
+                      "SHA256":  "465D23462943B030DD667A3914D222AD420815685233E643FCC1FCF14FFB63B9",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6766855Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\45a7d314f19f8b7dda6b7855d8945b1487304c0d",
+                      "SHA256":  "B23A43BD6FBF8C714DF927C2D359D7F8DB4D0FE4DFF33021AE565925B0B8D602",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.7159645Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\611cb161859b027042288aa4e405e0495287a63d",
+                      "SHA256":  "F4FC5D6D0F3EDA50FC28354835AE9F053F653CB5801B9BEA813D4DF01DCB0579",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.5083821Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\63b9e926a900c4a18fa295c584b25fecd01a596d",
+                      "SHA256":  "C1D2DF56AF924C037F06A94E897C788566C74C7BFF0AB90F4D77B96B2BB55ABD",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6670310Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\651384c2153294d95f1dfbbb1fad96f33ddc9ee1",
+                      "SHA256":  "37F8EE388F467598BD0148ED1255627C85E886EA918E617C205B0005EC718835",
+                      "SizeBytes":  262,
+                      "LastWriteUtc":  "2026-12-08T08:17:43.4278614Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\6782c77f72acb19be4c73a8582a3cb59b5234d42",
+                      "SHA256":  "37CAE8FFCB567D0AEE383BDBF395BCF423A7923B8434A690381A74D7E2903346",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6287450Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\75fe759a8b42c5dcf1ab621e8252295c89cc4e94",
+                      "SHA256":  "D8F90372BF6B6B7037B7EF24D0555FAAAA736194EC5DF08D3F2E6E7F0E17CEE4",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6166675Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\77ebdcba535e54bea146ad59728cacf117e15d5e",
+                      "SHA256":  "83207A2481C50336092A996A7FD5FEAF7707A762CDA534E8F57870A53B9AE471",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6347205Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\86224e41542a2112d0f3fbb0d002b8f648de6348",
+                      "SHA256":  "00803096E4B2BA2B9D01A587BB2CFDE649DFEB36141AC7585A3ECC87B3297E9A",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.5055670Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\88e039dcc102ea45cccb9bd1f3bdcb3443fd77a1",
+                      "SHA256":  "0A8A271E89128AA4D0E40F3D2C8EDAC7C2AD39B4960FA5A09D48C7CDC5DACCD0",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6610236Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\89641363ab637fa0041c5196349d7249cac19136",
+                      "SHA256":  "7B5D4AA14FDFE080FAC415BD180D2A933C577CE441A4FDFBD3340241E9318F30",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6934185Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\8ac38279df04923c9be3131a0bc9b82e1d169a56",
+                      "SHA256":  "D502048A23409F861C5D20AB7DDB5EC5989D6FA562F97E22C2253361249A3368",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.7199640Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\8df2a96b97ebcc6f7bbcf3c45f60fbe9f3d50cd7",
+                      "SHA256":  "35A9DE8723C8999DA1F9A49A78FBAB60CFCC142E87BD69803F28321363DC7B32",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6826851Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\9032050a5c6a38a25f7a5e94366cd5d24a895555",
+                      "SHA256":  "95BA852227FA94B104295832446F8BE29D2C92F17C1EE66F11C99E11B620FD82",
+                      "SizeBytes":  214,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.9729127Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\9f4309d14997d73ddb8f7f90b3123f7637edd5fb",
+                      "SHA256":  "9D664CF111BD7577CD82814F2079EAAD0980291F21D082B6E002FA53C9B187BA",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.4935928Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\c78142e82e4fd42d3e159629cf3c6130273ed4f8",
+                      "SHA256":  "9B39D6D35A75DF6A05987FA346997EEA692BF4BC80E8BFB7B2907DD49471F436",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6497108Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\dbf8ca15fa8b11876b8374372688ca2b00638b8d",
+                      "SHA256":  "0C8A336C3B6A8F0E222FE3FD39836CA1F15F266D3E234910F75B4844B1CC6A81",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.7044250Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\dee03cc8013d879d6f6626f64abd88a15342e782",
+                      "SHA256":  "FCB81E55586E7107A9747EFE690233E91A6938E6A8D4C19A43B0DE963D3E1CD9",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6467091Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\e2e0a82390f97456b2caa5ced89b4da672baee0c",
+                      "SHA256":  "7DB133ECB488CB834F021688DF8AC14A12FE2C738AFB07F6B00F82AAEC2AA3BD",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6710222Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\ec541c0011bc41b3f2f47403dbe1a481c65a968a",
+                      "SHA256":  "030E59BBED6ECDD1AA4961B3F76C447F35E361EF4CFA214CCAAF0C5E5061581A",
+                      "SizeBytes":  945,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.9107459Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\f1d98bb2128eb7f4e27878141db61deb4aaddac0",
+                      "SHA256":  "748FECF17FD43E698763EBBFE0A741D0A1DDDD43B7536B62E1FDAD3B806A6EA6",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6257188Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\f9e7ba8d889dce0c98ab2d8efe0d6eaf80cb04f2",
+                      "SHA256":  "5B7088D0DA9DBEEB5AD94C643CE450A070B694346DB242156C97F8ABF464A321",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6136673Z"
+                  },
+                  {
+                      "RelativePath":  "dag_objects\\ff704ed7d033a6e3aa020d972b6dcd32d02c1ceb",
+                      "SHA256":  "D30B801CCD2B5B3A96D169EFA1A397C198B512A52218D07074F73A845D940356",
+                      "SizeBytes":  59,
+                      "LastWriteUtc":  "2026-12-08T08:16:44.6974210Z"
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\boot.asm",
+                      "SHA256":  "B3A7F27E17C39EED84FF38ECAFA4E95308EF8C616FE270FB51FB848DD8008480",
+                      "SizeBytes":  302,
+                      "LastWriteUtc":  "2026-12-09T18:32:32.5329205Z"
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\Driver.c",
+                      "SHA256":  "78E841F553AFAAAF35746C7E8A0CFE29C8878DCED0995334DBB79120BFAD0DC3",
+                      "SizeBytes":  857,
+                      "LastWriteUtc":  "2026-12-09T18:32:32.5329205Z"
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\kernel.c",
+                      "SHA256":  "E0776803C3E82FECB7102ACFF0DDDB5B6B37B43EB6318F9FA01BCC271CA50935",
+                      "SizeBytes":  350,
+                      "LastWriteUtc":  "2026-12-09T18:32:32.5329205Z"
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\linker.ld",
+                      "SHA256":  "AD0FD3173A46BC1CF45611C5DBFC06E7A51C3A313851D546299464FBC94F485D",
+                      "SizeBytes":  252,
+                      "LastWriteUtc":  "2026-12-09T18:32:32.5329205Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\.env.lock",
+                      "SHA256":  "C30B575999726D31449B3967CF58854AEDF1276DFA6A59F005240908BE6CED43",
+                      "SizeBytes":  513,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.0982350Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\.gitattributes",
+                      "SHA256":  "90D286789BD68BA1B8104C7AD26CB527C05E2A685EE95731AD1BA612CE32C794",
+                      "SizeBytes":  230,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.0991329Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\.last_local_seal.json",
+                      "SHA256":  "EC9E8C8F17C0815CFA9215765048C2FF6ADD878F37483B436515E9D69D9D7FF5",
+                      "SizeBytes":  21406,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1049939Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\.last_root_hex_tag.json",
+                      "SHA256":  "26C03BF44D2991BE0E6929282B1F2ACCB9D330DE12DF44C6624AF69B42B8144E",
+                      "SizeBytes":  534,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1059983Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\.merkle_anchor.csv",
+                      "SHA256":  "DC542384EDDAC3A70D9E599F6F3F9A1D890A204E506D7942D70BCBA77F4543C9",
+                      "SizeBytes":  230,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1059983Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\12_cycle_grid_runner.py",
+                      "SHA256":  "6D8B3AFCC6B41D4BD781C1E7FEBD90212A02DA16EAF896A406322FE71D20C2D5",
+                      "SizeBytes":  5829,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1069937Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\80yr_durability_seal.json",
+                      "SHA256":  "DEB187BDD7D61DC85D9E8D5E7D5331820701AD840955567E6C61D97E7310CD27",
+                      "SizeBytes":  574,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1079879Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ANCHOR.json",
+                      "SHA256":  "B5C2DF3033B3879A43B544DC72AE645819EA3AF211A44B3F54A1DCC3CB2F55B5",
+                      "SizeBytes":  295,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1090205Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ARCHITECTURE.md",
+                      "SHA256":  "EFA7596DF8ABD61B9DD0D6BBA1DF94CB13995B730F42220688DD1B108817F997",
+                      "SizeBytes":  28994,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1104114Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\atmospheric-entropy-log.json",
+                      "SHA256":  "DEA43F453EA45378EFB081AD34788D5E461BF2E9CADACF9F13F8026A3C2D3C03",
+                      "SizeBytes":  298,
+                      "LastWriteUtc":  "2026-12-08T09:42:01.1683391Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\atmospheric_entity_manifest.json",
+                      "SHA256":  "0F8716390CAFB2A060F76DC74797A840BB535E77292F20A99F7A8EF26DF8595F",
+                      "SizeBytes":  767,
+                      "LastWriteUtc":  "2026-12-08T09:42:01.1683391Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ATMOSPHERIC_TRUTH_STATE.json",
+                      "SHA256":  "2B1BAEAFCB78DBE249A0C36354852D5E8C84170569743B8ABD5D7DEB7F9231BF",
+                      "SizeBytes":  352,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1114173Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\atmospheric_truth_state.jsonl",
+                      "SHA256":  "50FD9E806B5A297C1F2BE1347B07D2ACC3C6DB6D71173B52E1F9DE07A6ABFB48",
+                      "SizeBytes":  263,
+                      "LastWriteUtc":  "2026-12-08T09:42:01.1683391Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\atmospheric_truth_stream.jsonl",
+                      "SHA256":  "0A818551E9CCECC9D5BE57813A026BF08B4E861C6F0760B4EF5905709DB5ADA4",
+                      "SizeBytes":  14740,
+                      "LastWriteUtc":  "2026-12-08T09:42:01.1683391Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\atmospheric_truth_telemetry.log",
+                      "SHA256":  "7770D0BFEF9AAF2078CAF9325A7609D3216DADB206E269C1640993FAB7044677",
+                      "SizeBytes":  177381502,
+                      "LastWriteUtc":  "2026-12-08T09:43:16.0836999Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\AU_ATO_COMPLIANCE_LEDGER.md",
+                      "SHA256":  "F4CE8DA68D9C023F9C4F8B2D835C82F43EA62A503830CE1821F11D7A1BB3BE39",
+                      "SizeBytes":  1581,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1114173Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\BFT_CONVERSION_MANIFEST.md",
+                      "SHA256":  "01AA67D9292D69266E46B1595CEE48053D17A4B111DC7D60984117B20A4CBA5F",
+                      "SizeBytes":  1228,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1124190Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\bft_quorum_engine.py",
+                      "SHA256":  "B1BD9638FC20B517F8DE147674CF755F270E27C60DED6959D4FE9481877FC6AF",
+                      "SizeBytes":  12342,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5462597Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\bft_quorum_log.jsonl",
+                      "SHA256":  "0752B8FB6007A0834A206F1BCCD29C10808D50EDA32316323F3E691C792E49B3",
+                      "SizeBytes":  146816,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5492163Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\bft_quorum_state.json",
+                      "SHA256":  "034FCE854D268E0AE0C3B56B726BCDEF854EAD39B9AA58D10D7C43F640A1C2C8",
+                      "SizeBytes":  2997,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5503412Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\bio-magnetic-delta-ledger.json",
+                      "SHA256":  "6814034D671405DBA34AC7E014B17AB332F185C99BC57E80B6FAFB4849B0C038",
+                      "SizeBytes":  441,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5514957Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\bioelectric_circadian_ledger.json",
+                      "SHA256":  "91B62BCC72548A6C446B5EC2358181EAD1E15F2A3D9E312E663C41F0F1DA6BE0",
+                      "SizeBytes":  323,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5522992Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\bonsai_merkle_state.json",
+                      "SHA256":  "7416F8A9261AD350436A2936FE207AEE56211860943CBC3100E8CF9CF6723EA7",
+                      "SizeBytes":  278,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5531578Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\btree-root-ledger.json",
+                      "SHA256":  "99898B8C9B4639023E3FBBF5A91E2DE139D02830389232D960D5F2A32C97673C",
+                      "SizeBytes":  2070,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5539770Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\build_licence_stack.py",
+                      "SHA256":  "16DD98AB1060F3E8E004ED03254D2D09BB9BFEE27B72D03096DB42F983AB05FA",
+                      "SizeBytes":  5856,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5548534Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\CAPITAL_POSITIONS_LEDGER.md",
+                      "SHA256":  "20A4B3E14DABA29551B16C0551E16A9DD920098CC29D6D8CD9FF66AEC7B57B1B",
+                      "SizeBytes":  1522,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1134244Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\chain.truth",
+                      "SHA256":  "3A75055CC4DF62893451D84C83DDFDC436D2FC0AFE4403D3C7DB752D271D5A69",
+                      "SizeBytes":  1565,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5548534Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\chain_ledger.jsonl",
+                      "SHA256":  "1407AAD37D7E588B3CFDA20F32411E74DB0603B3768CBCE762B44EA11DDDA66D",
+                      "SizeBytes":  300861,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5548534Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\chakra-damp-sync-ledger.json",
+                      "SHA256":  "B0FBAB10AE6903EB8B0C86CA1E07CD116BE2CF9CB415FA5CD88EA945058F2A6B",
+                      "SizeBytes":  4571,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5548534Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\chakra_mesh_audit.log",
+                      "SHA256":  "8C94EDCF8AFC26E5C555B03AE88B95CEF1CA64E6F50ECFA3D424C3F5B8C9B3C4",
+                      "SizeBytes":  140,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5548534Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\CHANGELOG.md",
+                      "SHA256":  "2F81A679EE03E6D4F76CF7ACC0B6739F77AF5C581B237EE7145256CB52D3F3AE",
+                      "SizeBytes":  4415,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1144205Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\check_grid.sh",
+                      "SHA256":  "5481A3A622CB72BC76941416D2010DA2A2710251AE8F1CBC4109F378673B81C9",
+                      "SizeBytes":  3215,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5548534Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\check_grid.sh.bak",
+                      "SHA256":  "5D092B3D72A2EA5D4A5E49FD627BE60183AACA8AD1F6257C7431495F565E9CC5",
+                      "SizeBytes":  361,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\chon-darkmatter-ledger.json",
+                      "SHA256":  "EB4AAB27B5DACE47FAE9DB3FF619933A1E6913D7424CD6A25B60BCB8447F53C4",
+                      "SizeBytes":  368,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\chon-river-flow-ledger.json",
+                      "SHA256":  "258DEDF1B8C94BC739296BF2BF094C7336112ED637CE30E07637809B2C63A498",
+                      "SizeBytes":  424,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\CODE_OF_CONDUCT.md",
+                      "SHA256":  "586C91B61C022E36035B0DC72CBB8DD1B02853B092F09AFED00299286E091440",
+                      "SizeBytes":  1233,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1154118Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\CONTRIBUTING.md",
+                      "SHA256":  "981B4306EF1FEB1403D4DE019E1935DE50A1C5C51F930365C0DBF15766A8ED6C",
+                      "SizeBytes":  2934,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1164639Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\C_DRIVE_ABSOLUTE_SOVEREIGN_ANCHOR.json",
+                      "SHA256":  "F94074FB7BBBDE2FA4FD9B3DDF7A1FCE9DBFCE3E07D11356D267629907ECF2D0",
+                      "SizeBytes":  388,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1177110Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\C_ROOT_ARTIFACT_MESH.json",
+                      "SHA256":  "7F34D85E703B9B13A40E3E58DEA99CB1DC180337BD859DCC68C3CA956C008A50",
+                      "SizeBytes":  2361,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1186343Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\C_SECONDARY_ROOT_ARTIFACT_MESH.json",
+                      "SHA256":  "D56789A7187327B6E9A5BDCB756AD716C5075748EF1ABB8C46C5B78B0B7D45A7",
+                      "SizeBytes":  2520,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1187165Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\C_TERTIARY_ROOT_ARTIFACT_MESH.json",
+                      "SHA256":  "6229FE3AA6511081DCCEEC2A4C76A15C7ED618B591AB4ED2605C33C72AC19E26",
+                      "SizeBytes":  1361,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1197299Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\dns_monitor.ps1",
+                      "SHA256":  "9394B9BA13FD82FF1A84A4AAE75E9DFA53A48EBC860B453D7E6DFD85456480BC",
+                      "SizeBytes":  1462,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\DNS_SOVEREIGN_ZONE_MANIFEST.json",
+                      "SHA256":  "363106A83072BCB90B7AD7FCC12A85DB015F038D116EB0F81FC29A331B2FB78F",
+                      "SizeBytes":  1849,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1207272Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\docker-compose.yml",
+                      "SHA256":  "10C6404D85292ADDBC59D565A97C0C763FC4308FC96DA690374DCB67E9DBA1E1",
+                      "SizeBytes":  5980,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\domain_grid_sync.sh",
+                      "SHA256":  "5DF6818927F31449C67B9865A026467FB56A8318891689BAE2894E8BF79339AE",
+                      "SizeBytes":  5936,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\domain_ownership_history.jsonl",
+                      "SHA256":  "9463FCF526F1D48DF994526DD804E143833D24053B75E88AD35D9B08E500FABA",
+                      "SizeBytes":  17553,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\domain_ownership_snapshot.json",
+                      "SHA256":  "024C6AD020A185C0FCFABADB17DA844FF01A1B26BF0B6DC54DD0F3BAD2A0945B",
+                      "SizeBytes":  7334,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\domain_ownership_snapshot.sha256",
+                      "SHA256":  "88D615078D37BFF77282A5843A9F85BD090D48CD426D381174DA00D79DF1B135",
+                      "SizeBytes":  98,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\engine-365-days-anchor.json",
+                      "SHA256":  "271287764A7C30F9FB92EACDEB13AEBC486D2C543D96AA8095331111864E8E0C",
+                      "SizeBytes":  1265,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ENHANCED_BTREE_DAG_LOCK.json",
+                      "SHA256":  "8B73EF79CBE973DB1676040C59BC43E5761892FA3DE59EA2EA7080A5A0174F51",
+                      "SizeBytes":  1178,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1217251Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ENHANCED_RADIATION_SPECTRUM_TELEMETRY.json",
+                      "SHA256":  "01F5F8BAD21C15873EB22653DBF8E43808E20AECB282076FDCE4C05D7285C5CE",
+                      "SizeBytes":  1578,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1227255Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ENTERPRISE_EULA.txt",
+                      "SHA256":  "07A8933F353DAD7582C3054F2C6D1F4407DD25CBD912633DCCF34FE0427843C3",
+                      "SizeBytes":  1369,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1237263Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ENTERPRISE_SYSTEM_MANIFEST.md",
+                      "SHA256":  "E692A0C174C2035E7C6D8EB8115B53D0135DD24AE45B1268B393BD64455EA82C",
+                      "SizeBytes":  1821,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1247230Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\entity-alignment-ledger.json",
+                      "SHA256":  "1B6EA52C3DB424D981953CE39011802D09672A7A87CE0DE6AA53500C92B95B4F",
+                      "SizeBytes":  830,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ERC721_SOVEREIGN_DOMAINS.md",
+                      "SHA256":  "3205EF320163912CA561228EFAE3A05C8411C298984309B2628B17C626AA63A7",
+                      "SizeBytes":  1425,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1247230Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\eula_entity_license.json",
+                      "SHA256":  "8D64E0960AD88B7C12FCF2639112535217EF5621B1A9D1E3449594162E6A5164",
+                      "SizeBytes":  2052,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\EULA_ENTITY_LICENSE.md",
+                      "SHA256":  "6E7BEA52F47169A0987DE592642B44C4734D101DB4BE4D89F7B492091AB1F074",
+                      "SizeBytes":  1504,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1257233Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\eula_entity_license.sha256",
+                      "SHA256":  "608DF8445E5DD6E880A73BC40EFFE378634F22A1653EDFA0964353CEF3E55E08",
+                      "SizeBytes":  182,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\evm_anchors.jsonl",
+                      "SHA256":  "D7BD66F6D973A50F5C76CF3901B3620985947B59D01CF8BBEBD1AB18E983EBA6",
+                      "SizeBytes":  19716,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\evm_anchors.seal.json",
+                      "SHA256":  "FFABEC36FDBAFDEF31188EC5A8C8A352977A8E15D7D0CCB8C6E7F562C49A991F",
+                      "SizeBytes":  3478,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\evm_anchors.seal.sha256",
+                      "SHA256":  "EAD15A796CFC416B721EF4EAB8A3596A317848B0E8C4262ABC83617373AC0246",
+                      "SizeBytes":  89,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\evm_tx_ledger.jsonl",
+                      "SHA256":  "0D99DDE25306ED61B34766EB77AC6A84EA66F9D9DC967CDDB5DB107091FF99D4",
+                      "SizeBytes":  346043,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\fourteen-chakra-unified-ledger.json",
+                      "SHA256":  "F716D0B844F65B2209BAB946135FCC1BE3E553738A7043B5E23A7EC99C51DEC7",
+                      "SizeBytes":  4903,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\fractal_merkle_seal.log",
+                      "SHA256":  "83A2CA6444B9662CE3AB246B49F0AAAED1D8ED4E6113FA9DD332CC53B65B87E4",
+                      "SizeBytes":  1447,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\generate_entity_eula.py",
+                      "SHA256":  "03EB153DD1545DB9B2C7F4206FA269DA1A41D05A20FE34937C71827462A3074A",
+                      "SizeBytes":  5456,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\GENESIS_ANCHOR.json",
+                      "SHA256":  "4D5D3D80312AF38FABBAD59BFCEB96410EA2A954D653AB41FF67680F558A02CC",
+                      "SizeBytes":  587,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1267283Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\GENESIS_BTREE_INDEX.json",
+                      "SHA256":  "15DDC787A5334A22102F23897BE050D37180D8C612927E93EF55020F51D745E7",
+                      "SizeBytes":  7865,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1277269Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\GENESIS_MINT_RECORD.json",
+                      "SHA256":  "26A7FF3B02C91D900BE287114FFDABF31D0018EA2B77AE7F033D0B1612FF3ACA",
+                      "SizeBytes":  415,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1287256Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\GHOST_PROFILE_SHIRE_ILLARWARRA.json",
+                      "SHA256":  "8D8F9A7F74A48931AE8BC3B9992B2BEFD9F79D8619F61B17E3BE9289E8DC31CE",
+                      "SizeBytes":  404,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1287256Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\git-tag-verification-report.json",
+                      "SHA256":  "3E9335C39414E347DA04D40D0FC4F5118A6423D0F05058A1C827C8286CCB418A",
+                      "SizeBytes":  8917,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grand-root-chakra-ledger.json",
+                      "SHA256":  "E75A1A919F54C2539C612FE925674F7F035F0C5E531EA26F694F43C2E39D10C5",
+                      "SizeBytes":  4807,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_full_hardening_audit.py",
+                      "SHA256":  "695C458CF79909EFE75F18AC529AC669AED29E2EC9E8317D3050F78F679F75A8",
+                      "SizeBytes":  6664,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_master_history.jsonl",
+                      "SHA256":  "8E8600640D43759DAF16C4ED0F520BBB9D602C1C096534A605F1AB383D721B04",
+                      "SizeBytes":  19514,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_master_snapshot.json",
+                      "SHA256":  "DD5D96F6371B6496C4CBC57FDD2F98A2E677892B724887A07C5FFFBACF0780D2",
+                      "SizeBytes":  12562,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_master_snapshot.md",
+                      "SHA256":  "8BC9F773A490B07A60CA2D4907AC229C86429DC2193922F61353959C0DCB3754",
+                      "SizeBytes":  942,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_master_snapshot.sha256",
+                      "SHA256":  "F9E86EFE6F7A491483F160EBB8C598EFDF211B8ABDFA0F5429F7AB468E8F2D08",
+                      "SizeBytes":  93,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_master_sync.sh",
+                      "SHA256":  "A1C829EFCF7D8F1C7702F0BDB617A244579E2F2CC7FDBA8989BD548EB26B81BC",
+                      "SizeBytes":  10680,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_pulse_watch.sh",
+                      "SHA256":  "C8924418443CE621EEA9B53D2C601B5CB4C0BB2D1283E6238516DB90D24E9644",
+                      "SizeBytes":  1143,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_quick_status.sh",
+                      "SHA256":  "E11568B38D1D80648A95E876121FE835A9DF17470E672942E6190DE75532ED8C",
+                      "SizeBytes":  318,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_run_tracker.jsonl",
+                      "SHA256":  "72A7D143EC03E10D31BB0AD3E370723611D68DB35DB97F253101C964AA5C43BF",
+                      "SizeBytes":  2486,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\grid_status.py",
+                      "SHA256":  "F615B16B7071BE49DD252E6C17237D3E2BD7F690825B0EB00584D8CEF6C2FC45",
+                      "SizeBytes":  4212,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\hardening_audit_report.json",
+                      "SHA256":  "F2CFD04D895A8C6CF144F571CA3EBB5A510E9A20BAD74AE11CAB5BFA88DF33BE",
+                      "SizeBytes":  3719,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\high-entropy-thermodynamics-ledger.json",
+                      "SHA256":  "C8A888013F07DAFB2CBE77D83271C159D1A21C0BA9C2DEFD7C4AF49CEA1DCFE3",
+                      "SizeBytes":  485,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ICANN_ROOT_ZONE_TLD.md",
+                      "SHA256":  "CD2D797429FB08477F57E5CA28D606CEA1B3101DBD1A1E449AB02912F20F1B57",
+                      "SizeBytes":  1578,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1297265Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ILLAWARRA_SHAREHOLDER_LEDGER.json",
+                      "SHA256":  "D4E7FB1F5B5F063EEAE27EE4F548060A674610EEB307F7BEF8BB222D8EDAEA4D",
+                      "SizeBytes":  3824,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1307255Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\impossible_seal_log.jsonl",
+                      "SHA256":  "547A0643718B5928400CB67C3B7AA97EFD5B69201793B8C06D55361E46D46EE5",
+                      "SizeBytes":  2492,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\index.html",
+                      "SHA256":  "3C13F6BE1BA0A442F04B0409DC93D99D62A88EC81E4BCAECDCCF9DC65F642145",
+                      "SizeBytes":  4374,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\internal-clarity-somatic-ledger.json",
+                      "SHA256":  "B33EC6370C2C2F8628915CB842AC730BCCFF47487D10B7831B0E39F3594CE268",
+                      "SizeBytes":  415,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\kaggle_games_bft.py",
+                      "SHA256":  "34BEA297BB9770B955B18F2C8557084482FD3F1317408C8EA943481400CB26F5",
+                      "SizeBytes":  3615,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\kaggle_games_registry.json",
+                      "SHA256":  "111D58F12ABDAF05443C5FA878B2088D9CFFEC00F171D2C6FBB1D1B2429E47E8",
+                      "SizeBytes":  690,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\kaggle_games_state.json",
+                      "SHA256":  "B3FA8EDDAE95A969795916B89C6A187E533D7366C9F9101819482CBADAB36D7B",
+                      "SizeBytes":  881,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\kaggle_games_state.sha256",
+                      "SHA256":  "DE34EDC3D700C3CA622354CFB1C87D52A8BE2B289AB7413B14534C1B681BF3A7",
+                      "SizeBytes":  91,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\kinetic_friction_matrix.json",
+                      "SHA256":  "3F2F8993F16DCCF53597F2665F8ECA990A9B7BF14523917D659D37189F4BFA84",
+                      "SizeBytes":  532,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\kinetic_momentum_commit.py",
+                      "SHA256":  "928CBA51FCC62493018C43654CD4A8789CF3F18EBF2B245A1D965BB58C3A3F3F",
+                      "SizeBytes":  15851,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\kinetic_momentum_commit.py.bak",
+                      "SHA256":  "A620151B792859A4AAAD3EAD8D3B47DCD09E66BD7DEA98EEDE0602C820D8E2DD",
+                      "SizeBytes":  11669,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\kuramoto_coupling_state.json",
+                      "SHA256":  "36E2B287199E4A070B626D8E9DC66D4EA7ABC82DC6492EFADC15C7AAA67ACA37",
+                      "SizeBytes":  12281,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\latest_grid_tracker.json",
+                      "SHA256":  "CC18A4F07033C3D6DEA1BE3E5A346A399B5E70672FE9B77A0B13B21FC7DE4655",
+                      "SizeBytes":  708,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ledger_integrity_manifest.json",
+                      "SHA256":  "AE7B73B41A99E267F89D0484D104F02388265F147D26DE0C47F163B74406462D",
+                      "SizeBytes":  43067,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\licence-stack.erc.json",
+                      "SHA256":  "320153C9FB773EC16C7B1DFA3744380288864AFB1E4250C659D8FD450BE53A94",
+                      "SizeBytes":  4866,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\LICENSE",
+                      "SHA256":  "895269B6DD8A77110CC397BD516C25EE4B0A1B05B75629983C811B5D7D23B12B",
+                      "SizeBytes":  1092,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1317280Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\LICENSE.md",
+                      "SHA256":  "698F72FFFA533750156C61BCDCE1B04D5715160404B4EE8D69AE2CA2682541D7",
+                      "SizeBytes":  643,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1327243Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\LICENSE_BUREAUCRACY_TAX.md",
+                      "SHA256":  "F5EF719A946DA10725ED0AF238261394598BAFF31D1DCE8F6B604455E9705A97",
+                      "SizeBytes":  1077,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1327243Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\LICENSE_FAIR_SCALE.md",
+                      "SHA256":  "1605E0F5429580FE9E6975B3BBE44E36D71622D630387ADBAED5C80FCFAB44A4",
+                      "SizeBytes":  449,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1337953Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\LICENSE_LIQUIDITY_TAX.md",
+                      "SHA256":  "9DF2EC6E8AD2F61777CF897F9F63E57CCB1C611237E87E94E6F0C0137E035BFA",
+                      "SizeBytes":  883,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1348132Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\LICENSE_PS_GATEWAY.md",
+                      "SHA256":  "49A6CCFC835A54DEF331D7FFE31229AB0E9A14BEDF8E6A8D3501EEA1C5BFD0B8",
+                      "SizeBytes":  467,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1358077Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\LICENSE_SHAMEWARE.md",
+                      "SHA256":  "AEE2A2DDFF903D99A08BC4D270D5378D81487FEA23AB57ACD2C3527AE7A2DB7A",
+                      "SizeBytes":  817,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1368077Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\liquidity_manifest.json",
+                      "SHA256":  "0A4725F9F14BD9C02D37B28A8B6A0B1CAB3BAD26ED4225BA3964EB779C2FC6F1",
+                      "SizeBytes":  126,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\live_ledger_audit.json",
+                      "SHA256":  "2167E15D0E4B058A41A6336A5CDB083F4AA716961BAEE964F3FFDD122ABA09E6",
+                      "SizeBytes":  301,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\live_liquidity_state.json",
+                      "SHA256":  "AA78B07CA25FE3B4362FAAE5A47621CD76C926C31E3F40485A7E6B2462F6E8E1",
+                      "SizeBytes":  2132,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\live_portfolio_history.jsonl",
+                      "SHA256":  "1E39F333B82793A7794C24B8BB84A1F5B9A783E9C045BCB0400C2F25A398CE18",
+                      "SizeBytes":  26265,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\live_portfolio_snapshot.json",
+                      "SHA256":  "F766797C5D4554ABC956B26EA8EDF4A8556554D5DB275134E56BF6B816C12CBC",
+                      "SizeBytes":  3390,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\live_portfolio_snapshot.md",
+                      "SHA256":  "7700053E894D0614A6421F80C5472D9A0684E70904201F934CD58B999EFC9B2A",
+                      "SizeBytes":  1091,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\live_portfolio_snapshot.sh",
+                      "SHA256":  "DDD29CB22CB727809C0489B971B02FAEE4C278BD73A55892891605D16AF6DD08",
+                      "SizeBytes":  9063,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6082626Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\live_portfolio_snapshot.sha256",
+                      "SHA256":  "B4EC64F94EE2ADC3828C2B619924538BEB5E5480576BD392305B9A4F55A6A165",
+                      "SizeBytes":  96,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\LOCAL_CONTRACT_INITIALIZATION.md",
+                      "SHA256":  "12E71CDF53F97CF410D628B0017F83A4516153E3DDBA9F7EC4A0B48A147225F5",
+                      "SizeBytes":  1074,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1378070Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\log_pool_deposit.sh",
+                      "SHA256":  "ADFA85A2439CA53464F3038435C0B90D9AFD735C64CA849DAE099746756E6249",
+                      "SizeBytes":  3000,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mach10-pelvic-sync.json",
+                      "SHA256":  "88A33C9BBC87D567E4BF2DD3A5F4070BD61BD35670F82679499028E2DF5EA93D",
+                      "SizeBytes":  446,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mana_sovereign_anchor.json",
+                      "SHA256":  "2384DED98A6445B54B84691AEA11E6B0BA340F5C875FC68BB8965EC7CB3C3EF2",
+                      "SizeBytes":  322,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\manifest.json",
+                      "SHA256":  "AA063421B85351581BE97334E7A16D58EFCE127A049ABEFB268323355530149C",
+                      "SizeBytes":  61,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\master-1qunit-bridge-ledger.json",
+                      "SHA256":  "0085DAD6D9971889872BFDB3BA34A52801B45084D212B55C54EA8965BABF5E9C",
+                      "SizeBytes":  782,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\master_lattice_manifest.json",
+                      "SHA256":  "C342D443B6F71943891FACA0BFBDF4142693CD52B5252F5E9FAA08FC574834A5",
+                      "SizeBytes":  45089,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\MASTER_SOVEREIGN_MONOLITH_PROOF.json",
+                      "SHA256":  "AD5896A605DE0DA5B615D4D90565E23E6186CE38DBF386FCE71AAB0A4F2FE08C",
+                      "SizeBytes":  1064,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1388222Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\merkle_audit_manifest.csv",
+                      "SHA256":  "8222AD5FD96064616AD65EC088CC6020E157760022AB10C07AB70096D3A1B93C",
+                      "SizeBytes":  132,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\merkle_dag_state.log",
+                      "SHA256":  "E0F3EBC153200342C0D4255D58BF475A3EE92E2E92FD6E867B89D11316F3D2D3",
+                      "SizeBytes":  71837,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\merkle_root_state.json",
+                      "SHA256":  "9AF593EDD2D57394914CFA20E2DC1804D585CDCBB62638327348AED334E61EB2",
+                      "SizeBytes":  624,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\merkle_root_state.sha256",
+                      "SHA256":  "2A9E063BA0F252B5A59725931F39CB983E37F5FC24C5E3FDE79A791DF4B99446",
+                      "SizeBytes":  90,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mesh_enterprise_vault.log",
+                      "SHA256":  "83F4F272BF3DA2B1501C08E56DF443744E65B48938F9778BAB24BBBC9344CF00",
+                      "SizeBytes":  405,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mesh_ps_registry.log",
+                      "SHA256":  "E1305EE967375E62AF1DE5F7C60289329C2936C4F509E477BA2E54A770F33D1F",
+                      "SizeBytes":  526,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\MINTED.md",
+                      "SHA256":  "4084E66CF257C503C7D9E0608863C592AFE8425CCD4E615E82D4BE962649AF8C",
+                      "SizeBytes":  10362,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1408107Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\monolithic_ledger_archive_20261031_132201.zip",
+                      "SHA256":  "E9DDF544978CA0E2581437B05A1E54128F1B457173397CF33B61A84C3E57AD8B",
+                      "SizeBytes":  669300,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6551315Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\monolithic_ledger_archive_20261115_180639.zip",
+                      "SHA256":  "5FF0831DD01379DB631A41F0C726A77AE7C08E8BE7ECAB8C4386315FC108DDE5",
+                      "SizeBytes":  46815291,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0458520Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\monolithic_ledger_archive_20261115_180729.zip",
+                      "SHA256":  "F41D778FB8762001FEBD1F70D5013C54FA97928D1132404AC26A485A69507E8C",
+                      "SizeBytes":  1713902,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0614776Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mystique_pincer.py",
+                      "SHA256":  "7810D6C07A562DAB59A5963A44DF68BAF59EE597D9B9099B4792194FBF9F8395",
+                      "SizeBytes":  18628,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0614776Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\nexus-sync.js",
+                      "SHA256":  "BEE76D6325E04FD234917402ED74F60DE2B74D1C2058C37471A179B0D99D2D0B",
+                      "SizeBytes":  5008,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0614776Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\NGAPUHI_SPIRAL_DAG_LOCK.json",
+                      "SHA256":  "48BF9E937FD2543847AB5843E4536694C92126763801FDF57FCA18A745D2DC55",
+                      "SizeBytes":  628,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1408107Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\node_daemon_state.json",
+                      "SHA256":  "743BC59C94FE424FD4FC6A85CD0FF80326B91F9B248C9196A8612E766E171C66",
+                      "SizeBytes":  317,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0614776Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\node_distribution_map.json",
+                      "SHA256":  "534C5E630A702C9A66C2463168BD66C81C212C83CB35D09DFA0BB954C66B7BAE",
+                      "SizeBytes":  922,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0614776Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\node_distribution_sealed.json",
+                      "SHA256":  "CA6569C95DE2C5CBF76903593D9D7E44657145F6D190C43D85248061246D6CBD",
+                      "SizeBytes":  1005,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0614776Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\node_manifest.json",
+                      "SHA256":  "57D9F40B638E43AB851177EA927805D8E6087E0ED4E23AB91B7AB97A05DBAE16",
+                      "SizeBytes":  145,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0614776Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\OLLAMA_ORCHESTRATION_PROOF.md",
+                      "SHA256":  "559CBF4DA0A17DCCA3D30CD33EAB51C0FF05ECDC4172604B277C1F0AB34672FB",
+                      "SizeBytes":  1139,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1438079Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\omni_asset_compound_ledger.json",
+                      "SHA256":  "6D73275001F9D37C2A4EE2C59F58A90381353E971B65B891BAA649EC5FFECA32",
+                      "SizeBytes":  312,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0614776Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\OMNI_COMBINED_ENGINE_SOVEREIGN_MANIFEST.md",
+                      "SHA256":  "4456991479DF3E74D354E059470FEC7AB1E9ECE3D3E292C9ECD14ED011A265A9",
+                      "SizeBytes":  2233,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1449056Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\onchain_anchor_payload_3aaf483.json",
+                      "SHA256":  "CE8B918343289CC9D5CBCBCE3B94678180D19E78F3F409BAFD912674272515EA",
+                      "SizeBytes":  538,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0614776Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\owned_domains.json",
+                      "SHA256":  "6CA0DA9D01317C4BE1C66F220104E3E78ECB258B9C33D9050C831AD958D8618F",
+                      "SizeBytes":  1752,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ownership.meta",
+                      "SHA256":  "CF7F741A54B5EA1C7CEC997EFC01789E002C01CD24CF8AC53FAD90095705ADB4",
+                      "SizeBytes":  737,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\package.json",
+                      "SHA256":  "63939CF76324A99C6426D76AC86A31037D92792D15330E49554BC9B4791CF4A2",
+                      "SizeBytes":  23,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\parallel_multi_mirror.py",
+                      "SHA256":  "82589D1125C05FEF238B79E8B002E9EF98FDE721A63D522D9CEF32823E86CE89",
+                      "SizeBytes":  4325,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\parallel_multi_mirror.py.bak.1796277209",
+                      "SHA256":  "4B4C9EB199C0B4A0DC1CD5813330B23631D51808D3E0CE53808CA6A5E73B67CA",
+                      "SizeBytes":  5602,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\partnership.ledger",
+                      "SHA256":  "EB7A080E6E90D55249B4B71088498F1870FE7D29AFB1C958ABD0C2F65BCE563E",
+                      "SizeBytes":  172,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\passion_ledger.json",
+                      "SHA256":  "E5C9A9F953EF97BA1D5E4EE6FDBD1AA7DBEF3AF8102669E3A31E4E413DE887B9",
+                      "SizeBytes":  297,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\pelvic-force-ledger.json",
+                      "SHA256":  "2B435954333C27D6292A627C6AB99477AEA3FF3553B4A59ACBC12E1638C3389C",
+                      "SizeBytes":  296,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\port-niranda-glitch-ledger.json",
+                      "SHA256":  "DA325D43D6E2D7A6E6E43514CC91B01BFC931E7D0A2D26C328C5DD6203CB460F",
+                      "SizeBytes":  320,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\portfolio_audit.json",
+                      "SHA256":  "7E7C49C7CD09A7E2D6DA787AACC10D0B6A5E23E608E2C4F71F05F42837C20F1E",
+                      "SizeBytes":  5900,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\portfolio_holdings.json",
+                      "SHA256":  "90A46C444373262B8A162BA1611A5A7F4C7B2CFC5DB98FC05889F0C7418F8172",
+                      "SizeBytes":  2281,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\PORTFOLIO_LEDGER.json",
+                      "SHA256":  "3D914A8696A113BA0A3162CE5CC9D36450012D4DC6E5C5ADD9FB517F921EE5EF",
+                      "SizeBytes":  2704,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1458294Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\PROFILE_README.md",
+                      "SHA256":  "C01B1FE68D29CB6E5957AC4EC79190CF97AD74F31C6E33C4FC72451D270F63B0",
+                      "SizeBytes":  11730,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1458294Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\qunit_ledger.json",
+                      "SHA256":  "3C385E3C34FC6136C12E17A5799449A3027CA06804B3EE03CEE61B87E746FEC8",
+                      "SizeBytes":  2144,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\README.md",
+                      "SHA256":  "F31883D703FD6D02238FC11D281DB67928EB02960EDB72C89C24C0E85DA3B3B5",
+                      "SizeBytes":  20472,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1478168Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\REALITY_BOUNDARY_AUDIT.md",
+                      "SHA256":  "B44AEFB6072CFA9B20EDF93259EBE86B0383FC622CFED4CED20706A8E21D2F6E",
+                      "SizeBytes":  1494,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1488548Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\requirements.engine365.txt",
+                      "SHA256":  "1FE844F96774F496BE09A43A8CF9DB1453C4DB0C5940FAFE2625D1260D90F6EB",
+                      "SizeBytes":  67,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\requirements.gateway.txt",
+                      "SHA256":  "C30D99D641C1A904CA5F3443390BE5455A96BB0DAABBD99077AB4124DCAC4091",
+                      "SizeBytes":  84,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\requirements.tenet.txt",
+                      "SHA256":  "09A6283EAB69E1252558F7359EEE8A7953074B7E9D40CA958FFE96EEF4501017",
+                      "SizeBytes":  52,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\requirements.ultimate.txt",
+                      "SHA256":  "09A6283EAB69E1252558F7359EEE8A7953074B7E9D40CA958FFE96EEF4501017",
+                      "SizeBytes":  52,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\requirements.xyo.txt",
+                      "SHA256":  "D711B345F085E754301058785BB6B2181AD4591243EA5B70C78DC8DD22C27C7F",
+                      "SizeBytes":  104,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\resonance_resistance_engine.py",
+                      "SHA256":  "2AEF3597C1897E64984ADA1B8DCA1D73E04F2CE4FD4C6203E5742022B2C4FEC3",
+                      "SizeBytes":  5378,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\resonance_resistance_log.jsonl",
+                      "SHA256":  "7ED526E5398F1252DC01EABF251AFEBDDED7D75AE7174E68B5E47469468A8AB1",
+                      "SizeBytes":  15571,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\resonance_resistance_state.json",
+                      "SHA256":  "B0509C3B28D6F9434348753F5437F8150752734D2818AFE09B8C6A789B49752B",
+                      "SizeBytes":  585,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0770526Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\resonance_resistance_state.sha256",
+                      "SHA256":  "3594B1B20BFA1F471619E50F20B6F91B605C912E10C58660AA21B8679B17AC64",
+                      "SizeBytes":  99,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0926266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\RobDoe.Franchise.json",
+                      "SHA256":  "8FE08D2090B70C5391F9BC8B9A55A968CAE466EB1B729B209569B26DC14E2A76",
+                      "SizeBytes":  756,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\robdoe_circadian_bioelectric_scraper.py",
+                      "SHA256":  "4B690C41EA17D634CC7324FD41D1A096C1DC73A743C55E023D93FC25AFEA8084",
+                      "SizeBytes":  7018,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0926266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\robdoe_scraper_cycle_log.jsonl",
+                      "SHA256":  "0D369E5EC80BBC5F7BEBC282F1E87A9F17F215C3CBAA505D6509C3212A4AEDBD",
+                      "SizeBytes":  16010,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0926266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\robdoe_scraper_state.json",
+                      "SHA256":  "08145C723E736F3FBFC4460D6F7B22031966786952563E927C1FFB82469B38D5",
+                      "SizeBytes":  3624,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0926266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\robdoe_scraper_state.sha256",
+                      "SHA256":  "42158742FC75B2850F46E85CB038ADFD06D7041801FB1E2BBA9F71A750DC472C",
+                      "SizeBytes":  93,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0926266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ROYAL_BTREE_MERKLE_DAG_GENESIS.json",
+                      "SHA256":  "A2DCF56D53F6D00C01889D063D94449111C80161C9D47E1BF93D8390CE050C5C",
+                      "SizeBytes":  2174,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1498159Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\rpc_sink.log",
+                      "SHA256":  "0958E9DB04E5A2F54DEE6D0CE106533B4FC6BE6954C0C2D0B6EDB37A6FC242EB",
+                      "SizeBytes":  32697,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0926266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\seal_pin_manifest.json",
+                      "SHA256":  "D1D58AB8C1C9950C75973553FA2A2D32E1355BB324AE26AAE6DD8B3C184533E8",
+                      "SizeBytes":  1993,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0926266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SECTION_146_EVIDENCE_CERTIFICATE.txt",
+                      "SHA256":  "0304A9D81D2110CE3F77B010A633529AAB453FBD8FECD92A27E4F5D5886930D5",
+                      "SizeBytes":  1406,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SECURITY.md",
+                      "SHA256":  "9421F277BB1444A7477F0FFF9286AC0F8650513A5919318EF58CDF04D71A703D",
+                      "SizeBytes":  3973,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SERIES_A_PITCH.md",
+                      "SHA256":  "0F425640EC91A22F10AA4B94882CC8D167251F5B1F3B450A81F76C27C674B57B",
+                      "SizeBytes":  16290,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SETTLEMENT_LEDGER.json",
+                      "SHA256":  "847C8F0D9293EF2CDACA9B2E763D37747B19661BC65697258CEE8FC085453B28",
+                      "SizeBytes":  2800,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\seven_chakras_grid.py",
+                      "SHA256":  "8FBB0A4A85310DA73598B82A8FFC283516DA16F0BDA9C5119197D917A29540FA",
+                      "SizeBytes":  6187,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0926266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\seven_chakras_log.jsonl",
+                      "SHA256":  "20EC4B2D88B4A6E20EB4DE747D29DECC79C2AE65ABEADE1EDFBFBE201A01DD46",
+                      "SizeBytes":  11683,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.0926266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\seven_chakras_state.json",
+                      "SHA256":  "BC57E544F09A2B04F2A223A53AE4FF331B1EFE5DB842D880D5ABECE4F9F7800A",
+                      "SizeBytes":  1718,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\seven_chakras_state.sha256",
+                      "SHA256":  "7C985BB0EA78B900B4CA7005E622F0083B7BAE6360C961FF1FE12C1A6F73A7FF",
+                      "SizeBytes":  92,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\seven_stations_state.json",
+                      "SHA256":  "A052AA5D125A9CE8584C77C413E3001AB7B39B5047C974035D114447E43B29E4",
+                      "SizeBytes":  1633,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\seven_stations_state.sha256",
+                      "SHA256":  "A03AA997764E826B15E1DD8BCD0F292CEA367A6FFD6142EAEE73663E89029331",
+                      "SizeBytes":  93,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SOVEREIGN_AUDIT_LEDGER.md",
+                      "SHA256":  "65C9FFA722B755F650CA9BE379137D792201455C33B9E9BCB544C76E9C99B3D5",
+                      "SizeBytes":  1002,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SOVEREIGN_FREQUENCY_ATTAL.md",
+                      "SHA256":  "A8C4BC34089560FD9A58B5753715E3EF4E8DFAF4A939FC8367D08622B396084E",
+                      "SizeBytes":  1510,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SOVEREIGN_HYBRID_OMNI_MANIFEST.md",
+                      "SHA256":  "E2878032B7BA6BAB9669A263EB067030B4B85D820A3B082B36EB50A413B781BA",
+                      "SizeBytes":  1033,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SOVEREIGN_MASTER_MANIFEST.md",
+                      "SHA256":  "451C4ECD4DF23423B3DFE4A11F3B9582AE4F1CAD1495B69E9F85A71D298FC1E4",
+                      "SizeBytes":  1801,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\sovereign_state.thuth",
+                      "SHA256":  "D145994820A5B1953107300EEE16DDFCCF151037520F3B7DC0BAEF832BD3B253",
+                      "SizeBytes":  464,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\sovereign_witness_bundle.json",
+                      "SHA256":  "32FF9D45678DF0E4EEE76DE4764EFF4FCE078D2DB00A545DFC462E872C15D0BE",
+                      "SizeBytes":  1552,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SPIDER_WEB_C_DRIVE_INDEX.json",
+                      "SHA256":  "5A80FFCB03BB2DF1FA83A7643AE21AA60E700EA4D39EFC8344821A0FF967D3A4",
+                      "SizeBytes":  60482,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\state_manifest.json",
+                      "SHA256":  "0B465743EAA440693A0864F7F2C221E3B9A8E73B7CB734C4A313338A310DE4A3",
+                      "SizeBytes":  1096,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\suncorp_spatial_ledger.json",
+                      "SHA256":  "458F73DD22303E7A251B89812FE4D5A9B7A3B506EC44C08128C4CC86FCA0E3F3",
+                      "SizeBytes":  316,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SUPREME_ATMOSPHERIC_TRUTH_GENESIS.json",
+                      "SHA256":  "F2A670DD2B823D7F4A70D175C8A541FA51AAAB785508171BD13F4D2854959A11",
+                      "SizeBytes":  1500,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SUPREME_LEGAL_SAFETY_INTEGRATION_MANIFEST.json",
+                      "SHA256":  "421432BFF3BFDE3E452FE442365F6D3B57EF5264CDA2890534865E58135AA741",
+                      "SizeBytes":  848,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SWISS_VAULT_SHA512_18_MANIFEST.json",
+                      "SHA256":  "26E4092D4C2A6AEDDB6E9541A870D439612530A7103A7BA4E948914D85234DA1",
+                      "SizeBytes":  1682,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SYDNEY_WORKSPACE_INDEX.md",
+                      "SHA256":  "48FD200BE4FD1D9B2F7C59E2D564F184EE33B15D6A14623C64D0D5C156C82011",
+                      "SizeBytes":  1459,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SYSTEM_BTREE_LOCK.json",
+                      "SHA256":  "22E092FD2C4D6DE17B0C15827608C7DE93BE345066EDDDFBB1FE03101EB3EC32",
+                      "SizeBytes":  521,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SYSTEM_QUARTZ_LOCK.json",
+                      "SHA256":  "D339F7532929699FAC831078354E16ED6BD9DAFA1535A05D2D6F44EF4DA36287",
+                      "SizeBytes":  683,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1503022Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\t800_sentinel_core.ps1",
+                      "SHA256":  "FCB7F09E8F105CABAC8C2024E951C2DDC37F991F06542D857DBD005E41561C0C",
+                      "SizeBytes":  1637,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\tenet-gravity-ledger.json",
+                      "SHA256":  "998C548557E04978AB7D1E004220EBB810A08958C6AE74C51C5C2BE062161EAF",
+                      "SizeBytes":  299,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\tenetaiagency-101-anchor.json",
+                      "SHA256":  "6BCA9F337B79826AC6C232E72AAE11378A6211234BB2175C368F729F9CDAC104",
+                      "SizeBytes":  942,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\TENET_MASTER_SEAL.md",
+                      "SHA256":  "24107BA3652AD3F4B1154CD2EE4CCD2BE24E4C72BC5933A0817E5A30A433DF93",
+                      "SizeBytes":  1697,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1918106Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\TOKENIZED_WEB3_LEDGER.json",
+                      "SHA256":  "C7F0E0EA90D06DF0C81C6FC53812C8567FD16B513E353ADB542B7BBFB12CD5AF",
+                      "SizeBytes":  10997,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1928052Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\tron_grid_toolkit.sh",
+                      "SHA256":  "163B831417124036D3EEC70FAA0770B9A4BA3EF2F409B5A8CBF59D7FFE6E28E2",
+                      "SizeBytes":  3612,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\ultimate-engine-anchor.json",
+                      "SHA256":  "8E11DE3BB4E7EB7A8D0A218B033B70A0101C3AD574A2F9100FF772B472024657",
+                      "SizeBytes":  980,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\unified_energy_ledger.json",
+                      "SHA256":  "6552732A08D365DBEEC19CE004D721DB57414B35563C6003311A4D8D0ACDE300",
+                      "SizeBytes":  268,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\verify_ledger_chain.py",
+                      "SHA256":  "65B29F4F8054CA91A198738A8967FBB7BCE1DD5CA9560023BC59085613A57AD9",
+                      "SizeBytes":  10126,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\WALLETS.json",
+                      "SHA256":  "618FC807CBF29635EE63E1FE4D03B26BBB68D4F1DC104C4BA7A350637F4DCBFD",
+                      "SizeBytes":  849,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1938044Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\water_flow_kuramoto_state.json",
+                      "SHA256":  "38CDA0641C283E66B8153668110C168CC73BE63F932498025E2D5E8C6572598D",
+                      "SizeBytes":  1766,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\wave_yield_ledger.json",
+                      "SHA256":  "91ADDFD16BE059BD18809CAA00D67E658C477194C0312C3F6029135EC0562ABB",
+                      "SizeBytes":  251,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\WITNESS-ANCHORS.md",
+                      "SHA256":  "8F24C0227E279E18958D53203DD2DA7BC22195CBDF7795AEBA5AAB90A1D4B38D",
+                      "SizeBytes":  2056,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1938044Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\witness_stack.py",
+                      "SHA256":  "AB7492F4A163D175072E2483D8F748434F9F9E223DEFE41D082B9C6BD56EEF53",
+                      "SizeBytes":  8348,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\wushu_fractal_ledger.json",
+                      "SHA256":  "69332F37FA840CFB63588F7452817D788684FB675C645587507A494DB3238B77",
+                      "SizeBytes":  274,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\.github\\workflows\\generator-generic-ossf-slsa3-publish.yml",
+                      "SHA256":  "291D0CA204B835F4344D48C94E15BDD181176E766FC9381C2C5FCD7A6681EF99",
+                      "SizeBytes":  2494,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1019734Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\.github\\workflows\\jekyll-docker.yml",
+                      "SHA256":  "29B82D5CC24F93DD583C7260B7A3B51B6793E42983A5D1006F088633DDE3B8D9",
+                      "SizeBytes":  496,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1029988Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\.github\\workflows\\lattice-ci.yml",
+                      "SHA256":  "92E89AE999B67D04ABF96E29892666361E5AB9BC48066381024A2E495F8A0D78",
+                      "SizeBytes":  931,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1039960Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\config\\postgres\\init.sql",
+                      "SHA256":  "204F165B5FFB8092211B544FA5086DF99EE6B05FE492C13E5C2ED8D53E627416",
+                      "SizeBytes":  6527,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\erc721_domains\\blake-kakura.truth.json",
+                      "SHA256":  "D3BDD7F0D2CB1554AB3934084359CF10FA2C4FF6DFBB1901DCC7F1616BB8321F",
+                      "SizeBytes":  203,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\erc721_domains\\eric-hadfield.truth.json",
+                      "SHA256":  "9C5C436E6988C81A00B97CDE51BDC62BB5C4A1E5717B1BDECA99B1C658A7EE83",
+                      "SizeBytes":  205,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\erc721_domains\\james-britton.truth.json",
+                      "SHA256":  "FF9A3185A430C4E53C9C66A3A35DB32591FD41CFB4C1100E8B4FAA259CBAF8AD",
+                      "SizeBytes":  205,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5613633Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\erc721_domains\\jason-slade.truth.json",
+                      "SHA256":  "209875AB75DCFBB8B19B8447C52625B8EAEC15C571F11526299513954831D668",
+                      "SizeBytes":  201,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\erc721_domains\\michael-deering.truth.json",
+                      "SHA256":  "9B6778A292A0DF849C772EA2DEBD216A4C1025C16AD9A873483551786C081BA6",
+                      "SizeBytes":  209,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\genesis_mint_archive\\bft_firewall_quorum.jsonl",
+                      "SHA256":  "99BA17CDA76F410412E24A203BF9FC4A468ADCDD9FF352F203BA1057563A42AD",
+                      "SizeBytes":  501,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\genesis_mint_archive\\dormammu_timeloop_ledger.jsonl",
+                      "SHA256":  "3B6313C20F06EC85DAF33EA2D2A2DB581F1AFAAC9B844422CF8A9FAB263CC994",
+                      "SizeBytes":  1609,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\genesis_mint_archive\\GENESIS_MINT_SEAL.json",
+                      "SHA256":  "4692ADCAD71FAAB9E8EA6A5342000B8E7DACC67F32DEAB76EF491576B47497D9",
+                      "SizeBytes":  248,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\genesis_mint_archive\\momentum_session_20261116_200304.json",
+                      "SHA256":  "45FF25B74AFC6E9BA291BAE3EB5B7061377055EF76682B75383E18BA718EE904",
+                      "SizeBytes":  876,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\genesis_mint_archive\\robdoenet_alignment_matrix.jsonl",
+                      "SHA256":  "A06F6CC6F7A492A2DD1D314DA827C2557A058ED2A1F47904C8BF4DB86B66B360",
+                      "SizeBytes":  291,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\genesis_mint_archive\\UNIFIED_SOVEREIGN_MASTER_INDEX.json",
+                      "SHA256":  "0CC3A177DC224BC4F0E1DDD5C967BAFCBC2E6A6DEF537296B38405370F0BBFF1",
+                      "SizeBytes":  840,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5770266Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\genesis_mint_archive\\wushu_resonance_log.jsonl",
+                      "SHA256":  "F145AFB9D49F2507286AA7CD6A260905A00EA8221DF78CD7366E208D16A94A90",
+                      "SizeBytes":  340,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\genesis_mint_archive\\wushu_root_ingestion.jsonl",
+                      "SHA256":  "A04C51DDB22C6D0FB55EF52FF9BE659D4B144175DF19FD24A744A14159455159",
+                      "SizeBytes":  297,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.5926434Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\bft_quorum_state.json",
+                      "SHA256":  "D6908FD133C3A4C46F081FDC80A24017BB81FE849B44D658334206CE061EF5E9",
+                      "SizeBytes":  2996,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\domain_ownership_snapshot.json",
+                      "SHA256":  "FA0E2A724B73B1CD25CFB7F0868BDCE187862478F28E30BC8D7EB30731E24958",
+                      "SizeBytes":  7334,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\eula_entity_license.json",
+                      "SHA256":  "8D64E0960AD88B7C12FCF2639112535217EF5621B1A9D1E3449594162E6A5164",
+                      "SizeBytes":  2052,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\EULA_ENTITY_LICENSE.md",
+                      "SHA256":  "6E7BEA52F47169A0987DE592642B44C4734D101DB4BE4D89F7B492091AB1F074",
+                      "SizeBytes":  1504,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\eula_entity_license.sha256",
+                      "SHA256":  "608DF8445E5DD6E880A73BC40EFFE378634F22A1653EDFA0964353CEF3E55E08",
+                      "SizeBytes":  182,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6238836Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\evm_tx_ledger.jsonl",
+                      "SHA256":  "A7DBEF45A9EF08AD0DB5F1E67E75121A7119A45935957EA9FA21426788313366",
+                      "SizeBytes":  133704,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\grid_master_snapshot.json",
+                      "SHA256":  "EBD9432C19C3526A6620328E43B650149EA73ADE07611C42E34B21EA4F63E623",
+                      "SizeBytes":  12570,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\impossible_seal_log.jsonl",
+                      "SHA256":  "547A0643718B5928400CB67C3B7AA97EFD5B69201793B8C06D55361E46D46EE5",
+                      "SizeBytes":  2492,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\kaggle_games_state.json",
+                      "SHA256":  "4EE7F014088CDB27CDD08509AC6D2143CE5F3E884739B474612A3F1863C0374E",
+                      "SizeBytes":  881,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\live_portfolio_snapshot.json",
+                      "SHA256":  "E7515BDED2E974FCE48E03B862FDFFB2AE71A1181BE0C1DEC01D6A9B3E783BAE",
+                      "SizeBytes":  3383,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\merkle_root_state.json",
+                      "SHA256":  "288229C97670B5A41AAC5F68B48C4DFE4A32DA0F20166A845B176D1E182C1088",
+                      "SizeBytes":  425,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\parallel_mirror_manifest.json",
+                      "SHA256":  "1040F3AF269A5F79755056B6F4CCBCF1E4D2E2403D8FE5236CE841C8E933D492",
+                      "SizeBytes":  1975,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\parallel_mirror_manifest.json.bak.1796277428",
+                      "SHA256":  "E154F6CD84E5AD923B7631DB6581D538EFBBEB00263B6B3F90584B10EB34522D",
+                      "SizeBytes":  1874,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\resonance_resistance_state.json",
+                      "SHA256":  "99AE2F5C06DCC19C6A458179CF137B03914DC4040741FF5286599E4261BD478A",
+                      "SizeBytes":  585,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\robdoe_scraper_state.json",
+                      "SHA256":  "D128A5756A4078678BB97E5E6F39FA890D1DD4806C4950AA20E3C8B757841566",
+                      "SizeBytes":  3623,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\seven_chakras_state.json",
+                      "SHA256":  "E10F48DB51F3BE8D5534612FCBB7121DA0896B38FA97123A0E0E8F9C1EEE45E0",
+                      "SizeBytes":  1717,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\mirror_bundle\\seven_stations_state.json",
+                      "SHA256":  "A052AA5D125A9CE8584C77C413E3001AB7B39B5047C974035D114447E43B29E4",
+                      "SizeBytes":  1633,
+                      "LastWriteUtc":  "2026-12-08T09:42:02.6395055Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\Nodes\\AU-EAST-02\\node_manifest.json",
+                      "SHA256":  "D682CDFFDA98FCDCBDDC98B608086A8739D2771B0E4EDA9B25030E84C66D190E",
+                      "SizeBytes":  318,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1428127Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\chain_ledger_atmospheric.jsonl",
+                      "SHA256":  "7F6A2502C716EB35E02BA571D437BF9DEE2E29DAF9FC04D78D3EAEC7F21EAFEB",
+                      "SizeBytes":  745,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1858157Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\erc721_master_dag_20261031_122600.json",
+                      "SHA256":  "D3A6FC949BF3A0A5947D8BF50AFA7D1160FE44E4B0DB9674F038B37935F70DA5",
+                      "SizeBytes":  744,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1868096Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\GenesisMintTaneLedger_20261031_120212.json",
+                      "SHA256":  "AE0F6D3A610E4231F078E52848E1D13BB0486CD367F3B335ED73D5C813E56CFD",
+                      "SizeBytes":  21874,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1659291Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\mana_ingestion.log",
+                      "SHA256":  "E62FDF065257F749A924DAFF4E75F0BA20DB525AEA79C03FC54CB34659AFFD4E",
+                      "SizeBytes":  132,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1868096Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\monolithic_btree_dag_20261031_131303.json",
+                      "SHA256":  "452675AE94DDDEE49F893C2B9AA4C2DA1D0145729511FAC01C8BC9E3945A0587",
+                      "SizeBytes":  11077,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1878122Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\monolithic_ledger_archive_20261031.zip",
+                      "SHA256":  "FDF5A345FF4ED6DFA1B854F8D7B17EFA6C9F0F363D2326939512B6DC9B89D823",
+                      "SizeBytes":  9689,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1888113Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\monolithic_ledger_archive_20261031_132125.zip",
+                      "SHA256":  "9F93B6A935DDA0D409F7B81C5AF205CBD9B30672C15BFEEFE542BAFFFBC11FFA",
+                      "SizeBytes":  19329,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1898131Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\npp_sealed_manifest_20261031_151237.json",
+                      "SHA256":  "72BF9224C5B5A8F2B46FBB980BE08C6F2AF03129761C0701F51CBBF4135E6731",
+                      "SizeBytes":  1007,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1908059Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\robdoe_grounded_manifest_20261031_150107.json",
+                      "SHA256":  "D3FAAA86E82F5C71A495F34E0B6CA33395D2A6A770A0ACC02E992B20E815445F",
+                      "SizeBytes":  9528,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1908059Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\SovereignBridge_96_4_TrueRatio_20261031_021456.log",
+                      "SHA256":  "707638D5D6AACAE95203AB02687D5A26B9D5544BCD30638053E95D0BF91BEEC6",
+                      "SizeBytes":  1420,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1679947Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\SovereignBridge_DualGitHub_RootHashes_20261031_021037.log",
+                      "SHA256":  "DD18E70AA0DCDA1B1623BF927EC9F60D8E836D9328488AAE8C4979B5AF3CD5D5",
+                      "SizeBytes":  2058,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1679947Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\SovereignBridge_ThanosSnap_MasterBalance_20261031_021154.log",
+                      "SHA256":  "B4CA35F75AA82A7084FEF93E2E1020D0A324A9AFFA800FF0D8934DE673F22BCE",
+                      "SizeBytes":  2999,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1690444Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\TaneMerkleLedger_20261031_123920.json",
+                      "SHA256":  "B9D20A01E7CE9054CEA24B2EBC79AB993A2755DEE0275EA7A301DE88A2959F40",
+                      "SizeBytes":  21819,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1700028Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\SovereignLedgerLogs\\WholeDriveVaultLedger_20261031_125808.json",
+                      "SHA256":  "628A37D34969B7819D2637BBCA87922AE56C2F8C0A8FA932E82C2713809C23CD",
+                      "SizeBytes":  1688329,
+                      "LastWriteUtc":  "2026-12-08T09:41:55.1848038Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\src\\api\\main.py",
+                      "SHA256":  "94BFEFA8ACC3ADB1501DCDC651C31440F2BCAD6F06B93B9222C03893CA06284B",
+                      "SizeBytes":  13495,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\src\\engines\\Dockerfile.engine365",
+                      "SHA256":  "A68E73191D1B549E6E066D7A376BD16E2CB1072CEBF087A9497F4DF30EA513A7",
+                      "SizeBytes":  728,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\src\\engines\\Dockerfile.tenet",
+                      "SHA256":  "4312A77689305308E9260209DF6617AB1EC090359E91BAA93315018C633F6784",
+                      "SizeBytes":  545,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\src\\engines\\Dockerfile.ultimate",
+                      "SHA256":  "C25DC22768A4BED37D5F2F86EF168C962758CA9CA027F5AD081984A8CA245B2C",
+                      "SizeBytes":  570,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\src\\engines\\engine_365_days.py",
+                      "SHA256":  "16E322EB1823FF873643C0B0ABB885E12B244EE7B9FC74BE7B1D08916E9CE37C",
+                      "SizeBytes":  16550,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\src\\engines\\tenet_agency_101.py",
+                      "SHA256":  "F61966D181C51CFCDF818352DA3DC679A243B6428CA06307C409861B1F2321FA",
+                      "SizeBytes":  5578,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\src\\engines\\ultimate_engine.py",
+                      "SHA256":  "C01C0063522E6566FE1AC4E2554810EF2232F586FC79F23AE925504CA4951B0A",
+                      "SizeBytes":  7161,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1112179Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\src\\witness\\Dockerfile",
+                      "SHA256":  "0653D71BDD1B431F1854809FD15143D9C9804B0BEB50FD0D216FF4C76E31C86D",
+                      "SizeBytes":  915,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\src\\witness\\xyo_sympy.py",
+                      "SHA256":  "2DB4E7172CA169254398C7AE5BDC2004D48AA084ECD96F569140E447A5342B61",
+                      "SizeBytes":  12644,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\telemetry\\radio_mesh_bridge.log",
+                      "SHA256":  "EBC084F2CAA577B475D15F94A5462B31E8A3A275A02B00635B7F915D0B2D36D1",
+                      "SizeBytes":  325,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\tools\\Build-MonolithicBTreeMerkleDag.ps1",
+                      "SHA256":  "12BC14A089D763A72CB8E8F21316843BEBA6EC7E14DAFF75EAB9CCE02D511194",
+                      "SizeBytes":  5174,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "licenses_baked\\tools\\RobDoe.Franchise.psm1",
+                      "SHA256":  "379312D7E9E1D87001D64DB7093CBBF9FAA4E151A0C2D3A7B5774817790255F9",
+                      "SizeBytes":  993,
+                      "LastWriteUtc":  "2026-12-08T09:42:03.1247536Z"
+                  },
+                  {
+                      "RelativePath":  "monolith_seals\\BIO_MERKLE_MONOLITH_SEAL_000000000000.json",
+                      "SHA256":  "DFDC69F9A31ECD1F1EEAB7E4A4AD75DFAE13DD8B64525944D9D3061A3FD56A49",
+                      "SizeBytes":  52540,
+                      "LastWriteUtc":  "2026-12-09T08:22:59.2836510Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\BFT_GIT_ORACLE_STATE.json",
+                      "SHA256":  "2D420E3AEB7BFC2D09C093DEEC9DD2F7B077F7FDC8CF895117E35A4AC2000273",
+                      "SizeBytes":  659,
+                      "LastWriteUtc":  "2026-12-09T21:29:57.1755759Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\BioMerkleGenesisNFT.sol",
+                      "SHA256":  "15CC6221E44F109727E9C5C5A848F265EE1D9AB68DD787C6C3863202CF684371",
+                      "SizeBytes":  2355,
+                      "LastWriteUtc":  "2026-12-08T08:57:28.1024003Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\BioMerkleGenesisRoot.sol",
+                      "SHA256":  "8DEB2160D883210507FBF096630258E0B242742D1B632AE99720661FEFAD616C",
+                      "SizeBytes":  2166,
+                      "LastWriteUtc":  "2026-12-08T09:01:26.7047047Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\BioMerkleOracle_Cockpit.html",
+                      "SHA256":  "747A60E56BCEA9BCFD00156C5265E1BACE12AEDBAEB5D8076406AD76C4847E27",
+                      "SizeBytes":  16239,
+                      "LastWriteUtc":  "2026-12-08T15:44:55.9210373Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\biomerkle_baseline.json",
+                      "SHA256":  "5B2CFD8E4FCE8FB0042516FFFDEB9B2CE3255254FEC98D9E10D621E5CD81D716",
+                      "SizeBytes":  141134,
+                      "LastWriteUtc":  "2026-12-09T21:11:01.0436610Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\Chon72_Roothash_Seal.json",
+                      "SHA256":  "ACA1A8EB7888F215A7F426870E3C1C3A46DC43716C1ADF14CBACF6147BE958FE",
+                      "SizeBytes":  35254,
+                      "LastWriteUtc":  "2026-12-08T08:44:08.8379340Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\FRACTAL_COLLATZ_NETWORK_20261209_184108Z.json",
+                      "SHA256":  "C676C54459E19A2223FD9AB899B00B8EA3813832A920AAC463782199A50B157D",
+                      "SizeBytes":  7711,
+                      "LastWriteUtc":  "2026-12-09T18:41:08.0794140Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\GENESIS_MINT_ROOTHASH.json",
+                      "SHA256":  "5549F6B9736E1EC2297D0C3CD6E193254ECA2368D1C6E5D29AB1574FEC754D7C",
+                      "SizeBytes":  1366,
+                      "LastWriteUtc":  "2026-12-08T09:01:26.7047047Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185335Z.json",
+                      "SHA256":  "7020DFB965FF1EF61BC8E8BBDE60A817381CBF5F2C4CA7C040E8C99FC32E97C7",
+                      "SizeBytes":  1769,
+                      "LastWriteUtc":  "2026-12-09T18:53:35.4311803Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\SIGNED_LIQUIDITY_BLACKHOLE_20261209_212330Z.json",
+                      "SHA256":  "5C0B5BCAE1CB563CAB76EE3FEF052FE1C7901A4550678CDC01F2C7FD05E2F9C3",
+                      "SizeBytes":  7791,
+                      "LastWriteUtc":  "2026-12-09T21:23:30.3079242Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\taichi_root.json",
+                      "SHA256":  "77158685F25387B3CFB0A5998B005C99D5B7544872976561B3C2660220F78387",
+                      "SizeBytes":  1822968,
+                      "LastWriteUtc":  "2026-12-09T21:16:50.0536745Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\contracts\\RobDoeGenesisMint.sol",
+                      "SHA256":  "6746336675F53724AF589660C03CF70FD7F29D0F618D94D9CF4D8F214A9C3C5C",
+                      "SizeBytes":  5627,
+                      "LastWriteUtc":  "2026-12-08T11:56:10.7594266Z"
+                  },
+                  {
+                      "RelativePath":  "nft_drop\\contracts\\RobDoeLiquidityVault.sol",
+                      "SHA256":  "E99FA5075DA2159C640FEAD33FFFAF93FD3215C7FF1E98482107763129B7FEDE",
+                      "SizeBytes":  8610,
+                      "LastWriteUtc":  "2026-12-08T11:56:10.7750430Z"
+                  },
+                  {
+                      "RelativePath":  "signed_blackhole_crawls\\SIGNED_BLACKHOLE_CRAWL_20261209_184639Z.json",
+                      "SHA256":  "7144BD7EE19CB3F261AB7FE29A1E90263C7FEC61A3EE8589AEFB461F340218FA",
+                      "SizeBytes":  5361,
+                      "LastWriteUtc":  "2026-12-09T18:46:39.4222795Z"
+                  },
+                  {
+                      "RelativePath":  "signed_blackhole_crawls\\validator_ecdsa_key.xml",
+                      "SHA256":  "F1945CD6C19E56B3C1C78943EF5EC18116907A4CA1EFC40A57D48AB1DB7ADFC5",
+                      "SizeBytes":  3,
+                      "LastWriteUtc":  "2026-12-09T18:41:11.1986996Z"
+                  },
+                  {
+                      "RelativePath":  "signed_julia_states\\validator_ecdsa_key.xml",
+                      "SHA256":  "F1945CD6C19E56B3C1C78943EF5EC18116907A4CA1EFC40A57D48AB1DB7ADFC5",
+                      "SizeBytes":  3,
+                      "LastWriteUtc":  "2026-12-09T18:35:49.6371230Z"
+                  },
+                  {
+                      "RelativePath":  "signed_kuramoto_states\\SIGNED_KURAMOTO_BLACKHOLE_20261209_184937Z.json",
+                      "SHA256":  "1866E1294DDB29284DA55AB8EC78F47DB8CAC57FAE80465854036B44153A7603",
+                      "SizeBytes":  5097,
+                      "LastWriteUtc":  "2026-12-09T18:49:37.4389660Z"
+                  },
+                  {
+                      "RelativePath":  "signed_kuramoto_states\\validator_ecdsa_key.xml",
+                      "SHA256":  "F1945CD6C19E56B3C1C78943EF5EC18116907A4CA1EFC40A57D48AB1DB7ADFC5",
+                      "SizeBytes":  3,
+                      "LastWriteUtc":  "2026-12-09T18:44:18.6786224Z"
+                  },
+                  {
+                      "RelativePath":  "signed_liquidity_states\\SIGNED_LIQUIDITY_BLACKHOLE_20261209_212330Z.json",
+                      "SHA256":  "5C0B5BCAE1CB563CAB76EE3FEF052FE1C7901A4550678CDC01F2C7FD05E2F9C3",
+                      "SizeBytes":  7791,
+                      "LastWriteUtc":  "2026-12-09T21:23:30.3079242Z"
+                  },
+                  {
+                      "RelativePath":  "signed_liquidity_states\\validator_ecdsa_key.xml",
+                      "SHA256":  "F1945CD6C19E56B3C1C78943EF5EC18116907A4CA1EFC40A57D48AB1DB7ADFC5",
+                      "SizeBytes":  3,
+                      "LastWriteUtc":  "2026-12-09T18:46:42.8685868Z"
+                  },
+                  {
+                      "RelativePath":  "witness_genesis\\trinity_witness_genesis_mint.json",
+                      "SHA256":  "72F043FCCE281E7601F31F6AEF10A57CA0C2EC43B8BC09D8710DFD15B0C2E2CF",
+                      "SizeBytes":  1897,
+                      "LastWriteUtc":  "2026-12-09T22:43:48.6722421Z"
+                  }
+              ]
+}

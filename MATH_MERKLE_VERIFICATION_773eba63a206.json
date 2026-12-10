@@ -1,0 +1,621 @@
+﻿{
+    "generated_at_utc":  "2026-12-09T18:24:56Z",
+    "directory_verified":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "files_hashed":  120,
+    "merkle_root_sha256":  "773eba63a206d11f0a2c46ffdad8a9151c0cf62d7065a834587400e6183bc109",
+    "math_collatz_3n7":  {
+                             "start_n":  27,
+                             "steps":  9,
+                             "peak_value":  88,
+                             "final_state":  "Cycle detected at 22"
+                         },
+    "math_mandelbrot":  {
+                            "c_real":  -0.743643887037151,
+                            "c_imag":  0.13182590420533,
+                            "iterations":  250,
+                            "bounded":  true,
+                            "final_norm":  0.592065
+                        },
+    "file_manifest":  [
+                          {
+                              "file":  ".gitattributes",
+                              "bytes":  60,
+                              "sha256":  "cfee6639056bacd73c09da8db21c15fc14b41a379e52c49713a8d9636e0af745"
+                          },
+                          {
+                              "file":  ".gitignore",
+                              "bytes":  36,
+                              "sha256":  "b3a87c405dd500b7832cadafa3611f6c4f22d3c347aa9249813c4850b853a364"
+                          },
+                          {
+                              "file":  "ACOUSTIC_WUSHU_TELEMETRY.json",
+                              "bytes":  4700,
+                              "sha256":  "e620e47c95d98342e94343a0795d14f9a038406eb6ad1ed7f831fb863aa9c9ec"
+                          },
+                          {
+                              "file":  "AiAgency101_IntegratedMatrix.log",
+                              "bytes":  247,
+                              "sha256":  "5d2c57d4f68cddc8c33ac6c38d9b0c8cddbc9481dd67c6995622d1141b9520db"
+                          },
+                          {
+                              "file":  "AiAgency101_Supreme_Presence.json",
+                              "bytes":  2341,
+                              "sha256":  "48801a553736260007464b0f685b25eede035d0256ea830f60476d6d1aa18017"
+                          },
+                          {
+                              "file":  "AiAgency101_Supreme_Presence.log",
+                              "bytes":  638,
+                              "sha256":  "580d7c8f06172e64dedf838a9b28034f8de8e037ce3ed9728f56d8cb4f24e77b"
+                          },
+                          {
+                              "file":  "asset_tracker.py",
+                              "bytes":  1524,
+                              "sha256":  "89ba7a29d960fb2b8e106295380da8d346fc687fc4f1990b42f9be0485d806ba"
+                          },
+                          {
+                              "file":  "ATO_TAX_COMPLIANCE_LEDGER.csv",
+                              "bytes":  1076,
+                              "sha256":  "e17c04abe9f11f855aed9986cca3c10de668d6d074ae446f47f500b5b315b616"
+                          },
+                          {
+                              "file":  "ATO_TAX_COMPLIANCE_LEDGER.json",
+                              "bytes":  3754,
+                              "sha256":  "6546d6346fb3b451f903a3ac8c5de06314c56a783dc835408cd55c961561d426"
+                          },
+                          {
+                              "file":  "BFT_GIT_ORACLE_STATE.json",
+                              "bytes":  659,
+                              "sha256":  "64d502af5b713a9bef451c3994810c7ce8fe95f2fcb50f19a5910313e36f5dff"
+                          },
+                          {
+                              "file":  "BIOMECHANICS_RESEARCH_SEAL.json",
+                              "bytes":  1311,
+                              "sha256":  "ac0b204fb3366b5209d9dbe2397baf32c968172180ed104f1851c3584c732ef7"
+                          },
+                          {
+                              "file":  "BioMerkle_Resonance_Game.html",
+                              "bytes":  5000,
+                              "sha256":  "886b3ec2452d29cac9e616f0c9260421fc63395aeed532b97a7ca0b31a5a1e3a"
+                          },
+                          {
+                              "file":  "BioMerkleGenesisNFT.sol",
+                              "bytes":  2355,
+                              "sha256":  "15cc6221e44f109727e9c5c5a848f265ee1d9ab68dd787c6c3863202cf684371"
+                          },
+                          {
+                              "file":  "BioMerkleGenesisRoot.sol",
+                              "bytes":  2166,
+                              "sha256":  "8deb2160d883210507fbf096630258e0b242742d1b632ae99720661fefad616c"
+                          },
+                          {
+                              "file":  "BioMerkleOracle_Cockpit.html",
+                              "bytes":  16239,
+                              "sha256":  "747a60e56bcea9bcfd00156c5265e1bace12aedbaeb5d8076406ad76c4847e27"
+                          },
+                          {
+                              "file":  "Chon72_Roothash_Seal.json",
+                              "bytes":  35254,
+                              "sha256":  "aca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe"
+                          },
+                          {
+                              "file":  "COOWNER_ERC721_TRUTH_BRIDGE.json",
+                              "bytes":  2786,
+                              "sha256":  "1d7b6b4ed09805bd9593ff2e64b6867f5aaaef6ddfeff2d22aa7b8997ba2caa6"
+                          },
+                          {
+                              "file":  "DIMENSIONLESS_FLOW_STATE.json",
+                              "bytes":  558,
+                              "sha256":  "c2ace3db089deb82b5e85ffa6e09554f7e1d48205b801d1e1e5423498a7c7c0c"
+                          },
+                          {
+                              "file":  "DREAMTIME_JULIA_ASCII_NFT.json",
+                              "bytes":  5154,
+                              "sha256":  "c61c290790358d0a8b7b5d26005619f8d934a958ea5b574e63e9811a2734ee6f"
+                          },
+                          {
+                              "file":  "EHF_INTEGRATION_GUIDE.md",
+                              "bytes":  3197,
+                              "sha256":  "ceb830fc42295dd2a963fd69f4cb5dadaaf61dd23364a2e92974c2035d6dfc84"
+                          },
+                          {
+                              "file":  "EHF_TRON_ALIGNMENT_STATE.json",
+                              "bytes":  1720,
+                              "sha256":  "2436f905226b7cd77c172f07cb4dcc9d19a46d102bd53be693e6b253d56eeea7"
+                          },
+                          {
+                              "file":  "ENERGY_EQUIVALENCE_SEAL.json",
+                              "bytes":  1990,
+                              "sha256":  "428fa96c8d0b0e4bfdcc3a10d551ade4e63d4d11492b7663b0bfbf7e776d7d9d"
+                          },
+                          {
+                              "file":  "ERC721_REPO_WITNESS.json",
+                              "bytes":  301,
+                              "sha256":  "7e29e3c68b5e368be0a53cb25dc5d4c3a74c4ef9731198832a0871b272550b42"
+                          },
+                          {
+                              "file":  "EvmStateProof.json",
+                              "bytes":  926,
+                              "sha256":  "5312c5e0cf43fafc9ba254e1cf239e2addbadbe95414634beb890367d542451a"
+                          },
+                          {
+                              "file":  "GENESIS_MINT_ROOTHASH.json",
+                              "bytes":  1366,
+                              "sha256":  "5549f6b9736e1ec2297d0c3cd6e193254eca2368d1c6e5d29ab1574fec754d7c"
+                          },
+                          {
+                              "file":  "HYDRO_DAM_HAMSTER_VORTEX_SEAL.json",
+                              "bytes":  9382,
+                              "sha256":  "6167d164feefdcdd53358867d332a51ea32c8b775608dc0c4d58a24ec1a63296"
+                          },
+                          {
+                              "file":  "Invoke-17SatXyoPixelWitness.ps1",
+                              "bytes":  5927,
+                              "sha256":  "72d168580f16a3385bf1349a53bf0a16859aab1363bae4da2f7bb3a69f1a0df1"
+                          },
+                          {
+                              "file":  "Invoke-247CircadianBftMagneticOracle.ps1",
+                              "bytes":  9272,
+                              "sha256":  "83c45b621b1efc016019b91c661b4b65ab19109eb7bbaeb9b63631da3d51d4a0"
+                          },
+                          {
+                              "file":  "Invoke-72QiDueLymphSeal.ps1",
+                              "bytes":  15045,
+                              "sha256":  "6919ffc44c2b3c806e9d2cebe7cfbe643134017783f67f341fa43a50ce1f7cef"
+                          },
+                          {
+                              "file":  "Invoke-AcousticTelemetryMatrix.ps1",
+                              "bytes":  11495,
+                              "sha256":  "bea49f9055f81554e93b342c19f40c2de2def70a1f0b75b147ed65e5eafda5d3"
+                          },
+                          {
+                              "file":  "Invoke-AtoTaxComplianceLedger.ps1",
+                              "bytes":  8847,
+                              "sha256":  "66f547370072d1e2b947772db6dac51198eb288ba03a7e2c21220d2aa193321e"
+                          },
+                          {
+                              "file":  "Invoke-BioMechanicsResearchCrawler.ps1",
+                              "bytes":  4192,
+                              "sha256":  "9226bad68a3b48df051fbf11b67cb955f1a26aba95ff99fb73464067cce9df1e"
+                          },
+                          {
+                              "file":  "Invoke-BioMerkleMonolith.ps1",
+                              "bytes":  22707,
+                              "sha256":  "1a65482fca10bd2b8eea3fb833e6033f827dfcb929839192a1712a30bcde13dc"
+                          },
+                          {
+                              "file":  "Invoke-Chon72EluaEntitySeal.ps1",
+                              "bytes":  8940,
+                              "sha256":  "cd0cd4256d8a50cf3ed8570cb5135dfab5b244e22bd7ea3cb870224a0bbf73b3"
+                          },
+                          {
+                              "file":  "Invoke-CoOwnerErc721TruthBridge.ps1",
+                              "bytes":  6713,
+                              "sha256":  "ede308d5dcf8c9923862dfefeb00ef3ebd5d3ecd66f187e846bb606931618793"
+                          },
+                          {
+                              "file":  "Invoke-DreamtimeJuliaNftSeal.ps1",
+                              "bytes":  11800,
+                              "sha256":  "11870da3a724c3b187ee76d434b06f0f7be888cbe996fa5a016ec9c74420c951"
+                          },
+                          {
+                              "file":  "Invoke-EhfMainnetBroadcast.ps1",
+                              "bytes":  8476,
+                              "sha256":  "238d729b1e25b75446a7da37c8016c37f6b7c0573deac51edc9bcac9c8ad18b7"
+                          },
+                          {
+                              "file":  "Invoke-EhfTronAlignmentOracle.ps1",
+                              "bytes":  6445,
+                              "sha256":  "da6db04bd4e9886ce06bec2a6738ce195554454832ca7e26f95df50ca64dc6f1"
+                          },
+                          {
+                              "file":  "Invoke-EvmMerkleStateEngine.ps1",
+                              "bytes":  7028,
+                              "sha256":  "7da91f5aaf50a1ece95932bcf8d34889cf59225c3598b094b56a242b8fca044e"
+                          },
+                          {
+                              "file":  "Invoke-FlowMainnetDeploy.ps1",
+                              "bytes":  7236,
+                              "sha256":  "ed7720273fa3aea98d427317764bfd0a3042fdd8281c34ed0b6be80047051de9"
+                          },
+                          {
+                              "file":  "Invoke-FractalCollatzCockpit.ps1",
+                              "bytes":  13856,
+                              "sha256":  "aeccce542c9f3b6c037c10132a939f6e7570e79e5a4c98e0ff3cafeb024e48e9"
+                          },
+                          {
+                              "file":  "Invoke-GenesisRootMintSeal.ps1",
+                              "bytes":  11871,
+                              "sha256":  "96fac5b18886e90f03afe99423a7ce9929ed43e1cf35035c6082db91ca792e01"
+                          },
+                          {
+                              "file":  "Invoke-GitDagBTreeOracle.ps1",
+                              "bytes":  10622,
+                              "sha256":  "64cf2d49aab16cc2857dfa8681a1dbee6a507877866db701558ccdbff1a4528c"
+                          },
+                          {
+                              "file":  "Invoke-HexadecadTop3MerkleSeal.ps1",
+                              "bytes":  5952,
+                              "sha256":  "05fe3b930f9b65051021f4d0b218e8bf9323b4cdf41315a5de79e86025505df6"
+                          },
+                          {
+                              "file":  "Invoke-Icosakaitriad23TenetSeal.ps1",
+                              "bytes":  8164,
+                              "sha256":  "b01fac029fb9a400d9b03fd1e7d0d89204302b492b61a4feca36f98e56625d9a"
+                          },
+                          {
+                              "file":  "Invoke-MandelbrotMotionSensorNft.ps1",
+                              "bytes":  6413,
+                              "sha256":  "5e8599de7b6976cf9ce55aff90fa4e8e8a112d87420d769cbb991a3187150020"
+                          },
+                          {
+                              "file":  "Invoke-MandelbrotTrinityGenesis.ps1",
+                              "bytes":  12003,
+                              "sha256":  "b62b58cd1f4211844b4ede6ad2183891e1a5bf94356f18164d7c17fa479b6c7b"
+                          },
+                          {
+                              "file":  "Invoke-MasterGenesisMintPush.ps1",
+                              "bytes":  7214,
+                              "sha256":  "44e4c4a55c47c6015993ed602ecf97d03850f88c75ee457e3bc98d2ecca381fa"
+                          },
+                          {
+                              "file":  "Invoke-MasterMerkleDagSeal.ps1",
+                              "bytes":  5242,
+                              "sha256":  "172f90a0195481ae66f8279cc2b554dfd30071dd14847457073e5edbb60a25df"
+                          },
+                          {
+                              "file":  "Invoke-NativeSpectrumFlowCore.ps1",
+                              "bytes":  11769,
+                              "sha256":  "6c7d09abb129ccb3dd80381694d8839f053ee83801920da63f0b991c145329bc"
+                          },
+                          {
+                              "file":  "Invoke-Pentacontatetrad54RobdoeSeal.ps1",
+                              "bytes":  6813,
+                              "sha256":  "1d0bf36efa1e05218dd5e37fe54a20ce217b8339ce0ba5500d15f810d5a103c0"
+                          },
+                          {
+                              "file":  "Invoke-PieQuartz86400Seal.ps1",
+                              "bytes":  6899,
+                              "sha256":  "ad7e794f0457030e20a1235b8b90ceb68ef5a8600e38e00a7e74a6f33be0f0fa"
+                          },
+                          {
+                              "file":  "Invoke-PureMathMerkleVerifier.ps1",
+                              "bytes":  4760,
+                              "sha256":  "cd69b79ccb2be072f7623f958ec09dc028254c1eddbaefa4c72f39f86b5b043c"
+                          },
+                          {
+                              "file":  "Invoke-QiGongChannelIrrigation.ps1",
+                              "bytes":  9313,
+                              "sha256":  "ba81bb4fb2824c24e97e0f0321e7acbff7da3a6ed3719d93487d4f455f501897"
+                          },
+                          {
+                              "file":  "Invoke-RecursiveGitFsckMerkle.ps1",
+                              "bytes":  5777,
+                              "sha256":  "6b0304355de36699d43cb43e4c4b74dbbe30d3485cf16960920484ab72319ab1"
+                          },
+                          {
+                              "file":  "Invoke-RobDoeNetMesh.ps1",
+                              "bytes":  8298,
+                              "sha256":  "de85f106897bbcd21880e83657fcf8f50ad95c2b665bf87d8b22af565c52aaf9"
+                          },
+                          {
+                              "file":  "Invoke-SelfSufficientBftGitMachine.ps1",
+                              "bytes":  4239,
+                              "sha256":  "64df83aefdb0d43e5723d9a1872e802a6318cf44acdaa71d6d24f712133cc01b"
+                          },
+                          {
+                              "file":  "Invoke-SupremePresenceGuard.ps1",
+                              "bytes":  14016,
+                              "sha256":  "f457028577cefb2e2083cda1690c2c6b45862dd1ebabd81b30809e4137591d13"
+                          },
+                          {
+                              "file":  "Invoke-Tetracontatetrad44MerkleSeal.ps1",
+                              "bytes":  6603,
+                              "sha256":  "4f78b89f988a0188e19958e72aed35fdaad83b6ba28e6c5b5a3725cdc4d0c2d2"
+                          },
+                          {
+                              "file":  "Invoke-Tetrad7CircleSeal.ps1",
+                              "bytes":  15662,
+                              "sha256":  "766a6cc189475e1a96f0b52750051b232dad7d434d1dc65eaad64c558135643b"
+                          },
+                          {
+                              "file":  "Invoke-Triacontahexad36GordonSeal.ps1",
+                              "bytes":  6999,
+                              "sha256":  "79961ee5b02977ecab89bc65eeb9ac59a3249947eac5058643ed5f96ac6288a5"
+                          },
+                          {
+                              "file":  "Invoke-TridecadEluaMeshSeal.ps1",
+                              "bytes":  5255,
+                              "sha256":  "4c0889a0fb2f08dbdb5a9899649210fca179503f43b2d2e9ffd3ab88ced20209"
+                          },
+                          {
+                              "file":  "Invoke-TrinityMerkleDagWitness.ps1",
+                              "bytes":  7849,
+                              "sha256":  "3c0688dabddea0c3e7f6b966f702ca39921a6576cefa75d91dbc9a3f9856d6d1"
+                          },
+                          {
+                              "file":  "Invoke-VoiceHydroDamVortex.ps1",
+                              "bytes":  12240,
+                              "sha256":  "be3c270490cc778eaef3b89210abf2c54b2f436c86b2c6b34090e87f7e55fa90"
+                          },
+                          {
+                              "file":  "Invoke-VpnDnsIpfsWushuObfuscationSeal.ps1",
+                              "bytes":  7462,
+                              "sha256":  "dac061a8a3f8ac2fc3ff34289af6924cac88cab394be4f391a4e2b31e30e582c"
+                          },
+                          {
+                              "file":  "Invoke-WushuDelta020GhzZMachSeal.ps1",
+                              "bytes":  5149,
+                              "sha256":  "55e7c286f486422f5f36009da568826ba6fbb79a7ebba6bbef021b096f317a96"
+                          },
+                          {
+                              "file":  "Invoke-ZhaTronGridSeal.ps1",
+                              "bytes":  6437,
+                              "sha256":  "bd4520651e341969339de10a399b6476468fc3602cd4bb53dc111a7493132e6d"
+                          },
+                          {
+                              "file":  "Invoke-ZhaUnifiedSouthernHemisphereSeal.ps1",
+                              "bytes":  7165,
+                              "sha256":  "5b08ad71b0b0e81f947c7300a80a807a71f933235d37b7689d88a8764cd12fdc"
+                          },
+                          {
+                              "file":  "JARVIS_NEXUS_FUSION_SEAL.json",
+                              "bytes":  425,
+                              "sha256":  "61d4bc22bd095a38e526e293b59f3c02221517f774120612ae852028629f218a"
+                          },
+                          {
+                              "file":  "LICENSE-APACHE",
+                              "bytes":  11078,
+                              "sha256":  "ba4bb6fc7bef431b447d1ecfe73935907df7ef442a6a46cc68937e16c8f56252"
+                          },
+                          {
+                              "file":  "LICENSE-MIT",
+                              "bytes":  1085,
+                              "sha256":  "b2e3c66e8db4f45f92cf3d2fd0606fda69abb5ddefc19e9b68a809015ce5249a"
+                          },
+                          {
+                              "file":  "LIVE_LIQUIDITY_HYPER_SEAL.json",
+                              "bytes":  1971,
+                              "sha256":  "030ce9e515e81dbfea2db4d53f1aeecc62450aab3050db686084415ce175e4d2"
+                          },
+                          {
+                              "file":  "live_liquidity_state.json",
+                              "bytes":  1067,
+                              "sha256":  "a4a3a9928db9f83969c188ab8c7eea31955e74751754e134e26739bbf5f6d2e0"
+                          },
+                          {
+                              "file":  "LUCY_COM6_RESONANCE_SEAL.json",
+                              "bytes":  609,
+                              "sha256":  "9afb09d758a946b299f74fe1c5adcbf3d3a0b81da0428ad125d533a89fa6539a"
+                          },
+                          {
+                              "file":  "MAGNETIC_247_BFT_ORACLE.json",
+                              "bytes":  2659,
+                              "sha256":  "9bb79fe4a22920dbe0380358d86004765a88c785e76a4c9e27ecf6e305be3bde"
+                          },
+                          {
+                              "file":  "mandelbrot_merkle_root.json",
+                              "bytes":  212,
+                              "sha256":  "4e280d46016e73fd9224712834f5e348296302407c8395b5ce1e80a6ac3f7983"
+                          },
+                          {
+                              "file":  "MANDELBROT_MOTION_SENSOR_NFT.json",
+                              "bytes":  44903,
+                              "sha256":  "3fc73be3e82af0b6b7c163eaf0ada15b0c5d2aa25d651fa9390b2b6397aca115"
+                          },
+                          {
+                              "file":  "MASTER_GENESIS_MINT_WITNESS.json",
+                              "bytes":  2582,
+                              "sha256":  "396fd03b1458cef68b35efb969d890c537bca32201ceef5da5167dee2d3dd936"
+                          },
+                          {
+                              "file":  "MASTER_MERKLE_DAG_ROOTHASH.json",
+                              "bytes":  95406,
+                              "sha256":  "02cfd1a29ca866a53314943a3f85b6777633081dead0e442681bd3a7def6b9b5"
+                          },
+                          {
+                              "file":  "MIRABELLA_52_CRAWLER_COGNITION.json",
+                              "bytes":  28976,
+                              "sha256":  "baf74fc043abc3b51dccdf334b8176a916305a86fb87b96446f71d29fc5f2afd"
+                          },
+                          {
+                              "file":  "NATIVE_SPECTRUM_FLOW_SEAL.json",
+                              "bytes":  1144,
+                              "sha256":  "82a5adbf38fd5984b9fc8c5c42c85b096a81a2f6a13b1d01c2da17e5758c721b"
+                          },
+                          {
+                              "file":  "New-Licenses.ps1",
+                              "bytes":  1606,
+                              "sha256":  "cadc3f370339b83a6026f23dca84d435f8c39437ddc40d4b62e81b3ffe6212ab"
+                          },
+                          {
+                              "file":  "PIEQUARTZ_86400_ROTATIONAL_SEAL.json",
+                              "bytes":  794,
+                              "sha256":  "dd3a623f882ee51a2729bd0c1802601d50c955c0f9546302026f72722d739075"
+                          },
+                          {
+                              "file":  "QIDUE_72_LYMPH_SEAL.json",
+                              "bytes":  40648,
+                              "sha256":  "51fd7ca8d7cd1e70167e5483e1d3467d3e42bab8c3e88c1018fc5a2d75c55c46"
+                          },
+                          {
+                              "file":  "QIGONG_PELVIC_IRRIGATION_SEAL.json",
+                              "bytes":  2143,
+                              "sha256":  "649b7b4e9a71fbb6f016c3c3c074d0588bc7ee1704067c9ebe9ac51770d48d99"
+                          },
+                          {
+                              "file":  "query_hours_08_to_16.csv",
+                              "bytes":  790,
+                              "sha256":  "c66637e4c764ae77bb8b343d20ff7cad72f3c5ce652c0ba286086d01583a1ec0"
+                          },
+                          {
+                              "file":  "RECURSIVE_GIT_FSCK_PROOF.json",
+                              "bytes":  978,
+                              "sha256":  "246016cd9ee028871f3c2638995e38640cc715d97aa144478a02bbc055019c93"
+                          },
+                          {
+                              "file":  "RobDoe-MasterCli.ps1",
+                              "bytes":  3770,
+                              "sha256":  "7dc47536c3a4247dee4e76c1dce0480904cb6156f3d1f36a712d9deaa97d7659"
+                          },
+                          {
+                              "file":  "ROBDOENET_LIVE_PROBE.json",
+                              "bytes":  608,
+                              "sha256":  "41d46f2507d86aef190fb9e591b831c5d2eae4d323d01aeb907acc1248f6d980"
+                          },
+                          {
+                              "file":  "ROBDOENET_TOPOLOGY_SEAL.json",
+                              "bytes":  5322,
+                              "sha256":  "9df766e99cd2fe9bafe11b5e7783c26bf57831060cec84de5d16122fee567ce3"
+                          },
+                          {
+                              "file":  "ROOT_AUTHORITY_BRIDGE.json",
+                              "bytes":  658,
+                              "sha256":  "966364db98f081ec18a1fa89e78699f30675ddd59e6c65e0f6cf0bc5aa725ec4"
+                          },
+                          {
+                              "file":  "SECURITY.md",
+                              "bytes":  273,
+                              "sha256":  "bfe5ba4642594982a870ac5a7864a1c33ba5d970361d0b8055075b0330c84226"
+                          },
+                          {
+                              "file":  "SOVEREIGN_CHON72_ELUA_ENTITY_MESH.json",
+                              "bytes":  12372,
+                              "sha256":  "bf95bb2ab834020f6130c2e34c58bf3305d0a4e08d4018882703ef0ac2bfc209"
+                          },
+                          {
+                              "file":  "SOVEREIGN_HEPTAD_GODEL_NEM.json",
+                              "bytes":  2339,
+                              "sha256":  "74cc6137ec6079f235a7305efc45c1df1b816fd3acd55d1e59d38d25b14669e1"
+                          },
+                          {
+                              "file":  "SOVEREIGN_HEXADECAD_16_MESH.json",
+                              "bytes":  2416,
+                              "sha256":  "483da198cd3ecc4a57ed02365915cb4f6b68c193015d611db3a04b181f5a88b5"
+                          },
+                          {
+                              "file":  "SOVEREIGN_ICOSAKAITRIAD_23_TENET_MESH.json",
+                              "bytes":  13315,
+                              "sha256":  "9376db9fb869603159039b792b9b4590f7e72ab1b704f0dd4364d2968930fb45"
+                          },
+                          {
+                              "file":  "SOVEREIGN_PENTACONTATETRAD_54_ROBDOE_MESH.json",
+                              "bytes":  6627,
+                              "sha256":  "545081647c14415877773fde87c8571a2187a68c7e3555409595b31c425c4753"
+                          },
+                          {
+                              "file":  "SOVEREIGN_PENTAD_PROVMARK3.json",
+                              "bytes":  1430,
+                              "sha256":  "58fe5fe285a8c0f4512dd574544eef1bb1a20da1469e2a8aa1d90a0539464f47"
+                          },
+                          {
+                              "file":  "SOVEREIGN_QUAD_WITNESS.json",
+                              "bytes":  2317249,
+                              "sha256":  "79490ada2f55866c1c2cd37ecd3dbfe04d1338d53d663940bc3df06f13127013"
+                          },
+                          {
+                              "file":  "SOVEREIGN_TETRACONTATETRAD_44_MESH.json",
+                              "bytes":  5414,
+                              "sha256":  "f0527872c5d2bb2cceec20c9449ecdb8f550d6a0ac10380c46f7f968d176a746"
+                          },
+                          {
+                              "file":  "SOVEREIGN_TRIACONTAHEXAD_36_GORDON_MESH.json",
+                              "bytes":  7888,
+                              "sha256":  "2a38b412a6b67bed2e1416e939fc313ff614e3b0956b77539fe57f545d72ad74"
+                          },
+                          {
+                              "file":  "SOVEREIGN_TRIAD_WITNESS.json",
+                              "bytes":  1785,
+                              "sha256":  "66e11b4a59ec9577fe575cf32cde21cc5e5a5df63b38188ecc6a75f38219caf0"
+                          },
+                          {
+                              "file":  "SOVEREIGN_TRIDECAD_ELUA_MESH.json",
+                              "bytes":  1523,
+                              "sha256":  "6f969735a6418d1181fddde743b0f1fb6b439878287a581d5f0d4c0cd06ebdeb"
+                          },
+                          {
+                              "file":  "SOVEREIGN_UNDECAD_MESH.json",
+                              "bytes":  3899,
+                              "sha256":  "09d3028cad74a2d2e28e32a4b3c1d66c00789856769664b1dcadc17ad8c61917"
+                          },
+                          {
+                              "file":  "status_log.json",
+                              "bytes":  140,
+                              "sha256":  "e06a05fbeac930cd9770af3777b1756a6057ca43b50a6920c452ff7007786adf"
+                          },
+                          {
+                              "file":  "TETRAD_7CIRCLE_BFT_DAG_SEAL.json",
+                              "bytes":  64512,
+                              "sha256":  "96f5d776e6b4f1df44498870858a807bdc7c2d17f41e46773ab04701ae9397c2"
+                          },
+                          {
+                              "file":  "TETRAD_7CIRCLE_SCHEMA_SEAL.json",
+                              "bytes":  49640,
+                              "sha256":  "f0f9cead633e68dd6a45488ff1518fe039edebeed84214672dffc775c26109e6"
+                          },
+                          {
+                              "file":  "tetrahedron_upstream.json",
+                              "bytes":  1177,
+                              "sha256":  "b220bc05bacc99b6a465f7ba32da0fe3583b6d831e7432c6f2ab8886c3887759"
+                          },
+                          {
+                              "file":  "trinity_dag_btree_state.json",
+                              "bytes":  35017,
+                              "sha256":  "947deb30c5f9389f44d3a267545849a188416d9770fc2daa5fd8d011d37fd488"
+                          },
+                          {
+                              "file":  "TRINITY_GENESIS_MINT.json",
+                              "bytes":  1034,
+                              "sha256":  "58689703c209c8eb946f30e8c77a81cea0ca269415c00b324175f168cf34986e"
+                          },
+                          {
+                              "file":  "TRINITY_MERKLE_DAG_WITNESS.json",
+                              "bytes":  1863,
+                              "sha256":  "f18548d0e02ab4719022a7022590fb4da6dd2adaae379d9445c6a4b091d37dd3"
+                          },
+                          {
+                              "file":  "trinity_witness_state.json",
+                              "bytes":  5340,
+                              "sha256":  "e989e8f1fca37175609b0eb77af452f8d9751764e879fddf24cfca6c9d4a630b"
+                          },
+                          {
+                              "file":  "VPN_DNS_IPFS_WUSHU_OBFUSCATION.json",
+                              "bytes":  5993,
+                              "sha256":  "1f9184fd139a778bdc8acba578aacae5cc71be8b25b22f6ce8678244f9c33275"
+                          },
+                          {
+                              "file":  "WUSHU_DELTA_020GHZ_ZMACH_SEAL.json",
+                              "bytes":  2537,
+                              "sha256":  "3efab30174d8e743c4290c1c00af1a40f06e13fbd9ab53f01377470e36c9e647"
+                          },
+                          {
+                              "file":  "WUSHU_QIGONG_RESONANCE_SEAL.json",
+                              "bytes":  1685,
+                              "sha256":  "5e72028be8d3141c62b233eb00d7669627f19acdf111565fac632597bcc16ec5"
+                          },
+                          {
+                              "file":  "XYO_17Sat_PixelWitness.json",
+                              "bytes":  14800,
+                              "sha256":  "ec9ccd5d67b65a679be32ac4355593be9615a9f2313a5e2894482b71283000b7"
+                          },
+                          {
+                              "file":  "ZHA_TRON_GRID_STATE.json",
+                              "bytes":  6137,
+                              "sha256":  "b352ce32f1522c4d35e32fc83e1dc087a9a521ef35d83ad32b9bc83b4ee23ac5"
+                          },
+                          {
+                              "file":  "ZHA_TRON_INTEGRATION_GUIDE.md",
+                              "bytes":  1187,
+                              "sha256":  "27b1fd1caae95e8c78a8193b363fc67e7705d34537e2572a74b9cd05fae0732e"
+                          },
+                          {
+                              "file":  "ZHA_UNIFIED_SOUTHERN_HEMISPHERE_GUIDE.md",
+                              "bytes":  2250,
+                              "sha256":  "253f481be422b82c192fe67a6948629bc9094f9f4dfaf35aaa89a02bceb183ec"
+                          },
+                          {
+                              "file":  "ZHA_UNIFIED_SOUTHERN_SECURITY_STATE.json",
+                              "bytes":  5099,
+                              "sha256":  "1301b7e0fac906e85fe6eeb23711d1ea1890f71cfaf1798f319fbdb1e8724f3f"
+                          }
+                      ]
+}

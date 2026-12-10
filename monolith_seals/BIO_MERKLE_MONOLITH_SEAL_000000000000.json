@@ -1,0 +1,812 @@
+﻿{
+    "standard":  "BIOMERKLE-ORACLE-MONOLITH-PS51-v1",
+    "sealed_at_utc":  "2026-12-09T08:22:59Z",
+    "powershell_version":  "5.1.22621.6060",
+    "workspace_path":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "master_seal":  "0000000000000000000000000000000000000000000000000000000000000000",
+    "workspace_merkle_root":  "8b5d4e22d390d79568cf59de95c542acfdbf57411eecd5a7e9dfb7b5b8a65d94",
+    "dag_merkle_root":  "0000000000000000000000000000000000000000000000000000000000000000",
+    "trinity_witness":  {
+                            "quorum":  "3/3",
+                            "alpha":  "000000",
+                            "beta":  "000000",
+                            "gamma":  "000000"
+                        },
+    "btree_index":  {
+                        "order":  4,
+                        "keys":  101,
+                        "height":  4
+                    },
+    "telemetry":  {
+                      "stage":  "01. Root Anchor Init",
+                      "frame":  0,
+                      "total_events":  0,
+                      "uptime_sec":  0.33
+                  },
+    "merkle_inclusion_proof":  {
+                                   "node_id":  "NODE-001",
+                                   "leaf_cid":  "1a973322114c760bbc943cead44a021156e05370d9aa6adb1617feab489fe093",
+                                   "parents":  [
+                                                   "c6a08210",
+                                                   "082f7631"
+                                               ],
+                                   "audit_path":  [
+
+                                                  ]
+                               },
+    "workspace_inventory":  [
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T12:25:08Z",
+                                    "Name":  "ACOUSTIC_WUSHU_TELEMETRY.json",
+                                    "Sha256":  "e620e47c95d98342e94343a0795d14f9a038406eb6ad1ed7f831fb863aa9c9ec",
+                                    "SizeBytes":  4700
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T11:57:41Z",
+                                    "Name":  "AiAgency101_Supreme_Presence.json",
+                                    "Sha256":  "48801a553736260007464b0f685b25eede035d0256ea830f60476d6d1aa18017",
+                                    "SizeBytes":  2341
+                                },
+                                {
+                                    "Extension":  ".py",
+                                    "LastWriteUtc":  "2026-12-08T13:59:10Z",
+                                    "Name":  "asset_tracker.py",
+                                    "Sha256":  "89ba7a29d960fb2b8e106295380da8d346fc687fc4f1990b42f9be0485d806ba",
+                                    "SizeBytes":  1524
+                                },
+                                {
+                                    "Extension":  ".csv",
+                                    "LastWriteUtc":  "2026-12-08T13:31:12Z",
+                                    "Name":  "ATO_TAX_COMPLIANCE_LEDGER.csv",
+                                    "Sha256":  "e17c04abe9f11f855aed9986cca3c10de668d6d074ae446f47f500b5b315b616",
+                                    "SizeBytes":  1076
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T13:31:12Z",
+                                    "Name":  "ATO_TAX_COMPLIANCE_LEDGER.json",
+                                    "Sha256":  "6546d6346fb3b451f903a3ac8c5de06314c56a783dc835408cd55c961561d426",
+                                    "SizeBytes":  3754
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-09T08:14:54Z",
+                                    "Name":  "BFT_GIT_ORACLE_STATE.json",
+                                    "Sha256":  "6ce68101f8962b974566d4b590dfe339a1db53af09499b4b721e1f1943727472",
+                                    "SizeBytes":  659
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T15:44:47Z",
+                                    "Name":  "BIOMECHANICS_RESEARCH_SEAL.json",
+                                    "Sha256":  "ac0b204fb3366b5209d9dbe2397baf32c968172180ed104f1851c3584c732ef7",
+                                    "SizeBytes":  1311
+                                },
+                                {
+                                    "Extension":  ".html",
+                                    "LastWriteUtc":  "2026-12-08T15:33:18Z",
+                                    "Name":  "BioMerkle_Resonance_Game.html",
+                                    "Sha256":  "886b3ec2452d29cac9e616f0c9260421fc63395aeed532b97a7ca0b31a5a1e3a",
+                                    "SizeBytes":  5000
+                                },
+                                {
+                                    "Extension":  ".sol",
+                                    "LastWriteUtc":  "2026-12-08T08:57:28Z",
+                                    "Name":  "BioMerkleGenesisNFT.sol",
+                                    "Sha256":  "15cc6221e44f109727e9c5c5a848f265ee1d9ab68dd787c6c3863202cf684371",
+                                    "SizeBytes":  2355
+                                },
+                                {
+                                    "Extension":  ".sol",
+                                    "LastWriteUtc":  "2026-12-08T09:01:26Z",
+                                    "Name":  "BioMerkleGenesisRoot.sol",
+                                    "Sha256":  "8deb2160d883210507fbf096630258e0b242742d1b632ae99720661fefad616c",
+                                    "SizeBytes":  2166
+                                },
+                                {
+                                    "Extension":  ".html",
+                                    "LastWriteUtc":  "2026-12-08T15:44:55Z",
+                                    "Name":  "BioMerkleOracle_Cockpit.html",
+                                    "Sha256":  "747a60e56bcea9bcfd00156c5265e1bace12aedbaeb5d8076406ad76c4847e27",
+                                    "SizeBytes":  16239
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T08:44:08Z",
+                                    "Name":  "Chon72_Roothash_Seal.json",
+                                    "Sha256":  "aca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe",
+                                    "SizeBytes":  35254
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T14:01:04Z",
+                                    "Name":  "COOWNER_ERC721_TRUTH_BRIDGE.json",
+                                    "Sha256":  "1d7b6b4ed09805bd9593ff2e64b6867f5aaaef6ddfeff2d22aa7b8997ba2caa6",
+                                    "SizeBytes":  2786
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T11:09:30Z",
+                                    "Name":  "DIMENSIONLESS_FLOW_STATE.json",
+                                    "Sha256":  "c2ace3db089deb82b5e85ffa6e09554f7e1d48205b801d1e1e5423498a7c7c0c",
+                                    "SizeBytes":  558
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T12:07:08Z",
+                                    "Name":  "DREAMTIME_JULIA_ASCII_NFT.json",
+                                    "Sha256":  "c61c290790358d0a8b7b5d26005619f8d934a958ea5b574e63e9811a2734ee6f",
+                                    "SizeBytes":  5154
+                                },
+                                {
+                                    "Extension":  ".md",
+                                    "LastWriteUtc":  "2026-12-08T10:52:57Z",
+                                    "Name":  "EHF_INTEGRATION_GUIDE.md",
+                                    "Sha256":  "ceb830fc42295dd2a963fd69f4cb5dadaaf61dd23364a2e92974c2035d6dfc84",
+                                    "SizeBytes":  3197
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T10:54:00Z",
+                                    "Name":  "EHF_TRON_ALIGNMENT_STATE.json",
+                                    "Sha256":  "2436f905226b7cd77c172f07cb4dcc9d19a46d102bd53be693e6b253d56eeea7",
+                                    "SizeBytes":  1720
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T14:11:40Z",
+                                    "Name":  "ENERGY_EQUIVALENCE_SEAL.json",
+                                    "Sha256":  "428fa96c8d0b0e4bfdcc3a10d551ade4e63d4d11492b7663b0bfbf7e776d7d9d",
+                                    "SizeBytes":  1990
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-09T04:50:37Z",
+                                    "Name":  "ERC721_REPO_WITNESS.json",
+                                    "Sha256":  "7e29e3c68b5e368be0a53cb25dc5d4c3a74c4ef9731198832a0871b272550b42",
+                                    "SizeBytes":  301
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T08:55:15Z",
+                                    "Name":  "EvmStateProof.json",
+                                    "Sha256":  "5312c5e0cf43fafc9ba254e1cf239e2addbadbe95414634beb890367d542451a",
+                                    "SizeBytes":  926
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:01:26Z",
+                                    "Name":  "GENESIS_MINT_ROOTHASH.json",
+                                    "Sha256":  "5549f6b9736e1ec2297d0c3cd6e193254eca2368d1c6e5d29ab1574fec754d7c",
+                                    "SizeBytes":  1366
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T13:22:35Z",
+                                    "Name":  "HYDRO_DAM_HAMSTER_VORTEX_SEAL.json",
+                                    "Sha256":  "6167d164feefdcdd53358867d332a51ea32c8b775608dc0c4d58a24ec1a63296",
+                                    "SizeBytes":  9382
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T09:00:00Z",
+                                    "Name":  "Invoke-17SatXyoPixelWitness.ps1",
+                                    "Sha256":  "72d168580f16a3385bf1349a53bf0a16859aab1363bae4da2f7bb3a69f1a0df1",
+                                    "SizeBytes":  5927
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T09:37:19Z",
+                                    "Name":  "Invoke-247CircadianBftMagneticOracle.ps1",
+                                    "Sha256":  "83c45b621b1efc016019b91c661b4b65ab19109eb7bbaeb9b63631da3d51d4a0",
+                                    "SizeBytes":  9272
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T09:23:03Z",
+                                    "Name":  "Invoke-72QiDueLymphSeal.ps1",
+                                    "Sha256":  "6919ffc44c2b3c806e9d2cebe7cfbe643134017783f67f341fa43a50ce1f7cef",
+                                    "SizeBytes":  15045
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T12:27:36Z",
+                                    "Name":  "Invoke-AcousticTelemetryMatrix.ps1",
+                                    "Sha256":  "bea49f9055f81554e93b342c19f40c2de2def70a1f0b75b147ed65e5eafda5d3",
+                                    "SizeBytes":  11495
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T13:31:11Z",
+                                    "Name":  "Invoke-AtoTaxComplianceLedger.ps1",
+                                    "Sha256":  "66f547370072d1e2b947772db6dac51198eb288ba03a7e2c21220d2aa193321e",
+                                    "SizeBytes":  8847
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T15:43:38Z",
+                                    "Name":  "Invoke-BioMechanicsResearchCrawler.ps1",
+                                    "Sha256":  "9226bad68a3b48df051fbf11b67cb955f1a26aba95ff99fb73464067cce9df1e",
+                                    "SizeBytes":  4192
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:48:44Z",
+                                    "Name":  "Invoke-Chon72EluaEntitySeal.ps1",
+                                    "Sha256":  "cd0cd4256d8a50cf3ed8570cb5135dfab5b244e22bd7ea3cb870224a0bbf73b3",
+                                    "SizeBytes":  8940
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T14:01:04Z",
+                                    "Name":  "Invoke-CoOwnerErc721TruthBridge.ps1",
+                                    "Sha256":  "ede308d5dcf8c9923862dfefeb00ef3ebd5d3ecd66f187e846bb606931618793",
+                                    "SizeBytes":  6713
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T12:07:06Z",
+                                    "Name":  "Invoke-DreamtimeJuliaNftSeal.ps1",
+                                    "Sha256":  "11870da3a724c3b187ee76d434b06f0f7be888cbe996fa5a016ec9c74420c951",
+                                    "SizeBytes":  11800
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T12:41:44Z",
+                                    "Name":  "Invoke-EhfMainnetBroadcast.ps1",
+                                    "Sha256":  "238d729b1e25b75446a7da37c8016c37f6b7c0573deac51edc9bcac9c8ad18b7",
+                                    "SizeBytes":  8476
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:54:00Z",
+                                    "Name":  "Invoke-EhfTronAlignmentOracle.ps1",
+                                    "Sha256":  "da6db04bd4e9886ce06bec2a6738ce195554454832ca7e26f95df50ca64dc6f1",
+                                    "SizeBytes":  6445
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T08:55:15Z",
+                                    "Name":  "Invoke-EvmMerkleStateEngine.ps1",
+                                    "Sha256":  "7da91f5aaf50a1ece95932bcf8d34889cf59225c3598b094b56a242b8fca044e",
+                                    "SizeBytes":  7028
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T13:00:53Z",
+                                    "Name":  "Invoke-FlowMainnetDeploy.ps1",
+                                    "Sha256":  "ed7720273fa3aea98d427317764bfd0a3042fdd8281c34ed0b6be80047051de9",
+                                    "SizeBytes":  7236
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T09:02:15Z",
+                                    "Name":  "Invoke-GenesisRootMintSeal.ps1",
+                                    "Sha256":  "96fac5b18886e90f03afe99423a7ce9929ed43e1cf35035c6082db91ca792e01",
+                                    "SizeBytes":  11871
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T08:17:43Z",
+                                    "Name":  "Invoke-GitDagBTreeOracle.ps1",
+                                    "Sha256":  "64cf2d49aab16cc2857dfa8681a1dbee6a507877866db701558ccdbff1a4528c",
+                                    "SizeBytes":  10622
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:20:19Z",
+                                    "Name":  "Invoke-HexadecadTop3MerkleSeal.ps1",
+                                    "Sha256":  "05fe3b930f9b65051021f4d0b218e8bf9323b4cdf41315a5de79e86025505df6",
+                                    "SizeBytes":  5952
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:21:44Z",
+                                    "Name":  "Invoke-Icosakaitriad23TenetSeal.ps1",
+                                    "Sha256":  "b01fac029fb9a400d9b03fd1e7d0d89204302b492b61a4feca36f98e56625d9a",
+                                    "SizeBytes":  8164
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T09:33:11Z",
+                                    "Name":  "Invoke-MandelbrotMotionSensorNft.ps1",
+                                    "Sha256":  "5e8599de7b6976cf9ce55aff90fa4e8e8a112d87420d769cbb991a3187150020",
+                                    "SizeBytes":  6413
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T13:11:45Z",
+                                    "Name":  "Invoke-MasterGenesisMintPush.ps1",
+                                    "Sha256":  "44e4c4a55c47c6015993ed602ecf97d03850f88c75ee457e3bc98d2ecca381fa",
+                                    "SizeBytes":  7214
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T09:56:37Z",
+                                    "Name":  "Invoke-MasterMerkleDagSeal.ps1",
+                                    "Sha256":  "172f90a0195481ae66f8279cc2b554dfd30071dd14847457073e5edbb60a25df",
+                                    "SizeBytes":  5242
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T14:07:51Z",
+                                    "Name":  "Invoke-NativeSpectrumFlowCore.ps1",
+                                    "Sha256":  "6c7d09abb129ccb3dd80381694d8839f053ee83801920da63f0b991c145329bc",
+                                    "SizeBytes":  11769
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:43:05Z",
+                                    "Name":  "Invoke-Pentacontatetrad54RobdoeSeal.ps1",
+                                    "Sha256":  "1d0bf36efa1e05218dd5e37fe54a20ce217b8339ce0ba5500d15f810d5a103c0",
+                                    "SizeBytes":  6813
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T12:19:53Z",
+                                    "Name":  "Invoke-PieQuartz86400Seal.ps1",
+                                    "Sha256":  "ad7e794f0457030e20a1235b8b90ceb68ef5a8600e38e00a7e74a6f33be0f0fa",
+                                    "SizeBytes":  6899
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T12:17:01Z",
+                                    "Name":  "Invoke-QiGongChannelIrrigation.ps1",
+                                    "Sha256":  "ba81bb4fb2824c24e97e0f0321e7acbff7da3a6ed3719d93487d4f455f501897",
+                                    "SizeBytes":  9313
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T09:57:59Z",
+                                    "Name":  "Invoke-RecursiveGitFsckMerkle.ps1",
+                                    "Sha256":  "6b0304355de36699d43cb43e4c4b74dbbe30d3485cf16960920484ab72319ab1",
+                                    "SizeBytes":  5777
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T13:46:08Z",
+                                    "Name":  "Invoke-RobDoeNetMesh.ps1",
+                                    "Sha256":  "de85f106897bbcd21880e83657fcf8f50ad95c2b665bf87d8b22af565c52aaf9",
+                                    "SizeBytes":  8298
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T12:39:32Z",
+                                    "Name":  "Invoke-SelfSufficientBftGitMachine.ps1",
+                                    "Sha256":  "64df83aefdb0d43e5723d9a1872e802a6318cf44acdaa71d6d24f712133cc01b",
+                                    "SizeBytes":  4239
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T11:57:37Z",
+                                    "Name":  "Invoke-SupremePresenceGuard.ps1",
+                                    "Sha256":  "f457028577cefb2e2083cda1690c2c6b45862dd1ebabd81b30809e4137591d13",
+                                    "SizeBytes":  14016
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:41:35Z",
+                                    "Name":  "Invoke-Tetracontatetrad44MerkleSeal.ps1",
+                                    "Sha256":  "4f78b89f988a0188e19958e72aed35fdaad83b6ba28e6c5b5a3725cdc4d0c2d2",
+                                    "SizeBytes":  6603
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-09T04:52:50Z",
+                                    "Name":  "Invoke-Tetrad7CircleSeal.ps1",
+                                    "Sha256":  "766a6cc189475e1a96f0b52750051b232dad7d434d1dc65eaad64c558135643b",
+                                    "SizeBytes":  15662
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:38:13Z",
+                                    "Name":  "Invoke-Triacontahexad36GordonSeal.ps1",
+                                    "Sha256":  "79961ee5b02977ecab89bc65eeb9ac59a3249947eac5058643ed5f96ac6288a5",
+                                    "SizeBytes":  6999
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:17:26Z",
+                                    "Name":  "Invoke-TridecadEluaMeshSeal.ps1",
+                                    "Sha256":  "4c0889a0fb2f08dbdb5a9899649210fca179503f43b2d2e9ffd3ab88ced20209",
+                                    "SizeBytes":  5255
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T12:00:43Z",
+                                    "Name":  "Invoke-TrinityMerkleDagWitness.ps1",
+                                    "Sha256":  "3c0688dabddea0c3e7f6b966f702ca39921a6576cefa75d91dbc9a3f9856d6d1",
+                                    "SizeBytes":  7849
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T13:22:13Z",
+                                    "Name":  "Invoke-VoiceHydroDamVortex.ps1",
+                                    "Sha256":  "be3c270490cc778eaef3b89210abf2c54b2f436c86b2c6b34090e87f7e55fa90",
+                                    "SizeBytes":  12240
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T11:04:51Z",
+                                    "Name":  "Invoke-VpnDnsIpfsWushuObfuscationSeal.ps1",
+                                    "Sha256":  "dac061a8a3f8ac2fc3ff34289af6924cac88cab394be4f391a4e2b31e30e582c",
+                                    "SizeBytes":  7462
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:51:13Z",
+                                    "Name":  "Invoke-WushuDelta020GhzZMachSeal.ps1",
+                                    "Sha256":  "55e7c286f486422f5f36009da568826ba6fbb79a7ebba6bbef021b096f317a96",
+                                    "SizeBytes":  5149
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T10:55:36Z",
+                                    "Name":  "Invoke-ZhaTronGridSeal.ps1",
+                                    "Sha256":  "bd4520651e341969339de10a399b6476468fc3602cd4bb53dc111a7493132e6d",
+                                    "SizeBytes":  6437
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T11:00:38Z",
+                                    "Name":  "Invoke-ZhaUnifiedSouthernHemisphereSeal.ps1",
+                                    "Sha256":  "5b08ad71b0b0e81f947c7300a80a807a71f933235d37b7689d88a8764cd12fdc",
+                                    "SizeBytes":  7165
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T14:12:32Z",
+                                    "Name":  "JARVIS_NEXUS_FUSION_SEAL.json",
+                                    "Sha256":  "61d4bc22bd095a38e526e293b59f3c02221517f774120612ae852028629f218a",
+                                    "SizeBytes":  425
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T12:43:09Z",
+                                    "Name":  "LIVE_LIQUIDITY_HYPER_SEAL.json",
+                                    "Sha256":  "030ce9e515e81dbfea2db4d53f1aeecc62450aab3050db686084415ce175e4d2",
+                                    "SizeBytes":  1971
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T13:59:10Z",
+                                    "Name":  "live_liquidity_state.json",
+                                    "Sha256":  "a4a3a9928db9f83969c188ab8c7eea31955e74751754e134e26739bbf5f6d2e0",
+                                    "SizeBytes":  1067
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-09T04:56:51Z",
+                                    "Name":  "LUCY_COM6_RESONANCE_SEAL.json",
+                                    "Sha256":  "9afb09d758a946b299f74fe1c5adcbf3d3a0b81da0428ad125d533a89fa6539a",
+                                    "SizeBytes":  609
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:37:19Z",
+                                    "Name":  "MAGNETIC_247_BFT_ORACLE.json",
+                                    "Sha256":  "9bb79fe4a22920dbe0380358d86004765a88c785e76a4c9e27ecf6e305be3bde",
+                                    "SizeBytes":  2659
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T08:23:16Z",
+                                    "Name":  "mandelbrot_merkle_root.json",
+                                    "Sha256":  "4e280d46016e73fd9224712834f5e348296302407c8395b5ce1e80a6ac3f7983",
+                                    "SizeBytes":  212
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:33:16Z",
+                                    "Name":  "MANDELBROT_MOTION_SENSOR_NFT.json",
+                                    "Sha256":  "3fc73be3e82af0b6b7c163eaf0ada15b0c5d2aa25d651fa9390b2b6397aca115",
+                                    "SizeBytes":  44903
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T13:11:46Z",
+                                    "Name":  "MASTER_GENESIS_MINT_WITNESS.json",
+                                    "Sha256":  "396fd03b1458cef68b35efb969d890c537bca32201ceef5da5167dee2d3dd936",
+                                    "SizeBytes":  2582
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:56:51Z",
+                                    "Name":  "MASTER_MERKLE_DAG_ROOTHASH.json",
+                                    "Sha256":  "02cfd1a29ca866a53314943a3f85b6777633081dead0e442681bd3a7def6b9b5",
+                                    "SizeBytes":  95406
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T12:30:25Z",
+                                    "Name":  "MIRABELLA_52_CRAWLER_COGNITION.json",
+                                    "Sha256":  "baf74fc043abc3b51dccdf334b8176a916305a86fb87b96446f71d29fc5f2afd",
+                                    "SizeBytes":  28976
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T14:06:37Z",
+                                    "Name":  "NATIVE_SPECTRUM_FLOW_SEAL.json",
+                                    "Sha256":  "82a5adbf38fd5984b9fc8c5c42c85b096a81a2f6a13b1d01c2da17e5758c721b",
+                                    "SizeBytes":  1144
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T08:51:43Z",
+                                    "Name":  "New-Licenses.ps1",
+                                    "Sha256":  "cadc3f370339b83a6026f23dca84d435f8c39437ddc40d4b62e81b3ffe6212ab",
+                                    "SizeBytes":  1606
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T12:19:59Z",
+                                    "Name":  "PIEQUARTZ_86400_ROTATIONAL_SEAL.json",
+                                    "Sha256":  "dd3a623f882ee51a2729bd0c1802601d50c955c0f9546302026f72722d739075",
+                                    "SizeBytes":  794
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:23:03Z",
+                                    "Name":  "QIDUE_72_LYMPH_SEAL.json",
+                                    "Sha256":  "51fd7ca8d7cd1e70167e5483e1d3467d3e42bab8c3e88c1018fc5a2d75c55c46",
+                                    "SizeBytes":  40648
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T12:17:51Z",
+                                    "Name":  "QIGONG_PELVIC_IRRIGATION_SEAL.json",
+                                    "Sha256":  "649b7b4e9a71fbb6f016c3c3c074d0588bc7ee1704067c9ebe9ac51770d48d99",
+                                    "SizeBytes":  2143
+                                },
+                                {
+                                    "Extension":  ".csv",
+                                    "LastWriteUtc":  "2026-12-08T08:21:26Z",
+                                    "Name":  "query_hours_08_to_16.csv",
+                                    "Sha256":  "c66637e4c764ae77bb8b343d20ff7cad72f3c5ce652c0ba286086d01583a1ec0",
+                                    "SizeBytes":  790
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:58:03Z",
+                                    "Name":  "RECURSIVE_GIT_FSCK_PROOF.json",
+                                    "Sha256":  "246016cd9ee028871f3c2638995e38640cc715d97aa144478a02bbc055019c93",
+                                    "SizeBytes":  978
+                                },
+                                {
+                                    "Extension":  ".ps1",
+                                    "LastWriteUtc":  "2026-12-08T15:44:55Z",
+                                    "Name":  "RobDoe-MasterCli.ps1",
+                                    "Sha256":  "7dc47536c3a4247dee4e76c1dce0480904cb6156f3d1f36a712d9deaa97d7659",
+                                    "SizeBytes":  3770
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T15:30:17Z",
+                                    "Name":  "ROBDOENET_LIVE_PROBE.json",
+                                    "Sha256":  "41d46f2507d86aef190fb9e591b831c5d2eae4d323d01aeb907acc1248f6d980",
+                                    "SizeBytes":  608
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T13:46:09Z",
+                                    "Name":  "ROBDOENET_TOPOLOGY_SEAL.json",
+                                    "Sha256":  "9df766e99cd2fe9bafe11b5e7783c26bf57831060cec84de5d16122fee567ce3",
+                                    "SizeBytes":  5322
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:12:53Z",
+                                    "Name":  "ROOT_AUTHORITY_BRIDGE.json",
+                                    "Sha256":  "966364db98f081ec18a1fa89e78699f30675ddd59e6c65e0f6cf0bc5aa725ec4",
+                                    "SizeBytes":  658
+                                },
+                                {
+                                    "Extension":  ".md",
+                                    "LastWriteUtc":  "2026-12-08T10:15:59Z",
+                                    "Name":  "SECURITY.md",
+                                    "Sha256":  "bfe5ba4642594982a870ac5a7864a1c33ba5d970361d0b8055075b0330c84226",
+                                    "SizeBytes":  273
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T10:55:22Z",
+                                    "Name":  "SOVEREIGN_CHON72_ELUA_ENTITY_MESH.json",
+                                    "Sha256":  "bf95bb2ab834020f6130c2e34c58bf3305d0a4e08d4018882703ef0ac2bfc209",
+                                    "SizeBytes":  12372
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:46:37Z",
+                                    "Name":  "SOVEREIGN_HEPTAD_GODEL_NEM.json",
+                                    "Sha256":  "74cc6137ec6079f235a7305efc45c1df1b816fd3acd55d1e59d38d25b14669e1",
+                                    "SizeBytes":  2339
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T10:20:26Z",
+                                    "Name":  "SOVEREIGN_HEXADECAD_16_MESH.json",
+                                    "Sha256":  "483da198cd3ecc4a57ed02365915cb4f6b68c193015d611db3a04b181f5a88b5",
+                                    "SizeBytes":  2416
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T10:24:54Z",
+                                    "Name":  "SOVEREIGN_ICOSAKAITRIAD_23_TENET_MESH.json",
+                                    "Sha256":  "9376db9fb869603159039b792b9b4590f7e72ab1b704f0dd4364d2968930fb45",
+                                    "SizeBytes":  13315
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T11:00:52Z",
+                                    "Name":  "SOVEREIGN_PENTACONTATETRAD_54_ROBDOE_MESH.json",
+                                    "Sha256":  "545081647c14415877773fde87c8571a2187a68c7e3555409595b31c425c4753",
+                                    "SizeBytes":  6627
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:44:07Z",
+                                    "Name":  "SOVEREIGN_PENTAD_PROVMARK3.json",
+                                    "Sha256":  "58fe5fe285a8c0f4512dd574544eef1bb1a20da1469e2a8aa1d90a0539464f47",
+                                    "SizeBytes":  1430
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:45:47Z",
+                                    "Name":  "SOVEREIGN_QUAD_WITNESS.json",
+                                    "Sha256":  "79490ada2f55866c1c2cd37ecd3dbfe04d1338d53d663940bc3df06f13127013",
+                                    "SizeBytes":  2317249
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T10:45:47Z",
+                                    "Name":  "SOVEREIGN_TETRACONTATETRAD_44_MESH.json",
+                                    "Sha256":  "f0527872c5d2bb2cceec20c9449ecdb8f550d6a0ac10380c46f7f968d176a746",
+                                    "SizeBytes":  5414
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T13:03:07Z",
+                                    "Name":  "SOVEREIGN_TRIACONTAHEXAD_36_GORDON_MESH.json",
+                                    "Sha256":  "2a38b412a6b67bed2e1416e939fc313ff614e3b0956b77539fe57f545d72ad74",
+                                    "SizeBytes":  7888
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:19:17Z",
+                                    "Name":  "SOVEREIGN_TRIAD_WITNESS.json",
+                                    "Sha256":  "66e11b4a59ec9577fe575cf32cde21cc5e5a5df63b38188ecc6a75f38219caf0",
+                                    "SizeBytes":  1785
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T10:17:27Z",
+                                    "Name":  "SOVEREIGN_TRIDECAD_ELUA_MESH.json",
+                                    "Sha256":  "6f969735a6418d1181fddde743b0f1fb6b439878287a581d5f0d4c0cd06ebdeb",
+                                    "SizeBytes":  1523
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T10:01:45Z",
+                                    "Name":  "SOVEREIGN_UNDECAD_MESH.json",
+                                    "Sha256":  "09d3028cad74a2d2e28e32a4b3c1d66c00789856769664b1dcadc17ad8c61917",
+                                    "SizeBytes":  3899
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-09T05:26:34Z",
+                                    "Name":  "status_log.json",
+                                    "Sha256":  "e06a05fbeac930cd9770af3777b1756a6057ca43b50a6920c452ff7007786adf",
+                                    "SizeBytes":  140
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-09T04:50:38Z",
+                                    "Name":  "TETRAD_7CIRCLE_BFT_DAG_SEAL.json",
+                                    "Sha256":  "96f5d776e6b4f1df44498870858a807bdc7c2d17f41e46773ab04701ae9397c2",
+                                    "SizeBytes":  64512
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T15:51:53Z",
+                                    "Name":  "TETRAD_7CIRCLE_SCHEMA_SEAL.json",
+                                    "Sha256":  "f0f9cead633e68dd6a45488ff1518fe039edebeed84214672dffc775c26109e6",
+                                    "SizeBytes":  49640
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-09T05:38:47Z",
+                                    "Name":  "tetrahedron_upstream.json",
+                                    "Sha256":  "b220bc05bacc99b6a465f7ba32da0fe3583b6d831e7432c6f2ab8886c3887759",
+                                    "SizeBytes":  1177
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T08:17:43Z",
+                                    "Name":  "trinity_dag_btree_state.json",
+                                    "Sha256":  "947deb30c5f9389f44d3a267545849a188416d9770fc2daa5fd8d011d37fd488",
+                                    "SizeBytes":  35017
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T08:57:28Z",
+                                    "Name":  "TRINITY_GENESIS_MINT.json",
+                                    "Sha256":  "58689703c209c8eb946f30e8c77a81cea0ca269415c00b324175f168cf34986e",
+                                    "SizeBytes":  1034
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T12:00:48Z",
+                                    "Name":  "TRINITY_MERKLE_DAG_WITNESS.json",
+                                    "Sha256":  "f18548d0e02ab4719022a7022590fb4da6dd2adaae379d9445c6a4b091d37dd3",
+                                    "SizeBytes":  1863
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T08:13:02Z",
+                                    "Name":  "trinity_witness_state.json",
+                                    "Sha256":  "e989e8f1fca37175609b0eb77af452f8d9751764e879fddf24cfca6c9d4a630b",
+                                    "SizeBytes":  5340
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T11:04:52Z",
+                                    "Name":  "VPN_DNS_IPFS_WUSHU_OBFUSCATION.json",
+                                    "Sha256":  "1f9184fd139a778bdc8acba578aacae5cc71be8b25b22f6ce8678244f9c33275",
+                                    "SizeBytes":  5993
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T10:51:14Z",
+                                    "Name":  "WUSHU_DELTA_020GHZ_ZMACH_SEAL.json",
+                                    "Sha256":  "3efab30174d8e743c4290c1c00af1a40f06e13fbd9ab53f01377470e36c9e647",
+                                    "SizeBytes":  2537
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T15:39:08Z",
+                                    "Name":  "WUSHU_QIGONG_RESONANCE_SEAL.json",
+                                    "Sha256":  "5e72028be8d3141c62b233eb00d7669627f19acdf111565fac632597bcc16ec5",
+                                    "SizeBytes":  1685
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T09:00:01Z",
+                                    "Name":  "XYO_17Sat_PixelWitness.json",
+                                    "Sha256":  "ec9ccd5d67b65a679be32ac4355593be9615a9f2313a5e2894482b71283000b7",
+                                    "SizeBytes":  14800
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T10:55:37Z",
+                                    "Name":  "ZHA_TRON_GRID_STATE.json",
+                                    "Sha256":  "b352ce32f1522c4d35e32fc83e1dc087a9a521ef35d83ad32b9bc83b4ee23ac5",
+                                    "SizeBytes":  6137
+                                },
+                                {
+                                    "Extension":  ".md",
+                                    "LastWriteUtc":  "2026-12-08T10:55:36Z",
+                                    "Name":  "ZHA_TRON_INTEGRATION_GUIDE.md",
+                                    "Sha256":  "27b1fd1caae95e8c78a8193b363fc67e7705d34537e2572a74b9cd05fae0732e",
+                                    "SizeBytes":  1187
+                                },
+                                {
+                                    "Extension":  ".md",
+                                    "LastWriteUtc":  "2026-12-08T11:00:38Z",
+                                    "Name":  "ZHA_UNIFIED_SOUTHERN_HEMISPHERE_GUIDE.md",
+                                    "Sha256":  "253f481be422b82c192fe67a6948629bc9094f9f4dfaf35aaa89a02bceb183ec",
+                                    "SizeBytes":  2250
+                                },
+                                {
+                                    "Extension":  ".json",
+                                    "LastWriteUtc":  "2026-12-08T11:00:38Z",
+                                    "Name":  "ZHA_UNIFIED_SOUTHERN_SECURITY_STATE.json",
+                                    "Sha256":  "1301b7e0fac906e85fe6eeb23711d1ea1890f71cfaf1798f319fbdb1e8724f3f",
+                                    "SizeBytes":  5099
+                                }
+                            ],
+    "ascii_canvas_5d":  [
+
+                        ]
+}

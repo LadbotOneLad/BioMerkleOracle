@@ -1,0 +1,124 @@
+﻿{
+    "standard":  "LIQUIDITY-BLACKHOLE-JULIA-ECDSA-PS51-v1",
+    "signed_at_utc":  "2026-12-09T21:23:30Z",
+    "validator_address":  null,
+    "liquidity_state":  {
+                            "invariant_base":  932808725,
+                            "system_status":  "ABSOLUTE_EQUILIBRIUM",
+                            "hyper_seal":  "7270e691ee7623d49aa60eabf4c6ab8d7331801bf93c4d8b4ea42dd3a10af4d0a7175afd823c002993b97b5f6c061225d21a9d885f7d021c2d643a209b4a041a",
+                            "compliance":  "AU-ATO / UK-HMRC Property Pooling Enabled",
+                            "pools":  [
+                                          {
+                                              "Status":  "SECURED_LEDGER",
+                                              "Net":  "Bitcoin Mainnet",
+                                              "Volume":  79.08,
+                                              "Symbol":  "BTC",
+                                              "Anchor":  76
+                                          },
+                                          {
+                                              "Status":  "ACTIVE_YIELD",
+                                              "Net":  "Hyperliquid L1",
+                                              "Volume":  10600,
+                                              "Symbol":  "HYPE",
+                                              "Anchor":  0
+                                          },
+                                          {
+                                              "Status":  "LIQUID_RESERVE",
+                                              "Net":  "BNB Smart Chain",
+                                              "Volume":  500,
+                                              "Symbol":  "BNB",
+                                              "Anchor":  0
+                                          },
+                                          {
+                                              "Status":  "VERIFIED_ATTESTATION",
+                                              "Net":  "Audit Ledger",
+                                              "Volume":  753,
+                                              "Symbol":  "CHECK",
+                                              "Anchor":  0
+                                          },
+                                          {
+                                              "Status":  "POOL_SYNC",
+                                              "Net":  "Solana/Base",
+                                              "Volume":  10000,
+                                              "Symbol":  "GECKO",
+                                              "Anchor":  0
+                                          },
+                                          {
+                                              "Status":  "MOVEVM_STAKED",
+                                              "Net":  "MoveVM / BTC Restaking",
+                                              "Volume":  500,
+                                              "Symbol":  "ECHO",
+                                              "Anchor":  0
+                                          }
+                                      ]
+                        },
+    "kuramoto_coupling":  {
+                              "micro_deltas":  [
+                                                   0.052,
+                                                   0.034,
+                                                   0.075
+                                               ],
+                              "macro_limit":  0.15,
+                              "calculated_phase":  0.024135
+                          },
+    "signature_valid":  true,
+    "state_roothash":  "cf48ad20b2c01eefcd8950dc5b86803d99a17c7807df363d8258e197d5e73b50",
+    "ecdsa_signature":  "1f1eb587a57f70088e5746dbd0d01ebbe0fc0401aa32404caa407d029a250dfc3be20e602fab822655cceae20bc9f0bb1b5fe1cdbd0223a8e6298fe10ec23433",
+    "web_crawler_feed":  [
+                             {
+                                 "Id":  1,
+                                 "Name":  "HackerNews",
+                                 "UpdatedAt":  "08:23:26",
+                                 "Headline":  "Fetched 325218 bytes from HackerNews",
+                                 "Status":  "OK",
+                                 "Cid":  "deb5b4d2286a0223c7bd21c805964a87b65f57fc06b3834b266b9c19a503b845"
+                             },
+                             {
+                                 "Id":  2,
+                                 "Name":  "GitHub-Trend",
+                                 "UpdatedAt":  "08:23:22",
+                                 "Headline":  "Fetched 539845 bytes from GitHub-Trend",
+                                 "Status":  "OK",
+                                 "Cid":  "cdbcd92c3d14ee7fbd8f7ab99b5f4ad8d32b128a04afb8c6cfb747ac039150c9"
+                             },
+                             {
+                                 "Id":  3,
+                                 "Name":  "Wiki-Random",
+                                 "UpdatedAt":  "08:23:29",
+                                 "Headline":  "Retry (Exception calling \"DownloadString\" with \"1\" )",
+                                 "Status":  "WAIT",
+                                 "Cid":  "975b698676915c47cbc3ec17a0702b6371e6eee8e9d4690643ca58129a7a8bca"
+                             },
+                             {
+                                 "Id":  4,
+                                 "Name":  "ETH-Price-AUD",
+                                 "UpdatedAt":  "08:23:27",
+                                 "Headline":  "Retry (Exception calling \"DownloadString\" with \"1\" )",
+                                 "Status":  "WAIT",
+                                 "Cid":  "55fb409cd2f15c14658e5d7a1f52496258e2bfed0b829acc07488998183a7a0e"
+                             }
+                         ],
+    "ascii_frame":  {
+                        "value":  [
+                                      "-----=======================================----",
+                                      "--=============================================-",
+                                      "=======================+++++++++================",
+                                      "============++++++++++*******++++++++++++=======",
+                                      "=======+++++++++*****#%    %##*****+++++++++====",
+                                      "====++++++++*****##%##%@@@@@@% -%##*****+++++++=",
+                                      "==+++++++**#####@@@           *#% @%%%@@ #**++++",
+                                      "=++++*@@@%%@@@@@@               -+#+=-.   .##**+",
+                                      "+@@@@@@@@@@@@@@@                 ==*=+=:    :-==",
+                                      "@@@@@@@@@@@@@@@                   -=:==-:   .:-=",
+                                      "+@@@@@@@@@@@@@@@                 #=-:=+=-.   .:=",
+                                      "++**##@@@@@@%%@@@               %*= :=+=-. *++++",
+                                      "=++++**# @@%%%@ @@@           %%*#####**+++++++=",
+                                      "==+++++++*****##%- %##***##@@@##*****++++++++===",
+                                      "=====+++++++++*****##%    %#*****+++++++++======",
+                                      "========++++++++++++*******++++++++++===========",
+                                      "=================+++++++++======================",
+                                      "--=============================================-"
+                                  ],
+                        "Count":  18
+                    }
+}

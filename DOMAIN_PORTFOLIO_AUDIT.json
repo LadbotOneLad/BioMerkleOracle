@@ -1,0 +1,132 @@
+{
+    "CheckedUTC":  "2026-12-10T01:27:09.5117935Z",
+    "DomainCount":  14,
+    "Records":  [
+                    {
+                        "Domain":  "RobertDoe.pw",
+                        "Type":  "DNS",
+                        "AutoRenew":  true,
+                        "Expiry":  "2027-02-24",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "robertdoe.zil",
+                        "Type":  "Web3",
+                        "AutoRenew":  false,
+                        "Expiry":  "PERPETUAL",
+                        "Live_A_Record":  "N/A (Web3)",
+                        "HTTP_Code":  "N/A",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "RomanTicio.com",
+                        "Type":  "DNS",
+                        "AutoRenew":  true,
+                        "Expiry":  "2027-06-01",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "RomanTicio.info",
+                        "Type":  "DNS",
+                        "AutoRenew":  false,
+                        "Expiry":  "2027-06-01",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "RomanTicio.link",
+                        "Type":  "DNS",
+                        "AutoRenew":  false,
+                        "Expiry":  "2027-06-01",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "soakdoe.her",
+                        "Type":  "Web3",
+                        "AutoRenew":  false,
+                        "Expiry":  "PERPETUAL",
+                        "Live_A_Record":  "N/A (Web3)",
+                        "HTTP_Code":  "N/A",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "SoakDoe.pw",
+                        "Type":  "DNS",
+                        "AutoRenew":  true,
+                        "Expiry":  "2027-07-14",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "surchargedoe.her",
+                        "Type":  "Web3",
+                        "AutoRenew":  false,
+                        "Expiry":  "PERPETUAL",
+                        "Live_A_Record":  "N/A (Web3)",
+                        "HTTP_Code":  "N/A",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "SurchargeDoe.pw",
+                        "Type":  "DNS",
+                        "AutoRenew":  true,
+                        "Expiry":  "2027-07-14",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "Theonlyio.com",
+                        "Type":  "DNS",
+                        "AutoRenew":  true,
+                        "Expiry":  "2027-06-01",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "Theonlyio.info",
+                        "Type":  "DNS",
+                        "AutoRenew":  false,
+                        "Expiry":  "2027-06-01",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "Theonlyio.link",
+                        "Type":  "DNS",
+                        "AutoRenew":  false,
+                        "Expiry":  "2027-06-01",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "Web3Io.pw",
+                        "Type":  "DNS",
+                        "AutoRenew":  true,
+                        "Expiry":  "2027-06-01",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    },
+                    {
+                        "Domain":  "AiAgency101.pw",
+                        "Type":  "DNS",
+                        "AutoRenew":  false,
+                        "Expiry":  "EXTERNAL",
+                        "Live_A_Record":  "NO_A_RECORD",
+                        "HTTP_Code":  "NET_ERR",
+                        "RedirectTo":  "-"
+                    }
+                ]
+}

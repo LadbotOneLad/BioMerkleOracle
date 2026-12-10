@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BioMerkleOracle // Sovereign Telemetry Showcase</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #05080f; color: #e2e8f0; font-family: 'Consolas', 'Courier New', monospace; overflow: hidden; }
+  canvas { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 1; }
+  .hud { position: relative; z-index: 2; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; height: 100vh; pointer-events: none; }
+  .top-bar { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+  .panel { background: rgba(10, 16, 28, 0.78); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 8px; padding: 16px 20px; backdrop-filter: blur(8px); box-shadow: 0 0 25px rgba(14, 165, 233, 0.15); }
+  h1 { font-size: 16px; letter-spacing: 2px; color: #38bdf8; text-transform: uppercase; margin-bottom: 6px; }
+  .sub { font-size: 12px; color: #94a3b8; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
+  .metric { background: rgba(15, 23, 42, 0.85); border-left: 3px solid #10b981; padding: 8px 12px; }
+  .metric label { display: block; font-size: 10px; color: #64748b; text-transform: uppercase; }
+  .metric span { font-size: 18px; font-weight: bold; color: #f8fafc; }
+  .log-box { max-width: 680px; font-size: 12px; line-height: 1.5; color: #34d399; }
+  .badge { display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 11px; font-weight: bold; background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid #10b981; }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div class="hud">
+  <div class="top-bar">
+    <div class="panel">
+      <h1>BioMerkleOracle // Sovereign Telemetry Mesh</h1>
+      <div class="sub">Sydney Node (AEDT) &bull; Dual-Tetrahedron CHON Matrix &bull; Kuramoto Sync &bull; COM5 115200</div>
+      <div class="grid">
+        <div class="metric"><label>Order Parameter (r)</label><span id="m-r">0.0000</span></div>
+        <div class="metric"><label>Coupling (K)</label><span id="m-k">0.00</span></div>
+        <div class="metric"><label>Carrier Freq</label><span id="m-freq">10.0 MHz</span></div>
+        <div class="metric"><label>Bioelectric</label><span id="m-bio">-70.0 mV</span></div>
+      </div>
+    </div>
+    <div class="panel" style="text-align:right;">
+      <div class="badge" id="m-state">INITIALIZING</div>
+      <div class="sub" style="margin-top:8px;" id="m-domain">Active Node: RobertDoe.pw</div>
+      <div class="sub" id="m-com">Serial Link: Checking COM5...</div>
+      <div class="sub" style="color:#fbbf24; margin-top:4px;" id="m-hash">SHA-256: 0000000000000000</div>
+    </div>
+  </div>
+  <div class="panel log-box" id="wire-log">[BOOT] Awaiting live PowerShell telemetry stream...</div>
+</div>
+
+<script>
+const canvas = document.getElementById('stage');
+const ctx = canvas.getContext('2d');
+let w, h;
+function resize() { w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; }
+window.addEventListener('resize', resize); resize();
+
+let telemetry = { r: 0.45, k: 1.0, freq: 10.0, bio: -70.0, theta1: 0.2, theta2: 3.1, state: 'SYNCING', domain: 'RobertDoe.pw', com: 'COM5', hash: '0000000000000000', wire: '' };
+
+async function pollTelemetry() {
+  try {
+    const res = await fetch('/api/telemetry');
+    if (res.ok) {
+      telemetry = await res.json();
+      document.getElementById('m-r').textContent = telemetry.r.toFixed(4);
+      document.getElementById('m-k').textContent = telemetry.k.toFixed(2);
+      document.getElementById('m-freq').textContent = telemetry.freq.toFixed(1) + ' MHz';
+      document.getElementById('m-bio').textContent = telemetry.bio.toFixed(1) + ' mV';
+      document.getElementById('m-state').textContent = telemetry.state;
+      document.getElementById('m-domain').textContent = 'Active Domain: ' + telemetry.domain;
+      document.getElementById('m-com').textContent = 'Hardware: ' + telemetry.com;
+      document.getElementById('m-hash').textContent = 'Tip Hash: ' + telemetry.hash;
+      document.getElementById('wire-log').textContent = '[WIRE] ' + telemetry.wire;
+    }
+  } catch (e) {}
+}
+setInterval(pollTelemetry, 250);
+
+let t = 0;
+function draw() {
+  t += 0.015;
+  ctx.fillStyle = 'rgba(5, 8, 15, 0.22)';
+  ctx.fillRect(0, 0, w, h);
+
+  const cx = w / 2, cy = h / 2;
+  const baseR = Math.min(w, h) * 0.28;
+
+  // Draw Harmonic Rings
+  for (let i = 1; i <= 4; i++) {
+    ctx.beginPath();
+    ctx.arc(cx, cy, baseR * (i * 0.32), 0, Math.PI * 2);
+    ctx.strokeStyle = `rgba(56, 189, 248, ${0.08 + telemetry.r * 0.12})`;
+    ctx.lineWidth = 1;
+    ctx.stroke();
+  }
+
+  // Draw Dual Interlocking Star-Tetrahedron (CHON Geometry)
+  const rot1 = t * (0.5 + telemetry.r);
+  const rot2 = -t * (0.5 + telemetry.r);
+  [ { angle: rot1, color: '#38bdf8' }, { angle: rot2, color: '#10b981' } ].forEach(tri => {
+    ctx.beginPath();
+    for (let k = 0; k < 3; k++) {
+      const a = tri.angle + (k * Math.PI * 2 / 3);
+      const px = cx + Math.cos(a) * baseR;
+      const py = cy + Math.sin(a) * baseR;
+      if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    }
+    ctx.closePath();
+    ctx.strokeStyle = tri.color;
+    ctx.lineWidth = 2;
+    ctx.stroke();
+  });
+
+  // Draw Coupled Kuramoto Oscillators
+  const osc1X = cx + Math.cos(telemetry.theta1) * (baseR * 0.72);
+  const osc1Y = cy + Math.sin(telemetry.theta1) * (baseR * 0.72);
+  const osc2X = cx + Math.cos(telemetry.theta2) * (baseR * 0.72);
+  const osc2Y = cy + Math.sin(telemetry.theta2) * (baseR * 0.72);
+
+  // Coupling Bridge Line
+  ctx.beginPath();
+  ctx.moveTo(osc1X, osc1Y);
+  ctx.lineTo(osc2X, osc2Y);
+  ctx.strokeStyle = `rgba(251, 191, 36, ${0.3 + telemetry.r * 0.7})`;
+  ctx.lineWidth = 2 + telemetry.r * 3;
+  ctx.stroke();
+
+  // Oscillator Nodes
+  [ { x: osc1X, y: osc1Y, c: '#38bdf8' }, { x: osc2X, y: osc2Y, c: '#f43f5e' } ].forEach(o => {
+    ctx.beginPath();
+    ctx.arc(o.x, o.y, 8, 0, Math.PI * 2);
+    ctx.fillStyle = o.c;
+    ctx.fill();
+  });
+
+  requestAnimationFrame(draw);
+}
+draw();
+</script>
+</body>
+</html>

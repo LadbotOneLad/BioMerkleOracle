@@ -1,0 +1,974 @@
+{
+    "schema":  "TETRAD_7CIRCLE_BFT_BTREE_DAG_v2.0.0",
+    "timestamp_local":  "2026-12-09T15:50:38+11:00",
+    "timestamp_utc":  "2026-12-09T04:50:38Z",
+    "duality_polarity":  {
+                             "mode":  "DIRECT_PHASE_ALPHA (+1)",
+                             "sign":  1,
+                             "flipped":  false
+                         },
+    "upstream_network":  {
+                             "source":  "VPN_DNS_IPFS_WUSHU_OBFUSCATION.json",
+                             "seal":  "0x638534c3106648276ad05164750b2a3cc845bdc76d1e8a13f7fc4b4120276d48"
+                         },
+    "tetrad_foundations":  {
+                               "quadrants":  [
+                                                 {
+                                                     "quadrant":  1,
+                                                     "maori_realm":  "Te Kore (Potential)",
+                                                     "maori_wind":  "Hau Raki (North)",
+                                                     "element":  "Hydrogen (H)",
+                                                     "valence_bonds":  1,
+                                                     "ion_channel":  "Na+",
+                                                     "system_pillar":  "Identity",
+                                                     "tolerance_ref":  0.034,
+                                                     "polarity_sign":  1,
+                                                     "quadrant_seal":  "0x"
+                                                 },
+                                                 {
+                                                     "quadrant":  2,
+                                                     "maori_realm":  "Te Po (Becoming)",
+                                                     "maori_wind":  "Hau Rawhiti (East)",
+                                                     "element":  "Oxygen (O)",
+                                                     "valence_bonds":  2,
+                                                     "ion_channel":  "K+",
+                                                     "system_pillar":  "Network",
+                                                     "tolerance_ref":  0.052,
+                                                     "polarity_sign":  1,
+                                                     "quadrant_seal":  "0x"
+                                                 },
+                                                 {
+                                                     "quadrant":  3,
+                                                     "maori_realm":  "Te Ao (Form)",
+                                                     "maori_wind":  "Hau Tonga (South)",
+                                                     "element":  "Nitrogen (N)",
+                                                     "valence_bonds":  3,
+                                                     "ion_channel":  "Ca2+",
+                                                     "system_pillar":  "Silicon",
+                                                     "tolerance_ref":  0.075,
+                                                     "polarity_sign":  1,
+                                                     "quadrant_seal":  "0x"
+                                                 },
+                                                 {
+                                                     "quadrant":  4,
+                                                     "maori_realm":  "Te Ao Marama (Illumination)",
+                                                     "maori_wind":  "Hau Hauauru (West)",
+                                                     "element":  "Carbon (C)",
+                                                     "valence_bonds":  4,
+                                                     "ion_channel":  "Cl-",
+                                                     "system_pillar":  "Memory",
+                                                     "tolerance_ref":  0.15,
+                                                     "polarity_sign":  1,
+                                                     "quadrant_seal":  "0x"
+                                                 }
+                                             ],
+                               "tetrad_merkle_root":  {
+
+                                                      }
+                           },
+    "grid_inverter_control":  {
+                                  "nominal_hz":  50,
+                                  "measured_hz":  50.02,
+                                  "freq_deviation_hz":  0.02,
+                                  "wobble_band_hz":  0.052,
+                                  "within_wobble_band":  true,
+                                  "grid_state":  "PHASE_LOCKED_WITHIN_0.052",
+                                  "df_dt":  0.005,
+                                  "power_injection_mw":  -0.56,
+                                  "sampling_divisor":  7200,
+                                  "clock_train_seal":  "0x",
+                                  "clock_train_24":  [
+                                                         {
+                                                             "step":  1,
+                                                             "chon_idx":  3,
+                                                             "tau_sec":  0.00013889,
+                                                             "arc_deg":  15,
+                                                             "phase_rad":  0.043651
+                                                         },
+                                                         {
+                                                             "step":  2,
+                                                             "chon_idx":  6,
+                                                             "tau_sec":  0.00027778,
+                                                             "arc_deg":  30,
+                                                             "phase_rad":  0.087302
+                                                         },
+                                                         {
+                                                             "step":  3,
+                                                             "chon_idx":  9,
+                                                             "tau_sec":  0.00041667,
+                                                             "arc_deg":  45,
+                                                             "phase_rad":  0.130953
+                                                         },
+                                                         {
+                                                             "step":  4,
+                                                             "chon_idx":  12,
+                                                             "tau_sec":  0.00055556,
+                                                             "arc_deg":  60,
+                                                             "phase_rad":  0.174604
+                                                         },
+                                                         {
+                                                             "step":  5,
+                                                             "chon_idx":  15,
+                                                             "tau_sec":  0.00069444,
+                                                             "arc_deg":  75,
+                                                             "phase_rad":  0.218252
+                                                         },
+                                                         {
+                                                             "step":  6,
+                                                             "chon_idx":  18,
+                                                             "tau_sec":  0.00083333,
+                                                             "arc_deg":  90,
+                                                             "phase_rad":  0.261903
+                                                         },
+                                                         {
+                                                             "step":  7,
+                                                             "chon_idx":  21,
+                                                             "tau_sec":  0.00097222,
+                                                             "arc_deg":  105,
+                                                             "phase_rad":  0.305554
+                                                         },
+                                                         {
+                                                             "step":  8,
+                                                             "chon_idx":  24,
+                                                             "tau_sec":  0.00111111,
+                                                             "arc_deg":  120,
+                                                             "phase_rad":  0.349205
+                                                         },
+                                                         {
+                                                             "step":  9,
+                                                             "chon_idx":  27,
+                                                             "tau_sec":  0.00125,
+                                                             "arc_deg":  135,
+                                                             "phase_rad":  0.392856
+                                                         },
+                                                         {
+                                                             "step":  10,
+                                                             "chon_idx":  30,
+                                                             "tau_sec":  0.00138889,
+                                                             "arc_deg":  150,
+                                                             "phase_rad":  0.436507
+                                                         },
+                                                         {
+                                                             "step":  11,
+                                                             "chon_idx":  33,
+                                                             "tau_sec":  0.00152778,
+                                                             "arc_deg":  165,
+                                                             "phase_rad":  0.480158
+                                                         },
+                                                         {
+                                                             "step":  12,
+                                                             "chon_idx":  36,
+                                                             "tau_sec":  0.00166667,
+                                                             "arc_deg":  180,
+                                                             "phase_rad":  0.523809
+                                                         },
+                                                         {
+                                                             "step":  13,
+                                                             "chon_idx":  39,
+                                                             "tau_sec":  0.00180556,
+                                                             "arc_deg":  195,
+                                                             "phase_rad":  0.56746
+                                                         },
+                                                         {
+                                                             "step":  14,
+                                                             "chon_idx":  42,
+                                                             "tau_sec":  0.00194444,
+                                                             "arc_deg":  210,
+                                                             "phase_rad":  0.611108
+                                                         },
+                                                         {
+                                                             "step":  15,
+                                                             "chon_idx":  45,
+                                                             "tau_sec":  0.00208333,
+                                                             "arc_deg":  225,
+                                                             "phase_rad":  0.654759
+                                                         },
+                                                         {
+                                                             "step":  16,
+                                                             "chon_idx":  48,
+                                                             "tau_sec":  0.00222222,
+                                                             "arc_deg":  240,
+                                                             "phase_rad":  0.69841
+                                                         },
+                                                         {
+                                                             "step":  17,
+                                                             "chon_idx":  51,
+                                                             "tau_sec":  0.00236111,
+                                                             "arc_deg":  255,
+                                                             "phase_rad":  0.742061
+                                                         },
+                                                         {
+                                                             "step":  18,
+                                                             "chon_idx":  54,
+                                                             "tau_sec":  0.0025,
+                                                             "arc_deg":  270,
+                                                             "phase_rad":  0.785712
+                                                         },
+                                                         {
+                                                             "step":  19,
+                                                             "chon_idx":  57,
+                                                             "tau_sec":  0.00263889,
+                                                             "arc_deg":  285,
+                                                             "phase_rad":  0.829363
+                                                         },
+                                                         {
+                                                             "step":  20,
+                                                             "chon_idx":  60,
+                                                             "tau_sec":  0.00277778,
+                                                             "arc_deg":  300,
+                                                             "phase_rad":  0.873014
+                                                         },
+                                                         {
+                                                             "step":  21,
+                                                             "chon_idx":  63,
+                                                             "tau_sec":  0.00291667,
+                                                             "arc_deg":  315,
+                                                             "phase_rad":  0.916665
+                                                         },
+                                                         {
+                                                             "step":  22,
+                                                             "chon_idx":  66,
+                                                             "tau_sec":  0.00305556,
+                                                             "arc_deg":  330,
+                                                             "phase_rad":  0.960316
+                                                         },
+                                                         {
+                                                             "step":  23,
+                                                             "chon_idx":  69,
+                                                             "tau_sec":  0.00319444,
+                                                             "arc_deg":  345,
+                                                             "phase_rad":  1.003964
+                                                         },
+                                                         {
+                                                             "step":  24,
+                                                             "chon_idx":  72,
+                                                             "tau_sec":  0.00333333,
+                                                             "arc_deg":  360,
+                                                             "phase_rad":  1.047615
+                                                         }
+                                                     ]
+                              },
+    "seven_circle_geometry":  {
+                                  "layout":  "2-3-2_HEXAGONAL_SEED_OF_LIFE",
+                                  "top_row":  [
+                                                  "Node_1_Electrons_Compute",
+                                                  "Node_2_Photons_Optics"
+                                              ],
+                                  "middle_row":  [
+                                                     "Node_3_Tetrad_Taxonomy",
+                                                     "Node_4_Core_Merkle_Hub",
+                                                     "Node_5_Grid_PLL_Clock"
+                                                 ],
+                                  "bottom_row":  [
+                                                     "Node_6_13Wk_0.052_Wobble",
+                                                     "Node_7_Chon72_ELUA_Root"
+                                                 ],
+                                  "cycle_weeks":  13,
+                                  "wobble_band":  0.052,
+                                  "arc_seconds_ref":  1296000,
+                                  "compressed_sec":  24,
+                                  "nodes":  [
+                                                {
+                                                    "node_id":  1,
+                                                    "row":  "TOP",
+                                                    "name":  "Node_1_Electrons_Compute",
+                                                    "role":  "Silicon \u0026 BFT Execution",
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "node_id":  2,
+                                                    "row":  "TOP",
+                                                    "name":  "Node_2_Photons_Optics",
+                                                    "role":  "Optical \u0026 Spectrum Bus",
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "node_id":  3,
+                                                    "row":  "MIDDLE",
+                                                    "name":  "Node_3_Tetrad_Taxonomy",
+                                                    "role":  "H-O-N-C / Maori-Elemental Matrix",
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "node_id":  4,
+                                                    "row":  "MIDDLE",
+                                                    "name":  "Node_4_Core_Merkle_Hub",
+                                                    "role":  "Central B-Tree Merkle DAG Root",
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "node_id":  5,
+                                                    "row":  "MIDDLE",
+                                                    "name":  "Node_5_Grid_PLL_Clock",
+                                                    "role":  "m/7200 Digital Inverter Droop PLL",
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "node_id":  6,
+                                                    "row":  "BOTTOM",
+                                                    "name":  "Node_6_13Wk_0.052_Wobble",
+                                                    "role":  "13-Week Circadian Tolerance Band",
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "node_id":  7,
+                                                    "row":  "BOTTOM",
+                                                    "name":  "Node_7_Chon72_ELUA_Root",
+                                                    "role":  "72-Crawler Sovereign Consensus",
+                                                    "node_seal":  "0x"
+                                                }
+                                            ],
+                                  "seven_circle_root":  {
+
+                                                        }
+                              },
+    "bft_consensus":  {
+                          "validators_total":  12,
+                          "quorum_threshold":  8,
+                          "active_validators":  12,
+                          "max_byzantine_f":  3,
+                          "quorum_verified":  true,
+                          "bft_commit_root":  {
+
+                                              }
+                      },
+    "crawler_72_mesh":  {
+                            "total_crawlers":  72,
+                            "crawlers_per_petal":  12,
+                            "crawler_merkle_root":  {
+
+                                                    },
+                            "crawlers":  [
+                                             {
+                                                 "crawler_id":  1,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  5,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  2,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  10,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  3,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  15,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  4,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  20,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  5,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  25,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  6,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  30,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  7,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  35,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  8,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  40,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  9,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  45,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  10,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  50,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  11,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  55,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  12,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  60,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  13,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  65,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  14,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  70,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  15,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  75,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  16,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  80,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  17,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  85,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  18,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  90,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  19,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  95,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  20,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  100,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  21,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  105,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  22,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  110,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  23,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  115,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  24,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  120,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  25,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  125,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  26,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  130,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  27,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  135,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  28,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  140,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  29,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  145,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  30,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  150,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  31,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  155,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  32,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  160,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  33,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  165,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  34,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  170,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  35,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  175,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  36,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  180,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  37,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  185,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  38,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  190,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  39,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  195,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  40,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  200,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  41,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  205,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  42,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  210,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  43,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  215,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  44,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  220,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  45,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  225,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  46,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  230,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  47,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  235,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  48,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  240,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  49,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  245,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  50,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  250,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  51,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  255,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  52,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  260,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  53,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  265,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  54,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  270,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  55,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  275,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  56,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  280,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  57,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  285,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  58,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  290,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  59,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  295,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  60,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  300,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  61,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  305,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  62,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  310,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  63,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  315,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  64,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  320,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  65,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  325,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  66,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  330,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  67,
+                                                 "petal_circle":  1,
+                                                 "arc_deg":  335,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  68,
+                                                 "petal_circle":  2,
+                                                 "arc_deg":  340,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  69,
+                                                 "petal_circle":  3,
+                                                 "arc_deg":  345,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  70,
+                                                 "petal_circle":  4,
+                                                 "arc_deg":  350,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  71,
+                                                 "petal_circle":  5,
+                                                 "arc_deg":  355,
+                                                 "crawler_seal":  "0x"
+                                             },
+                                             {
+                                                 "crawler_id":  72,
+                                                 "petal_circle":  6,
+                                                 "arc_deg":  360,
+                                                 "crawler_seal":  "0x"
+                                             }
+                                         ]
+                        },
+    "live_probes":  {
+                        "enabled":  true,
+                        "status":  "VERIFIED_LIVE",
+                        "egress_ip_sha256":  "0x"
+                    },
+    "btree_merkle_dag":  {
+                             "btree_order":  4,
+                             "max_keys_per_node":  3,
+                             "tree_depth":  3,
+                             "total_sorted_keys":  8,
+                             "btree_dag_roothash":  "0x",
+                             "leaf_index":  [
+                                                {
+                                                    "key":  "01_upstream_network_seal",
+                                                    "value_hash":  "0x638534c3106648276ad05164750b2a3cc845bdc76d1e8a13f7fc4b4120276d48",
+                                                    "git_blob_oid":  {
+
+                                                                     },
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "key":  "02_tetrad_merkle_root",
+                                                    "value_hash":  null,
+                                                    "git_blob_oid":  {
+
+                                                                     },
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "key":  "03_clock_train_24_seal",
+                                                    "value_hash":  "0x",
+                                                    "git_blob_oid":  {
+
+                                                                     },
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "key":  "04_seven_circle_root",
+                                                    "value_hash":  null,
+                                                    "git_blob_oid":  {
+
+                                                                     },
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "key":  "05_bft_quorum_commit_root",
+                                                    "value_hash":  null,
+                                                    "git_blob_oid":  {
+
+                                                                     },
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "key":  "06_crawler_72_mesh_root",
+                                                    "value_hash":  null,
+                                                    "git_blob_oid":  {
+
+                                                                     },
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "key":  "07_duality_mode",
+                                                    "value_hash":  "DIRECT_PHASE_ALPHA (+1)",
+                                                    "git_blob_oid":  {
+
+                                                                     },
+                                                    "node_seal":  "0x"
+                                                },
+                                                {
+                                                    "key":  "08_grid_state",
+                                                    "value_hash":  "PHASE_LOCKED_WITHIN_0.052",
+                                                    "git_blob_oid":  {
+
+                                                                     },
+                                                    "node_seal":  "0x"
+                                                }
+                                            ],
+                             "dag_levels":  [
+                                                {
+                                                    "level":  0,
+                                                    "node_count":  8,
+                                                    "nodes":  [
+                                                                  {
+                                                                      "key":  "01_upstream_network_seal",
+                                                                      "value_hash":  "0x638534c3106648276ad05164750b2a3cc845bdc76d1e8a13f7fc4b4120276d48",
+                                                                      "git_blob_oid":  {
+
+                                                                                       },
+                                                                      "node_seal":  "0x"
+                                                                  },
+                                                                  {
+                                                                      "key":  "02_tetrad_merkle_root",
+                                                                      "value_hash":  null,
+                                                                      "git_blob_oid":  {
+
+                                                                                       },
+                                                                      "node_seal":  "0x"
+                                                                  },
+                                                                  {
+                                                                      "key":  "03_clock_train_24_seal",
+                                                                      "value_hash":  "0x",
+                                                                      "git_blob_oid":  {
+
+                                                                                       },
+                                                                      "node_seal":  "0x"
+                                                                  },
+                                                                  {
+                                                                      "key":  "04_seven_circle_root",
+                                                                      "value_hash":  null,
+                                                                      "git_blob_oid":  {
+
+                                                                                       },
+                                                                      "node_seal":  "0x"
+                                                                  },
+                                                                  {
+                                                                      "key":  "05_bft_quorum_commit_root",
+                                                                      "value_hash":  null,
+                                                                      "git_blob_oid":  {
+
+                                                                                       },
+                                                                      "node_seal":  "0x"
+                                                                  },
+                                                                  {
+                                                                      "key":  "06_crawler_72_mesh_root",
+                                                                      "value_hash":  null,
+                                                                      "git_blob_oid":  {
+
+                                                                                       },
+                                                                      "node_seal":  "0x"
+                                                                  },
+                                                                  {
+                                                                      "key":  "07_duality_mode",
+                                                                      "value_hash":  "DIRECT_PHASE_ALPHA (+1)",
+                                                                      "git_blob_oid":  {
+
+                                                                                       },
+                                                                      "node_seal":  "0x"
+                                                                  },
+                                                                  {
+                                                                      "key":  "08_grid_state",
+                                                                      "value_hash":  "PHASE_LOCKED_WITHIN_0.052",
+                                                                      "git_blob_oid":  {
+
+                                                                                       },
+                                                                      "node_seal":  "0x"
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "level":  1,
+                                                    "node_count":  3,
+                                                    "nodes":  [
+                                                                  {
+                                                                      "key":  "NODE_L0_0",
+                                                                      "children":  [
+                                                                                       "01_upstream_network_seal",
+                                                                                       "02_tetrad_merkle_root",
+                                                                                       "03_clock_train_24_seal"
+                                                                                   ],
+                                                                      "node_seal":  "0x"
+                                                                  },
+                                                                  {
+                                                                      "key":  "NODE_L0_1",
+                                                                      "children":  [
+                                                                                       "04_seven_circle_root",
+                                                                                       "05_bft_quorum_commit_root",
+                                                                                       "06_crawler_72_mesh_root"
+                                                                                   ],
+                                                                      "node_seal":  "0x"
+                                                                  },
+                                                                  {
+                                                                      "key":  "NODE_L0_2",
+                                                                      "children":  [
+                                                                                       "07_duality_mode",
+                                                                                       "08_grid_state"
+                                                                                   ],
+                                                                      "node_seal":  "0x"
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "level":  2,
+                                                    "node_count":  1,
+                                                    "nodes":  [
+                                                                  {
+                                                                      "key":  "NODE_L1_0",
+                                                                      "children":  [
+                                                                                       "NODE_L0_0",
+                                                                                       "NODE_L0_1",
+                                                                                       "NODE_L0_2"
+                                                                                   ],
+                                                                      "node_seal":  "0x"
+                                                                  }
+                                                              ]
+                                                }
+                                            ]
+                         },
+    "tetrad_7circle_seal":  "0x"
+}

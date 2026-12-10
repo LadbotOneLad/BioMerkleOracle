@@ -2,3 +2,7 @@
 *.tmp
 .env
 local.config.json
+# Large generated state snapshots (>100 KB)
+SOVEREIGN_QUAD_WITNESS.json
+ONCHAIN_WALLET_DOMAIN_CHECK_*.json
+COM5_TELEMETRY_CHAIN.jsonl

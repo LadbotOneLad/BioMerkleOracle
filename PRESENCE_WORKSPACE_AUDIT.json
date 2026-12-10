@@ -1,0 +1,14 @@
+{
+    "AuditTimestampUTC":  "2026-12-10T01:14:14.7635936+00:00",
+    "WorkspacePath":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "SourceFileCount":  60,
+    "SourceMerkleRoot":  "e411638f34ba6efbf42a535861fe009e3b64abe86193df7b11d740aa69712af7",
+    "GitBranch":  "main",
+    "GitHeadShort":  "a6f6a55b76ba",
+    "DetectedSerialPort":  [
+                               "COM3",
+                               "COM4",
+                               "COM5"
+                           ],
+    "LargeFileCount":  4
+}

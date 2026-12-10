@@ -1,0 +1,16 @@
+{
+    "Cycle":  68,
+    "TimestampUTC":  "2026-12-10T01:31:24.0550721+00:00",
+    "ActiveDomain":  "Theonlyio.link",
+    "DomainType":  "DNS",
+    "HoncChannel":  "C_CARBON",
+    "Status":  "DNS_LIVE_34_68",
+    "ResolvedTarget":  "34.68.218.70",
+    "BioBand":  "ALPHA",
+    "Microvolts":  51.95,
+    "PulseMs":  80.8,
+    "Coherence":  0.8804,
+    "AnchorRoot":  "e411638f34ba6efbf42a535861fe009e3b64abe86193df7b11d740aa69712af7",
+    "PulseHash":  "5daf1f8e4de9a6ebb0eb19a3e46adf894c2691799424f04a1f013e8ea7b14aa8",
+    "WireFrame":  "CIRCULATE|CYC:68|DOM:Theonlyio.link|CH:C_CARBON|ST:DNS_LIVE_34_68|IP:34.68.218.70|BIO:ALPHA:51.95uV|HASH:5daf1f8e4de9*EF4D"
+}

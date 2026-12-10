@@ -1,0 +1,140 @@
+﻿{
+    "sealed_at_utc":  "2026-12-09T18:41:08Z",
+    "computer_name":  "AI",
+    "default_gateway":  "192.168.1.1",
+    "firewall_all_enabled":  true,
+    "rdp_disabled":  true,
+    "combined_sha256":  "7226c06d20914a74a380b770716ad55104f106aa1a3732cc4a1fb621fec55db9",
+    "fractal_mode":  "JULIA SET (z^2 + c(t))",
+    "rotation_deg":  163.7,
+    "collatz_3n_plus_7":  {
+                              "Peak":  64624,
+                              "Seed":  15099,
+                              "Trail":  "15099-\u003e45304-\u003e22652-\u003e11326-\u003e5663-\u003e16996",
+                              "Steps":  51,
+                              "Outcome":  "LOOP(28)"
+                          },
+    "endpoint_probes":  [
+                            {
+                                "Host":  "1.1.1.1",
+                                "Name":  "Cloudflare DNS",
+                                "Status":  "ONLINE",
+                                "LastCheck":  "05:41:04",
+                                "LatencyMs":  8
+                            },
+                            {
+                                "Host":  "8.8.8.8",
+                                "Name":  "Google DNS",
+                                "Status":  "ONLINE",
+                                "LastCheck":  "05:41:04",
+                                "LatencyMs":  8
+                            },
+                            {
+                                "Host":  "github.com",
+                                "Name":  "GitHub Host",
+                                "Status":  "ONLINE",
+                                "LastCheck":  "05:41:05",
+                                "LatencyMs":  13
+                            },
+                            {
+                                "Host":  "34.68.218.70",
+                                "Name":  "Unstoppable Web",
+                                "Status":  "ONLINE",
+                                "LastCheck":  "05:41:04",
+                                "LatencyMs":  190
+                            }
+                        ],
+    "active_connections":  [
+                               {
+                                   "Process":  "chrome",
+                                   "LocalPort":  56962,
+                                   "RemoteAddress":  "142.250.183.37",
+                                   "RemotePort":  443
+                               },
+                               {
+                                   "Process":  "chrome",
+                                   "LocalPort":  53499,
+                                   "RemoteAddress":  "151.101.2.137",
+                                   "RemotePort":  443
+                               },
+                               {
+                                   "Process":  "chrome",
+                                   "LocalPort":  64814,
+                                   "RemoteAddress":  "74.125.24.188",
+                                   "RemotePort":  5228
+                               },
+                               {
+                                   "Process":  "msedge",
+                                   "LocalPort":  58706,
+                                   "RemoteAddress":  "140.82.114.26",
+                                   "RemotePort":  443
+                               },
+                               {
+                                   "Process":  "msedge",
+                                   "LocalPort":  56938,
+                                   "RemoteAddress":  "172.188.155.25",
+                                   "RemotePort":  443
+                               },
+                               {
+                                   "Process":  "OneDrive",
+                                   "LocalPort":  53860,
+                                   "RemoteAddress":  "172.172.255.217",
+                                   "RemotePort":  443
+                               },
+                               {
+                                   "Process":  "OneDrive.Sync.Service",
+                                   "LocalPort":  63981,
+                                   "RemoteAddress":  "74.151.238.132",
+                                   "RemotePort":  443
+                               },
+                               {
+                                   "Process":  "SearchHost",
+                                   "LocalPort":  59527,
+                                   "RemoteAddress":  "52.98.140.114",
+                                   "RemotePort":  443
+                               },
+                               {
+                                   "Process":  "StartMenuExperienceHost",
+                                   "LocalPort":  49681,
+                                   "RemoteAddress":  "52.110.12.45",
+                                   "RemotePort":  443
+                               },
+                               {
+                                   "Process":  "StartMenuExperienceHost",
+                                   "LocalPort":  49682,
+                                   "RemoteAddress":  "52.110.13.31",
+                                   "RemotePort":  443
+                               },
+                               {
+                                   "Process":  "svchost",
+                                   "LocalPort":  49408,
+                                   "RemoteAddress":  "172.172.255.218",
+                                   "RemotePort":  443
+                               }
+                           ],
+    "ascii_fractal_art":  {
+                              "value":  [
+                                            "           .........::::-= @  =--:::::......",
+                                            "        ...........::::--+%  %+=--::::::....",
+                                            "      ...........::::---= +   %@+==---:::::.",
+                                            "    ............:::----=+#     #*++** ===-=-",
+                                            "  ............:::--====+**     @%++  .#**  *",
+                                            "............:::-=%#+++*%#%@:  *         :  *",
+                                            "..........:::--=+: @#% *%                   ",
+                                            ".......:::::---*             =:+       .%=  ",
+                                            "....::::::----=+#            .@%@ .# :#+++ *",
+                                            ".:::::::----==+#@-          +@#**+*# *===---",
+                                            "::::::--=====+*=             =*+=====--:::::",
+                                            "----===* #*+**#@+          -@#+==----:::::::",
+                                            "** +++#: #. @%@.            #+=----::::::...",
+                                            "   =%.       +:=             *---:::::......",
+                                            "                    %* %#@ :+=--:::.........",
+                                            "-*  :         *  :@%#%*+++#%=-:::...........",
+                                            "-*  **#.  ++%@     **+====--:::............ ",
+                                            ":-=-=== **++*#     #+=----:::............   ",
+                                            "..:::::---==+@%   + =---::::...........     ",
+                                            ".....::::::--=+%  %+--::::...........       "
+                                        ],
+                              "Count":  20
+                          }
+}

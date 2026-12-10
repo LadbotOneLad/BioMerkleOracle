@@ -1,0 +1,124 @@
+{
+    "GeneratedUTC":  "2026-12-10T01:25:57.4912885+00:00",
+    "DomainCount":  13,
+    "PortfolioMerkleRoot":  "b83cd1c0d0b0196e5f0cac30d964904c1dee4aa11ae84aa75736f2115d335da4",
+    "Domains":  [
+                    {
+                        "Domain":  "RobertDoe.pw",
+                        "Type":  "DNS",
+                        "Expires":  "2027-02-24",
+                        "AutoRenew":  true,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "d4fca36be573c6d84f29065da7f701913ab8b9faa2531b6457169ed1f562c813"
+                    },
+                    {
+                        "Domain":  "robertdoe.zil",
+                        "Type":  "WEB3",
+                        "Expires":  "PERPETUAL",
+                        "AutoRenew":  false,
+                        "ARecord":  "",
+                        "Tag":  "TENETAIAGENCY101",
+                        "LeafCID":  "8f1cbadeafe554a855e958727c53955bce5e29db4f18e1872044e6cd83bb8e6a"
+                    },
+                    {
+                        "Domain":  "RomanTicio.com",
+                        "Type":  "DNS",
+                        "Expires":  "2027-06-01",
+                        "AutoRenew":  true,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "3f77450aed232846ac5fc0fad3489b24284977287928bbe09bbcc6180ef1f7f5"
+                    },
+                    {
+                        "Domain":  "RomanTicio.info",
+                        "Type":  "DNS",
+                        "Expires":  "2027-06-01",
+                        "AutoRenew":  false,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "240f77defaa8cb3797ebf1e9e8232f1d62f1c1256296da6acfc825dbfb786980"
+                    },
+                    {
+                        "Domain":  "RomanTicio.link",
+                        "Type":  "DNS",
+                        "Expires":  "2027-06-01",
+                        "AutoRenew":  false,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "df5dcaa5399c2fb0b52b7736e3ea6f5747d9aeeceaa1f30a095f7418d0d35433"
+                    },
+                    {
+                        "Domain":  "soakdoe.her",
+                        "Type":  "WEB3",
+                        "Expires":  "PERPETUAL",
+                        "AutoRenew":  false,
+                        "ARecord":  "",
+                        "Tag":  "TENETAIAGENCY101",
+                        "LeafCID":  "e284be5222e32f29210dbacb00a0ee6f3c808d779e72bf776160d72a865d967c"
+                    },
+                    {
+                        "Domain":  "SoakDoe.pw",
+                        "Type":  "DNS",
+                        "Expires":  "2027-07-14",
+                        "AutoRenew":  true,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "c59637390e1681682e297586b611ffb33814841ddc74cd9cdca15171bde1f532"
+                    },
+                    {
+                        "Domain":  "surchargedoe.her",
+                        "Type":  "WEB3",
+                        "Expires":  "PERPETUAL",
+                        "AutoRenew":  false,
+                        "ARecord":  "",
+                        "Tag":  "TENETAIAGENCY101",
+                        "LeafCID":  "7b62c28646233d4221ae972a1a81da8616819afa9b2c45f8a02a98bbff62ebd2"
+                    },
+                    {
+                        "Domain":  "SurchargeDoe.pw",
+                        "Type":  "DNS",
+                        "Expires":  "2027-07-14",
+                        "AutoRenew":  true,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "9a428c5f6f745bfc239b3e920da3ae69a984d6445f97d4368dbe50030e84b1ac"
+                    },
+                    {
+                        "Domain":  "Theonlyio.com",
+                        "Type":  "DNS",
+                        "Expires":  "2027-06-01",
+                        "AutoRenew":  true,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "de313cf3ebb4fc3cc42b810076ceb42c81719b610005dc3691dacfcc5c5383dd"
+                    },
+                    {
+                        "Domain":  "Theonlyio.info",
+                        "Type":  "DNS",
+                        "Expires":  "2027-06-01",
+                        "AutoRenew":  false,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "d666be8ce771f1bfdc9eaa9b4dfd567b69835f23652d1c303999ca02e11629f5"
+                    },
+                    {
+                        "Domain":  "Theonlyio.link",
+                        "Type":  "DNS",
+                        "Expires":  "2027-06-01",
+                        "AutoRenew":  false,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "e52e78d4888cc8b108be5fcc18d2c9a60f10070bef51a916a809c0a2720dfbb9"
+                    },
+                    {
+                        "Domain":  "Web3Io.pw",
+                        "Type":  "DNS",
+                        "Expires":  "2027-06-01",
+                        "AutoRenew":  true,
+                        "ARecord":  "34.68.218.70",
+                        "Tag":  "",
+                        "LeafCID":  "a186e676512dd1c7c389c6ec1c50725f9921ccfa1df6185b80018e206fe63e35"
+                    }
+                ]
+}
