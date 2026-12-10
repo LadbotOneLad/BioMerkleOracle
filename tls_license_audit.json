@@ -1,5 +1,5 @@
 {
-    "audited_utc":  "2026-12-10T06:40:56.9858064Z",
+    "audited_utc":  "2026-12-10T06:42:57.1315368Z",
     "warn_days":  30,
     "certificates":  [
                          {
@@ -35,6 +35,6 @@
                      ],
     "licenses":  {
                      "LICENSE-MIT":  "40BAE54702DD29E748DAE6E99B409A4B3C3FB6E758B439EB26506A2D742849A6",
-                     "LICENSE-APACHE-2.0":  "F8B14D2094D921E5C6E4ED853466DC3AFD9D134ED3EE2A28F3F9650FE72E3120"
+                     "LICENSE-APACHE-2.0":  "708E9294A7B15D2ADD9922260D143C556F5605CA42F51DF2BADC41F8BA91DDAE"
                  }
 }
