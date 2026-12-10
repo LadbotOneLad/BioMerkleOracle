@@ -1,0 +1,48 @@
+﻿{
+    "timestamp_utc":  "2026-12-10T10:38:45Z",
+    "channel_policy":  "local-archive-no-live-stream",
+    "archive_folder":  ".\\backup_videos",
+    "archive_file_count":  0,
+    "archive_index_sha":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tv_model":  "Aiwa-TV-Primary",
+    "bluetooth_target":  "Aiwa-BT-Audio-Sink",
+    "audio_format":  "PCM-Stereo",
+    "merkle_dag_root":  "5b67fa86a610e60e16e8c02ed42aa473eb077288e2f5f36b8f9169337f77c02f",
+    "genesis_anchor":  "0xe14f9a8d",
+    "prime_modulus":  "1000000007",
+    "prime_invariant":  "885549170",
+    "seal_sha256":  "0c44751575bdc20604d660195ecc014874f302e3232a719e3d0676d3bc298617",
+    "channel_stages":  [
+                           {
+                               "Stage":  "LocalArchiveSource",
+                               "LockMode":  "NoOverride",
+                               "Target":  ".\\backup_videos",
+                               "Detail":  "Use local backup videos (0 files) instead of live stream",
+                               "LeafSha256":  "a1ee675ed85cbfed61e000dbe72a83e89461b527df4cb1cb89285c789fb466f5"
+                           },
+                           {
+                               "Stage":  "TvAudioCodec",
+                               "LockMode":  "NoOverride",
+                               "Target":  "PCM-Stereo",
+                               "Detail":  "Force stereo/PCM path to avoid surround or mute drops",
+                               "LeafSha256":  "4b9ba2d91a7589114a7515af15efe74d4874c448e4ba928bc328b4ee4b1df68a"
+                           },
+                           {
+                               "Stage":  "BluetoothTxBridge",
+                               "LockMode":  "NoOverride",
+                               "Target":  "Aiwa-BT-Audio-Sink",
+                               "Detail":  "Route TV output to paired Bluetooth speaker or TX transmitter",
+                               "LeafSha256":  "c642d027260a0492e321b374634f3e1f6cc62d59d2a1e81b8659309e865e1d9c"
+                           },
+                           {
+                               "Stage":  "SessionGuard",
+                               "LockMode":  "Enforced",
+                               "Target":  "Aiwa-TV-Primary",
+                               "Detail":  "Keep local archive playback locked without external stream override",
+                               "LeafSha256":  "b2f26e201b582a5f992c09708182706c1bc4c2f878eeead311a4949b413b7fc0"
+                           }
+                       ],
+    "archive_videos":  [
+
+                       ]
+}

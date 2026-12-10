@@ -1,0 +1,76 @@
+﻿{
+    "timestamp_utc":  "2026-12-10T10:31:51Z",
+    "channel_policy":  "no-override",
+    "tv_model":  "Aiwa-TV-Primary",
+    "bluetooth_target":  "Aiwa-BT-Audio-Sink",
+    "audio_format":  "PCM-Stereo",
+    "merkle_dag_root":  "999ed10cd316deb3c0613b7383eee5f2623f8e060cbf45fbb23a51f2bfc06e32",
+    "genesis_anchor":  "0xe14f9a8d",
+    "prime_modulus":  "1000000007",
+    "prime_invariant":  "759932465",
+    "seal_sha256":  "0641f8c8d6c1761acf332fd877285bfbcc453f0ef6ac0e48ae4dd0d66d881b7b",
+    "only_ok_filter":  true,
+    "matched_endpoints":  0,
+    "channel_stages":  [
+                           {
+                               "Stage":  "PrimaryStreamSource",
+                               "LockMode":  "NoOverride",
+                               "Target":  "MainStream-\u003eTvInput",
+                               "Detail":  "Lock primary stream to Aiwa TV without external override",
+                               "LeafSha256":  "0d0ca47a86e720b6935d7bd05d0fcdd05b2e6ed0203d3f6057b49daafef957f1"
+                           },
+                           {
+                               "Stage":  "TvAudioCodec",
+                               "LockMode":  "NoOverride",
+                               "Target":  "PCM-Stereo",
+                               "Detail":  "Force stereo/PCM path to avoid surround or mute drops",
+                               "LeafSha256":  "a4fac84f94857024c886f3da96726cdaaf6a4b5b220a89abd1cb5336e9873f42"
+                           },
+                           {
+                               "Stage":  "BluetoothTxBridge",
+                               "LockMode":  "NoOverride",
+                               "Target":  "Aiwa-BT-Audio-Sink",
+                               "Detail":  "Route TV output to paired Bluetooth speaker or TX transmitter",
+                               "LeafSha256":  "30768b58a7c2ada68c9adb7fb0021b8761732823f844ff0bcc4a0f56f8ac46dc"
+                           },
+                           {
+                               "Stage":  "SessionGuard",
+                               "LockMode":  "Enforced",
+                               "Target":  "Aiwa-TV-Primary",
+                               "Detail":  "Block competing device auto-grab during active playback",
+                               "LeafSha256":  "8f684af3463610c4628aae367842c81c6ec9d2e1a1349cf9ac247cca8d1b3ae7"
+                           }
+                       ],
+    "local_endpoints":  [
+                            {
+                                "Class":  "Bluetooth",
+                                "Status":  "OK",
+                                "Name":  "Microsoft Bluetooth LE Enumerator"
+                            },
+                            {
+                                "Class":  "Bluetooth",
+                                "Status":  "OK",
+                                "Name":  "Intel(R) Wireless Bluetooth(R)"
+                            },
+                            {
+                                "Class":  "Bluetooth",
+                                "Status":  "OK",
+                                "Name":  "Microsoft Bluetooth Enumerator"
+                            },
+                            {
+                                "Class":  "Bluetooth",
+                                "Status":  "OK",
+                                "Name":  "Bluetooth Device (RFCOMM Protocol TDI)"
+                            },
+                            {
+                                "Class":  "AudioEndpoint",
+                                "Status":  "OK",
+                                "Name":  "Speakers (Realtek(R) Audio)"
+                            },
+                            {
+                                "Class":  "AudioEndpoint",
+                                "Status":  "OK",
+                                "Name":  "Microphone Array (Realtek(R) Audio)"
+                            }
+                        ]
+}

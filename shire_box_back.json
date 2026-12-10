@@ -1,0 +1,21 @@
+{
+    "box_id":  "shire_box_back",
+    "entity":  "robdoe.Inc PTY TLD",
+    "network":  "aiagency101.xyo",
+    "utc":  "2026-12-10T07:41:18.7022946Z",
+    "local_time":  "2026-12-10T18:41:18.702+11:00",
+    "targets":  [
+                    {
+                        "dir":  "C:\\Users\\xyoai\\BioMerkleOracle",
+                        "exists":  true,
+                        "files":  566,
+                        "bytes":  237360464
+                    },
+                    {
+                        "dir":  "C:\\SPACE\\deploy_package",
+                        "exists":  true,
+                        "files":  91,
+                        "bytes":  971845
+                    }
+                ]
+}

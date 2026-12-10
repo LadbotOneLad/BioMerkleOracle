@@ -1,0 +1,13 @@
+{
+    "TimestampUtc":  "2026-12-10T07:44:53.6632152Z",
+    "Hydro_ShapedMomentum_Ns":  1380600,
+    "Hydro_KineticEnergy_J":  3802500,
+    "Wushu_RawMomentum_Ns":  759.22,
+    "Wushu_KineticEnergy_J":  3300.96,
+    "Qigong_BreathCycle_Sec":  10,
+    "Qigong_CircadianEnv_0to1":  0.0096,
+    "Qigong_AlignedFactor":  0.8089,
+    "Reiki_SettlingFactor":  0.88,
+    "Wushu_RegulatedMom_Ns":  595.69,
+    "HydroToRegulatedRatio":  2317.65
+}

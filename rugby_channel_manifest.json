@@ -1,0 +1,15 @@
+﻿{
+    "activeChannel":  0,
+    "activeFreqMhz":  0,
+    "activeHarmonicHz":  0,
+    "activeFile":  "None",
+    "activeSha256":  "",
+    "activePrimeInvariant":  "",
+    "totalChannels":  0,
+    "cycleUrl":  "http://192.168.1.104:8900/cycle",
+    "playlistUrl":  "http://192.168.1.104:8900/playlist.m3u",
+    "albumUrl":  "https://photos.app.goo.gl/gSnsZXxahW67RS9T6",
+    "channels":  [
+
+                 ]
+}
