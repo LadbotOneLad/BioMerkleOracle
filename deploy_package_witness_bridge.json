@@ -1,22 +1,10 @@
 {
-    "sealed_utc":  "2026-12-10T07:02:34.6032095Z",
+    "sealed_utc":  "2026-12-10T07:08:47.4137982Z",
     "source_package_dir":  "C:\\SPACE\\deploy_package",
     "oracle_ledger_dir":  "C:\\Users\\xyoai\\BioMerkleOracle",
     "external_witnesses":  [
-                               {
-                                   "domain":  "ato.gov.au",
-                                   "resolved_ips":  [
-                                                        "194.193.29.204",
-                                                        "194.193.28.204"
-                                                    ]
-                               },
-                               {
-                                   "domain":  "royal.uk",
-                                   "resolved_ips":  [
-                                                        "104.20.44.119",
-                                                        "172.66.163.82"
-                                                    ]
-                               }
+                               "ato.gov.au",
+                               "royal.uk"
                            ],
     "artifact_count":  11,
     "artifacts":  [

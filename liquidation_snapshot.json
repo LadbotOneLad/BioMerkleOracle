@@ -1,0 +1,18 @@
+{
+    "updated_utc":  "2026-12-10T07:08:47.4758628Z",
+    "entry_count":  4,
+    "total_gross_proceeds":  500,
+    "total_fees_costs":  25,
+    "total_net_cash":  475,
+    "total_cost_basis":  200,
+    "total_realized_gain":  275,
+    "total_tax_reserve_est":  55,
+    "total_reinvested":  210,
+    "total_retained_cash":  210,
+    "linked_kdp_royalties":  0,
+    "liquidation_multiplier":  2.38,
+    "external_witnesses":  [
+                               "ato.gov.au",
+                               "royal.uk"
+                           ]
+}
