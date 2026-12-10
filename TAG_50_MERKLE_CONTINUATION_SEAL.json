@@ -1,0 +1,10 @@
+{
+    "timestamp_utc":  "2026-12-10T19:32:51Z",
+    "tags_folded_count":  50,
+    "merkle_tree_depth":  6,
+    "reduction_path":  "L0:50 -\u003e L1:25 -\u003e L2:13 -\u003e L3:7 -\u003e L4:4 -\u003e L5:2 -\u003e L6:1",
+    "tag_merkle_roothash":  "49925ba21a079a430eb81088e230aeb0948ee12ea02a7bb07c25c55c7145b8f9",
+    "head_commit_witness":  "e62d3946bf13d00b5d1998ae009235c08e7cc560",
+    "modpow_field_state":  "710ff45e2916500ea6e4a12bfeedbbd6e26c2a0245add7f313c52b08cc64e70c",
+    "continued_roothash":  "cb999e4099faaf503e0894199413ff779d0798d89e931199d8e421702e66a68e"
+}
