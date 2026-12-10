@@ -1,4 +1,4 @@
-﻿param(
+param(
     [string]$RepoPath          = "C:\Users\xyoai\BioMerkleOracle",
     [string]$GitHubOrg         = "LadbotOneLads",
     [string]$RepoName          = "BioMerkleOracle",
@@ -152,7 +152,7 @@ contract BioMerkleGenesisRoot {
 # 3. Write GENESIS_MINT_ROOTHASH.json Certificate
 # ==============================================================================
 $GenesisCert = [ordered]@{
-    collection             = "$GitHubOrg / $RepoName — Genesis Root Mint #0001"
+    collection             = "$GitHubOrg / $RepoName - Genesis Root Mint #0001"
     minted_utc             = (Get-Date).ToUniversalTime().ToString("o")
     license                = "MIT OR Apache-2.0"
     genesis_mint_roothash  = "0x$GenesisMintRootHash"
@@ -205,7 +205,6 @@ tree $TreeOid
 ${ParentLine}author $GitHubOrg <oracle@biomerkle.local> $UnixTs +1100
 committer $GitHubOrg <oracle@biomerkle.local> $UnixTs +1100
 
-Use code with caution.
 genesis(mint): 8-Leaf Merkle DAG Root [0x$($GenesisMintRootHash.Substring(0, 12))]
 Genesis-Mint-Roothash: 0x$GenesisMintRootHash
 XYO-17Sat-Pixel-Seal: 0x$XyoTrinityPxSeal

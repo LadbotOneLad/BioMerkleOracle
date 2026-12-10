@@ -1,4 +1,4 @@
-﻿# ==============================================================================
+# ==============================================================================
 # ROBDOE PTY TLD / AIAGENCY101.XYO - MASTER SOVEREIGN COMMAND DECK v2.0.0
 # ==============================================================================
 
@@ -50,7 +50,6 @@ do {
     switch ($Choice.ToUpper()) {
         "1" { .\Invoke-TrinityMerkleDagWitness.ps1; Read-Host "`nPress Enter to return" }
         "2" { .\Invoke-DiamondGenesisMint.ps1; Read-Host "`nPress Enter to return" }
-Use code with caution.
 "3" { .\Invoke-SupremePresenceGuard.ps1; Read-Host "nPress Enter to return" } "4" { .\Invoke-DreamtimeJuliaNftSeal.ps1; Read-Host "nPress Enter to return" }
 "5" { .\Invoke-PieQuartz86400Seal.ps1; Read-Host "nPress Enter to return" } "6" { .\Invoke-QiGongChannelIrrigation.ps1; Read-Host "nPress Enter to return" }
 "7" { .\Invoke-AcousticTelemetryMatrix.ps1; Read-Host "nPress Enter to return" } "8" { .\Invoke-TrinityMerkleDagWitness.ps1 .\Invoke-DiamondGenesisMint.ps1 .\Invoke-SupremePresenceGuard.ps1 .\Invoke-DreamtimeJuliaNftSeal.ps1 .\Invoke-PieQuartz86400Seal.ps1 .\Invoke-QiGongChannelIrrigation.ps1 .\Invoke-AcousticTelemetryMatrix.ps1 Read-Host "nAll 7 Sovereign Engines Sealed & Pushed. Press Enter to return"

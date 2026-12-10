@@ -322,7 +322,6 @@ function Render-5DCanvas {
 
         $d3 = 2.4 - ($z3 * 0.45)
         $scale = 9.0 + ($Wave * 4.2)
-Use code with caution.
 $px = [int][Math]::Round($cx + ($x3 / $d3) * $scale * 2.0)
 $py = [int][Math]::Round($cy + ($y3 / $d3) * $scale)
 $depth = $u + $w + $z3

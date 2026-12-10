@@ -1,0 +1,175 @@
+{
+    "protocol":  "unified-dag-btree-ps51-v1",
+    "generated_utc":  "2026-12-10T06:53:47.0037662Z",
+    "master_root":  "8108f9eb24c70dda0730b98d870a79d5cee529e2fee7ad8de34108c58f05e2e5",
+    "git_merkle_dag":  {
+                           "commit_oid":  "df0f09aefa699e5a1c94289008d6ffe41b860198",
+                           "parent_oid":  null,
+                           "tree_oid":  "ff1f12551c8e75dce347bc0d20d8d8acf0400a93",
+                           "blob_count":  15,
+                           "object_dir":  "C:\\Users\\xyoai\\BioMerkleOracle\\dag_objects"
+                       },
+    "btree_index":  {
+                        "order":  4,
+                        "btree_root_sha":  "858ef9b941109ec61cf2c2ee2335d109c31a09f5ba35d437b5c4cd9028a31c14",
+                        "root_node":  {
+                                          "IsLeaf":  false,
+                                          "Keys":  [
+                                                       {
+                                                           "index_key":  "file:sovereign_wealth_snapshot.json",
+                                                           "git_blob_id":  "f82ffe5067dec14a91d792adaae42d914ad008e7",
+                                                           "sha256":  "356f003f9fd200dc27c548e063f1d4722d9fceda7069b1005ebf72feb1049226",
+                                                           "bytes":  504
+                                                       }
+                                                   ],
+                                          "Children":  [
+                                                           {
+                                                               "IsLeaf":  false,
+                                                               "Keys":  [
+                                                                            {
+                                                                                "index_key":  "file:kdp_ato_hmrc_profile.json",
+                                                                                "git_blob_id":  "ca64f1509a953523c044333d3c085f4d82aaaf1b",
+                                                                                "sha256":  "02bd8ebf559509ba3587de862c5e193f618e0005cc500ffa671f4e78507fb792",
+                                                                                "bytes":  1873
+                                                                            }
+                                                                        ],
+                                                               "Children":  [
+                                                                                {
+                                                                                    "IsLeaf":  true,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "index_key":  "file:BFT_GIT_ORACLE_STATE.json",
+                                                                                                     "git_blob_id":  "38c8b9ec25d927cb1ce01e9ce6cf6b95c2d74bf5",
+                                                                                                     "sha256":  "494e6b3591c86364498881b07fcee3b331b43d0583884204d02997b25007d75e",
+                                                                                                     "bytes":  659
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "index_key":  "file:ato_royal_witness.json",
+                                                                                                     "git_blob_id":  "dacad6a625b28dd037948fdd286a627e99927432",
+                                                                                                     "sha256":  "d29ae5ee408827c237dfc3300452e9d63696a93d6df18d5d60a5f92eca5053de",
+                                                                                                     "bytes":  1197
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "index_key":  "file:eco_token_tangle_manifest.json",
+                                                                                                     "git_blob_id":  "c39e12d8c954d08cb4b6107c0f21ec87c725a362",
+                                                                                                     "sha256":  "9cb6bc03b4ba1ade09c08a195de4f97659d9e3d2754de59e46f9502ffc2a1cd5",
+                                                                                                     "bytes":  2939
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+
+                                                                                                 ]
+                                                                                },
+                                                                                {
+                                                                                    "IsLeaf":  true,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "index_key":  "file:live_liquidity_state.json",
+                                                                                                     "git_blob_id":  "4fa45079b6c19ba2ed82d90e0d68988cb267f883",
+                                                                                                     "sha256":  "f777e75986da14110ce3dc34a98912087b248b90035baf3fa6d451a463d5964e",
+                                                                                                     "bytes":  865
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "index_key":  "file:roothash_seal.json",
+                                                                                                     "git_blob_id":  "8b137891791fe96927ad78e64b0aad7bded08bdc",
+                                                                                                     "sha256":  "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+                                                                                                     "bytes":  1
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+
+                                                                                                 ]
+                                                                                }
+                                                                            ]
+                                                           },
+                                                           {
+                                                               "IsLeaf":  false,
+                                                               "Keys":  [
+                                                                            {
+                                                                                "index_key":  "file:tls_license_audit.json",
+                                                                                "git_blob_id":  "e3997d9aaf5228197e9c339f20b06bbb85511108",
+                                                                                "sha256":  "edeca38e887cf6bc1626f2f8021c821bf78ad9f71ac4397ab19a83aa918f57f4",
+                                                                                "bytes":  1989
+                                                                            },
+                                                                            {
+                                                                                "index_key":  "pool:BTC",
+                                                                                "git_blob_id":  "c296d93dd36ec45853ed8a4387854167bc6039b5",
+                                                                                "volume":  79.08,
+                                                                                "status":  "SECURED_LEDGER"
+                                                                            },
+                                                                            {
+                                                                                "index_key":  "pool:GECKO",
+                                                                                "git_blob_id":  "bc3a460d8d8fbf681b88cb0d1be3f6372db2e6b0",
+                                                                                "volume":  10000.0,
+                                                                                "status":  "POOL_SYNC"
+                                                                            }
+                                                                        ],
+                                                               "Children":  [
+                                                                                {
+                                                                                    "IsLeaf":  true,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "index_key":  "file:tangle_witness_graph.json",
+                                                                                                     "git_blob_id":  "6a6e95bd73c0228024dd435e762ad5a10a05dd90",
+                                                                                                     "sha256":  "02cb79c573021c0555dd55b1b840641efd32d380240314d7cb01a4d0f006a384",
+                                                                                                     "bytes":  1328
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+
+                                                                                                 ]
+                                                                                },
+                                                                                {
+                                                                                    "IsLeaf":  true,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "index_key":  "pool:BNB",
+                                                                                                     "git_blob_id":  "bd881d57c7c03b29b06ea84ddd01de8260aad00b",
+                                                                                                     "volume":  500.0,
+                                                                                                     "status":  "LIQUID_RESERVE"
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+
+                                                                                                 ]
+                                                                                },
+                                                                                {
+                                                                                    "IsLeaf":  true,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "index_key":  "pool:CHECK",
+                                                                                                     "git_blob_id":  "afe437e2c1b770f37d84fdad5345defb7e2b3dbd",
+                                                                                                     "volume":  753.0,
+                                                                                                     "status":  "VERIFIED_ATTESTATION"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "index_key":  "pool:ECHO",
+                                                                                                     "git_blob_id":  "40cb4b1b148ae12447640ca72380dcacf2354065",
+                                                                                                     "volume":  500.0,
+                                                                                                     "status":  "MOVEVM_STAKED"
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+
+                                                                                                 ]
+                                                                                },
+                                                                                {
+                                                                                    "IsLeaf":  true,
+                                                                                    "Keys":  [
+                                                                                                 {
+                                                                                                     "index_key":  "pool:HYPE",
+                                                                                                     "git_blob_id":  "70eeb609b716ab63d91dc6a80c9833f137d1310a",
+                                                                                                     "volume":  10600.0,
+                                                                                                     "status":  "ACTIVE_YIELD"
+                                                                                                 }
+                                                                                             ],
+                                                                                    "Children":  [
+
+                                                                                                 ]
+                                                                                }
+                                                                            ]
+                                                           }
+                                                       ]
+                                      }
+                    }
+}

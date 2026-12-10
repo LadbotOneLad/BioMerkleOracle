@@ -136,6 +136,5 @@ if ($AutoCommit) {
     git commit -m "feat(zha-southern-73): bind Chinese IoT local security, AU915 & Slot 73 [$($UnifiedDigest.Substring(0,14))]"
     if ($AutoPush) {
         git push origin main
-Use code with caution.
 }
 }

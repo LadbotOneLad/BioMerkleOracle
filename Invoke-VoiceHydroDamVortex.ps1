@@ -1,4 +1,4 @@
-﻿# ==============================================================================
+# ==============================================================================
 # ROBDOE PTY TLD / AIAGENCY101.XYO - 14-CHAKRA BIOELECTRIC MAGNITUDE VORTEX v2.2
 # Circuit   : 14 Color-Coded Chakra Roothashes (Stellar Gateway -> Earth Star)
 # Alignment : Bioelectric Potential (mV) x Biomagnetic Flux (pT) x 50 uT Grid
@@ -154,7 +154,6 @@ function Invoke-VoiceHydroDamVortex {
         if (Test-Path "MASTER_GENESIS_MINT_WITNESS.json") {
             try {
                 $GenObj = Get-Content "MASTER_GENESIS_MINT_WITNESS.json" -Raw | ConvertFrom-Json
-Use code with caution.
 if ($GenObj.Master_Genesis_Mint_Root) { $MasterGenesisRoot = $GenObj.Master_Genesis_Mint_Root }
 } catch { }
 }
