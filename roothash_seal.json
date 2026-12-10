@@ -1,9 +1,9 @@
 {
-    "sealed_utc":  "2026-12-10T06:11:02.8178300Z",
+    "sealed_utc":  "2026-12-10T06:17:32.5792520Z",
     "repo_dir":  "C:\\Users\\xyoai\\BioMerkleOracle",
-    "head_commit":  "993eff9908fb96b1a6bac69250052af6710e9d9e",
-    "artifact_count":  10,
-    "roothash":  "C8C4E921AF395869150838D71C3CC42007107FDEF3CFD132FF381B38BA536B06",
+    "head_commit":  "a21ee29170607721d5a2dca41cef1f77a9f7ded6",
+    "artifact_count":  12,
+    "roothash":  "F070F0841082514BE475CCEE8D9B5222279F7749357CCB298C5B6C6C708917D2",
     "artifacts":  [
                       {
                           "path":  "evm_live_snapshot.json",
@@ -44,6 +44,14 @@
                       {
                           "path":  ".oracle",
                           "sha256":  "5DDE011CEF47C0697C989E7007F63E3FB5131BF6A5183C0E650C72373255E3C1"
+                      },
+                      {
+                          "path":  "slip_payload.json",
+                          "sha256":  "A95102F65C16509ED6D883B5C7231663EBE1FEDC847C7832259B329E141F66A8"
+                      },
+                      {
+                          "path":  "slip_payload.json.sha256",
+                          "sha256":  "BF5BD645F52D5A2007EE4CC8BAB3174DFEB630EFDED02E280A2D4E25C63B7184"
                       }
                   ]
 }
