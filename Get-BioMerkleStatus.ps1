@@ -69,7 +69,6 @@ $ApexSidecar   = if (Test-Path "$ApexFile.sha256") { ((Get-Content "$ApexFile.sh
 $ApexCid       = if (Test-Path "$ApexFile.sha256") { ((Get-Content "$ApexFile.sha256" -Tail 1) -split ':\s*')[1] } else { "N/A" }
 $ActualApexSha = if (Test-Path $ApexFile) { (Get-FileHash -LiteralPath $ApexFile -Algorithm SHA256).Hash.ToLowerInvariant() } else { "" }
 $ShaStatus     = if ($ActualApexSha -and ($ActualApexSha -eq $ApexSidecar)) { "[OK]" } else { "[MISMATCH]" }
-Use code with caution.
 $AdsApex       = Get-Item -Path $ApexFile -Stream "ApexWitness" -ErrorAction SilentlyContinue
 $AdsMulti      = Get-Item -Path $MultiFile -Stream "MultiOracleAds" -ErrorAction SilentlyContinue
 $AdsStatus     = ":ApexWitness ($($AdsApex.Length)B) + :MultiOracleAds ($($AdsMulti.Length)B)"
