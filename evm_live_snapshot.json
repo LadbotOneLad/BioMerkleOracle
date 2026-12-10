@@ -1,31 +1,49 @@
-﻿{
-    "observed_utc":  "2026-12-10T04:30:28.2065223Z",
-    "rpc_url":  "https://ethereum-rpc.publicnode.com",
+{
+    "observed_utc":  "2026-12-10T04:40:56.8562373Z",
+    "repo_head":  "0408d1da114b09998b86200027d9ab51e2ae5f07",
+    "rpc_url":  "https://ethereum-rpc.publicnode.com/",
     "chain_id_dec":  "1",
     "chain_id_hex":  "0x1",
-    "block_dec":  "26597415",
-    "block_hex":  "0x195d827",
+    "block_dec":  "26597467",
+    "block_hex":  "0x195d85b",
     "accounts":  [
                      {
                          "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
                          "balance_wei":  "0",
-                         "balance_hex":  "0x0",
+                         "balance_eth":  "0.0",
+                         "nonce_dec":  "1",
                          "has_code":  true,
-                         "code_bytes":  23
+                         "code_bytes":  23,
+                         "code_sha256":  "8AAD968130A4F44F87AF44900338AD9B49C3D454210B948A77C5C32698EC260E",
+                         "eip7702_delegate":  {
+                                                  "prefix_hex":  "0xef0100",
+                                                  "delegate_address":  "0x63c0c19a282a1b52b07dd5a65b58948a07dae32b",
+                                                  "delegate_code_bytes":  11185,
+                                                  "delegate_code_sha256":  "19E892C9917CE420854D68F4919AD469705059B0850935EA127888381FA95574",
+                                                  "delegate_bal_wei":  "82827410127412780",
+                                                  "delegate_bal_eth":  "0.08282741012741278",
+                                                  "delegate_nonce":  "1"
+                                              }
                      },
                      {
                          "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
                          "balance_wei":  "0",
-                         "balance_hex":  "0x0",
+                         "balance_eth":  "0.0",
+                         "nonce_dec":  "0",
                          "has_code":  false,
-                         "code_bytes":  0
+                         "code_bytes":  0,
+                         "code_sha256":  "A54942C8E365F3784F38B8D437F9D708290DB60738B00CDCFB934C32D1BE97F3",
+                         "eip7702_delegate":  null
                      },
                      {
                          "address":  "0x1AE2AF702063d304F8EBAC2153c91d79c62E381c",
                          "balance_wei":  "0",
-                         "balance_hex":  "0x0",
+                         "balance_eth":  "0.0",
+                         "nonce_dec":  "0",
                          "has_code":  false,
-                         "code_bytes":  0
+                         "code_bytes":  0,
+                         "code_sha256":  "A54942C8E365F3784F38B8D437F9D708290DB60738B00CDCFB934C32D1BE97F3",
+                         "eip7702_delegate":  null
                      }
                  ]
 }
