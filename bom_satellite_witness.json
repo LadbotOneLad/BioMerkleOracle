@@ -1,0 +1,14 @@
+{
+    "recorded_utc":  "2026-12-10T04:42:49.7937830Z",
+    "witness_type":  "EXTERNAL_METEOROLOGICAL_SATELLITE",
+    "satellite":  "Himawari-9",
+    "bom_source_url":  "https://www.bom.gov.au/australia/satellite/",
+    "observation_utc":  "2026-12-10T02:30:00Z",
+    "product_note":  "BoM Australia cloud/surface composite (Himawari-9)",
+    "downloaded_asset_path":  null,
+    "downloaded_asset_sha":  null,
+    "evm_chain_id_dec":  "1",
+    "evm_block_dec":  "26597467",
+    "evm_snapshot_sha256":  "0326DA4ABE6BBB1B393385C4CC5ED5B6627F9985A8708D3205D7DF685FFF51D6",
+    "evm_audit_entry_sha":  "130752B9A73F04A723F1D2F9567243147FC9AB67F7859C7C1C2510B91C99E02B"
+}
