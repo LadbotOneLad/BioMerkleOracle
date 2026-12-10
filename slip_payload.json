@@ -1,0 +1,18 @@
+{
+    "slip_type":  "sovereign_roothash_slip",
+    "generated_utc":  "2026-12-10T06:15:38.1217518Z",
+    "repo":  "BioMerkleOracle",
+    "remote":  "https://github.com/LadbotOneLad/BioMerkleOracle.git",
+    "head_commit":  "71c7f389eee00845f6d3829755a42bf34ef45745",
+    "tag":  "roothash-c8c4e921af39",
+    "roothash":  "C8C4E921AF395869150838D71C3CC42007107FDEF3CFD132FF381B38BA536B06",
+    "seal_receipt_sha256":  "040748564BF7123A00056E53AE64857F4F3FF43CF2271506B0D404E037CCA9C8",
+    "bundle_path":  "C:\\\\Users\\\\xyoai\\\\AppData\\\\Local\\\\Temp\\\\BioMerkleOracle_HEAD.bundle",
+    "bundle_sha256":  "540FD09E74B3AF3A60A4526FAC0A447BC6A2E8A680960CAF63F4C7A36EA9834A",
+    "quantum_scale":  {
+                          "ratio":  "1/7200",
+                          "day_seconds":  86400,
+                          "slip_seconds":  12,
+                          "arcmin_drift":  3
+                      }
+}
