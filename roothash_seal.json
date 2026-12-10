@@ -1,1 +1,199 @@
-
+{
+    "sealed_utc":  "2026-12-10T06:58:40.6319220Z",
+    "repo_dir":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "head_commit":  "c207561a6294b39a6309cc28703f0d162e85e091",
+    "bft_state_sha256":  "D5C6D15B44627F49101FC538E454640654047C1BC76EB98AC25C0EAAE05A5280",
+    "deploy_package_dir":  "C:\\SPACE\\deploy_package",
+    "deploy_package_head":  "1205c4c5211688af085e2081b2756ed5bc99c04a",
+    "lt56_baseline_sha256":  "C7184DBEB4BF6BB314AB3508E48A3DD486E478F3EC5A6D4D146C7521B21696F7",
+    "external_witnesses":  [
+                               "ato.gov.au",
+                               "royal.uk"
+                           ],
+    "quantum_scale":  {
+                          "ratio":  "1/7200",
+                          "day_seconds":  86400,
+                          "slip_seconds":  12,
+                          "arcmin_drift":  3
+                      },
+    "artifact_count":  44,
+    "roothash":  "5D92705EFD7F9E336D3B6A94D93C4BB8767AAF492692CB06279DA4E2B26EBF2C",
+    "artifacts":  [
+                      {
+                          "path":  "evm_live_snapshot.json",
+                          "sha256":  "0326DA4ABE6BBB1B393385C4CC5ED5B6627F9985A8708D3205D7DF685FFF51D6"
+                      },
+                      {
+                          "path":  "evm_live_snapshot.json.sha256",
+                          "sha256":  "2264C9D6D2B1DBBEB67156D2A3037D23F2038BB07A61AD7D48C70C6724F3D9D0"
+                      },
+                      {
+                          "path":  "magnetic_field_proof.json",
+                          "sha256":  "5C59CC173DF3906A09A9B55B8963401BEC2BA624C1C54AA72F724D0EBB930DB4"
+                      },
+                      {
+                          "path":  "magnetic_field_proof.json.sha256",
+                          "sha256":  "F6DAC2B7C623197109E591C0A8DAE981AD24D5D31A6A0641CAB9FF830F3E7B75"
+                      },
+                      {
+                          "path":  "bom_satellite_witness.json",
+                          "sha256":  "DA0985CE83BF308C5EB59E97359826DDE5F094F784CD799B22BD273B01A6B0CD"
+                      },
+                      {
+                          "path":  "bom_satellite_witness.json.sha256",
+                          "sha256":  "AFC952C2711349408339875E9D6927C0E57F3FDA5F09E4CE28AE27AD49DAF3AD"
+                      },
+                      {
+                          "path":  "trinity_witness_mint.json",
+                          "sha256":  "21785103383C077A0A92AA95CACD93CB6EADEB635A9305F4E2A6CBD3057A16FE"
+                      },
+                      {
+                          "path":  "trinity_witness_mint.json.sha256",
+                          "sha256":  "2A2D4E7A898DCC8A9CED3DD5FC8644F376F5F1BE7EA59D4D5F635807CE6191A7"
+                      },
+                      {
+                          "path":  "evm_audit_chain.jsonl",
+                          "sha256":  "0DDC78C6613ED893DE8C043652ED5C695F16F20DB23B4586368C4FD4E5F822EE"
+                      },
+                      {
+                          "path":  ".oracle",
+                          "sha256":  "5DDE011CEF47C0697C989E7007F63E3FB5131BF6A5183C0E650C72373255E3C1"
+                      },
+                      {
+                          "path":  "slip_payload.json",
+                          "sha256":  "A95102F65C16509ED6D883B5C7231663EBE1FEDC847C7832259B329E141F66A8"
+                      },
+                      {
+                          "path":  "slip_payload.json.sha256",
+                          "sha256":  "BF5BD645F52D5A2007EE4CC8BAB3174DFEB630EFDED02E280A2D4E25C63B7184"
+                      },
+                      {
+                          "path":  "ato_royal_witness.json",
+                          "sha256":  "D29AE5EE408827C237DFC3300452E9D63696A93D6DF18D5D60A5F92ECA5053DE"
+                      },
+                      {
+                          "path":  "ato_royal_witness.json.sha256",
+                          "sha256":  "6F4DB9D3A0DC517A18E4F816BCB1488313BAC290CA2EF0FD947C90CA740A36A0"
+                      },
+                      {
+                          "path":  "tangle_witness_graph.json",
+                          "sha256":  "02CB79C573021C0555DD55B1B840641EFD32D380240314D7CB01A4D0F006A384"
+                      },
+                      {
+                          "path":  "tangle_witness_graph.json.sha256",
+                          "sha256":  "875B82F076D771AF365494E1B2A7DB11C2A4775C7C4FAEC2A8D194909E1E302C"
+                      },
+                      {
+                          "path":  "eco_token_tangle_manifest.json",
+                          "sha256":  "9CB6BC03B4BA1ADE09C08A195DE4F97659D9E3D2754DE59E46F9502FFC2A1CD5"
+                      },
+                      {
+                          "path":  "eco_token_tangle_manifest.json.sha256",
+                          "sha256":  "38B62A633040BB7CFD8CF45564136130CA654F96E77DA6E360A7680211C354D0"
+                      },
+                      {
+                          "path":  "kdp_ato_hmrc_profile.json",
+                          "sha256":  "02BD8EBF559509BA3587DE862C5E193F618E0005CC500FFA671F4E78507FB792"
+                      },
+                      {
+                          "path":  "kdp_ato_hmrc_profile.json.sha256",
+                          "sha256":  "B47B0D05E9F2013547032103F10AD84E97894E97212A3D11778F33CB4059A38E"
+                      },
+                      {
+                          "path":  "kdp_ato_hmrc_ledger.jsonl",
+                          "sha256":  "EE5640B6E268F7BFAA43F7AB0881A8A9CA58F9917EE567CF94A73F8B1C35DB83"
+                      },
+                      {
+                          "path":  "kdp_ato_hmrc_ledger.jsonl.sha256",
+                          "sha256":  "96E9DF23A288294C168AF320A762EE0298C607A3086AA5836AE622F11B79E842"
+                      },
+                      {
+                          "path":  "sovereign_wealth_snapshot.json",
+                          "sha256":  "356F003F9FD200DC27C548E063F1D4722D9FCEDA7069B1005EBF72FEB1049226"
+                      },
+                      {
+                          "path":  "sovereign_wealth_snapshot.json.sha256",
+                          "sha256":  "2F51C7ED87DD417B15328141500C22C9D1E1975AEBACC2734DF5FC511159DB09"
+                      },
+                      {
+                          "path":  "liquidation_ledger.jsonl",
+                          "sha256":  "80DA101D3C7F021B813C6A6DC9D4892C702DC8C0FAF2796F54AA116C65B639A7"
+                      },
+                      {
+                          "path":  "liquidation_ledger.jsonl.sha256",
+                          "sha256":  "76B3029214D043749A3F05464E7121FBC8BA51BCA5A49F78AC73FE6F6CC3354A"
+                      },
+                      {
+                          "path":  "liquidation_snapshot.json",
+                          "sha256":  "09BC9CEF3EF30E37931E4A353194A641BB9C8F554DA95E2CE635C9D3C5045906"
+                      },
+                      {
+                          "path":  "liquidation_snapshot.json.sha256",
+                          "sha256":  "4A18D6EF40A7224847CDA6FD4367BA2D29C50D268EFCEDF05AFD831E0A18D34A"
+                      },
+                      {
+                          "path":  "live_liquidity_state.json",
+                          "sha256":  "F777E75986DA14110CE3DC34A98912087B248B90035BAF3FA6D451A463D5964E"
+                      },
+                      {
+                          "path":  "live_liquidity_state.json.sha256",
+                          "sha256":  "58BDFA8E111CA10FF322D212664B319740E4FEE3AB7C0EACDEAC199A3B8C9334"
+                      },
+                      {
+                          "path":  "liquidity_manifest.json",
+                          "sha256":  "854C452FBACC1569E97FE0EA4A6760B67C4DA9D3E31720992ED8F84C38C16AF5"
+                      },
+                      {
+                          "path":  "liquidity_manifest.json.sha256",
+                          "sha256":  "A948DAF745ECB28D8FD88854F9EF4B60EE0B45878DFB6E763E0DE74E3BAAAE98"
+                      },
+                      {
+                          "path":  "asset_tracker.py",
+                          "sha256":  "E5C13DAB2A4A41970F3CD74FD2537657201732C88E592C46CFA50DDED844F167"
+                      },
+                      {
+                          "path":  "asset_tracker.py.sha256",
+                          "sha256":  "2A48C14876AD73D3AEBE61A9015F09FC1804A58B229451AAEEDD954299E2BA43"
+                      },
+                      {
+                          "path":  "kdp_bulk_batches.jsonl",
+                          "sha256":  "339891E097AC8A2CE7A144DE2121E5450682B76D265758D0DEED4A02616D7515"
+                      },
+                      {
+                          "path":  "kdp_bulk_batches.jsonl.sha256",
+                          "sha256":  "845DF64722780BCC2A8EA5B9F007EA8A8B7A9E1EBF5199828DC7D2AABEAF5DDA"
+                      },
+                      {
+                          "path":  "kdp_bulk_summary.json",
+                          "sha256":  "9C7621A628D03674854E2DBE334525178318353E279B3C4AA40C91E0F8BD65C9"
+                      },
+                      {
+                          "path":  "kdp_bulk_summary.json.sha256",
+                          "sha256":  "3947FE759A393ABCE005E98D1C59EF23890B54F9AE66900B1B3C1A758DBDAF26"
+                      },
+                      {
+                          "path":  "ps1_manifest.json",
+                          "sha256":  "CB844A200D164B8AC42524AA6C5D85ED6B7339E9AC119C72F40C9695FDACA18D"
+                      },
+                      {
+                          "path":  "ps1_manifest.json.sha256",
+                          "sha256":  "B41125DD5B30B43EEB51B41AD5665AE1FCC7757A03D9CA337C9996D36077CE9C"
+                      },
+                      {
+                          "path":  "tls_license_audit.json",
+                          "sha256":  "EDECA38E887CF6BC1626F2F8021C821BF78AD9F71AC4397AB19A83AA918F57F4"
+                      },
+                      {
+                          "path":  "tls_license_audit.json.sha256",
+                          "sha256":  "6A1218AF9D799A6C5C56378ABCFBFD82F504CAF0D971CFE017ECA20C6E7A19C4"
+                      },
+                      {
+                          "path":  "LICENSE-MIT.sha256",
+                          "sha256":  "6F5F85ED68E8509C6503E275CAB00C90028132417B39971AA4009A184ECA7EFB"
+                      },
+                      {
+                          "path":  "LICENSE-APACHE-2.0.sha256",
+                          "sha256":  "CD831BE3480FAA6A60A8C335A7503F45393FEC21CDD8E29DE3306F97D7B5E464"
+                      }
+                  ]
+}

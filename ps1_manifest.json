@@ -1,0 +1,320 @@
+{
+    "generated_utc":  "2026-12-10T06:58:40.3194226Z",
+    "script_count":  62,
+    "external_witnesses":  [
+                               "ato.gov.au",
+                               "royal.uk"
+                           ],
+    "scripts":  [
+                    {
+                        "script":  "Build-EcoTokenAndTangleManifest.ps1",
+                        "bytes":  3838,
+                        "sha256":  "C6CCC4E8A6E7A33B1B9788BC44B9077BFC967A23F7C0CD760E6D8AC5665CA0EC"
+                    },
+                    {
+                        "script":  "Build-EcoWitnessAndTangle.ps1",
+                        "bytes":  5453,
+                        "sha256":  "CFAA3E8A62AD243168C7B1A35E1C650503AE71D25B5B21F9F615B3EED7EA40B5"
+                    },
+                    {
+                        "script":  "Build-SovereignWealthLedger.ps1",
+                        "bytes":  4686,
+                        "sha256":  "EB6F91A7FB0908F56379B81FE924EEB72543D4030996991B29DBC67FD7373E2E"
+                    },
+                    {
+                        "script":  "Check-AiAgencyWallets.ps1",
+                        "bytes":  4739,
+                        "sha256":  "8C0C4F0ED7439D1EA9BA93D6CBF43B282556DC83B4DF28991FDA74709FCB31AE"
+                    },
+                    {
+                        "script":  "Check-OnChainBalance.ps1",
+                        "bytes":  4430,
+                        "sha256":  "DC2106D367CD5219F199C6467F55CF017C63D09087CF944BAFBF5F9575B12418"
+                    },
+                    {
+                        "script":  "Invoke-17SatXyoPixelWitness.ps1",
+                        "bytes":  5927,
+                        "sha256":  "72D168580F16A3385BF1349A53BF0A16859AAB1363BAE4DA2F7BB3A69F1A0DF1"
+                    },
+                    {
+                        "script":  "Invoke-247CircadianBftMagneticOracle.ps1",
+                        "bytes":  9272,
+                        "sha256":  "83C45B621B1EFC016019B91C661B4B65AB19109EB7BBAEB9B63631DA3D51D4A0"
+                    },
+                    {
+                        "script":  "Invoke-72QiDueLymphSeal.ps1",
+                        "bytes":  15045,
+                        "sha256":  "6919FFC44C2B3C806E9D2CEBE7CFBE643134017783F67F341FA43A50CE1F7CEF"
+                    },
+                    {
+                        "script":  "Invoke-AcousticTelemetryMatrix.ps1",
+                        "bytes":  11495,
+                        "sha256":  "BEA49F9055F81554E93B342C19F40C2DE2DEF70A1F0B75B147ED65E5EAFDA5D3"
+                    },
+                    {
+                        "script":  "Invoke-AllSovereignPro.ps1",
+                        "bytes":  16483,
+                        "sha256":  "8FB9336D5D7D0DD0923563F301A17B3C0E46B79D28D141547FE5E91FB52A06E0"
+                    },
+                    {
+                        "script":  "Invoke-AtoTaxComplianceLedger.ps1",
+                        "bytes":  8847,
+                        "sha256":  "66F547370072D1E2B947772DB6DAC51198EB288BA03A7E2C21220D2AA193321E"
+                    },
+                    {
+                        "script":  "Invoke-BioMechanicsResearchCrawler.ps1",
+                        "bytes":  4192,
+                        "sha256":  "9226BAD68A3B48DF051FBF11B67CB955F1A26ABA95FF99FB73464067CCE9DF1E"
+                    },
+                    {
+                        "script":  "Invoke-BioMerkleEvmAudit.ps1",
+                        "bytes":  10084,
+                        "sha256":  "24EF9D4FD6C9587F2B21ACC9362C1868433616D5C24FE2865A91898FB13B5DCF"
+                    },
+                    {
+                        "script":  "Invoke-BioMerkleInventory.ps1",
+                        "bytes":  2726,
+                        "sha256":  "60304E4E00A4B4CA0DD4B74F69DB9C32D8FC0272BF59FA8108957B38FC97C8FC"
+                    },
+                    {
+                        "script":  "Invoke-BioMerkleMonolith.ps1",
+                        "bytes":  22047,
+                        "sha256":  "169C2C23E54541D7965865F082759F4719E0050B393DA3759CB0211CB73C4621"
+                    },
+                    {
+                        "script":  "Invoke-BioMerklePostPushSuite.ps1",
+                        "bytes":  4031,
+                        "sha256":  "129396D306FC4807BF2036F5E46D13D69EB8F67CDBA936B26B6E6BB1F3917F2C"
+                    },
+                    {
+                        "script":  "Invoke-BioMerkleSync.ps1",
+                        "bytes":  2972,
+                        "sha256":  "052E316D68F6B92FC9606F057237A299E53BF5BD6BF0CA6AF00F129EB6EC0FFF"
+                    },
+                    {
+                        "script":  "Invoke-BlackHoleCrawlerCockpit.ps1",
+                        "bytes":  15260,
+                        "sha256":  "10DEA50689327CB86B43AD6A49C50B137DFE78D2B3A0A98A1987937175EE13D6"
+                    },
+                    {
+                        "script":  "Invoke-Chon72EluaEntitySeal.ps1",
+                        "bytes":  8940,
+                        "sha256":  "CD0CD4256D8A50CF3ED8570CB5135DFAB5B244E22BD7EA3CB870224A0BBF73B3"
+                    },
+                    {
+                        "script":  "Invoke-CircadianTrinityGenesis.ps1",
+                        "bytes":  12865,
+                        "sha256":  "E023F3E17E0E4355BC015D327E6EA26B156153BEC22A8A21FEC5595D7607DEDA"
+                    },
+                    {
+                        "script":  "Invoke-CoOwnerErc721TruthBridge.ps1",
+                        "bytes":  6713,
+                        "sha256":  "EDE308D5DCF8C9923862DFEFEB00EF3EBD5D3ECD66F187E846BB606931618793"
+                    },
+                    {
+                        "script":  "Invoke-DreamtimeJuliaNftSeal.ps1",
+                        "bytes":  11800,
+                        "sha256":  "11870DA3A724C3B187EE76D434B06F0F7BE888CBE996FA5A016EC9C74420C951"
+                    },
+                    {
+                        "script":  "Invoke-EhfMainnetBroadcast.ps1",
+                        "bytes":  8476,
+                        "sha256":  "238D729B1E25B75446A7DA37C8016C37F6B7C0573DEAC51EDC9BCAC9C8AD18B7"
+                    },
+                    {
+                        "script":  "Invoke-EhfTronAlignmentOracle.ps1",
+                        "bytes":  6445,
+                        "sha256":  "DA6DB04BD4E9886CE06BEC2A6738CE195554454832CA7E26F95DF50CA64DC6F1"
+                    },
+                    {
+                        "script":  "Invoke-EvmMerkleStateEngine.ps1",
+                        "bytes":  7028,
+                        "sha256":  "7DA91F5AAF50A1ECE95932BCF8D34889CF59225C3598B094B56A242B8FCA044E"
+                    },
+                    {
+                        "script":  "Invoke-FlowMainnetDeploy.ps1",
+                        "bytes":  7236,
+                        "sha256":  "ED7720273FA3AEA98D427317764BFD0A3042FDD8281C34ED0B6BE80047051DE9"
+                    },
+                    {
+                        "script":  "Invoke-FractalCollatzCockpit.ps1",
+                        "bytes":  13856,
+                        "sha256":  "AECCCE542C9F3B6C037C10132A939F6E7570E79E5A4C98E0FF3CAFEB024E48E9"
+                    },
+                    {
+                        "script":  "Invoke-GenesisRootMintSeal.ps1",
+                        "bytes":  11844,
+                        "sha256":  "0A317C72975356E7BD8C35382B2224FEB5AC836B77008B3286E56C171A4C1658"
+                    },
+                    {
+                        "script":  "Invoke-GitDagBTreeOracle.ps1",
+                        "bytes":  10622,
+                        "sha256":  "64CF2D49AAB16CC2857DFA8681A1DBEE6A507877866DB701558CCDBFF1A4528C"
+                    },
+                    {
+                        "script":  "Invoke-HexadecadTop3MerkleSeal.ps1",
+                        "bytes":  5952,
+                        "sha256":  "05FE3B930F9B65051021F4D0B218E8BF9323B4CDF41315A5DE79E86025505DF6"
+                    },
+                    {
+                        "script":  "Invoke-Icosakaitriad23TenetSeal.ps1",
+                        "bytes":  8164,
+                        "sha256":  "B01FAC029FB9A400D9B03FD1E7D0D89204302B492B61A4FECA36F98E56625D9A"
+                    },
+                    {
+                        "script":  "Invoke-KuramotoBlackHoleCockpit.ps1",
+                        "bytes":  16068,
+                        "sha256":  "7BD8680316FBB43374E60BF01E65A4D19DDE0E86404E13A7C2C16120C667009A"
+                    },
+                    {
+                        "script":  "Invoke-LiquidityBlackHoleCockpit.ps1",
+                        "bytes":  18469,
+                        "sha256":  "A746BAC4AA624768B9AE6406A6273B627F0C0D2AD2FAA1E61297C4773977404F"
+                    },
+                    {
+                        "script":  "Invoke-MandelbrotMotionSensorNft.ps1",
+                        "bytes":  6413,
+                        "sha256":  "5E8599DE7B6976CF9CE55AFF90FA4E8E8A112D87420D769CBB991A3187150020"
+                    },
+                    {
+                        "script":  "Invoke-MandelbrotTrinityGenesis.ps1",
+                        "bytes":  12003,
+                        "sha256":  "B62B58CD1F4211844B4EDE6AD2183891E1A5BF94356F18164D7C17FA479B6C7B"
+                    },
+                    {
+                        "script":  "Invoke-MasterGenesisMintPush.ps1",
+                        "bytes":  7214,
+                        "sha256":  "44E4C4A55C47C6015993ED602ECF97D03850F88C75EE457E3BC98D2ECCA381FA"
+                    },
+                    {
+                        "script":  "Invoke-MasterMerkleDagSeal.ps1",
+                        "bytes":  5242,
+                        "sha256":  "172F90A0195481AE66F8279CC2B554DFD30071DD14847457073E5EDBB60A25DF"
+                    },
+                    {
+                        "script":  "Invoke-NativeSpectrumFlowCore.ps1",
+                        "bytes":  11769,
+                        "sha256":  "6C7D09ABB129CCB3DD80381694D8839F053EE83801920DA63F0B991C145329BC"
+                    },
+                    {
+                        "script":  "Invoke-Pentacontatetrad54RobdoeSeal.ps1",
+                        "bytes":  6813,
+                        "sha256":  "1D0BF36EFA1E05218DD5E37FE54A20CE217B8339CE0BA5500D15F810D5A103C0"
+                    },
+                    {
+                        "script":  "Invoke-PieQuartz86400Seal.ps1",
+                        "bytes":  6899,
+                        "sha256":  "AD7E794F0457030E20A1235B8B90CEB68EF5A8600E38E00A7E74A6F33BE0F0FA"
+                    },
+                    {
+                        "script":  "Invoke-ProCertAndLicenseSuite.ps1",
+                        "bytes":  7234,
+                        "sha256":  "098482D3DF5E4E9F7FBBB5F711AE1FDDD525EDC575E198DA07F439D8FBD9E58F"
+                    },
+                    {
+                        "script":  "Invoke-ProWealthAndKdpSuite.ps1",
+                        "bytes":  8903,
+                        "sha256":  "4FD606E2AA6D3AC832298DB2F0A56B75BCB94324C18BD0F6DE1F0059825C0BA2"
+                    },
+                    {
+                        "script":  "Invoke-PureMathMerkleVerifier.ps1",
+                        "bytes":  4760,
+                        "sha256":  "CD69B79CCB2BE072F7623F958EC09DC028254C1EDDBAEFA4C72F39F86B5B043C"
+                    },
+                    {
+                        "script":  "Invoke-QiGongChannelIrrigation.ps1",
+                        "bytes":  9313,
+                        "sha256":  "BA81BB4FB2824C24E97E0F0321E7ACBFF7DA3A6ED3719D93487D4F455F501897"
+                    },
+                    {
+                        "script":  "Invoke-RealEvmJuliaSigner.ps1",
+                        "bytes":  8453,
+                        "sha256":  "192503935A668B3CF06F3747A6B5EC739DE44E71CD5B0078864A7EE7C31FD89B"
+                    },
+                    {
+                        "script":  "Invoke-RecursiveGitFsckMerkle.ps1",
+                        "bytes":  5777,
+                        "sha256":  "6B0304355DE36699D43CB43E4C4B74DBBE30D3485CF16960920484AB72319AB1"
+                    },
+                    {
+                        "script":  "Invoke-RobDoeNetMesh.ps1",
+                        "bytes":  8298,
+                        "sha256":  "DE85F106897BBCD21880E83657FCF8F50AD95C2B665BF87D8B22AF565C52AAF9"
+                    },
+                    {
+                        "script":  "Invoke-SelfSufficientBftGitMachine.ps1",
+                        "bytes":  4239,
+                        "sha256":  "64DF83AEFDB0D43E5723D9A1872E802A6318CF44ACDAA71D6D24F712133CC01B"
+                    },
+                    {
+                        "script":  "Invoke-SupremePresenceGuard.ps1",
+                        "bytes":  14016,
+                        "sha256":  "F457028577CEFB2E2083CDA1690C2C6B45862DD1EBABD81B30809E4137591D13"
+                    },
+                    {
+                        "script":  "Invoke-Tetracontatetrad44MerkleSeal.ps1",
+                        "bytes":  6603,
+                        "sha256":  "4F78B89F988A0188E19958E72AED35FDAAD83B6BA28E6C5B5A3725CDC4D0C2D2"
+                    },
+                    {
+                        "script":  "Invoke-Tetrad7CircleSeal.ps1",
+                        "bytes":  15662,
+                        "sha256":  "766A6CC189475E1A96F0B52750051B232DAD7D434D1DC65EAAD64C558135643B"
+                    },
+                    {
+                        "script":  "Invoke-Triacontahexad36GordonSeal.ps1",
+                        "bytes":  6999,
+                        "sha256":  "79961EE5B02977ECAB89BC65EEB9AC59A3249947EAC5058643ED5F96AC6288A5"
+                    },
+                    {
+                        "script":  "Invoke-TridecadEluaMeshSeal.ps1",
+                        "bytes":  5255,
+                        "sha256":  "4C0889A0FB2F08DBDB5A9899649210FCA179503F43B2D2E9FFD3AB88CED20209"
+                    },
+                    {
+                        "script":  "Invoke-TrinityMerkleDagWitness.ps1",
+                        "bytes":  7849,
+                        "sha256":  "3C0688DABDDEA0C3E7F6B966F702CA39921A6576CEFA75D91DBC9A3F9856D6D1"
+                    },
+                    {
+                        "script":  "Invoke-VoiceHydroDamVortex.ps1",
+                        "bytes":  12215,
+                        "sha256":  "D2C4AB1237763401D1A52229F21F65643E7F6184A0ADBB8919E93621D84B369F"
+                    },
+                    {
+                        "script":  "Invoke-VpnDnsIpfsWushuObfuscationSeal.ps1",
+                        "bytes":  7462,
+                        "sha256":  "DAC061A8A3F8AC2FC3FF34289AF6924CAC88CAB394BE4F391A4E2B31E30E582C"
+                    },
+                    {
+                        "script":  "Invoke-WushuDelta020GhzZMachSeal.ps1",
+                        "bytes":  5149,
+                        "sha256":  "55E7C286F486422F5F36009DA568826BA6FBB79A7EBBA6BBEF021B096F317A96"
+                    },
+                    {
+                        "script":  "Invoke-ZhaTronGridSeal.ps1",
+                        "bytes":  6437,
+                        "sha256":  "BD4520651E341969339DE10A399B6476468FC3602CD4BB53DC111A7493132E6D"
+                    },
+                    {
+                        "script":  "Invoke-ZhaUnifiedSouthernHemisphereSeal.ps1",
+                        "bytes":  7141,
+                        "sha256":  "E7ABAD8823032EAF7520D9AA99236348D6D096402427C4C16B7569E38A3B31DD"
+                    },
+                    {
+                        "script":  "New-Licenses.ps1",
+                        "bytes":  1606,
+                        "sha256":  "CADC3F370339B83A6026F23DCA84D435F8C39437DDC40D4B62E81B3FFE6212AB"
+                    },
+                    {
+                        "script":  "RobDoe-MasterCli.ps1",
+                        "bytes":  3744,
+                        "sha256":  "F673579BB7074461366BDC367F81EC60CA28B17017EE3C24C05E9C3E63FBF1BD"
+                    },
+                    {
+                        "script":  "Sync-OracleSuite.ps1",
+                        "bytes":  6659,
+                        "sha256":  "DA914FAB0E3EC8816E29A9BB17679933A0CF55CB1B1665627403F0C22908CF50"
+                    }
+                ]
+}
