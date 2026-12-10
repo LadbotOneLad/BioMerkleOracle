@@ -1,0 +1,41 @@
+{
+    "sealed_utc":  "2026-12-10T04:49:26.9267480Z",
+    "repo_dir":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "head_commit":  "b915c785b4f5b7860931b47e3e472630492de88c",
+    "artifact_count":  8,
+    "roothash":  "B284E56DE4B965841416B1D8FB391791328C57B3827891CC6F6D2DE86ED78F95",
+    "artifacts":  [
+                      {
+                          "path":  "evm_live_snapshot.json",
+                          "sha256":  "0326DA4ABE6BBB1B393385C4CC5ED5B6627F9985A8708D3205D7DF685FFF51D6"
+                      },
+                      {
+                          "path":  "evm_live_snapshot.json.sha256",
+                          "sha256":  "2264C9D6D2B1DBBEB67156D2A3037D23F2038BB07A61AD7D48C70C6724F3D9D0"
+                      },
+                      {
+                          "path":  "magnetic_field_proof.json",
+                          "sha256":  "B5A2CDDFD26A70E13021EF0A06B98149FA1E1901D4A24045BB817F07FB50C520"
+                      },
+                      {
+                          "path":  "magnetic_field_proof.json.sha256",
+                          "sha256":  "567B21D8C6DEBA1F028A438A74009693CA1C7BC9980E81A10C11301949D6DE14"
+                      },
+                      {
+                          "path":  "bom_satellite_witness.json",
+                          "sha256":  "DA0985CE83BF308C5EB59E97359826DDE5F094F784CD799B22BD273B01A6B0CD"
+                      },
+                      {
+                          "path":  "bom_satellite_witness.json.sha256",
+                          "sha256":  "AFC952C2711349408339875E9D6927C0E57F3FDA5F09E4CE28AE27AD49DAF3AD"
+                      },
+                      {
+                          "path":  "evm_audit_chain.jsonl",
+                          "sha256":  "CBDFCBC98856B56653567964298CDB0C7CF000FA8E9ABBE1BEA1E0F6DBA31532"
+                      },
+                      {
+                          "path":  ".oracle",
+                          "sha256":  "5DDE011CEF47C0697C989E7007F63E3FB5131BF6A5183C0E650C72373255E3C1"
+                      }
+                  ]
+}
