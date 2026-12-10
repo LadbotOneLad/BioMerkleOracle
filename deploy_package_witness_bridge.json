@@ -1,0 +1,90 @@
+{
+    "sealed_utc":  "2026-12-10T07:02:34.6032095Z",
+    "source_package_dir":  "C:\\SPACE\\deploy_package",
+    "oracle_ledger_dir":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "external_witnesses":  [
+                               {
+                                   "domain":  "ato.gov.au",
+                                   "resolved_ips":  [
+                                                        "194.193.29.204",
+                                                        "194.193.28.204"
+                                                    ]
+                               },
+                               {
+                                   "domain":  "royal.uk",
+                                   "resolved_ips":  [
+                                                        "104.20.44.119",
+                                                        "172.66.163.82"
+                                                    ]
+                               }
+                           ],
+    "artifact_count":  11,
+    "artifacts":  [
+                      {
+                          "artifact":  "AGENCY101_DAG_BTREE_ROOT.json",
+                          "bytes":  880,
+                          "sha256":  "D367273F42715E1BC88E0B9FE78828E025F9E1B6C7E74B84CDBC71D3FC1712B0",
+                          "receipt":  "AGENCY101_DAG_BTREE_ROOT.json.sha256"
+                      },
+                      {
+                          "artifact":  "CHAIN_AUDIT_ATTESTATION.json",
+                          "bytes":  744,
+                          "sha256":  "4293A5D24B634B4B721EB4B55503EFB488405FC5F4F2977A4AD9C54165935535",
+                          "receipt":  "CHAIN_AUDIT_ATTESTATION.json.sha256"
+                      },
+                      {
+                          "artifact":  "DEPLOY_HASH_MANIFEST.json",
+                          "bytes":  18905,
+                          "sha256":  "212B5BBC8E18F87555E9C5FCB1573F25450224E1431F6C55B1B1242E3F7D95AE",
+                          "receipt":  "DEPLOY_HASH_MANIFEST.json.sha256"
+                      },
+                      {
+                          "artifact":  "EVM_MATRIX_LIVE_CHAIN.jsonl",
+                          "bytes":  63951,
+                          "sha256":  "B146CA8F1D1C1E1666A1F085DB632243DF7DEE5C2F4CB7DEDA434845645D125B",
+                          "receipt":  "EVM_MATRIX_LIVE_CHAIN.jsonl.sha256"
+                      },
+                      {
+                          "artifact":  "GENESIS_TRINITY_SEAL.json",
+                          "bytes":  3630,
+                          "sha256":  "7CFF7B99061F04F1651F7926DE6D502D16E23B48CF21782150CEBAE073F864D3",
+                          "receipt":  "GENESIS_TRINITY_SEAL.json.sha256"
+                      },
+                      {
+                          "artifact":  "KURAMOTO_DUAL_RESONANCE.json",
+                          "bytes":  8742,
+                          "sha256":  "963DAF782C38AA6F6763CA8D3F0B06757961D303BE2A650C9EEE5A1D853F8A8E",
+                          "receipt":  "KURAMOTO_DUAL_RESONANCE.json.sha256"
+                      },
+                      {
+                          "artifact":  "MARKOV_3N7_EVM_BFT.json",
+                          "bytes":  14384,
+                          "sha256":  "1CAD8B20A81ED8D20C236F33E3651FA8FFA1913AC742F80AA4DD2B886DFC14A8",
+                          "receipt":  "MARKOV_3N7_EVM_BFT.json.sha256"
+                      },
+                      {
+                          "artifact":  "MARKOV_3N7_PRECISION.json",
+                          "bytes":  9154,
+                          "sha256":  "4C9B07198A690B9982BE792E79DC4106E103105CBEC6512D43EBED126E93611D",
+                          "receipt":  "MARKOV_3N7_PRECISION.json.sha256"
+                      },
+                      {
+                          "artifact":  "MERKLE_BTREE_ROOT.json",
+                          "bytes":  6752,
+                          "sha256":  "64500B522B592221D443326DC6D71F909A425EA1BB8A02A419F41C39023204DB",
+                          "receipt":  "MERKLE_BTREE_ROOT.json.sha256"
+                      },
+                      {
+                          "artifact":  "TERMUX_BRIDGE_SEAL.json",
+                          "bytes":  761,
+                          "sha256":  "1CE399EA4ED91A377A7B19E1189B8D0612E5D423B4B157B6D2333386A2A115B6",
+                          "receipt":  "TERMUX_BRIDGE_SEAL.json.sha256"
+                      },
+                      {
+                          "artifact":  "lt56-baseline.json",
+                          "bytes":  20787,
+                          "sha256":  "C7184DBEB4BF6BB314AB3508E48A3DD486E478F3EC5A6D4D146C7521B21696F7",
+                          "receipt":  "lt56-baseline.json.sha256"
+                      }
+                  ]
+}

@@ -1,7 +1,7 @@
 {
-    "sealed_utc":  "2026-12-10T06:58:40.6319220Z",
+    "sealed_utc":  "2026-12-10T07:04:22.6435859Z",
     "repo_dir":  "C:\\Users\\xyoai\\BioMerkleOracle",
-    "head_commit":  "c207561a6294b39a6309cc28703f0d162e85e091",
+    "head_commit":  "c4d3e9304c7afca97a00c6a81b2cd9f44722db1f",
     "bft_state_sha256":  "D5C6D15B44627F49101FC538E454640654047C1BC76EB98AC25C0EAAE05A5280",
     "deploy_package_dir":  "C:\\SPACE\\deploy_package",
     "deploy_package_head":  "1205c4c5211688af085e2081b2756ed5bc99c04a",
@@ -16,8 +16,8 @@
                           "slip_seconds":  12,
                           "arcmin_drift":  3
                       },
-    "artifact_count":  44,
-    "roothash":  "5D92705EFD7F9E336D3B6A94D93C4BB8767AAF492692CB06279DA4E2B26EBF2C",
+    "artifact_count":  46,
+    "roothash":  "50F0C63AA5CD7A63E2B513C2913B5093A6E28D89DB9385CF28BCC3D0CC7884EB",
     "artifacts":  [
                       {
                           "path":  "evm_live_snapshot.json",
@@ -53,7 +53,7 @@
                       },
                       {
                           "path":  "evm_audit_chain.jsonl",
-                          "sha256":  "0DDC78C6613ED893DE8C043652ED5C695F16F20DB23B4586368C4FD4E5F822EE"
+                          "sha256":  "00A0F97F02E4B6F7AC9A6AFD72E0595866DEAAEAD5E6EF84FFD7022BFEDE633D"
                       },
                       {
                           "path":  ".oracle",
@@ -194,6 +194,14 @@
                       {
                           "path":  "LICENSE-APACHE-2.0.sha256",
                           "sha256":  "CD831BE3480FAA6A60A8C335A7503F45393FEC21CDD8E29DE3306F97D7B5E464"
+                      },
+                      {
+                          "path":  "deploy_package_witness_bridge.json",
+                          "sha256":  "BA5DA6CB2B9C68650E0651C67A18D28EB60847A23EF694964783ABA2842775E1"
+                      },
+                      {
+                          "path":  "deploy_package_witness_bridge.json.sha256",
+                          "sha256":  "7A422AED63B1A6C51BB97E9CD911DFC56B062881A7CE012D90EBE9BC03D166BB"
                       }
                   ]
 }
