@@ -1,0 +1,101 @@
+{
+    "timestamp_utc":  "2026-12-10T17:04:41Z",
+    "version":  "1.0.0-ZIGBEE-CHINESE-IOT-UNIFIED",
+    "state_merkle":  "8b26e2787898d70788b69d37e9aba3a79fb7ab76ee38b8d76c1b028970bd60c1",
+    "device_count":  8,
+    "group_count":  2,
+    "devices":  {
+                    "hue_light_1":  {
+                                        "id":  "hue_light_1",
+                                        "brand":  "Philips Hue",
+                                        "model":  "LCT015",
+                                        "protocol":  "Zigbee 3.0",
+                                        "state":  "on",
+                                        "brightness":  200,
+                                        "battery":  100
+                                    },
+                    "tradfri_sensor_1":  {
+                                             "id":  "tradfri_sensor_1",
+                                             "brand":  "IKEA Tradfri",
+                                             "model":  "E1603",
+                                             "protocol":  "Zigbee",
+                                             "state":  "idle",
+                                             "brightness":  0,
+                                             "battery":  94
+                                         },
+                    "innr_light_1":  {
+                                         "id":  "innr_light_1",
+                                         "brand":  "Innr",
+                                         "model":  "SP 110",
+                                         "protocol":  "Zigbee",
+                                         "state":  "off",
+                                         "brightness":  180,
+                                         "battery":  100
+                                     },
+                    "tuya_light_1":  {
+                                         "id":  "tuya_light_1",
+                                         "brand":  "Tuya",
+                                         "model":  "LED-Strip",
+                                         "protocol":  "WiFi 2.4G",
+                                         "state":  "off",
+                                         "brightness":  255,
+                                         "battery":  100
+                                     },
+                    "tuya_plug_1":  {
+                                        "id":  "tuya_plug_1",
+                                        "brand":  "Tuya",
+                                        "model":  "Smart-Plug",
+                                        "protocol":  "WiFi 2.4G",
+                                        "state":  "on",
+                                        "brightness":  0,
+                                        "battery":  100
+                                    },
+                    "gree_ac_1":  {
+                                      "id":  "gree_ac_1",
+                                      "brand":  "Gree",
+                                      "model":  "Inverter-AC",
+                                      "protocol":  "WiFi 2.4G",
+                                      "state":  "25C",
+                                      "brightness":  0,
+                                      "battery":  100
+                                  },
+                    "loock_lock_1":  {
+                                         "id":  "loock_lock_1",
+                                         "brand":  "Loock",
+                                         "model":  "NB-SmartLock",
+                                         "protocol":  "NB-IoT",
+                                         "state":  "unlocked",
+                                         "brightness":  0,
+                                         "battery":  88
+                                     },
+                    "lora_env_1":  {
+                                       "id":  "lora_env_1",
+                                       "brand":  "Aqara/LoRa",
+                                       "model":  "Env-Node",
+                                       "protocol":  "LoRaWAN",
+                                       "state":  "active",
+                                       "brightness":  0,
+                                       "battery":  99
+                                   }
+                },
+    "groups":  {
+                   "living_room":  {
+                                       "name":  "living_room",
+                                       "label":  "Living Room",
+                                       "devices":  [
+                                                       "hue_light_1",
+                                                       "tuya_plug_1",
+                                                       "innr_light_1"
+                                                   ]
+                                   },
+                   "home_security":  {
+                                         "name":  "home_security",
+                                         "label":  "Home Security",
+                                         "devices":  [
+                                                         "tradfri_sensor_1",
+                                                         "loock_lock_1",
+                                                         "innr_light_1"
+                                                     ]
+                                     }
+               }
+}
