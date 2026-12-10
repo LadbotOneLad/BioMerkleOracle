@@ -136,5 +136,18 @@
                                                       "Suomi-NPP",
                                                       "Landsat-9"
                                                   ]
-                               }
+                               },
+    "genesis_trinity_mint_witness":  {
+                                         "resolves_to":  "aiagency101.xyo",
+                                         "auto_mint_dns":  true,
+                                         "web3_always_minted":  true,
+                                         "trinity_merkle_root":  "a21658d1167bfc0b83a0890b1270db79868f4a0f28eea2753db841b92a0d713d",
+                                         "genesis_mint_root":  "6c9ad14cf135fdb56ad235b99ce69f1a1c0cf0a9dfe7bb535140ae1adc675485",
+                                         "genesis_ipfs_cidv0":  "Qmbny6q3KBnEqqL7SnaK1YbRuYvEEZYkQjAVaMVQbihrji",
+                                         "wallets":  [
+                                                         "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                         "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                                         "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c"
+                                                     ]
+                                     }
 }

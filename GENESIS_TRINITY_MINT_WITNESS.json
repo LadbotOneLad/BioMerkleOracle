@@ -1,0 +1,48 @@
+{
+    "timestamp_utc":  "2026-12-10T15:41:07Z",
+    "domain_minting":  {
+                           "resolves_to":  "aiagency101.xyo",
+                           "auto_mint_dns":  true,
+                           "web3_always_minted":  true
+                       },
+    "witness_trinity":  {
+                            "quorum":  "3-of-3",
+                            "trinity_merkle_root":  "a21658d1167bfc0b83a0890b1270db79868f4a0f28eea2753db841b92a0d713d",
+                            "wallets":  [
+                                            {
+                                                "slot":  1,
+                                                "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                "custody_type":  "Self-custody wallet",
+                                                "role":  "TRINITY_PRIMARY_SOVEREIGN",
+                                                "seed_weight":  0.034,
+                                                "witness_leaf":  "8a459f066911fe05a826e6e5963b5708dfd4295879e516ef721d6e89d13dd367"
+                                            },
+                                            {
+                                                "slot":  2,
+                                                "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                                "custody_type":  "Self-custody wallet",
+                                                "role":  "TRINITY_SECONDARY_SOVEREIGN",
+                                                "seed_weight":  0.052,
+                                                "witness_leaf":  "140cbbc4eea18af60929f170f58a0f9e534466566943722e2bf37ccf43f8c2b2"
+                                            },
+                                            {
+                                                "slot":  3,
+                                                "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                                "custody_type":  "Custody Lite Wallet",
+                                                "role":  "TRINITY_BRIDGE_WITNESS",
+                                                "seed_weight":  0.75,
+                                                "witness_leaf":  "d9657b5840f5e1c656c0fe71293eda3485e92a83dab0e94c2bc8aecfb136183f"
+                                            }
+                                        ]
+                        },
+    "genesis_mint":  {
+                         "chained_parent_root":  "c2363a213a345ee086ac8609e762ad908cb26ff0d1b1d8c7730805dfd40edc22",
+                         "genesis_mint_root":  "6c9ad14cf135fdb56ad235b99ce69f1a1c0cf0a9dfe7bb535140ae1adc675485",
+                         "foundational_seeds":  [
+                                                    0.034,
+                                                    0.052,
+                                                    0.75,
+                                                    0.15
+                                                ]
+                     }
+}
