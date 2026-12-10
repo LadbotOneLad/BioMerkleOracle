@@ -1,13 +1,14 @@
 {
-    "sealed_utc":  "2026-12-10T06:21:26.9493051Z",
+    "sealed_utc":  "2026-12-10T06:22:13.3907704Z",
     "repo_dir":  "C:\\Users\\xyoai\\BioMerkleOracle",
-    "head_commit":  "0879697964417f28657b50731d0aec06e12ac0d8",
+    "head_commit":  "61e281990829ab19c6ca850820e1ea2c1925a862",
     "bft_state_sha256":  "D5C6D15B44627F49101FC538E454640654047C1BC76EB98AC25C0EAAE05A5280",
     "deploy_package_dir":  "C:\\SPACE\\deploy_package",
     "deploy_package_head":  "1205c4c5211688af085e2081b2756ed5bc99c04a",
     "lt56_baseline_sha256":  "C7184DBEB4BF6BB314AB3508E48A3DD486E478F3EC5A6D4D146C7521B21696F7",
-    "artifact_count":  12,
-    "roothash":  "731A48B1A04F72210ADDC46F45FAB6AF53842849216FFE25D4C0778E1E99AD50",
+    "artifact_count":  14,
+    "missing_candidates":  1,
+    "roothash":  "4CEEED9E686EE17D8B6D1BFE80DD5AE062DD3529C4A72DEC5D13534FF36C0C82",
     "artifacts":  [
                       {
                           "path":  "evm_live_snapshot.json",
@@ -23,6 +24,14 @@
                       },
                       {
                           "path":  "magnetic_field_proof.json.sha256",
+                          "sha256":  "567B21D8C6DEBA1F028A438A74009693CA1C7BC9980E81A10C11301949D6DE14"
+                      },
+                      {
+                          "path":  "_magnetic_proof/magnetic_field_proof.json",
+                          "sha256":  "B5A2CDDFD26A70E13021EF0A06B98149FA1E1901D4A24045BB817F07FB50C520"
+                      },
+                      {
+                          "path":  "_magnetic_proof/magnetic_field_proof.json.sha256",
                           "sha256":  "567B21D8C6DEBA1F028A438A74009693CA1C7BC9980E81A10C11301949D6DE14"
                       },
                       {
