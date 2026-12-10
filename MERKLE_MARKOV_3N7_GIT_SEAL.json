@@ -1,0 +1,140 @@
+{
+    "timestamp_utc":  "2026-12-10T15:34:51Z",
+    "repo_path":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "anchor_git_head":  "6f9747dc8837fa3bc03f74216fd0d5e827aae3e1",
+    "live_git_head":  "6f9747dc8837fa3bc03f74216fd0d5e827aae3e1",
+    "file_count":  600,
+    "anchor_merkle":  "a3e385fbfed726966c7bc612bf8c0e8b9592776c35c27e237343e2a270732fb2",
+    "computed_merkle":  "c2363a213a345ee086ac8609e762ad908cb26ff0d1b1d8c7730805dfd40edc22",
+    "bft_quorum":  {
+                       "n":  4,
+                       "f":  1,
+                       "required":  3,
+                       "votes":  3,
+                       "reached":  true
+                   },
+    "dynamical_3n7":  {
+                          "seed_hex":  "c2363a213a34",
+                          "steps":  144,
+                          "attractor":  5971942,
+                          "peak_altitude":  240230429188492,
+                          "orbit_preview":  [
+                                                4,
+                                                2,
+                                                1,
+                                                3,
+                                                5,
+                                                1,
+                                                4,
+                                                2,
+                                                6,
+                                                3,
+                                                5,
+                                                6,
+                                                3,
+                                                2,
+                                                1,
+                                                4,
+                                                2,
+                                                1,
+                                                4,
+                                                2,
+                                                6
+                                            ]
+                      },
+    "markov_7state":  {
+                          "matrix_sha256":  "af45011eff29ca87f3174321639e24188de9b58aafb5db1d3d7d7bb7a1cb2a32",
+                          "transitions":  {
+                                              "S0":  [
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0
+                                                     ],
+                                              "S1":  [
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0.3636,
+                                                         0.6364,
+                                                         0,
+                                                         0
+                                                     ],
+                                              "S2":  [
+                                                         0,
+                                                         0.6522,
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0.3478
+                                                     ],
+                                              "S3":  [
+                                                         0,
+                                                         0,
+                                                         0.28,
+                                                         0,
+                                                         0,
+                                                         0.72,
+                                                         0
+                                                     ],
+                                              "S4":  [
+                                                         0,
+                                                         0,
+                                                         0.6957,
+                                                         0,
+                                                         0,
+                                                         0.3043,
+                                                         0
+                                                     ],
+                                              "S5":  [
+                                                         0,
+                                                         0.28,
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0.72
+                                                     ],
+                                              "S6":  [
+                                                         0,
+                                                         0,
+                                                         0,
+                                                         0.68,
+                                                         0.32,
+                                                         0,
+                                                         0
+                                                     ]
+                                          }
+                      },
+    "git_witness":  {
+                        "tag_applied":  "reginas-law-6f9747dc-c2363a21",
+                        "cherry_delta":  "SYNCED_ZERO_UNMERGED_DELTAS",
+                        "bisect_audit":  "Bisecting: 140 revisions left to test after this (roughly 7 steps) | [277b4358600ac22b667638aab6ab59ed0f6cafb2] seal(bft-machine): finalize local state [0xb20684c79773]"
+                    },
+    "foundational_seeds":  [
+                               0.034,
+                               0.052,
+                               0.75,
+                               0.15
+                           ],
+    "sat9_au_nohemi_witness":  {
+                                   "satellite_count":  9,
+                                   "sat9_merkle_root":  "932ae34e55c39a5923ce737f99ff85bddd11f7c430ab47fb35736deb6379999a",
+                                   "sat9_ipfs_cidv0":  "QmcrHyphzSF9f7V3iD27AoqEBX1t3QpZ7J8nx474gXt71V",
+                                   "satellites":  [
+                                                      "Himawari-9",
+                                                      "Himawari-8",
+                                                      "Geo-Kompsat-2A",
+                                                      "GOES-18",
+                                                      "GOES-16",
+                                                      "NOAA-21",
+                                                      "NOAA-20",
+                                                      "Suomi-NPP",
+                                                      "Landsat-9"
+                                                  ]
+                               }
+}

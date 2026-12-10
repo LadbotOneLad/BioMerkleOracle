@@ -1,0 +1,113 @@
+{
+    "timestamp_utc":  "2026-12-10T15:37:50Z",
+    "jurisdiction":  "AU_NOHEMI",
+    "satellite_count":  9,
+    "sat9_merkle_root":  "932ae34e55c39a5923ce737f99ff85bddd11f7c430ab47fb35736deb6379999a",
+    "foundational_seeds":  [
+                               0.034,
+                               0.052,
+                               0.75,
+                               0.15
+                           ],
+    "constellation":  [
+                          {
+                              "slot":  1,
+                              "name":  "Himawari-9",
+                              "operator":  "JMA",
+                              "orbit":  "GEO_140.7E",
+                              "altitude_km":  35800,
+                              "sector":  "AU_NOHEMI_FULL_DISK",
+                              "seed_weight":  0.034,
+                              "phase_lock":  0.2,
+                              "witness_leaf":  "1d0e07a2d955d54a04d28ed9c427c5c2ff0491ddbff9c5073ed24903635818b3"
+                          },
+                          {
+                              "slot":  2,
+                              "name":  "Himawari-8",
+                              "operator":  "JMA",
+                              "orbit":  "GEO_140.7E",
+                              "altitude_km":  35800,
+                              "sector":  "AU_NOHEMI_STANDBY",
+                              "seed_weight":  0.052,
+                              "phase_lock":  0.6,
+                              "witness_leaf":  "ee2a5ce35ad9b1fc3f8c19345d9a0645ff22bad03f8d1f313029ee2e4d400a45"
+                          },
+                          {
+                              "slot":  3,
+                              "name":  "Geo-Kompsat-2A",
+                              "operator":  "KMA",
+                              "orbit":  "GEO_128.2E",
+                              "altitude_km":  35800,
+                              "sector":  "EAST_ASIA_AU_BRIDGE",
+                              "seed_weight":  0.75,
+                              "phase_lock":  0,
+                              "witness_leaf":  "a8b4360208ca13b0bcb1843be2626e1fb7c4a59b38604f725cc08cbe7027e9ba"
+                          },
+                          {
+                              "slot":  4,
+                              "name":  "GOES-18",
+                              "operator":  "NOAA",
+                              "orbit":  "GEO_137.0W",
+                              "altitude_km":  35800,
+                              "sector":  "NOHEMI_WEST_PACIFIC",
+                              "seed_weight":  0.15,
+                              "phase_lock":  0,
+                              "witness_leaf":  "600caa17683c31c773dbd16cf54ba3456cba2befcd45688a89e7b3d47302f0aa"
+                          },
+                          {
+                              "slot":  5,
+                              "name":  "GOES-16",
+                              "operator":  "NOAA",
+                              "orbit":  "GEO_075.2W",
+                              "altitude_km":  35800,
+                              "sector":  "NOHEMI_EAST_RING",
+                              "seed_weight":  0.034,
+                              "phase_lock":  0.2,
+                              "witness_leaf":  "7583717cc243ccbb673bfe28f62225cad4d75181a5f0ef7d63f0b93b17159319"
+                          },
+                          {
+                              "slot":  6,
+                              "name":  "NOAA-21",
+                              "operator":  "NOAA",
+                              "orbit":  "LEO_POLAR",
+                              "altitude_km":  824,
+                              "sector":  "GLOBAL_ACCESS_SOUNDER",
+                              "seed_weight":  0.052,
+                              "phase_lock":  0.848,
+                              "witness_leaf":  "f5a329c8e30dd821f5f22b182b4b09a15f2cf13f4f37c7826cb7e6a72a92b48e"
+                          },
+                          {
+                              "slot":  7,
+                              "name":  "NOAA-20",
+                              "operator":  "NOAA",
+                              "orbit":  "LEO_POLAR",
+                              "altitude_km":  824,
+                              "sector":  "GLOBAL_POLAR_SWEEP",
+                              "seed_weight":  0.75,
+                              "phase_lock":  0,
+                              "witness_leaf":  "468c7023c0c6e9ff0cb0523158c76a3adf3b8804f6815e7d53d9df159c0581f3"
+                          },
+                          {
+                              "slot":  8,
+                              "name":  "Suomi-NPP",
+                              "operator":  "NOAA_NASA",
+                              "orbit":  "LEO_POLAR",
+                              "altitude_km":  824,
+                              "sector":  "GLOBAL_MIDPOINT_BRIDGE",
+                              "seed_weight":  0.15,
+                              "phase_lock":  0.6,
+                              "witness_leaf":  "2affc7e1f823ed5580e7b195b589399c9be85ea7d404c222c26e04438e1e8718"
+                          },
+                          {
+                              "slot":  9,
+                              "name":  "Landsat-9",
+                              "operator":  "USGS_NASA",
+                              "orbit":  "LEO_POLAR",
+                              "altitude_km":  705,
+                              "sector":  "ALICE_SPRINGS_DOWNLINK",
+                              "seed_weight":  0.034,
+                              "phase_lock":  0.97,
+                              "witness_leaf":  "acc26fab5f2620194b6e466f7e4777f51ff7973ca7561f261c9b75f7ff04f16f"
+                          }
+                      ]
+}
