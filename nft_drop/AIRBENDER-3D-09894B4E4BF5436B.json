@@ -1,0 +1,29 @@
+{
+    "name":  "BioMerkle Airbender 3D Octahedron #AIRBENDER-3D-09894B4E4BF5436B",
+    "token_id":  "AIRBENDER-3D-09894B4E4BF5436B",
+    "description":  "Autonomous 108-frame 3D motion ASCII NFT sealed with zero-intervention Merkle root.",
+    "timestamp_utc":  "2026-12-10T15:49:58Z",
+    "domain_anchor":  "aiagency101.xyo",
+    "merkle_root":  "09894b4e4bf5436b0e87c67d09a3502d84734a948535d07d18b6d539926e993f",
+    "frame_count":  108,
+    "hero_frame":  54,
+    "ascii_art":  "                                                                \r\n                                                                \r\n                                                                \r\n                                                                \r\n                                                                \r\n                        +++++++++                               \r\n                        + ==     +++++++++++                    \r\n                       ++  ===        ====++                    \r\n          ~@@   ~    @ +     :::  :::==@ ~+@~@ ~                \r\n           ~~ @       ++  ~~ @~:@:~ @~~  ++     @ ~ @ ~         \r\n               ~ @ ~ @+~ @==:::  :::     +  ~   @  ~  @ @~      \r\n                     ++====        ===  ++                      \r\n                     +++++++++++     == +                       \r\n                                +++++++++                       \r\n                                                                \r\n                                                                \r\n                                                                \r\n                                                                \r\n",
+    "attributes":  [
+                       {
+                           "value":  "3D Octahedron + Air Vortex Ring",
+                           "trait_type":  "Geometry"
+                       },
+                       {
+                           "value":  "7-Chakra Solfeggio (396-963 Hz)",
+                           "trait_type":  "Harmonic"
+                       },
+                       {
+                           "value":  "1.6180339887",
+                           "trait_type":  "Golden Ratio"
+                       },
+                       {
+                           "value":  "0.034, 0.052, 0.75, 0.15",
+                           "trait_type":  "Seeds"
+                       }
+                   ]
+}
