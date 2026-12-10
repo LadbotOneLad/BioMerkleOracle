@@ -1,0 +1,21 @@
+{
+    "mint_type":  "genesis_trinity_witness",
+    "minted_utc":  "2026-12-10T06:10:15.7195788Z",
+    "repo_dir":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "head_commit":  "61e9aaf6e6bc884eb8dd509b28d165fdead3a249",
+    "trinity_digest":  "5FC5ADAA2632AA9137CA8D5F2A64B9058C5F16F5373A663C6F67B2570ECEA0C5",
+    "witnesses":  [
+                      {
+                          "artifact":  "evm_live_snapshot.json",
+                          "sha256":  "0326DA4ABE6BBB1B393385C4CC5ED5B6627F9985A8708D3205D7DF685FFF51D6"
+                      },
+                      {
+                          "artifact":  "bom_satellite_witness.json",
+                          "sha256":  "DA0985CE83BF308C5EB59E97359826DDE5F094F784CD799B22BD273B01A6B0CD"
+                      },
+                      {
+                          "artifact":  "magnetic_field_proof.json",
+                          "sha256":  "B5A2CDDFD26A70E13021EF0A06B98149FA1E1901D4A24045BB817F07FB50C520"
+                      }
+                  ]
+}
