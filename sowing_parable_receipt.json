@@ -1,0 +1,45 @@
+﻿{
+    "timestamp_utc":  "2026-12-10T10:22:45Z",
+    "parable":  "Parable of the Sower",
+    "total_seed_units":  120,
+    "total_harvest":  1809,
+    "merkle_dag_root":  "f08fd64286c1274fae0e0f4117b6902cabbe02f26b7fa77a43e1ca7f2de60afb",
+    "genesis_anchor":  "0xe14f9a8d",
+    "prime_modulus":  "1000000007",
+    "prime_invariant":  "-647317134",
+    "seal_sha256":  "75d3c146ee788ac6159ed6536285c40c0440422e432a9356ffb3a3c41b1fc5de",
+    "ground_records":  [
+                           {
+                               "Ground":  "HardPath",
+                               "SeedsSown":  30,
+                               "YieldFactor":  0,
+                               "HarvestUnits":  0,
+                               "LeafSha256":  "59943cf1302459336eb9aca917b57d971285171bb81e22c95222eb1f7a98ee05",
+                               "Condition":  "Surface exposed; taken before root"
+                           },
+                           {
+                               "Ground":  "RockyShallow",
+                               "SeedsSown":  30,
+                               "YieldFactor":  0.2,
+                               "HarvestUnits":  6,
+                               "LeafSha256":  "23329586d24eaf693fbcd262559cf8cd48fc6994402bd0a27b19cdb181bf3564",
+                               "Condition":  "Fast sprout; shallow depth under heat"
+                           },
+                           {
+                               "Ground":  "ThornyThicket",
+                               "SeedsSown":  30,
+                               "YieldFactor":  0.1,
+                               "HarvestUnits":  3,
+                               "LeafSha256":  "f90cf52ed1c4d9f6fe84bf717b5ee949c4a04a79989067c633f49bf4e93a9517",
+                               "Condition":  "Crowded out before full maturity"
+                           },
+                           {
+                               "Ground":  "GoodSoil",
+                               "SeedsSown":  30,
+                               "YieldFactor":  60,
+                               "HarvestUnits":  1800,
+                               "LeafSha256":  "93ba4028ed949f8c903ceca102e6d2d22cceb5c0984d4dd9be7cad7a4a844dda",
+                               "Condition":  "Deep root; steady harvest"
+                           }
+                       ]
+}
