@@ -1,0 +1,38 @@
+{
+    "timestamp_utc":  "2026-12-10T17:51:36Z",
+    "evidence_uid":  "REGINA-NODE-3CD2C8AF8E7DBE7E",
+    "machine_node":  "AI",
+    "cpu_threads":  8,
+    "physical_ram_gb":  31.7,
+    "target_ip":  "34.42.100.71",
+    "link_status":  "STANDBY_LOCAL (34.42.100.71)",
+    "domain_anchor":  "aiagency101.xyo",
+    "agent_merkle":  "297e0c796c307fae7817d8dfc599970aa834c21a7214c915c6a0620d1e9621bc",
+    "court_seal_hash":  "0x3cd2c8af8e7dbe7e8556f6894398b0f181ac5eb9842d891d0b0f320adb53a148",
+    "agents":  [
+                   {
+                       "Task":  "TLS Ingress -\u003e STANDBY_LOCAL (34.42.100.71)",
+                       "ID":  "AGENT-01",
+                       "Leaf":  "bb6af1c778a1d5286ef730d41db9ee58f42356e65113e6a58b5bb34f7c7ef733",
+                       "Role":  "Network Proxy Gateway Router"
+                   },
+                   {
+                       "Task":  "Process @LadbotOneLad automated API commands",
+                       "ID":  "AGENT-02",
+                       "Leaf":  "7b0188f7fc6d1bc07f897a13fe5eb674ce9533ad9cdf2ff98184ed8d4a51e59e",
+                       "Role":  "Outpost Sentinel Worker"
+                   },
+                   {
+                       "Task":  "Verify local Hyper-V .avhdx \u0026 ADS integrity",
+                       "ID":  "AGENT-03",
+                       "Leaf":  "c1112e61c056b22af4179b89bc7fb435c056a1295260873b25ff8e19c85e780a",
+                       "Role":  "Lattice Storage Guard"
+                   },
+                   {
+                       "Task":  "Validate state updates on aiagency101.xyo",
+                       "ID":  "AGENT-04",
+                       "Leaf":  "dbae7b220ec29d8ca1aa6874b183b1bfce661e0b32103d31018ed4634218e945",
+                       "Role":  "Byzantine Consensus Engine"
+                   }
+               ]
+}
