@@ -1,0 +1,69 @@
+{
+    "timestamp_utc":  "2026-12-10T15:42:45Z",
+    "jurisdiction":  "AU_SYDNEY_SOVEREIGN",
+    "domain_anchor":  "aiagency101.xyo",
+    "trinity_rpc_telemetry":  [
+                                  {
+                                      "address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                      "balances":  {
+                                                       "ETH_MAINNET":  "0.000000",
+                                                       "POLYGON_POS":  "0.000000"
+                                                   }
+                                  },
+                                  {
+                                      "address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                      "balances":  {
+                                                       "ETH_MAINNET":  "0.000000",
+                                                       "POLYGON_POS":  "0.000000"
+                                                   }
+                                  },
+                                  {
+                                      "address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                      "balances":  {
+                                                       "ETH_MAINNET":  "0.000000",
+                                                       "POLYGON_POS":  "0.000000"
+                                                   }
+                                  }
+                              ],
+    "ipfs_pin_registry":  [
+                              {
+                                  "file":  "MERKLE_MARKOV_3N7_GIT_SEAL.json",
+                                  "cid":  "QmVNmhpRGUP922vyfovq6pmZk5Pgreo5j8Ce6gjEZ1ecBi",
+                                  "status":  "DETERMINISTIC_CID_READY_NODE_OFFLINE"
+                              },
+                              {
+                                  "file":  "GENESIS_TRINITY_MINT_WITNESS.json",
+                                  "cid":  "Qmbny6q3KBnEqqL7SnaK1YbRuYvEEZYkQjAVaMVQbihrji",
+                                  "status":  "DETERMINISTIC_CID_READY_NODE_OFFLINE"
+                              },
+                              {
+                                  "file":  "SAT9_AU_NOHEMI_WITNESS.json",
+                                  "cid":  "QmcrHyphzSF9f7V3iD27AoqEBX1t3QpZ7J8nx474gXt71V",
+                                  "status":  "DETERMINISTIC_CID_READY_NODE_OFFLINE"
+                              }
+                          ],
+    "ollama_local_node":  {
+                              "status":  "OFFLINE",
+                              "models":  [
+
+                                         ]
+                          },
+    "chakra_7_harmonic":  {
+                              "root_hash":  "f8dfe3a744adef7417f83bae17a0c8a54f20717a1aec35edc27f9d511033d077",
+                              "frequencies_hz":  [
+                                                     396,
+                                                     417,
+                                                     528,
+                                                     639,
+                                                     741,
+                                                     852,
+                                                     963
+                                                 ]
+                          },
+    "foundational_seeds":  [
+                               0.034,
+                               0.052,
+                               0.75,
+                               0.15
+                           ]
+}
