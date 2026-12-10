@@ -1,0 +1,159 @@
+{
+    "timestamp_utc":  "2026-12-10T16:20:38Z",
+    "domain_anchor":  "aiagency101.xyo",
+    "merkle_root":  "a763ed27ec130e22dd9f095d571b821c4a640b8e871407e5f3463e6901e764aa",
+    "dag_tip_hash":  "a7fa8163eed2e490f80663873f8595a7af78431d68989e505dae0364de4df4ab",
+    "btree_order4":  {
+                         "entries":  17,
+                         "nodes":  11,
+                         "root_keys":  [
+                                           "KAGGLE:Q1",
+                                           "KAGGLE:Q5"
+                                       ]
+                     },
+    "erc20_tokens":  [
+                         {
+                             "std":  "ERC-20",
+                             "symbol":  "ROBD",
+                             "name":  "RobDoe Sovereign Kinetic",
+                             "supply":  "100000000000000000000000000",
+                             "decimals":  18,
+                             "seed":  0.034
+                         },
+                         {
+                             "std":  "ERC-20",
+                             "symbol":  "BMKL",
+                             "name":  "BioMerkle Oracle Utility",
+                             "supply":  "40000000000000000000000000",
+                             "decimals":  18,
+                             "seed":  0.052
+                         }
+                     ],
+    "erc1155_editions":  [
+                             {
+                                 "std":  "ERC-1155",
+                                 "token_id":  "1001",
+                                 "edition":  "3D-Airbender-Octahedron-Pass",
+                                 "supply":  108,
+                                 "seed":  0.75
+                             },
+                             {
+                                 "std":  "ERC-1155",
+                                 "token_id":  "1002",
+                                 "edition":  "SAT9-AU-Orbital-Telemetry",
+                                 "supply":  72,
+                                 "seed":  0.15
+                             },
+                             {
+                                 "std":  "ERC-1155",
+                                 "token_id":  "1003",
+                                 "edition":  "13Ms-Momentum-Mastery-Scroll",
+                                 "supply":  144,
+                                 "seed":  0.034
+                             }
+                         ],
+    "kdp_publishing":  [
+                           {
+                               "std":  "KDP-BOOK",
+                               "sku":  "KDP-AU-001",
+                               "title":  "13 Ms Momentum Movement Mastery",
+                               "market":  "AU_GLOBAL",
+                               "royalty_pct":  70
+                           },
+                           {
+                               "std":  "KDP-BOOK",
+                               "sku":  "KDP-AU-002",
+                               "title":  "BioMerkle DAG \u0026 B-Tree Consensus",
+                               "market":  "AU_GLOBAL",
+                               "royalty_pct":  70
+                           }
+                       ],
+    "kaggle_10_quizzes":  [
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  1,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  95.17,
+                                  "proof":  "9b9c3e01879f8c5528944f1832b992c4bdc4d870ada69abe1e139087c9695432"
+                              },
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  2,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  95.26,
+                                  "proof":  "28e45b70a64c2b21edbc4ef36bd98c6194db1a344762e81e2b21ccfb4a0b6306"
+                              },
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  3,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  98.75,
+                                  "proof":  "430df8e920465e0fbfaed0fd00b79d4599ca35df824aceeecc0184a52817fe62"
+                              },
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  4,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  95.75,
+                                  "proof":  "9ed391d2949fc2ecd6f21d332d59181b166e296447f1d2b428a6b84e47b2dba9"
+                              },
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  5,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  95.17,
+                                  "proof":  "03dde05844a96fd1cbe7725efea9b2b2c5fc7c4c5261a0247beb8f75dbc1f251"
+                              },
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  6,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  95.26,
+                                  "proof":  "33fb056f28ecb07719a9bb7f72907e035f790a08ce484380d0255aa857cb5be5"
+                              },
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  7,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  98.75,
+                                  "proof":  "901d4a6e47a0d2984d9f776d53007be054b77f2f698f4bde9db89fb1a9854031"
+                              },
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  8,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  95.75,
+                                  "proof":  "88042346b910e20abbced1cab2dfdb6f49ba9df305e6e0d7017d16acfebec30d"
+                              },
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  9,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  95.17,
+                                  "proof":  "d9c70a3466c2b923118b90cdf428887a0949aaec1fb92064f5f8ea87e29efba3"
+                              },
+                              {
+                                  "std":  "KAGGLE-QUIZ",
+                                  "quiz_num":  10,
+                                  "status":  "COMPLETED_VERIFIED",
+                                  "score":  95.26,
+                                  "proof":  "1a655d9c6052ad29696be17b95147d9264e935bb125fb115ab1d555c0978bdc8"
+                              }
+                          ],
+    "ai_math_invariants":  {
+                               "fibonacci_f24":  5794780,
+                               "fibonacci_ratio":  1.6180339875,
+                               "bypass_ratio":  0.3819660113,
+                               "bypass_seed_coupled":  0.37661849,
+                               "orbit_3n7_steps":  168,
+                               "orbit_3n7_attractor":  40,
+                               "orbit_3n7_peak":  552142867252288,
+                               "mod7_entropy_bits":  2.584656
+                           },
+    "foundational_seeds":  [
+                               0.034,
+                               0.052,
+                               0.75,
+                               0.15
+                           ]
+}
