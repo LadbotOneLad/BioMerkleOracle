@@ -1,0 +1,119 @@
+{
+    "timestamp_utc":  "2026-12-11T09:20:23Z",
+    "local_time_sydney":  "2026-12-11 20:20:23 +11:00",
+    "geospatial_anchor":  {
+                              "region":  "Ryde, Sydney NSW, Australia",
+                              "lat":  "-33.8150",
+                              "lon":  "151.1011"
+                          },
+    "anchor_sovereign_root":  "0x0fcc5f119393a3449a13536dabf78d1c2889d889810b0b4ef89198274b3c1f5c",
+    "anchor_wushu_seal":  "0x5e4bab90adc101d67b46e5c63797a4354a70e552b08a032acc3caaf7478e4548",
+    "satellite_count":  17,
+    "satellite_merkle_root":  "0xd301e4b9b04c857511b38e4a69fe98a42331742d651ebe03f105b218a692c293",
+    "secp256k1_genesis_field":  "0x0a55095559bbcba692214f75d7e04595ee77872af05579a82bd30c9c8219c55b3",
+    "genesis_mint_roothash":  "0x4537ebd80f8a1275de8515201ad62ed394fd367398beff85fff505548cd80edb",
+    "constellation":  [
+                          {
+                              "satellite_id":  "SAT-01-SYD-BOM-XYO",
+                              "azimuth_deg":  0,
+                              "elevation_deg":  29,
+                              "witness_hash":  "0x5da15dfd58a5bd60f64fb7c187ddfcd1e6dbbf70c3e45ba1b8a0c0930f22ad02"
+                          },
+                          {
+                              "satellite_id":  "SAT-02-SYD-BOM-XYO",
+                              "azimuth_deg":  21.18,
+                              "elevation_deg":  36,
+                              "witness_hash":  "0xbc0b3581884267f5b95c8f02d17a5a208835faa1db0582ae0ca85e9688348d9e"
+                          },
+                          {
+                              "satellite_id":  "SAT-03-SYD-BOM-XYO",
+                              "azimuth_deg":  42.35,
+                              "elevation_deg":  43,
+                              "witness_hash":  "0xa42decb1519ded055d3b262186c0cb2c48c72a04296ec0d4875a572bd8f11a3b"
+                          },
+                          {
+                              "satellite_id":  "SAT-04-SYD-BOM-XYO",
+                              "azimuth_deg":  63.53,
+                              "elevation_deg":  50,
+                              "witness_hash":  "0xa5a82c49a4cffed3f990b58e8cf5e364bf288ae4c691e571e5c6431882422116"
+                          },
+                          {
+                              "satellite_id":  "SAT-05-SYD-BOM-XYO",
+                              "azimuth_deg":  84.71,
+                              "elevation_deg":  57,
+                              "witness_hash":  "0xd91031cd7cac8b0754589be38bb4ec3561e38431728113e06ad52c24decdc874"
+                          },
+                          {
+                              "satellite_id":  "SAT-06-SYD-BOM-XYO",
+                              "azimuth_deg":  105.88,
+                              "elevation_deg":  64,
+                              "witness_hash":  "0x9ec30811dcc7f87893f603620cca5a744d2c2fa295dcae8eccada8fbc0736a3f"
+                          },
+                          {
+                              "satellite_id":  "SAT-07-SYD-BOM-XYO",
+                              "azimuth_deg":  127.06,
+                              "elevation_deg":  71,
+                              "witness_hash":  "0x1bb9b79e46e48fa43ce69b43e9e0a1fb1a7dd31ef47d339476df65868fef9fa5"
+                          },
+                          {
+                              "satellite_id":  "SAT-08-SYD-BOM-XYO",
+                              "azimuth_deg":  148.24,
+                              "elevation_deg":  78,
+                              "witness_hash":  "0x21c841be5a6eb0ed6b60ada946f309cdee558fd5023f7e9106e892a7cd89321c"
+                          },
+                          {
+                              "satellite_id":  "SAT-09-SYD-BOM-XYO",
+                              "azimuth_deg":  169.41,
+                              "elevation_deg":  22,
+                              "witness_hash":  "0x69f65da355cb31d755e69aec7c669d06e6734ede1605bc88db8ea95ce9335ac8"
+                          },
+                          {
+                              "satellite_id":  "SAT-10-SYD-BOM-XYO",
+                              "azimuth_deg":  190.59,
+                              "elevation_deg":  29,
+                              "witness_hash":  "0x8675dea80ca4ef6f16074986dbf0db2f0f9cd6f49cdac48bd7251cc48097d62c"
+                          },
+                          {
+                              "satellite_id":  "SAT-11-SYD-BOM-XYO",
+                              "azimuth_deg":  211.76,
+                              "elevation_deg":  36,
+                              "witness_hash":  "0x1e454a35222f340ae238ee5a24650bfe029f1d18c7f0836a925c81fb8f8dcd4e"
+                          },
+                          {
+                              "satellite_id":  "SAT-12-SYD-BOM-XYO",
+                              "azimuth_deg":  232.94,
+                              "elevation_deg":  43,
+                              "witness_hash":  "0xcc2ba874f3c5f932a9c6626cbda7723d0b7dfce09f5f85356eb81e182b9e6fad"
+                          },
+                          {
+                              "satellite_id":  "SAT-13-SYD-BOM-XYO",
+                              "azimuth_deg":  254.12,
+                              "elevation_deg":  50,
+                              "witness_hash":  "0xaabf2163673858afba9ac78c85f1e16dd7eb6688539091c934c1ed2e31122e3c"
+                          },
+                          {
+                              "satellite_id":  "SAT-14-SYD-BOM-XYO",
+                              "azimuth_deg":  275.29,
+                              "elevation_deg":  57,
+                              "witness_hash":  "0x9aa60078ecb0baff78b4c3f3c0b77d35953daa418cc7a7606088a9576dadc09c"
+                          },
+                          {
+                              "satellite_id":  "SAT-15-SYD-BOM-XYO",
+                              "azimuth_deg":  296.47,
+                              "elevation_deg":  64,
+                              "witness_hash":  "0x627a8b7b34895745e424f59454aa01b7bf7a92a7595716fc8c86b8f0b95d2ff3"
+                          },
+                          {
+                              "satellite_id":  "SAT-16-SYD-BOM-XYO",
+                              "azimuth_deg":  317.65,
+                              "elevation_deg":  71,
+                              "witness_hash":  "0xabf4ca7f70b5edecc1389ea96fd3e9fa67b065fac0b5971454ffd07a6b338041"
+                          },
+                          {
+                              "satellite_id":  "SAT-17-SYD-BOM-XYO",
+                              "azimuth_deg":  338.82,
+                              "elevation_deg":  78,
+                              "witness_hash":  "0xa4f50060e5cc21250dcb77244da362e7619857cb2cd6df07fc06391f6c162c44"
+                          }
+                      ]
+}
