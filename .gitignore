@@ -6,3 +6,7 @@ local.config.json
 SOVEREIGN_QUAD_WITNESS.json
 ONCHAIN_WALLET_DOMAIN_CHECK_*.json
 COM5_TELEMETRY_CHAIN.jsonl
+
+backup_videos/
+*.mp4
+*.MP4
