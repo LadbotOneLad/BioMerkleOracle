@@ -1,0 +1,21 @@
+{
+    "timestamp_utc":  "2026-12-11T10:17:48Z",
+    "local_time_sydney":  "2026-12-11 21:17:48 +11:00",
+    "merkle_dag_tag_count":  143,
+    "merkle_dag_tip_root":  "0xf0550c41a2eaa65423b4347d92807ed87717b3d8b89921af628ffd07419f18d1",
+    "btree_order":  4,
+    "btree_height":  4,
+    "btree_roothash":  "0x307f4cf6fae5d2ccfaf32ae57c334cb9631dda96a6631d79706309f87389fc10",
+    "trajectory_3n_plus_7":  {
+                                 "steps":  72,
+                                 "odd_transitions":  24,
+                                 "even_transitions":  48,
+                                 "secp256k1_state":  "0x000c751873fb68b44a55cfd737e678cc95ca1433a557e415310243e510fbab1a"
+                             },
+    "proof_of_work":  {
+                          "difficulty_prefix":  "0000",
+                          "winning_nonce":  64799,
+                          "solve_time_ms":  12068,
+                          "pow_sha256_root":  "0x00006400ba146842e16cb0e910fbbb25c619698185bb15785abf4180290f968c"
+                      }
+}
