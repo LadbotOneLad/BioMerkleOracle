@@ -1,0 +1,76 @@
+{
+    "timestamp_utc":  "2026-12-11T06:14:53Z",
+    "clock_domain":  "40MHz_PS51_UNIFIED",
+    "repositories_sealed":  8,
+    "total_files_routed":  6320,
+    "master_plenum_root":  "0x78e9f8c138aae6d046c97487e73aaccec597ddd0bd31975bf5907fb70a317ccb",
+    "biomerkle_oracle_head":  "56dbc0a5acb468e910d56b7f260585be5866c895",
+    "biomerkle_tags_folded":  50,
+    "biomerkle_tag_merkle_root":  "0x49925ba21a079a430eb81088e230aeb0948ee12ea02a7bb07c25c55c7145b8f9",
+    "secp256k1_bridge_state":  "0x7b8cc2cbe12f7b1dda4dc7949888c2f9e320564abf87a3f7e97241029dda0f24",
+    "sovereign_cross_repo_root":  "0x025f1ad687566988201ee64172c7f031186ef3678d44e8c579b8aadf5ba3f1a2",
+    "channels":  [
+                     {
+                         "channel":  "bureau_of_meteorology",
+                         "status":  "sealed",
+                         "head_commit":  "ac96bfaaca22b95b61325b8c4dbcaedcaaac5a22",
+                         "file_count":  529,
+                         "root_hash":  "0x3f110fd6e5bc4320137501456aae62a7a54ff029184f73f435625e73c9abe903"
+                     },
+                     {
+                         "channel":  "opennem-Archive",
+                         "status":  "sealed",
+                         "head_commit":  "40ea72108f87b69401e81314262d3f7f1035bd6f",
+                         "file_count":  626,
+                         "root_hash":  "0x11a580dcf767a498d082bc0e2171d9ad3418f80f115f74dc5b67b5fd6210c7fe"
+                     },
+                     {
+                         "channel":  "NEMOSIS-Archive",
+                         "status":  "sealed",
+                         "head_commit":  "c2ad27c64438d6e278ea8ded2910c98ea615025d",
+                         "file_count":  331,
+                         "root_hash":  "0xcbe947754458206dd6660a932f41b11b19c85eb0c863358bec4ccd37204159e6"
+                     },
+                     {
+                         "channel":  "MP-SPDZ-Archive",
+                         "status":  "sealed",
+                         "head_commit":  "992f9683a328cac1d241b7509e0c468cb4e4392f",
+                         "file_count":  1109,
+                         "root_hash":  "0x2be126846204362f6632adb3da98fcc1f90e49373b9cb7c3ca3e7fe54caa7051"
+                     },
+                     {
+                         "channel":  "spaceRobDswarm-Archive",
+                         "status":  "sealed",
+                         "head_commit":  "6084860c23354cca8f5094c6fe9dc6dc05539b5e",
+                         "file_count":  242,
+                         "root_hash":  "0x7f0d00bd7a1ed03f59d69834c56e3528fe38fd10539107562d702a5de2a9c4e1"
+                     },
+                     {
+                         "channel":  "EnerGi",
+                         "status":  "sealed",
+                         "head_commit":  "3d5cbf250a43456d91a5927cd09ac9d34c4fb7bf",
+                         "file_count":  1879,
+                         "root_hash":  "0x60d0b6459f80f5ef1f60e5ba434c37b3da2d842f5a7feedc896757ece1f96ace"
+                     },
+                     {
+                         "channel":  "lattice-",
+                         "status":  "absent",
+                         "file_count":  0,
+                         "root_hash":  null
+                     },
+                     {
+                         "channel":  "Anthropic-Cybersecurity-SkillsftRobdoe.com",
+                         "status":  "sealed",
+                         "head_commit":  "9ffa455519213b082a43f205611fdef418c10d38",
+                         "file_count":  381,
+                         "root_hash":  "0x2b750b77f45dca54cd4ab371b1fa511d873589be576df695989c175a92383656"
+                     },
+                     {
+                         "channel":  "open-code-review",
+                         "status":  "sealed",
+                         "head_commit":  "0f5a28495aeb9d27388db74c240c56c5c5f5868f",
+                         "file_count":  1223,
+                         "root_hash":  "0xcab69e437c094cf703e957ee79027e88a630fad936e82ff1a5bc1d31b6532a00"
+                     }
+                 ]
+}
