@@ -1,14 +1,14 @@
 {
-    "timestamp_utc":  "2026-12-11T06:43:12Z",
+    "timestamp_utc":  "2026-12-11T21:11:56Z",
     "clock_domain":  "40MHz_PS51_UNIFIED",
-    "repositories_sealed":  8,
-    "total_files_routed":  6320,
-    "master_plenum_root":  "0xa62d8a9df12a3edfa038836456bab84b7683fb7dc331fdbdd541939ea00d1d18",
-    "biomerkle_oracle_head":  "7483a3f3f51cb2a487b3ca660b0b2e33790db486",
-    "biomerkle_tags_folded":  51,
-    "biomerkle_tag_merkle_root":  "0x35084a9a928317651ccd2977377d933cbb24db84c20b0a035661ab1878270ca9",
-    "secp256k1_bridge_state":  "0x6bf29359b33e45b5a7fc994680c15f4fff79aeea839302e581eab47c38305b98",
-    "sovereign_cross_repo_root":  "0x1ef0d1d53bb0279f92b823a7e57f5527d28be480505040f1b46f65ad6cc77462",
+    "repositories_sealed":  9,
+    "total_files_routed":  13728,
+    "master_plenum_root":  "0x34a851fc586fe430358604209dc1941dac28162b51c2d7b563744ed538c2cf75",
+    "biomerkle_oracle_head":  "22d2ac5cad9a06b650df6c75f827df9138761bf5",
+    "biomerkle_tags_folded":  55,
+    "biomerkle_tag_merkle_root":  "0xe017120d8530a1dcb7e61714ae9ee3b46d986aa95949bc86b9207cecdde1a2a1",
+    "secp256k1_bridge_state":  "0x2e14ab424ea0ce0246067b8496d481f8c5c20782b8f9e8b476dcc0e695e681e2",
+    "sovereign_cross_repo_root":  "0x0450b6e26573f9dee1223207e00bc0b2d1093bacfa5ec2fdb4b0695fb57b6a42",
     "channels":  [
                      {
                          "channel":  "bureau_of_meteorology",
@@ -49,8 +49,15 @@
                          "channel":  "EnerGi",
                          "status":  "sealed",
                          "head_commit":  "3d5cbf250a43456d91a5927cd09ac9d34c4fb7bf",
-                         "file_count":  1879,
-                         "root_hash":  "0xa9322b36f3630726f38d0c08ed4fe12bca891d7452109284f7e265b8459b7c7c"
+                         "file_count":  1987,
+                         "root_hash":  "0xb71196926620530c11c10c6cc507ccf21fa4af2770b8bce41dd964e59246f0b0"
+                     },
+                     {
+                         "channel":  "likec4Robdoe",
+                         "status":  "sealed",
+                         "head_commit":  "f9700621c2bd8cc6c002d54b813a4d251e3f7bd8",
+                         "file_count":  7300,
+                         "root_hash":  "0xd2d96addb161c41f69801e91eb9dcece71efd9f1c134470ef7e7d65d720e3114"
                      },
                      {
                          "channel":  "lattice-",
