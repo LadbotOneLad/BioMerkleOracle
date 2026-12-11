@@ -1,0 +1,95 @@
+{
+    "timestamp_utc":  "2026-12-11T09:13:01Z",
+    "local_time_sydney":  "2026-12-11 20:13:01 +11:00",
+    "repositories_sealed":  8,
+    "total_files_routed":  6808,
+    "master_plenum_root":  "0x03a4a2fe7a470b422b150ef54d359b6a00d813cebec04cba10c1d4bc9a96ece0",
+    "biomerkle_tags_folded":  52,
+    "biomerkle_tag_merkle_root":  "0x5a7f1f6316db6493faf90de9e1ebe08ab741f3a5455cc40dd936bbb8735f8f8d",
+    "kraken_live_aud_oracle":  {
+                                   "status":  "online",
+                                   "source":  "Kraken_Public_Ticker_Live",
+                                   "eth_aud":  2202.850000,
+                                   "eth_usd":  1437.61000,
+                                   "pol_aud":  0.0936,
+                                   "pol_usd":  0.061110000,
+                                   "btc_aud":  71220.00000,
+                                   "btc_usd":  46460.60000,
+                                   "usd_to_aud_fx":  1.532300
+                               },
+    "hyperliquid_live_oracle":  {
+                                    "status":  "online",
+                                    "wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                    "perp_equity_usd":  0.0,
+                                    "withdrawable_usd":  0.0,
+                                    "unrealized_pnl":  0,
+                                    "spot_equity_usd":  0,
+                                    "combined_net_usd":  0.0,
+                                    "combined_net_aud":  0.00,
+                                    "open_perps":  [
+
+                                                   ],
+                                    "spot_balances":  [
+
+                                                      ]
+                                },
+    "evm_chain_audit":  {
+                            "status":  "online",
+                            "rpc_url":  "http://127.0.0.1:8546",
+                            "chain_id":  31334,
+                            "block_number":  29,
+                            "block_hash":  "0xc0947d7ccfaa85e228d0c50bd0c469b30cd2317c9f9579f5d7d17a474fa87aa4",
+                            "wallet":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                            "eth_balance":  9499.988122671063999105,
+                            "value_aud":  20927048.84
+                        },
+    "m13_rational_chain":  {
+                               "anchor_root":  "0x258c6cf83364a10057289acb44faec0675ebb5ad8b657401019f649b5e33e415",
+                               "final_m13":  "0x741dd98fcbe57b60c1113e68b5ca9edbc79c39318959d2a2293280588085b60b",
+                               "m13_merkle_root":  "0x41330f75d0bc319623d79f8799c6158a5bb262e17a5d8e6c6ae25c4eeaf09bd6"
+                           },
+    "secp256k1_grand_field":  "0x5ea9aaa221b6851a6c427c2082ecfec2de7e86720fb2244cd7082a179862bb96",
+    "sovereign_grand_root":  "0x0fcc5f119393a3449a13536dabf78d1c2889d889810b0b4ef89198274b3c1f5c",
+    "channels":  [
+                     {
+                         "channel":  "bureau_of_meteorology",
+                         "file_count":  557,
+                         "root_hash":  "0xdb946487b370de75f0241efed0600e45bd39536ab4dc1043c68b89c6adcbb7ca"
+                     },
+                     {
+                         "channel":  "opennem-Archive",
+                         "file_count":  662,
+                         "root_hash":  "0x6f6891c03880a0b16006da2d247cb1b41c4b14381c74ce1f1ad35b98e0999712"
+                     },
+                     {
+                         "channel":  "NEMOSIS-Archive",
+                         "file_count":  359,
+                         "root_hash":  "0xec460bfa95a38149c4cb2fb21fce23cf31e7d7262e2e4f18c85413e1d72b4051"
+                     },
+                     {
+                         "channel":  "MP-SPDZ-Archive",
+                         "file_count":  1137,
+                         "root_hash":  "0x5d69ca7a5517221bae5a21aa2778351d6775a3abea19e04ddd677cef4db976ab"
+                     },
+                     {
+                         "channel":  "spaceRobDswarm-Archive",
+                         "file_count":  270,
+                         "root_hash":  "0x83a799baabc3ffde2b0557a2b645c5014e131a6a54eacf0d6b67a19d4a845977"
+                     },
+                     {
+                         "channel":  "EnerGi",
+                         "file_count":  2130,
+                         "root_hash":  "0x83188447bb48c7328969bf246413b4dab9fcc6aa143657731d04d046bfce2a83"
+                     },
+                     {
+                         "channel":  "Anthropic-Cybersecurity-SkillsftRobdoe.com",
+                         "file_count":  417,
+                         "root_hash":  "0x5005a395909c79251e28438baec7d7abb2c41161bfcc9f5bd4c126cbcb7c98ec"
+                     },
+                     {
+                         "channel":  "open-code-review",
+                         "file_count":  1276,
+                         "root_hash":  "0x125bc8ef9ef6613c7d89d69f5085768d0947c00eacbfb16fdca9c3a0588ae71e"
+                     }
+                 ]
+}
