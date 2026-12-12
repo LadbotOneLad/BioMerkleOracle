@@ -10,3 +10,7 @@ COM5_TELEMETRY_CHAIN.jsonl
 backup_videos/
 *.mp4
 *.MP4
+
+_cold_bundles_*/
+
+*.bundle

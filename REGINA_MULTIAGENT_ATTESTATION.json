@@ -1,37 +1,37 @@
 {
-    "timestamp_utc":  "2026-12-12T03:06:35Z",
-    "evidence_uid":  "REGINA-NODE-FE4AD1AA66B29E85",
+    "timestamp_utc":  "2026-12-12T07:10:14Z",
+    "evidence_uid":  "REGINA-NODE-FFEF937541CEFFBA",
     "machine_node":  "AI",
     "cpu_threads":  8,
     "physical_ram_gb":  31.7,
     "target_ip":  "34.42.100.71",
     "link_status":  "STANDBY_LOCAL (34.42.100.71)",
     "domain_anchor":  "aiagency101.xyo",
-    "agent_merkle":  "f897ded32b455ce4b54e10221c33b125c40a593759eb068b30377733a6e861df",
-    "court_seal_hash":  "0xfe4ad1aa66b29e85dd6d5c726356e0b523964fd8f61500b1788f1b7cc8ae75c8",
+    "agent_merkle":  "5bc9d2b2d1d0bd7c2d08c1f49cb0618ad684af82843dcc60a9dad2777b33f62b",
+    "court_seal_hash":  "0xffef937541ceffba692e192fd7b417d0ab2288daa81ac6dbcbb0ed47d9c4a6c7",
     "agents":  [
                    {
                        "Task":  "TLS Ingress -\u003e STANDBY_LOCAL (34.42.100.71)",
                        "ID":  "AGENT-01",
-                       "Leaf":  "c9d196de9ee4c5c342c64b70c3bdc783977e8950fd4f6f7dc4f224e4b87e6377",
+                       "Leaf":  "ed8c75141705432d8cb204fb4cdfbb6782a38b9a623548b44ad40c1548226b74",
                        "Role":  "Network Proxy Gateway Router"
                    },
                    {
                        "Task":  "Process @LadbotOneLad automated API commands",
                        "ID":  "AGENT-02",
-                       "Leaf":  "4df17ebd3e383b3ae943373c9e1f244bbfd40fe7aa3ddcf6c2a25fce76295f99",
+                       "Leaf":  "59be312c4ed87688ec892fec68f4f065604e6cac99269bbe9dd7d5e5a55c4ef0",
                        "Role":  "Outpost Sentinel Worker"
                    },
                    {
                        "Task":  "Verify local Hyper-V .avhdx \u0026 ADS integrity",
                        "ID":  "AGENT-03",
-                       "Leaf":  "69507392f089f635a074732ba844af4dbfdeb50268430ecd2541bf31001a045d",
+                       "Leaf":  "28c2247c56df3b9bcaa7f922418d2e29b9b2fa585eb725b1c720a885fe39f34e",
                        "Role":  "Lattice Storage Guard"
                    },
                    {
                        "Task":  "Validate state updates on aiagency101.xyo",
                        "ID":  "AGENT-04",
-                       "Leaf":  "7096316f160fdbc866c161cb523c1e7e7f1ef83c800f168c7d32f7348cac3dc9",
+                       "Leaf":  "05a4c17819c92ee1356538f292828913e0a60e9082c3c1dfaf5961394c73f750",
                        "Role":  "Byzantine Consensus Engine"
                    }
                ]

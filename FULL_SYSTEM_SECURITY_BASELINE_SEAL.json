@@ -1,0 +1,19 @@
+﻿{
+    "authority":  "ROBDOE PTY TLD",
+    "timestamp_utc":  "2026-12-12T08:50:28Z",
+    "node":  "AI\\xyoai",
+    "iis_w3svc":  "STOPPED",
+    "rdp_and_winrm":  "DISABLED",
+    "smbv1":  "DISABLED",
+    "dns_resolvers":  [
+                          "1.1.1.1",
+                          "1.0.0.1"
+                      ],
+    "defender_realtime":  true,
+    "defender_tamper_protect":  true,
+    "wmi_persistence":  "CLEAN_DEFAULT_SCM_ONLY",
+    "winhttp_proxy":  "DIRECT_NO_PROXY",
+    "exec_policy_machine":  "AllSigned",
+    "exec_policy_user":  "RemoteSigned",
+    "audit_verdict":  "CLEAN_SOVEREIGN_BASELINE"
+}

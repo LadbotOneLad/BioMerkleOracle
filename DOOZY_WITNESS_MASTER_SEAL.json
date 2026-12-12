@@ -1,0 +1,28 @@
+{
+    "authority":  "ROBDOE PTY TLD",
+    "sentinel":  "DOOZY-MULTI-WITNESS-5.1",
+    "timestamp_utc":  "2026-12-12T08:54:33Z",
+    "doozy_master_root":  "0xd05b1198ba91b0b64d7bbc1cde9a1e12db4d3d451e9ff4c4acd1a2b1ef3c00ff",
+    "sator_9_apex":  "0xd41284220f41df7274dd2bbf0d13ee37d98038ba24ae0be5cd55d69d23f09807",
+    "evm_block":  0,
+    "evm_rpc":  "OFFLINE",
+    "wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "firewall_drops_24h":  12,
+    "workspaces":  [
+                       {
+                           "workspace":  "BioMerkleOracle",
+                           "leaves":  278,
+                           "root":  "0xc17c2390d4dea5577df6411ff51a807c98878415a78c69bd6844380000f0cf34"
+                       },
+                       {
+                           "workspace":  "RobDoe-Merkle-Core",
+                           "leaves":  30,
+                           "root":  "0x0a63f6a65fbc1fe297f7cd354c09ad6e9fdbf769aa94117294f15138591eb7d8"
+                       },
+                       {
+                           "workspace":  "Tron-grid",
+                           "leaves":  30,
+                           "root":  "0x5cf19727902f2d2405f58f2ccbc6b31b542ecb50c152010d96e543ba7e85fcf5"
+                       }
+                   ]
+}
