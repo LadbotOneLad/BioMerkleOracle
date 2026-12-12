@@ -1,0 +1,26 @@
+﻿{
+    "authority":  "ROBDOE PTY TLD",
+    "timestamp_utc":  "2026-12-12T08:38:12Z",
+    "grand_pow_root":  "0x47b35c8a3e23c8532d1bcfaeceb4188af6adfa9aa08009173eabacb5da722ba7",
+    "perimeter_seal_hash":  "0xb8ce2511d34d6c4224a4c5004aff4c22a08849e399e574d3caf10bad9ea35deb",
+    "workspaces":  [
+                       {
+                           "workspace":  "BioMerkleOracle",
+                           "leaf_count":  273,
+                           "tree_depth":  9,
+                           "root_hash":  "0x94df21d9f627a1e21cb11b53543997c28200bf723817c5885a3649e0f5bd9c4f"
+                       },
+                       {
+                           "workspace":  "RobDoe-Merkle-Core",
+                           "leaf_count":  30,
+                           "tree_depth":  5,
+                           "root_hash":  "0x0a63f6a65fbc1fe297f7cd354c09ad6e9fdbf769aa94117294f15138591eb7d8"
+                       },
+                       {
+                           "workspace":  "Tron-grid",
+                           "leaf_count":  30,
+                           "tree_depth":  5,
+                           "root_hash":  "0x5cf19727902f2d2405f58f2ccbc6b31b542ecb50c152010d96e543ba7e85fcf5"
+                       }
+                   ]
+}

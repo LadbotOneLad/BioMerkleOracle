@@ -1,0 +1,14 @@
+{
+    "authority":  "ROBDOE PTY TLD",
+    "timestamp_utc":  "2026-12-12T08:36:48Z",
+    "iis_exposed":  false,
+    "loopback_services":  [
+                              "127.0.0.1:8545 (anvil)",
+                              "127.0.0.1:9000 (tron-grid-api)",
+                              "127.0.0.1:11434 (ollama)"
+                          ],
+    "firewall_profiles":  "Domain/Private/Public Enabled (Public Inbound = Block)",
+    "failed_logons_24h":  0,
+    "dotnet_release":  533320,
+    "perimeter_status":  "HARDENED_CLEAN"
+}
