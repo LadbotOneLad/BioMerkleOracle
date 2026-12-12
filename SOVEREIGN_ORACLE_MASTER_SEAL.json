@@ -1,0 +1,82 @@
+{
+    "schema_version":  "3.0.0",
+    "entity":  "ROBDOE PTY TLD",
+    "domain_resolution":  "aiagency101.xyo",
+    "timestamp_aedt":  "2026-12-12T18:19:26+11:00",
+    "timestamp_utc":  "2026-12-12T07:19:26Z",
+    "execution_ms":  509.893,
+    "chain_anchors":  {
+                          "polygon_137":  {
+                                              "Endpoint":  "https://polygon-bor-rpc.publicnode.com",
+                                              "Hex":  "0x5e523b8",
+                                              "Block":  98902968,
+                                              "Online":  true
+                                          },
+                          "ethereum_1":  {
+                                             "Endpoint":  "https://ethereum-rpc.publicnode.com",
+                                             "Hex":  "0x1961384",
+                                             "Block":  26612612,
+                                             "Online":  true
+                                         }
+                      },
+    "oracle_merkle_root":  "0xcf9d4c8106da77967069ecc4cd6c476a017ad372405d7389cee50cbce86ae886",
+    "leaf_count":  11,
+    "leaves":  [
+                   {
+                       "source":  "HARDWARE_CSPRNG_512",
+                       "artifact":  "CSPRNG_POOL",
+                       "leaf":  "0x2b0f7e8f3978f4c75d8bfae43b8dcbca49dca4a154dae973630d37ff9e6e8139"
+                   },
+                   {
+                       "source":  "CPU_STOPWATCH_JITTER",
+                       "artifact":  "TIMING_JITTER",
+                       "leaf":  "0x10920a0e6ec8ef5f3338e87309887de428d709b05d786e5cd1c52174c4a21355"
+                   },
+                   {
+                       "source":  "RobclawD",
+                       "artifact":  "MASTER_PLENUM_SEAL.json",
+                       "leaf":  "0xc12ae4e490fac14a220679a87041e4fe6bc8898bc8818301e6d312f5bfa0df5c"
+                   },
+                   {
+                       "source":  "RobclawD",
+                       "artifact":  "CROSS_WORKSPACE_GRAND_BRIDGE_SEAL.json",
+                       "leaf":  "0xb2fe192a4885506e80ed453f98b45c5ddfc5ea30bb6c1133a42b3768907e8688"
+                   },
+                   {
+                       "source":  "RobclawD",
+                       "artifact":  "SELF_SUFFICIENT_ENTROPY_SEAL.json",
+                       "leaf":  "0xff9bef6718b36e48e806ef522fd441ead6ccb21e432b75d95c74e4ca3192bd0b"
+                   },
+                   {
+                       "source":  "RobclawD",
+                       "artifact":  "BITTY_MASTER_UNIFIED_SEAL.json",
+                       "leaf":  "0xf0636a4b0424d0a2769cb2ee7e80d8b491340526e9133cfe3f850a3515067891"
+                   },
+                   {
+                       "source":  "RobclawD",
+                       "artifact":  "GREAT_YEAR_PRECESSION_SEAL.json",
+                       "leaf":  "0x8ac1cf21e007f792e0701c0349c0b2fd7e7f1a714bc0d7a4970c1650e203befd"
+                   },
+                   {
+                       "source":  "BioMerkleOracle",
+                       "artifact":  "ROBCLAWD_PLENUM_BRIDGE_SEAL.json",
+                       "leaf":  "0xc12ae4e490fac14a220679a87041e4fe6bc8898bc8818301e6d312f5bfa0df5c"
+                   },
+                   {
+                       "source":  "BioMerkleOracle",
+                       "artifact":  "BFT_GIT_ORACLE_STATE.json",
+                       "leaf":  "0xa268ff089fb60ed269a4d1b4d6ed954a21b8b7362598b834ef21125c797df4a9"
+                   },
+                   {
+                       "source":  "BioMerkleOracle",
+                       "artifact":  "Chon72_Roothash_Seal.json",
+                       "leaf":  "0x8ead3a178bc942595174891b5e63cf68b14b35f3e2813ab819d3c313b3a7088c"
+                   },
+                   {
+                       "source":  "BioMerkleOracle",
+                       "artifact":  "DOMAIN_PORTFOLIO_MERKLE_SEAL.json",
+                       "leaf":  "0x915c8d347f4cf3b1adebb9c0498d5da700cd1b8ab710ae14634fbafa0a75945d"
+                   }
+               ],
+    "manifest_sha256":  "0x15fc2b249587f0dc209134ea8a78867b53b97fc7075f1b77ae28db6b077804eb"
+}
