@@ -1,10 +1,10 @@
 ﻿{
     "entity":  "ROBDOE PTY TLD",
     "node":  "BioMerkleOracle",
-    "timestamp_utc":  "2026-12-12T13:57:30.2716408Z",
+    "timestamp_utc":  "2026-12-12T14:01:39.7458770Z",
     "sub_lattice_root":  "f4f5ef4b05648d0a75dea9f1adf29b1bfeeb3388ee6d501c68de11667c8bf18a",
-    "linked_hub_digest":  "6e67d878803b327c12ff88c9a0c7ed411cea9bcb07c5d1509aed76fab7203de2",
-    "grand_bridge_root":  "98bdb75a81f709dfbda3117e3eb91233698d09cbdf66151f2996b7056b7c3b34",
+    "linked_hub_digest":  "44ca81b6ece910ee7eff898d1ee9607fac88ff8e46845836f628ae8df887169d",
+    "grand_bridge_root":  "48b52d62e8da1a1214053471709d3fbfc8613a242c61b1380393794d4bf10e1d",
     "doozy_witness_sigs":  [
                                {
                                    "sha256":  "2f789ce0cc3dc3c791b2207fe119f0fa8dc11a0b0a306afc2c418d618d1e9164",
