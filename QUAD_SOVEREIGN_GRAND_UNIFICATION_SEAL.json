@@ -1,0 +1,19 @@
+{
+    "authority":  "ROBDOE PTY TLD",
+    "domain_anchor":  "quad-oracle.tron-grid.pty",
+    "timestamp_utc":  "2026-12-12T05:49:21Z",
+    "trinity_witnesses":  [
+                              "backupsonbackups-cyber \u003cbackupsonbackupsrobby@gmail.com\u003e",
+                              "LESSGOObitty \u003crobdoeaiagency101tenet@gmail.com\u003e",
+                              "LadbotOneLad \u003ckcufsihtliametihs001@gmail.com\u003e"
+                          ],
+    "quad_roots":  {
+                       "biomerkle_oracle":  "0x8b8f51b02ce317305a08021b4f6702501bce33f10b0e4f325b016b27729c6c66",
+                       "robclawd_monolith":  "0x852debfd8a664a70bb0d0e82552144ea3e93f5ad8fd7994351dda5fb2b168593",
+                       "tron_grid_cluster":  "0x2abc7b59181974b745bb74f161c2c3dfe0ac17796866996eefaef21a0ec1f31b",
+                       "robdoe_merkle_core":  "0xda4dfeb45b1550ec77fd1054acc5d6209918ce32e200733b9d2c6dad82c3469a"
+                   },
+    "quad_grand_seal":  "0x33798b2c5794f0b4453fba6e13b03f6584d9b736d4fde390e2615da3845e8161",
+    "witness_contract":  "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+    "witness_tx":  "0xad3c2e667b894dafd82838006bb21b00a5048530f9d21284659c956af4f161d1"
+}
