@@ -1,0 +1,92 @@
+{
+    "schema_version":  "2.1.0",
+    "entity":  "ROBDOE PTY TLD",
+    "timestamp_aedt":  "2026-12-12T17:53:45+11:00",
+    "timestamp_utc":  "2026-12-12T06:53:45Z",
+    "workspaces":  [
+                       "C:\\RobclawD",
+                       "C:\\Users\\xyoai\\BioMerkleOracle"
+                   ],
+    "polygon_block":  98901941,
+    "ethereum_block":  26612483,
+    "domain_1of1":  "aiagency101.xyo",
+    "uns_status":  "OFFCHAIN_VAULT_PENDING_MINT",
+    "primary_wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "grand_bridge_root":  "0xe77ed7512c29e6086eff4c8cb84a7fb41c06294f4eaea56d9eacdc568eb5c435",
+    "leaf_count":  12,
+    "leaves":  [
+                   {
+                       "workspace":  "RobclawD",
+                       "artifact":  "BITTY_MASTER_UNIFIED_SEAL.json",
+                       "bytes":  6599,
+                       "leaf":  "0xf0636a4b0424d0a2769cb2ee7e80d8b491340526e9133cfe3f850a3515067891"
+                   },
+                   {
+                       "workspace":  "RobclawD",
+                       "artifact":  "CONSOLIDATED_SESSION_MERKLE_SEAL.json",
+                       "bytes":  1982,
+                       "leaf":  "0x56c297214e22e5b363ede542e78726457a8ee12c14128ecbf7164141d35030a5"
+                   },
+                   {
+                       "workspace":  "RobclawD",
+                       "artifact":  "CIRCADIAN_BIOELECTRIC_BRIDGE_SEAL.json",
+                       "bytes":  4624,
+                       "leaf":  "0x62289baeb18a70b27ac730e45c9c49bae8a7f2cf7f8f60633fe5a4c91bc60421"
+                   },
+                   {
+                       "workspace":  "RobclawD",
+                       "artifact":  "CHON_KINETIC_ML_SEAL.json",
+                       "bytes":  931,
+                       "leaf":  "0xa507100f5c248e127f7424bce534e02960756f1b8fef2bfe1e7449ebd57e1c48"
+                   },
+                   {
+                       "workspace":  "RobclawD",
+                       "artifact":  "GREAT_YEAR_PRECESSION_SEAL.json",
+                       "bytes":  3350,
+                       "leaf":  "0x8ac1cf21e007f792e0701c0349c0b2fd7e7f1a714bc0d7a4970c1650e203befd"
+                   },
+                   {
+                       "workspace":  "BioMerkleOracle",
+                       "artifact":  "BFT_GIT_ORACLE_STATE.json",
+                       "bytes":  659,
+                       "leaf":  "0xb5ad773a4da2651aba5bf73ed0027ea04d5c040457106969bb498cb66fdb45c8"
+                   },
+                   {
+                       "workspace":  "BioMerkleOracle",
+                       "artifact":  "Chon72_Roothash_Seal.json",
+                       "bytes":  35254,
+                       "leaf":  "0x8ead3a178bc942595174891b5e63cf68b14b35f3e2813ab819d3c313b3a7088c"
+                   },
+                   {
+                       "workspace":  "BioMerkleOracle",
+                       "artifact":  "DOMAIN_PORTFOLIO_MERKLE_SEAL.json",
+                       "bytes":  5846,
+                       "leaf":  "0x915c8d347f4cf3b1adebb9c0498d5da700cd1b8ab710ae14634fbafa0a75945d"
+                   },
+                   {
+                       "workspace":  "BioMerkleOracle",
+                       "artifact":  "GENESIS_TRINITY_MINT_WITNESS.json",
+                       "bytes":  3137,
+                       "leaf":  "0x4ed0d9c64cd132403c7edceabd9b63e7fd36884f12c28c164cc8bed50b1e272a"
+                   },
+                   {
+                       "workspace":  "BioMerkleOracle",
+                       "artifact":  "hydro_wushu_qi_model.json",
+                       "bytes":  437,
+                       "leaf":  "0x4c5d621989a62eb459c5be1e946cebb9aaaa56ad52ee54d761e1a058bcb3189a"
+                   },
+                   {
+                       "workspace":  "BioMerkleOracle",
+                       "artifact":  "evm_live_snapshot.json",
+                       "bytes":  2597,
+                       "leaf":  "0xeb8ba3d0dcac4cfcf2ad46859031e5dd626fb448c10b065bb5fec89a57fd6faf"
+                   },
+                   {
+                       "workspace":  "BioMerkleOracle",
+                       "artifact":  "biomerkle-full-manifest.json",
+                       "bytes":  164131,
+                       "leaf":  "0xd17f28e4d35ced2311b66e3ae83dd3e7ff6144e7428c724a7b3d7968ed953e61"
+                   }
+               ],
+    "manifest_sha256":  "0xc212f1a6ca2391b1f8622d539234eed26676309e6d5f4cdfbacbf9325efd3bb5"
+}
