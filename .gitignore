@@ -14,3 +14,7 @@ backup_videos/
 _cold_bundles_*/
 
 *.bundle
+
+backup_videos/
+*.mp4
+*.MP4
