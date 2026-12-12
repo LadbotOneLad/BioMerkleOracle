@@ -18,3 +18,9 @@ _cold_bundles_*/
 backup_videos/
 *.mp4
 *.MP4
+
+# Oversized runtime logs & cold bundles
+*.log
+*.bundle
+_cold_bundles_*/
+
