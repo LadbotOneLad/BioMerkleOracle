@@ -1,119 +1,215 @@
 {
-    "timestamp_utc":  "2026-12-11T09:20:23Z",
-    "local_time_sydney":  "2026-12-11 20:20:23 +11:00",
-    "geospatial_anchor":  {
-                              "region":  "Ryde, Sydney NSW, Australia",
-                              "lat":  "-33.8150",
-                              "lon":  "151.1011"
-                          },
-    "anchor_sovereign_root":  "0x0fcc5f119393a3449a13536dabf78d1c2889d889810b0b4ef89198274b3c1f5c",
-    "anchor_wushu_seal":  "0x5e4bab90adc101d67b46e5c63797a4354a70e552b08a032acc3caaf7478e4548",
-    "satellite_count":  17,
-    "satellite_merkle_root":  "0xd301e4b9b04c857511b38e4a69fe98a42331742d651ebe03f105b218a692c293",
-    "secp256k1_genesis_field":  "0x0a55095559bbcba692214f75d7e04595ee77872af05579a82bd30c9c8219c55b3",
-    "genesis_mint_roothash":  "0x4537ebd80f8a1275de8515201ad62ed394fd367398beff85fff505548cd80edb",
-    "constellation":  [
-                          {
-                              "satellite_id":  "SAT-01-SYD-BOM-XYO",
-                              "azimuth_deg":  0,
-                              "elevation_deg":  29,
-                              "witness_hash":  "0x5da15dfd58a5bd60f64fb7c187ddfcd1e6dbbf70c3e45ba1b8a0c0930f22ad02"
-                          },
-                          {
-                              "satellite_id":  "SAT-02-SYD-BOM-XYO",
-                              "azimuth_deg":  21.18,
-                              "elevation_deg":  36,
-                              "witness_hash":  "0xbc0b3581884267f5b95c8f02d17a5a208835faa1db0582ae0ca85e9688348d9e"
-                          },
-                          {
-                              "satellite_id":  "SAT-03-SYD-BOM-XYO",
-                              "azimuth_deg":  42.35,
-                              "elevation_deg":  43,
-                              "witness_hash":  "0xa42decb1519ded055d3b262186c0cb2c48c72a04296ec0d4875a572bd8f11a3b"
-                          },
-                          {
-                              "satellite_id":  "SAT-04-SYD-BOM-XYO",
-                              "azimuth_deg":  63.53,
-                              "elevation_deg":  50,
-                              "witness_hash":  "0xa5a82c49a4cffed3f990b58e8cf5e364bf288ae4c691e571e5c6431882422116"
-                          },
-                          {
-                              "satellite_id":  "SAT-05-SYD-BOM-XYO",
-                              "azimuth_deg":  84.71,
-                              "elevation_deg":  57,
-                              "witness_hash":  "0xd91031cd7cac8b0754589be38bb4ec3561e38431728113e06ad52c24decdc874"
-                          },
-                          {
-                              "satellite_id":  "SAT-06-SYD-BOM-XYO",
-                              "azimuth_deg":  105.88,
-                              "elevation_deg":  64,
-                              "witness_hash":  "0x9ec30811dcc7f87893f603620cca5a744d2c2fa295dcae8eccada8fbc0736a3f"
-                          },
-                          {
-                              "satellite_id":  "SAT-07-SYD-BOM-XYO",
-                              "azimuth_deg":  127.06,
-                              "elevation_deg":  71,
-                              "witness_hash":  "0x1bb9b79e46e48fa43ce69b43e9e0a1fb1a7dd31ef47d339476df65868fef9fa5"
-                          },
-                          {
-                              "satellite_id":  "SAT-08-SYD-BOM-XYO",
-                              "azimuth_deg":  148.24,
-                              "elevation_deg":  78,
-                              "witness_hash":  "0x21c841be5a6eb0ed6b60ada946f309cdee558fd5023f7e9106e892a7cd89321c"
-                          },
-                          {
-                              "satellite_id":  "SAT-09-SYD-BOM-XYO",
-                              "azimuth_deg":  169.41,
-                              "elevation_deg":  22,
-                              "witness_hash":  "0x69f65da355cb31d755e69aec7c669d06e6734ede1605bc88db8ea95ce9335ac8"
-                          },
-                          {
-                              "satellite_id":  "SAT-10-SYD-BOM-XYO",
-                              "azimuth_deg":  190.59,
-                              "elevation_deg":  29,
-                              "witness_hash":  "0x8675dea80ca4ef6f16074986dbf0db2f0f9cd6f49cdac48bd7251cc48097d62c"
-                          },
-                          {
-                              "satellite_id":  "SAT-11-SYD-BOM-XYO",
-                              "azimuth_deg":  211.76,
-                              "elevation_deg":  36,
-                              "witness_hash":  "0x1e454a35222f340ae238ee5a24650bfe029f1d18c7f0836a925c81fb8f8dcd4e"
-                          },
-                          {
-                              "satellite_id":  "SAT-12-SYD-BOM-XYO",
-                              "azimuth_deg":  232.94,
-                              "elevation_deg":  43,
-                              "witness_hash":  "0xcc2ba874f3c5f932a9c6626cbda7723d0b7dfce09f5f85356eb81e182b9e6fad"
-                          },
-                          {
-                              "satellite_id":  "SAT-13-SYD-BOM-XYO",
-                              "azimuth_deg":  254.12,
-                              "elevation_deg":  50,
-                              "witness_hash":  "0xaabf2163673858afba9ac78c85f1e16dd7eb6688539091c934c1ed2e31122e3c"
-                          },
-                          {
-                              "satellite_id":  "SAT-14-SYD-BOM-XYO",
-                              "azimuth_deg":  275.29,
-                              "elevation_deg":  57,
-                              "witness_hash":  "0x9aa60078ecb0baff78b4c3f3c0b77d35953daa418cc7a7606088a9576dadc09c"
-                          },
-                          {
-                              "satellite_id":  "SAT-15-SYD-BOM-XYO",
-                              "azimuth_deg":  296.47,
-                              "elevation_deg":  64,
-                              "witness_hash":  "0x627a8b7b34895745e424f59454aa01b7bf7a92a7595716fc8c86b8f0b95d2ff3"
-                          },
-                          {
-                              "satellite_id":  "SAT-16-SYD-BOM-XYO",
-                              "azimuth_deg":  317.65,
-                              "elevation_deg":  71,
-                              "witness_hash":  "0xabf4ca7f70b5edecc1389ea96fd3e9fa67b065fac0b5971454ffd07a6b338041"
-                          },
-                          {
-                              "satellite_id":  "SAT-17-SYD-BOM-XYO",
-                              "azimuth_deg":  338.82,
-                              "elevation_deg":  78,
-                              "witness_hash":  "0xa4f50060e5cc21250dcb77244da362e7619857cb2cd6df07fc06391f6c162c44"
-                          }
-                      ]
+    "entity":  "ROBDOE PTY TLD / AIAGENCY101.PTY",
+    "timestamp_utc":  "2026-12-11T14:53:38Z",
+    "local_time_sydney":  "2026-12-12 01:53:38 +11:00",
+    "domain_anchor":  "aiagency101.pty",
+    "contract_1of1":  "0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1",
+    "token1_owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "git_head_anchor":  "85fcab26e7bab82468a3a08ffac53a8f46a8244a",
+    "seals_folded_count":  40,
+    "seals_merkle_root":  "0xcd999a082726ca8ea7af2a8186b6377db33f747547d47cefc10783bd85e54e63",
+    "secp256k1_genesis_fld":  "0x18f25737e06b540350a39725fdfa1b4cf897ab603771dd572c39a728e32fd30d",
+    "genesis_mint_roothash":  "0x4d084a349cae753e7d709ac4a53f44be7e5cf92668f0d4fd96a0d98b0a6a73de",
+    "manifest":  [
+                     {
+                         "file":  "AIRBENDER_88_FRACTAL_DAG_SEAL.json",
+                         "bytes":  489,
+                         "sha256":  "0x03f57f04b539b3c12592012f265d49c377d7d8c4e0f8b803758f93a43af88b0a"
+                     },
+                     {
+                         "file":  "ASSET_VALUATION_SEAL.json",
+                         "bytes":  1513,
+                         "sha256":  "0xa0da5e158c1d02e52c72a3c058d457aa45cdd406a1cfd3fb27538efe26eddf60"
+                     },
+                     {
+                         "file":  "BLACKHAT_PYTHON3_SEAL.json",
+                         "bytes":  332,
+                         "sha256":  "0x305cf5799952c17dc4dbca789127a3014c6e9d17f0db1ecb496c3a70a36e23e7"
+                     },
+                     {
+                         "file":  "BUREAU_OF_METEOROLOGY_SEAL.json",
+                         "bytes":  356,
+                         "sha256":  "0x95ed1f3b1a3d529e055938973495ff12e5d50d8636a6a6bf3b0c143cb586055c"
+                     },
+                     {
+                         "file":  "chain31334_audit_seal.json",
+                         "bytes":  5439,
+                         "sha256":  "0xd35153b155e5905bac919e36d32d350f00227aa5c91741eae3ce9c0e7bccb57e"
+                     },
+                     {
+                         "file":  "CHEST_RIG_CRUX_ENTROPY_SEAL.json",
+                         "bytes":  3210,
+                         "sha256":  "0x9576c390c0cc4ea0a9adba175f0d72f26a7364f15bfd723e5daf418667bd3f05"
+                     },
+                     {
+                         "file":  "CLOSED_LOOP_INVARIANCE_SEAL.json",
+                         "bytes":  499,
+                         "sha256":  "0xbec2644ed68904dbde7c78326299da25d3cec4c9e13386f4d4b21602e9efbfeb"
+                     },
+                     {
+                         "file":  "COLLAPSE_TO_ONE_KAGGLE_SEAL.json",
+                         "bytes":  520,
+                         "sha256":  "0xea6115cc75cca558e8b355dfd75492f927b9dc2aa7af2bcb5ceb5e71d1ac595c"
+                     },
+                     {
+                         "file":  "DEFENSIVE_ATTESTATION_SEAL.json",
+                         "bytes":  1860,
+                         "sha256":  "0x9cdfaca3b7c06c4e1daaf9c9fe18ac5cc295db90210ae49870981e71aa2be097"
+                     },
+                     {
+                         "file":  "E14_DOCKER_CONSENSUS_SEAL.json",
+                         "bytes":  3194,
+                         "sha256":  "0xc85eb740ea10c82508e83df011e119c3e692c73852173e7eba1418bdf96f013f"
+                     },
+                     {
+                         "file":  "ENERGI_SEAL.json",
+                         "bytes":  312,
+                         "sha256":  "0x616c7f969af2d6a1b024c9bf32f0874ed62870ebbdcaf74a9354e31fd04b2de1"
+                     },
+                     {
+                         "file":  "ENTROPOLY_R1_ATTRACTOR_SEAL.json",
+                         "bytes":  3729,
+                         "sha256":  "0x7a7605cb720c537f9f46c48659d2f3afc7a4c1913f3eeee6508cf332147e7a3d"
+                     },
+                     {
+                         "file":  "FOUR_FOLD_ARCSEC_SEAL.json",
+                         "bytes":  2452,
+                         "sha256":  "0x41644d622740c2d1f252cce4428857170e1497454b5f82d125d5eb4f02c4d13c"
+                     },
+                     {
+                         "file":  "GRAND_SOVEREIGN_WORKSPACE_SEAL.json",
+                         "bytes":  2376,
+                         "sha256":  "0xb22638877cdc378cff4510f29dd314b23ac54e481318da150cbc016a80e4c9b8"
+                     },
+                     {
+                         "file":  "HA_CORE_ZHA_WITNESS_SEAL.json",
+                         "bytes":  408,
+                         "sha256":  "0x2dbad6ab1e7760c909c8f3e47f31b2011de2a8071d3d26a46ea8ad282d5e81a2"
+                     },
+                     {
+                         "file":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json",
+                         "bytes":  5037,
+                         "sha256":  "0x66b46bc8a8cdcf3fcd5e5ca678c3c6cfaa391518606c73ab3b748a379d79c253"
+                     },
+                     {
+                         "file":  "MASTER_OMNI_SEAL.json",
+                         "bytes":  5395,
+                         "sha256":  "0xc53aed57025c9ce85ec90709d21ec432284830d376b5bd853531612fa4f25483"
+                     },
+                     {
+                         "file":  "MASTER_PLENUM_SEAL.json",
+                         "bytes":  4142,
+                         "sha256":  "0x448d43e1b09d622e3192303efb973559b51266a7c9ba020ad8446ad161b601a6"
+                     },
+                     {
+                         "file":  "MERKLE_DAG_BTREE_POW_SEAL.json",
+                         "bytes":  1065,
+                         "sha256":  "0xf61305b4bfb4f4dedfab981f8e666e1d8307eaf7d5b0dbe1614fcd44948dee70"
+                     },
+                     {
+                         "file":  "MP_SPDZ_ARCHIVE_SEAL.json",
+                         "bytes":  332,
+                         "sha256":  "0xac5b7caf0b3da176487c6c9067563769e7686c3559f1843f193c0958855fc857"
+                     },
+                     {
+                         "file":  "MPSPDZ_ARCHIVE_72CH_SEAL.json",
+                         "bytes":  294,
+                         "sha256":  "0xc1761848f5693e303570b5018a519b94042e9e69dd52c30ce25b431654288383"
+                     },
+                     {
+                         "file":  "MULTI_REGION_MET_XYO_SEAL.json",
+                         "bytes":  5795,
+                         "sha256":  "0xa8329a580d7930303af770ceefba593f4294da14aec83e11901b1fe60f5b03c9"
+                     },
+                     {
+                         "file":  "NASA_TRI_AERO_CELESTIAL_SEAL.json",
+                         "bytes":  5078,
+                         "sha256":  "0xbb4c14deca33a74695face31435ed8cea517031fa5c5df3cbb62a62579fe86d4"
+                     },
+                     {
+                         "file":  "NEMOSIS_ARCHIVE_SEAL.json",
+                         "bytes":  331,
+                         "sha256":  "0x9f62be2bcbc13ef1ad0c4827ad80524b8398896699a500359f3aa12d19f26ba8"
+                     },
+                     {
+                         "file":  "OPEN_CODE_REVIEW_SEAL.json",
+                         "bytes":  327,
+                         "sha256":  "0x966a35c43958f12401ead561be769031b57b689a4d4653d16c3d493ab6c0fe29"
+                     },
+                     {
+                         "file":  "OPENNEM_ARCHIVE_SEAL.json",
+                         "bytes":  589,
+                         "sha256":  "0xf663dad28d6978915b363fc1cb14716bce279871a8505102f90251970bf69cb0"
+                     },
+                     {
+                         "file":  "PLATONIC_7CIRCLE_KURAMOTO_SEAL.json",
+                         "bytes":  3130,
+                         "sha256":  "0x2d4c904a7a346f7e64f7728b664861b7fa155c0752e8a2dddd4e0f6c666b4c68"
+                     },
+                     {
+                         "file":  "ROBD0E_REPOS_MERKLE_SEAL.json",
+                         "bytes":  3116,
+                         "sha256":  "0x476123a3859acafa0bbc2baee72f1040b083806c7a7326c7649a1f7e3fa4c9ee"
+                     },
+                     {
+                         "file":  "SATOR_PIEQUARTZ_SPECTRUM_SEAL.json",
+                         "bytes":  2445,
+                         "sha256":  "0x86d491c8ba85bc694704a1018e8b4ba1c634afd4e28fb5dd2139754d013b24b8"
+                     },
+                     {
+                         "file":  "SATOR_TEMET_DUALITY_SEAL.json",
+                         "bytes":  771,
+                         "sha256":  "0x8b93b6306d6cc3e9a2ad90d833379c96ef159f4d0418164b33193172dcfcd10a"
+                     },
+                     {
+                         "file":  "SPACEROBDSWARM_ARCHIVE_SEAL.json",
+                         "bytes":  343,
+                         "sha256":  "0x9335916cceb7242ee8d1939379ab2c2b2168aef5d5fbada6384d510a00df8070"
+                     },
+                     {
+                         "file":  "SPECTRUM_5D_7D_11D_LASER_SEAL.json",
+                         "bytes":  3689,
+                         "sha256":  "0x2ae48e7a8fbc74b064dfc904113dcfcaa34c7862d3487f802ef57cc42759220c"
+                     },
+                     {
+                         "file":  "TAG_31_MERKLE_CONTINUATION_SEAL.json",
+                         "bytes":  1694,
+                         "sha256":  "0x2f2b6c89fc4d208853a4d51b967147588422d4705ea839330b1cbf2e92e47046"
+                     },
+                     {
+                         "file":  "TRINITY_SATELLITE_GENESIS_SEAL.json",
+                         "bytes":  2234,
+                         "sha256":  "0xc7e862afe8d514f755e32c42f858f4ca963463162fac40a29ff4fdeb20725b55"
+                     },
+                     {
+                         "file":  "TRUTH_TRIANGLE_345_LIGHT_SEAL.json",
+                         "bytes":  1103,
+                         "sha256":  "0x140c5c4bb32917bd3159e9d1ad8dd830ff4466cd0b32a6fe1238f262d9d0eff5"
+                     },
+                     {
+                         "file":  "UNIFIED_7REPOS_72CH_SEAL.json",
+                         "bytes":  286,
+                         "sha256":  "0xdfe7ec48b177ae984561087a70b2dab1db119add516e5183cc94cbaa8bef50ff"
+                     },
+                     {
+                         "file":  "WUSHU_CIRCADIAN_BIOELECTRIC_SEAL.json",
+                         "bytes":  2582,
+                         "sha256":  "0xd3df6a416165b4533cedbf522dd8e9a79b14fd34975d9017ca81cccbcb38ee51"
+                     },
+                     {
+                         "file":  "WUSHU_MOMENTUM_FLOW_SEAL.json",
+                         "bytes":  1495,
+                         "sha256":  "0x71a6d92df332993ba3e7511c45a64b468b9019e8a48b6b1c949fef838bb0ecd0"
+                     },
+                     {
+                         "file":  "ZHA_CHINESE_INTEGRATION_SEAL.json",
+                         "bytes":  1113,
+                         "sha256":  "0x19a3321a7819a2f0f3d27397883908a9e402b44aeec26069000ef5c041283fe0"
+                     },
+                     {
+                         "file":  "ZHA_UNIFIED_PLATFORM_SEAL.json",
+                         "bytes":  1323,
+                         "sha256":  "0x188251772a5adb6cbc2abb7ebd3dcadceb6aa1bf64296ea2831548d411d16d3d"
+                     }
+                 ]
 }

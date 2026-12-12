@@ -1,0 +1,28 @@
+{
+    "timestamp_utc":  "2026-12-11T09:56:20Z",
+    "local_sydney_time":  "2026-12-11 20:56:20 +11:00",
+    "total_cycles":  46,
+    "anchor_root":  "0xaf23bc768d4e951f32c96fd8330fbd5370d1024a9e673adba51aef847906f46e",
+    "stages":  [
+                   {
+                       "stage_code":  "STAGE-01",
+                       "stage_title":  "Dan Tien Reverse-Abdominal Breathing (3 Minutes)",
+                       "cycles":  10,
+                       "stage_root":  "0x3d8943968e9ccd0f8b5299f2f8ec9eac2c8b2543f719533421beacd3b618cc27"
+                   },
+                   {
+                       "stage_code":  "STAGE-02",
+                       "stage_title":  "Qigong Silk-Reeling (Chansi Jin) \u0026 Cloud Hands (7 Minutes)",
+                       "cycles":  21,
+                       "stage_root":  "0x73cf32ae06451b313ecb056d6010674902dde02626350c8bbef6dd416da2d9c1"
+                   },
+                   {
+                       "stage_code":  "STAGE-03",
+                       "stage_title":  "Wushu Rooted Stance Flow \u0026 Closing Zhan Zhuang (5 Minutes)",
+                       "cycles":  15,
+                       "stage_root":  "0x3029a07b2c2c117e06e07b210afbc0b8029d7554da713bd54e55487fb32178d6"
+                   }
+               ],
+    "secp256k1_momentum_pt":  "0x3e73f50917049e35aead78c7bd6c5f9ba89022659aea914bdf9571b6db91ab61",
+    "wushu_momentum_seal":  "0x246d8a189e994ff48a7ad6799244bcd2200103a270c1c31b81926d104ed7abdd"
+}

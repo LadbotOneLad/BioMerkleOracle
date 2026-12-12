@@ -1,0 +1,50 @@
+{
+    "timestamp_utc":  "2026-12-11T16:32:54Z",
+    "conjecture":  "3N+7 Generalized Collatz Parity Oracle",
+    "seed_n":  27,
+    "steps":  48,
+    "binary_oracle_stream":  "100010001010001010001010001010001010001010001010",
+    "odd_jumps_1":  16,
+    "even_decays_0":  32,
+    "peak_excursion":  88,
+    "cycle_attractor":  22,
+    "markov_matrix_p":  [
+                            {
+                                "state":  "A_EVEN_DECAY",
+                                "transitions":  [
+                                                    0.6667,
+                                                    0.3333,
+                                                    0,
+                                                    0
+                                                ]
+                            },
+                            {
+                                "state":  "B_ODD_3N7_JUMP",
+                                "transitions":  [
+                                                    0.5,
+                                                    0.25,
+                                                    0.25,
+                                                    0
+                                                ]
+                            },
+                            {
+                                "state":  "C_CYCLE_LOCK",
+                                "transitions":  [
+                                                    0,
+                                                    0,
+                                                    1,
+                                                    0
+                                                ]
+                            },
+                            {
+                                "state":  "D_PEAK_SURGE",
+                                "transitions":  [
+                                                    0.25,
+                                                    0.25,
+                                                    0.25,
+                                                    0.25
+                                                ]
+                            }
+                        ],
+    "binary_3n7_seal":  "0xb16ba8fc73073e669e627da0df877dbbd2aabdfa30b1ee5b2f9cdb3eb74c81e9"
+}

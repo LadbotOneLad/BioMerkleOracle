@@ -1,0 +1,38 @@
+{
+    "entity":  "ROBDOE PTY TLD / AIAGENCY101.XYO",
+    "timestamp_utc":  "2026-12-11T13:41:48Z",
+    "local_time_sydney":  "2026-12-12T00:41:48.117+11:00",
+    "independent_lineage":  {
+                                "branch":  "sovereign-lfs-0.05",
+                                "head_commit":  "601b4c5cec2253b4bc23086f1eb3aa964148b640",
+                                "commit_count":  66,
+                                "tag_count":  108,
+                                "latest_tag":  "robdoe-pty-tld-17sat-20261211-133059",
+                                "path_seal":  "0xbd608ce96690e5ab02cabf290770cbe89db349e6eaeae5dde02e6f9b05808a24"
+                            },
+    "trinity_stages":  [
+                           {
+                               "stage":  1,
+                               "module":  "utils\\silicon_detect.py",
+                               "status":  "EXECUTED_OK",
+                               "sha256":  "0x43f1a3ea7894ead7caf01c45331cec2ebd9bbb743a91476d22c9647b8124e23c"
+                           },
+                           {
+                               "stage":  2,
+                               "module":  "test\\evidentiary_witness.py",
+                               "status":  "EXECUTED_OK",
+                               "sha256":  "0x8eb9e633faa5c13543155d8fce323109724c1eb0096edfb47fe660a1937d62cd"
+                           },
+                           {
+                               "stage":  3,
+                               "module":  "logic\\cognitive_servo_orchestrator.py",
+                               "status":  "EXECUTED_OK",
+                               "sha256":  "0x4b6ec3bb4688239e16880b495caa57c92abb72356a30c5640f27c8f16c150e14"
+                           }
+                       ],
+    "satellite_nodes_count":  17,
+    "prior_genesis_root":  "0x4537ebd80f8a1275de8515201ad62ed394fd367398beff85fff505548cd80edb",
+    "sat17_trinity_merkle":  "0x6084748f44d4f440ab4aa26be00b87a6423bd5a7f429c24474e9bc2b450ed1f2",
+    "secp256k1_proof":  "0x0ebadc7dc27a3c9e52fe67cb20111364f466027c9111ad263a5be2abfd5378cea",
+    "trinity_genesis_seal":  "0xbbe1f74b24ac9439613a9b957d7b00ff5f33d85cfa8e9ff503fc307218fd628f"
+}

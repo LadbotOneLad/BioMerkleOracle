@@ -1,0 +1,82 @@
+{
+    "timestamp_utc":  "2026-12-11T11:00:34Z",
+    "local_time_sydney":  "2026-12-11 22:00:34 +11:00",
+    "repositories":  [
+                         {
+                             "repository":  "ToyotaResearchInstitute/common_robotics_utilities",
+                             "head_commit":  "24852c82b25a8ecd8cca3b8ac79ab09eb7887b0e",
+                             "file_count":  58,
+                             "merkle_root":  "0x26b8714c21c8260ce9180483042ee4d3526fce4eaec28f6a44c6daf2aa194ea7"
+                         },
+                         {
+                             "repository":  "nasa/spacewasm",
+                             "head_commit":  "78a6dcc000aae0bc93c45be25d4f02cce4bd1b55",
+                             "file_count":  274,
+                             "merkle_root":  "0x68599f6ed612005cbaef32ff861b702cf4c14c92eeeb91db24d1aac45789fbbb"
+                         }
+                     ],
+    "aerodynamic_bpr_spectrum":  [
+                                     {
+                                         "bypass_ratio":  0.5,
+                                         "jet_velocity_ms":  547.75,
+                                         "specific_thrust_ns_kg":  296.94,
+                                         "propulsive_efficiency":  62.82
+                                     },
+                                     {
+                                         "bypass_ratio":  2,
+                                         "jet_velocity_ms":  460.78,
+                                         "specific_thrust_ns_kg":  209.97,
+                                         "propulsive_efficiency":  70.49
+                                     },
+                                     {
+                                         "bypass_ratio":  5,
+                                         "jet_velocity_ms":  399.28,
+                                         "specific_thrust_ns_kg":  148.47,
+                                         "propulsive_efficiency":  77.16
+                                     },
+                                     {
+                                         "bypass_ratio":  8.5,
+                                         "jet_velocity_ms":  368.8,
+                                         "specific_thrust_ns_kg":  117.99,
+                                         "propulsive_efficiency":  80.96
+                                     },
+                                     {
+                                         "bypass_ratio":  12,
+                                         "jet_velocity_ms":  351.67,
+                                         "specific_thrust_ns_kg":  100.86,
+                                         "propulsive_efficiency":  83.26
+                                     }
+                                 ],
+    "celestial_carina_polaris":  [
+                                     {
+                                         "star_name":  "Canopus (Alpha Carinae)",
+                                         "declination_deg":  -52.6956,
+                                         "right_ascension_hr":  6.3992,
+                                         "upper_culmination":  71.12,
+                                         "lower_culmination":  3.49,
+                                         "sydney_visibility":  "CIRCUMPOLAR (Always Above Horizon)",
+                                         "julia_orbit":  "ESCAPED_ITER_6"
+                                     },
+                                     {
+                                         "star_name":  "Eta Carinae (Carina Nebula)",
+                                         "declination_deg":  -59.6847,
+                                         "right_ascension_hr":  10.751,
+                                         "upper_culmination":  64.13,
+                                         "lower_culmination":  -3.5,
+                                         "sydney_visibility":  "SEASONAL TRANSIT",
+                                         "julia_orbit":  "BOUNDED_KORU"
+                                     },
+                                     {
+                                         "star_name":  "Polaris (Alpha Ursae Minoris)",
+                                         "declination_deg":  89.2641,
+                                         "right_ascension_hr":  2.5303,
+                                         "upper_culmination":  -33.08,
+                                         "lower_culmination":  -34.55,
+                                         "sydney_visibility":  "BELOW HORIZON (Never Rises in Sydney)",
+                                         "julia_orbit":  "ESCAPED_ITER_3"
+                                     }
+                                 ],
+    "combined_repo_merkle":  "0x34150401ef633288e2cbaf3e27cc7b76bb93fabb1db05ef3f1eeec9ef5813577",
+    "secp256k1_aero_field":  "0x0ab4508f796e0853bfd9cdee1e8a90467f235eb1d59cc3eecea10c8c7cd35f78d",
+    "aero_celestial_seal":  "0x060ab3a6875d5f48f7613d2a007b294fd06808588d2d8b090018d51adc8bb8a0"
+}

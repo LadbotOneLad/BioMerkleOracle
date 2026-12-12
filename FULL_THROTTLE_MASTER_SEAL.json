@@ -1,0 +1,8 @@
+{
+    "timestamp_utc":  "2026-12-11T15:55:53Z",
+    "chain31334_block":  30,
+    "live_contracts":  "8/8",
+    "seals_folded":  49,
+    "merkle_root":  "0x11ff48867ca6a91247c583d62e485eee3ca838a9856f6c6515fbe48d1f5f8dea",
+    "full_throttle_seal":  "0x27c3346da369121c324f497e8b91640593701c4da0f4c63056a81cdd7ee294d7"
+}

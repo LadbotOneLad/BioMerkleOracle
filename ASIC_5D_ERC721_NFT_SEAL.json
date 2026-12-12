@@ -1,0 +1,36 @@
+{
+    "name":  "ASIC 5D Motion-Sensor Sovereign Deed (aiagency101.pty)",
+    "description":  "Deterministic 1-of-1 ASIC 5D Motion-Sensor ASCII ERC-721 Deed anchored to Genesis Mint \u0026 Kernel Witness.",
+    "external_url":  "https://aiagency101.pty",
+    "image_ascii":  "+======================================================================+\n|  ASIC 5D MOTION-SENSOR ERC-721 :: AIAGENCY101.PTY :: TOKEN #1        |\n|  CLOCK: 40 MHz | BAUD: 115200 | SPECTRUM: 5D(25)+7D(49)+11D(121)     |\n+----------------------------------------------------------------------+\n| # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # |\n| # - + - = = % : - % - % : = + % + + % + = : % - % - : % = = - + - # |\n| # @ = - # : . - : - :     - - - + + - - -     : - : - . : # - = @ # |\n| # + % % # * @ * % % % % @   = = + + = =   @ % % % % * @ * # % % + # |\n| # % # # * * # % * * # # % = +   + +   + = % # # * * % # * * # # % # |\n| # % * : % @ @ # % * * * @ % - % + + % - % @ * * * % # @ @ % : * % # |\n| # : = + * # % # @ % @ @ % - :   + +   : - % @ @ % @ # % # * + = : # |\n| # + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + # |\n| # + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + # |\n| # = = + * * % * % @ @ # % = % : + + : % = % # @ @ % * % * * + = = # |\n| # - % - * * % @ * # % # @ : . - + + - . : @ # % # * @ % * * - % - # |\n| # : - : % * @ # # # * * #   - : + + : -   # * * # # # @ * % : - : # |\n| # : =   % @ * * % * @ @ *   . = + + = .   * @ @ * % * * @ %   = : # |\n| # = % . + = = +   % * : = - + - + + - + - = : * %   + = = + . % = # |\n| # = = % : - % - % : = + % @ = - + + - = @ % + = : % - % - : % = = # |\n| # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # |\n+----------------------------------------------------------------------+\n| CONTRACT : 0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1                |\n| OWNER    : 0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018                |\n| ASIC ROOT: 0x868dc0ccc21eeaee3f0a                                    |\n+======================================================================+",
+    "attributes":  [
+                       {
+                           "value":  "aiagency101.pty",
+                           "trait_type":  "Domain"
+                       },
+                       {
+                           "value":  1,
+                           "trait_type":  "Token ID"
+                       },
+                       {
+                           "value":  "40 MHz / 115200 Baud",
+                           "trait_type":  "Clock Domain"
+                       },
+                       {
+                           "value":  "5D(25)+7D(49)+11D(121)=195",
+                           "trait_type":  "Tensor Sum"
+                       },
+                       {
+                           "value":  "0x4d084a349cae753e7d709ac4a53f44be7e5cf92668f0d4fd96a0d98b0a6a73de",
+                           "trait_type":  "Genesis Root"
+                       },
+                       {
+                           "value":  "0xb1c0324b246fbf5a5393d9504b509bdc877a4a34cfa010c2c7491af704768d60",
+                           "trait_type":  "Kernel Witness"
+                       },
+                       {
+                           "value":  "0x868dc0ccc21eeaee3f0a4f8368d9d71eed054d54e878e4c28853b97083078d23",
+                           "trait_type":  "ASIC NFT Seal"
+                       }
+                   ]
+}

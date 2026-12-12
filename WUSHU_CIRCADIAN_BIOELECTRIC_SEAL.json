@@ -1,0 +1,44 @@
+{
+    "timestamp_utc":  "2026-12-11T09:18:13Z",
+    "sydney_circadian_state":  {
+                                   "local_sydney_time":  "2026-12-11 20:17:00 +11:00",
+                                   "seconds_elapsed":  73020,
+                                   "circadian_ratio":  0.845139,
+                                   "solar_arc_degrees":  304.25,
+                                   "meridian_organ":  "Pericardium / San Jiao (Xu-Hai)",
+                                   "polarity_phase":  "Evening Yin",
+                                   "recommended_form":  "Bioelectric Tai Chi \u0026 Silk-Reeling (Chansi Jin)"
+                               },
+    "anchor_sovereign_root":  "0x0fcc5f119393a3449a13536dabf78d1c2889d889810b0b4ef89198274b3c1f5c",
+    "breath_cadence_sec":  "6-2-8-2",
+    "breath_frequency_hz":  0.0556,
+    "cycles_completed":  4,
+    "cycles":  [
+                   {
+                       "cycle_index":  1,
+                       "form_movement":  "01 // Commencing Form \u0026 Baihui-Yongquan Axis Alignment",
+                       "bioelectric_index":  0.8538,
+                       "cycle_witness_hash":  "0xeeac811638a86faccfa934f577be3df623daea4edb314e74cc962d38435ddee9"
+                   },
+                   {
+                       "cycle_index":  2,
+                       "form_movement":  "02 // Parting Wild Horse\u0027s Mane (Left/Right Spiral Torso Torque)",
+                       "bioelectric_index":  0.9237,
+                       "cycle_witness_hash":  "0x7ac271975ac8e07bbc5b380847180fc4b7fd704aaa2cd2110b1b92606d26b325"
+                   },
+                   {
+                       "cycle_index":  3,
+                       "form_movement":  "03 // Wave Hands Like Clouds (Bioelectric Meridian Sweep)",
+                       "bioelectric_index":  0.9602,
+                       "cycle_witness_hash":  "0x4090be3dc765b93a5f2e3fe51cd328fd894e5ab4ba343a8d7ec0196a02271dad"
+                   },
+                   {
+                       "cycle_index":  4,
+                       "form_movement":  "04 // Grasp Sparrow\u0027s Tail \u0026 Closing Dan Tien Seal",
+                       "bioelectric_index":  0.9792,
+                       "cycle_witness_hash":  "0x3dc40f7b9fc49144a447debfd7e6966abfe6069ae86106bfa9f0dd71443ba2d7"
+                   }
+               ],
+    "secp256k1_somatic_field":  "0x5d717aaeb3b573cb8c29d0be6d352743efa3ac1725742c78fbbfcaeff170808c",
+    "wushu_bioelectric_seal":  "0x5e4bab90adc101d67b46e5c63797a4354a70e552b08a032acc3caaf7478e4548"
+}

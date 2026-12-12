@@ -1,0 +1,57 @@
+{
+    "timestamp_utc":  "2026-12-11T11:13:58Z",
+    "local_time_sydney":  "2026-12-11 22:13:58 +11:00",
+    "operator":  "xyoai",
+    "host_ipv4":  "169.254.174.233",
+    "arc_geometry":  {
+                         "total_arc_seconds":  1296000,
+                         "compression_divisor":  3600,
+                         "flat_grid_deg":  360,
+                         "wobble_cadence_sec":  0.052
+                     },
+    "southern_cross_crux":  {
+                                "crux_merkle_root":  "0x0feecac694f27114fbe9c6dc1eb526d5943f2cd01299a50c294524272dbaa615",
+                                "stars":  [
+                                              {
+                                                  "star":  "Acrux",
+                                                  "peak_alt":  60.72,
+                                                  "min_alt":  -6.91,
+                                                  "julia":  "BOUNDED_KORU"
+                                              },
+                                              {
+                                                  "star":  "Mimosa",
+                                                  "peak_alt":  64.13,
+                                                  "min_alt":  -3.5,
+                                                  "julia":  "BOUNDED_KORU"
+                                              },
+                                              {
+                                                  "star":  "Gacrux",
+                                                  "peak_alt":  66.7,
+                                                  "min_alt":  -0.93,
+                                                  "julia":  "BOUNDED_KORU"
+                                              },
+                                              {
+                                                  "star":  "Imai",
+                                                  "peak_alt":  65.07,
+                                                  "min_alt":  -2.56,
+                                                  "julia":  "BOUNDED_KORU"
+                                              },
+                                              {
+                                                  "star":  "Ginan",
+                                                  "peak_alt":  63.44,
+                                                  "min_alt":  -4.19,
+                                                  "julia":  "BOUNDED_KORU"
+                                              }
+                                          ]
+                            },
+    "shannon_entropy":  {
+                            "repos_scanned":  6,
+                            "total_files":  4452,
+                            "total_bytes":  93009921,
+                            "bits_per_byte":  5.4954,
+                            "metric_ratio":  0.6869,
+                            "total_megabits":  511.13
+                        },
+    "secp256k1_field":  "0x0b0fa59be37806dc71f9828d92c74417ae33887807cb7901f8dd68329317ee1dd",
+    "chest_rig_master_seal":  "0xc8e22092064e745773a943db266684c71a0e185dc1bb1a81d1547d3bda4b743c"
+}

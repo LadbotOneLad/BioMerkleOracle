@@ -1,0 +1,67 @@
+{
+    "timestamp_utc":  "2026-12-11T09:25:52Z",
+    "kdp_specifications":  {
+                               "title":  "Sovereign Math, Bioelectric Tai Chi \u0026 5D Koru Fractals: A Systems Field Manual",
+                               "author":  "Robdoe",
+                               "language":  "English",
+                               "trim_size_in":  "6 x 9",
+                               "interior_dpi":  300,
+                               "bleed":  "No Bleed (0.375 in inside gutter)",
+                               "territories":  "Worldwide Rights (AU / US / UK / EU)",
+                               "pricing_aud":  29.95,
+                               "pricing_usd":  19.99,
+                               "royalty_tier":  "70% Kindle / 60% Paperback",
+                               "bisac_categories":  [
+                                                        "COM051360 - COMPUTERS / Languages / Python \u0026 PowerShell",
+                                                        "MAT003000 - MATHEMATICS / Applied",
+                                                        "HEA028000 - HEALTH \u0026 FITNESS / Martial Arts \u0026 Tai Chi"
+                                                    ],
+                               "manuscript_file":  "C:\\RobclawD\\kdp_publishing\\sovereign-math-bioelectric-tai-chi-5d-koru-fractals-a-systems-field-manual-manuscript.md",
+                               "manuscript_sha256":  "0xe52d2ed469afc875994f563914ab251f293b3cca0010c2a557da8043a7baeb7e"
+                           },
+    "kaggle_quiz_verification":  {
+                                     "score_percent":  100,
+                                     "passed":  true,
+                                     "quiz_witness_hash":  "0xb3114d108fb9a3db2c5d772b0872031747094a5543eb30d76d06a6b3188dfbb7",
+                                     "responses":  [
+                                                       {
+                                                           "question_id":  "KAG-01",
+                                                           "topic":  "Time-Series Cross-Validation (NEM / Crypto)",
+                                                           "selected":  "B",
+                                                           "expected":  "B",
+                                                           "correct":  true
+                                                       },
+                                                       {
+                                                           "question_id":  "KAG-02",
+                                                           "topic":  "Gradient Boosting Feature Engineering",
+                                                           "selected":  "B",
+                                                           "expected":  "B",
+                                                           "correct":  true
+                                                       },
+                                                       {
+                                                           "question_id":  "KAG-03",
+                                                           "topic":  "Cryptographic Merkle Trees \u0026 secp256k1",
+                                                           "selected":  "C",
+                                                           "expected":  "C",
+                                                           "correct":  true
+                                                       },
+                                                       {
+                                                           "question_id":  "KAG-04",
+                                                           "topic":  "Metric Optimization (LogLoss vs. AUC-ROC)",
+                                                           "selected":  "A",
+                                                           "expected":  "A",
+                                                           "correct":  true
+                                                       },
+                                                       {
+                                                           "question_id":  "KAG-05",
+                                                           "topic":  "Amazon KDP Print \u0026 Kindle Production",
+                                                           "selected":  "B",
+                                                           "expected":  "B",
+                                                           "correct":  true
+                                                       }
+                                                   ]
+                                 },
+    "anchor_root":  "0x4537ebd80f8a1275de8515201ad62ed394fd367398beff85fff505548cd80edb",
+    "secp256k1_kdp_field":  "0x09d5884d122e3ed3cc82b225549e63e4a7492ba330fba4aadeebb75f5843b52bb",
+    "kdp_kaggle_master_seal":  "0x82bbe1303a17b5341d1839e8d23856585cca3d750c4b99fe8f54aaa02bafffe3"
+}

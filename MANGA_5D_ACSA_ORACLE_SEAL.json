@@ -1,0 +1,32 @@
+{
+    "name":  "Manga 5D Motion-Sensor Camera Spectrum ASIC ERC-721 Oracle",
+    "description":  "Pure Manga ASCII 5D Motion-Sensor Camera Spectrum NFT Deed mirrored to BioMerkleOracle.",
+    "external_url":  "https://com.pty",
+    "image_ascii":  "+========================================================================+\n| [MANGA-5D // ACSA ORACLE]  AIAGENCY101.COM.PTY :: 1-OF-1 ERC-721 DEED  |\n| SPECTRUM: 5D(X,Y,Z,T,THETA) | CAM-OPTIC: 405nm-650nm | BUS: 40MHz      |\n+------------------------------------+-----------------------------------+\n|  \\  \\   |   |   /  /   .-------.   | [OPTIC SENSOR HUD :: 5D LOCK]     |\n|   \\  \\  |   |  /  /   /  _   _  \\  |  X-AXIS : [##########--------]    |\n|    \\  \\ |   | /  /   |  (O) (O)  | |  Y-AXIS : [#############-----]    |\n|  ---====[ * ]====--- |     ^     | |  Z-DEPTH: [###############---]    |\n|    /  / |   | \\  \\   |   \\===/   | |  T-CLOCK: 1/7200s (12.0s TAU)     |\n|   /  /  |   |  \\  \\   \\_________/  |  THETA  : 304.25 deg [LOCKED]     |\n|  /  /   |   |   \\  \\  /[SATOR-5D]\\ |  ACSA   : ASIC-CRYPTO-SPECTRUM    |\n+------------------------------------+-----------------------------------+\n| [5D-X] 650nm RED-SCAN | \u003e+.=--*\u003e:-.:-#\u003e=-@*=||#.::--\u003e**:=#*\u003e*+*--% |\n| [5D-Y] 589nm AMB-LOCK | #\u003e**.#*-\u003e#+.=+@\u003e=:+.||\u003e*#:-.:\u003e#%=-@*\u003e=:#.: |\n| [5D-Z] 532nm GRN-SATOR | *:\u003e#*#*+*\u003e-%+=*:\u003e#.*||#\u003e-.#+.=\u003e@+=:+.\u003e--*# |\n| [5D-T] 488nm CYN-KURAM | #%=\u003e@*==:#\u003e::---*\u003e:=||#*\u003e*--%+=\u003e:=#.**\u003e#*- |\n| [5D-O] 405nm VIO-ORACL | +@+=\u003e+.=--*\u003e:-.:-#\u003e=||*==\u003e#.::--\u003e**:=#*\u003e*+ |\n+------------------------------------------------------------------------+\n| CONTRACT : 0xf15b2f59865009B197C5df65de804A75c5D59228                  |\n| OWNER    : 0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018                  |\n| ACSA ROOT: 0xac6de90aa3ca262b0bee                                      |\n+========================================================================+",
+    "attributes":  [
+                       {
+                           "value":  "Pure Manga Speed-Line \u0026 Optic HUD",
+                           "trait_type":  "Style"
+                       },
+                       {
+                           "value":  "5D (X, Y, Z, T_tau, Theta)",
+                           "trait_type":  "Dimensions"
+                       },
+                       {
+                           "value":  "ASIC-Crypto-Spectrum-Array (ACSA)",
+                           "trait_type":  "Architecture"
+                       },
+                       {
+                           "value":  "0xf15b2f59865009B197C5df65de804A75c5D59228",
+                           "trait_type":  "Contract Anchor"
+                       },
+                       {
+                           "value":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                           "trait_type":  "Owner"
+                       },
+                       {
+                           "value":  "0xac6de90aa3ca262b0bee26eea05bf105c126b0e6ff7de3042ce842e8234733d1",
+                           "trait_type":  "Oracle Seal"
+                       }
+                   ]
+}
