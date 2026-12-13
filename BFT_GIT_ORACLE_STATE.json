@@ -1,8 +1,6 @@
 ﻿{
     "entity":  "ROBDOE PTY TLD",
-    "timestamp_utc":  "2026-12-13T13:05:13.8716689Z",
-    "grand_bridge_root":  "cc7325cd7931f9b072d7ed8a47b68e047529e22b7ee81175f21c38c74526fd24",
-    "sub_lattice_root":  "f4f5ef4b05648d0a75dea9f1adf29b1bfeeb3388ee6d501c68de11667c8bf18a",
-    "bridge_seal_sha":  "e778ea95e89fc38e863dd3a6d3ef0beabef9d7e999f687e35e68f5e27e5f0332",
-    "status":  "BFT_QUORUM_SEALED"
+    "timestamp_utc":  "2026-12-13T13:07:29.6284314Z",
+    "grand_lattice_root":  "71034eb12c9ba45f27a1574102568e1c2c3cfde06f9d5acb1596f7c99e6ccd3a",
+    "bft_seal_hash":  "4684c69c60acb1487096838d284334f18b528d6c6c1b044c38cda5679b462987"
 }
