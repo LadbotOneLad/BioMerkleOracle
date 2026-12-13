@@ -2,10 +2,9 @@
     "project":  "aiagency101.xyo // SOVEREIGN HEX-7 \u0026 MERKLE CORE STACK",
     "copyright_holder":  "Robert Doe (aiagency101.xyo | robdoe.com | aiagency101.pw | robertdoe.pw | NSW, Australia)",
     "jurisdiction":  "New South Wales, Australia (Copyright Act 1968 Cth)",
-    "sealed_timestamp_utc":  "2026-12-13T13:16:02.9692069Z",
-    "license_sha256":  "716418a81b2d21443b7d319176f94fcfd5db7759160658bea88fb08ec0c92fcc",
-    "total_scripts_sealed":  125,
-    "newly_stamped_count":  0,
+    "sealed_timestamp_utc":  "2026-12-13T13:20:14.8329459Z",
+    "license_sha256":  "f58956831b070af130bdac5407324ea703e02970482497abf32ea5c01dda512d",
+    "total_scripts_sealed":  119,
     "protected_files":  [
                             {
                                 "path":  "C:\\RobDoe-Merkle-Core\\fractal_matrix.ps1",
@@ -131,11 +130,6 @@
                                 "path":  "C:\\RobclawD\\EnerGi\\ledger_data\\create-52-deck.ps1",
                                 "size_bytes":  1638,
                                 "sha256":  "c0cb32b51a072768962cd6702fc05726286e78c274048fd1611a1ae96e960c5a"
-                            },
-                            {
-                                "path":  "C:\\RobclawD\\EnerGi\\ledger_data\\node_modules\\.bin\\mime.ps1",
-                                "size_bytes":  1347,
-                                "sha256":  "845a1a0490f52903d50a5779422122a7799fb2929791306fc8a2874aaea67c55"
                             },
                             {
                                 "path":  "C:\\RobclawD\\EnerGi\\ledger_data\\server.ps1",
@@ -453,31 +447,6 @@
                                 "sha256":  "c8b8c42e992967de60eeb2ce675ba4b55420506a14d567ae97b5ea28bd02fce8"
                             },
                             {
-                                "path":  "C:\\RobclawD\\robdoenet_chain\\node_modules\\.bin\\esbuild.ps1",
-                                "size_bytes":  1351,
-                                "sha256":  "aab5572fdcce9a923d2e747b08ab0658780afc45b8954866dc8251fa9c54f01e"
-                            },
-                            {
-                                "path":  "C:\\RobclawD\\robdoenet_chain\\node_modules\\.bin\\hardhat.ps1",
-                                "size_bytes":  1367,
-                                "sha256":  "09eaa39447f49d6f2a8e34bbe797ce2ad05ec655d2dc6c91299aa6ac43d758d8"
-                            },
-                            {
-                                "path":  "C:\\RobclawD\\robdoenet_chain\\node_modules\\.bin\\hhu.ps1",
-                                "size_bytes":  1367,
-                                "sha256":  "6a27f478733577f32d6be794f2b736fef542aeac7d3829538469acc98a30bb34"
-                            },
-                            {
-                                "path":  "C:\\RobclawD\\robdoenet_chain\\node_modules\\.bin\\semver.ps1",
-                                "size_bytes":  1355,
-                                "sha256":  "96765e7e113574a9ffd88388990e942ed354b47bffac9be9f4c0f087f37577b9"
-                            },
-                            {
-                                "path":  "C:\\RobclawD\\robdoenet_chain\\node_modules\\.bin\\tsx.ps1",
-                                "size_bytes":  1339,
-                                "sha256":  "24cc084bdf5092e00cdb757778e5088db017915df76bbda41f3d869c507eeb17"
-                            },
-                            {
                                 "path":  "C:\\RobclawD\\robdoenet_chain\\robdoe_all_in_one.ps1",
                                 "size_bytes":  11492,
                                 "sha256":  "eb02a58a5edc6f7517d3c8fa8d076c350fb93d9c6ed3ea100232eeb2e9cc6765"
@@ -633,5 +602,5 @@
                                 "sha256":  "f129458ee314717cde4b5f060721529b5a4d04d1546b2de7691fb60d85993dfb"
                             }
                         ],
-    "authorship_root":  "0a5273f01b5066f623be57e4a7aa72c6c8f946340654da0af43a851f290fcf12"
+    "authorship_root":  "525122adf1919df0dee2a0df0f752dff4d2f36ac3c8b7113c3660a21d798c3a6"
 }
