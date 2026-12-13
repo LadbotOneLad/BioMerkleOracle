@@ -1,8 +1,16 @@
-﻿{
-    "entity":  "ROBDOE PTY TLD",
-    "timestamp_utc":  "2026-12-13T09:26:12.8825257Z",
-    "grand_bridge_root":  "0e9dd65d2df17cb4d97917b7b7018843ad8b659e6aaf50ebeb5ac8a19f9e1374",
-    "sub_lattice_root":  "f4f5ef4b05648d0a75dea9f1adf29b1bfeeb3388ee6d501c68de11667c8bf18a",
-    "bridge_seal_sha":  "3e7e3843e3d6449a914f1152604ac041367deb3ce40bd25f9046ed068d7c0a6b",
-    "status":  "BFT_QUORUM_SEALED"
+{
+    "machine":  "BioMerkleOracle-BFT-Git-Node",
+    "mode":  "SELF_SUFFICIENT_LOCAL",
+    "timestamp_utc":  "2026-12-13T09:30:01Z",
+    "head_commit":  "13d9cf56c8bce82bcf41bee2898c32cf10ebd945",
+    "head_tree":  "dee3f18a4296c8506f32ad03a42b10812a2125c6",
+    "commit_depth":  533,
+    "tracked_files":  653,
+    "repo_merkle_root":  "0x403f72dfb85919d6f80d5699dd1072e90998c0da4c855bf0e94dee86b7c84ab8",
+    "bft_consensus":  {
+                          "total_validators":  520,
+                          "quorum_threshold":  370,
+                          "active_votes":  417,
+                          "status":  "FINALIZED"
+                      }
 }
