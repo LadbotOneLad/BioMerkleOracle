@@ -1,0 +1,9 @@
+﻿{
+    "repository":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "timestamp_utc":  "2026-12-14T02:28:29Z",
+    "git_fsck_passed":  true,
+    "head_commit":  "7d8390fcf7ede96e8a9192e471267ac27e56bb2e",
+    "dag_blob_leaves":  667,
+    "dag_merkle_root":  "5c2c28b4eadeabf9d38becbcc0cb4b7f8ab93540ab27d55e09cea7721677c72f",
+    "git_tag_applied":  "roothash-5c2c28b4eade"
+}

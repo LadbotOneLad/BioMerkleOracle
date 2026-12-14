@@ -1,0 +1,16 @@
+﻿{
+    "nft_standard":  "ERC721-5D-MANGA-ASCII-METADATA",
+    "owner_identity":  "aiagency101.xyo | robdoe.com | aiagency101.pw | robertdoe.pw",
+    "timestamp_utc":  "2026-12-14T03:47:41.6484683Z",
+    "peak_velocity_px":  0,
+    "ascii_art_lines":  [
+                            "    \\  |  / . * [5D-MANGA-LOCK] * . \\  |  / ",
+                            "   --  \\ / . ((  /\\_/\\  )) . \\ /  --        ",
+                            "  ===  ~ ((( (( ( ÒДÓ ) )) ))) ~  ===       ",
+                            " ====  ~ ====///|:::|\\\\\\==== ~  ====        ",
+                            "  ===  (  ((((  / \\  ))))  )  ===           ",
+                            "    /  |  \\  _/         \\_  /  |  \\         "
+                        ],
+    "art_sha256":  "f5b18c20e8e44663f9e7d158b7d7dc940a3e3dd79b0298260601109df144f223",
+    "nft_merkle_root":  "dd9d2b6e20ae25875cfb3b4dc2d13a1dbd693bc9220457e645e121a9480b9e5c"
+}

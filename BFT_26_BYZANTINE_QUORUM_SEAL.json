@@ -1,0 +1,169 @@
+﻿{
+    "protocol":  "PBFT-26-ENGINE-DETERMINISTIC-CORE",
+    "timestamp_utc":  "2026-12-14T03:14:57Z",
+    "validator_count_N":  26,
+    "max_fault_tolerance_f":  8,
+    "quorum_threshold":  18,
+    "valid_commits":  26,
+    "consensus_finalized":  true,
+    "proposal_digest":  "9409a655234008a9a5925b9f378e8a631199f8394b612a5aaa16c438f98a672a",
+    "quorum_merkle_root":  "9e429aae079cffcdfbf438546d50eb1a1e9a4f57567310c1281cd3964828498b",
+    "engines":  [
+                    {
+                        "engine_id":  "BFT-ENG-01",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "4182e02d455fda92efefc0ccfb29f783254025493c73d1a0345bfb3434655972",
+                        "commit_sig":  "44c36db84faee675edbe2a8b4aa78cd0003cc0fd73d8e5a6bf0ecf0de13fbf13"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-02",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "1ccb655ebce643208060b9f1b20a34b027ba9373f05b990eb65c06278911aa39",
+                        "commit_sig":  "dd3f378654255ae9b06c47c746f66932b0afa910d06a3e48af5b8759e666f6f0"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-03",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "920bbf69a4f0d9d4134c9c52089d89f76cf629a684bc8d64e1beca0da86b2b58",
+                        "commit_sig":  "74a0b31f80458b49d7a37a36972479dec83fb01bcecc163134ebe1f59df4ec69"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-04",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "f7fb0938ad8aa9f988041579f9180624a8fcd87e0419b83be28a61c5b35ba876",
+                        "commit_sig":  "d95f779dee2e728ee6bcd9835e97501ca46eec06bebc654ce677b61d8c50234d"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-05",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "a1258f08df3d9fb513b793a9867a96bbb1d664de45ab253497591e4919362b1e",
+                        "commit_sig":  "f6f263da2f601128c4f4edef86fdcdd52488d35ee079a57541276c6b54e797fb"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-06",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "edcd072d7402946cdb1b4de19c7bbecdeb3c3e730ea5128318301bafa2c8de1c",
+                        "commit_sig":  "313ee6ccc5592364e35bbc6eb97f62f9e07c37868d2536e2925b4d139cff6bae"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-07",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "0cc45d8a813ab44f24a3b113aed10de44f9db6b1a6b36202b8245fb542becf4b",
+                        "commit_sig":  "cd94e3762c9f5efc4a8397159a11606f47ecb5c8e02acd38e8b5af0327ce23a3"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-08",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "12c77f8b7f71cd86cfa649e48708a66ecb7ef1a83fd74a6a8b2c7d995a2f0f9c",
+                        "commit_sig":  "5e0a21e56154c2ae2146e9a718facce5a74d8d33f698f53926e58233da1bac2f"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-09",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "989d972a46e9f538b6445bcdd68ba30efa120767738d79292e85a35837e7d0cb",
+                        "commit_sig":  "4192da833011303ddabdec6545ecbe6df82ab79c9752d1596456d4fec557eee1"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-10",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "f7491547439697a377079a9e154d21733e49e8846452c84777ba0bd37931034d",
+                        "commit_sig":  "11b4a439aaa6317bf96d35450f8163ceaf6f8ae3f6e4de6d93832ae45929e259"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-11",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "6f449588a770cb33db678fc1d1e5d4b8cf98f126b5a521912e5dc81c0262d0de",
+                        "commit_sig":  "c5aad93ec68fdb2f175d9f9ca593b0d3a22a4ea571335dc5b3a5f16a4ece01bd"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-12",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "05f983fa28f75eca35652167aed4ebe3d4ed205a764715c72c7633735f0e87f4",
+                        "commit_sig":  "dc935648320ba264f52560dfaaa9a0f116d082d7f14c835e4bd96b7f35ab18a1"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-13",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "602edc10a575e74766d0f6430dd641d01cbb7b5a15cba36e70da298036b23e74",
+                        "commit_sig":  "45c4b7ee00ef50131df3cf25b0644c24760974f85ab409198dffdad6f514465d"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-14",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "9e2d6278365a8195fc6879c149cd6e11c36735b9faf2a9737c10c08c8b2ed7a8",
+                        "commit_sig":  "0a2e0c52326fbf6dc2a2cdc44ab793096ee642bb6569174a0745555f4af60c7b"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-15",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "e7081f49fb6c9a436052b78fb286a076a1b42d4522a900b34d2059aecb04a6c0",
+                        "commit_sig":  "c071f63c35a67bc3f173a13e7bfd39436d99d5cbaf35ed108561c28f1fcfadb3"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-16",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "1529b028c383e10507579f27da35d1ca41386541abcb8705d19451fc24d5ff0a",
+                        "commit_sig":  "c4e2b6f2d0583a5f61a2dc31ea40a1229f8fa73d75bda6d0fc3f141077fed151"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-17",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "8f62207fccb0afd05cfbf7baaaf68c3a7843bd14b6823ddfb831449f16ac0de7",
+                        "commit_sig":  "5c3cf83cba3dac8df5f5656ec88b7a76c855b6e29629e4ec6ac257510053b17d"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-18",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "d8146f70fca29ce6a44d6d3ab70932a9eda38f90f17ca308525520208820f99a",
+                        "commit_sig":  "c9c5e72c215d2b1cbf6342a43263e91623e50e7a4b967b582b7ce7d24f94f450"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-19",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "538b4bb8b83e012cd905c012265ddd97ce1ec2173f2fad45940f023b8764bb86",
+                        "commit_sig":  "2b431095a98ca4a06400bf19ec8c1c034363a6fc29b77e4b029f290e85034ab7"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-20",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "00a0df34fc9b496ef69a82ae87783859980e0e4b9711d02c2bb6975f2089f5d5",
+                        "commit_sig":  "49076c05879065b250f15c8671426e8c0a1ac1f057b917a2160d4ed99cc79f2e"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-21",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "71cf2b90de8726811ca722dd46df006e923ab93dbdb8b86e369cc0e682f69605",
+                        "commit_sig":  "ec2344aeac1e2b1e0746fe4b35f59f609ae8ac2d37af382aacfd5ff79ce78ac3"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-22",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "197de592b620d7535c201c3b520067e84dc4283366cbe93ff72fb660cfecb318",
+                        "commit_sig":  "71aa8e0a279af4e69ff43de8758775811e729c483a471c7bebff515e000ce79d"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-23",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "c57f3fc9da104c343839954c7022a18f9e7a72a5a8d6af8733efb15b5531af02",
+                        "commit_sig":  "0979efd219005898c3c637ea3ffd32a965aa40e15e344a16f80e8b7d8a2ec3e8"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-24",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "6cad1bdeb9e91517b8eecc77076f1da95140243b1dc953ac897bdb9d41ac9c13",
+                        "commit_sig":  "1e36ec849f394b5ec5d1be973dfc1112ffd21d8708641f255c360f4f9e8fd924"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-25",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "dbc47b8933c65f1d593639087d892cc396b74265208d16cabb5c3d6bde2dc49b",
+                        "commit_sig":  "fb88f2f124a83f4b3150ed015c0b5f664924a4df202a97dda473cbf19588ce39"
+                    },
+                    {
+                        "engine_id":  "BFT-ENG-26",
+                        "status":  "COMMITTED",
+                        "prepare_sig":  "da3f74c5222f9c0612b150478f3057e843e8d6afe03edffb69c5abc624d48f0a",
+                        "commit_sig":  "7e4d393eaf35991df2c96f049e16e254a5599bf39a2ee19dbffd3fbdd9740de2"
+                    }
+                ]
+}

@@ -1,0 +1,219 @@
+﻿{
+    "protocol":  "REALWORLD-26-CHAIN-EVM-BTC-BFT-ORACLE",
+    "timestamp_utc":  "2026-12-14T03:16:29Z",
+    "live_chains_committed":  21,
+    "quorum_threshold":  18,
+    "quorum_reached":  true,
+    "local_proposal_anchor":  "9409a655234008a9a5925b9f378e8a631199f8394b612a5aaa16c438f98a672a",
+    "bft_multichain_root":  "2c0c9b575cbf9a777643531d192aa989f917aab0b996a96affb65d6911ad7803",
+    "chain_witnesses":  [
+                            {
+                                "engine_id":  "BFT-ENG-01",
+                                "network":  "Ethereum-Mainnet",
+                                "status":  "UNREACHABLE",
+                                "block_height":  "TIMEOUT",
+                                "block_hash":  "NONE",
+                                "commit_leaf":  "295a16c31cbceee3a9a2d49fad7261b40169f5d3bb29eeb84b3a7e1fb4be276b"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-02",
+                                "network":  "Polygon-PoS",
+                                "status":  "UNREACHABLE",
+                                "block_height":  "TIMEOUT",
+                                "block_hash":  "NONE",
+                                "commit_leaf":  "c32ad6f7a610b8d0d056349f1e211cbae42f31e298a6179799a493ce328d1115"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-03",
+                                "network":  "Arbitrum-One",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  533120556,
+                                "block_hash":  "0xcfce3b3c5cac2fef67676947892c68f66d2d304b91658ea187c81b14e97525ae",
+                                "commit_leaf":  "301679c31a41d403a107d44a308b0a2b4e4c8f7a28a6746d4861c33561615e05"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-04",
+                                "network":  "Optimism-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  160809708,
+                                "block_hash":  "0xf99cc25e0eb34b70e33a95abae4dfd306fc10e67f3d8694b4038fec0601e5fe5",
+                                "commit_leaf":  "d85add31b2e4287851251aca1dabe4161a4c3713ec3e46c54d5cfb04292e16ce"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-05",
+                                "network":  "Base-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  70139096,
+                                "block_hash":  "0x7246feeed67246523545e96e7496c482dde576a5ae5f625b7a51cef0c4c03a76",
+                                "commit_leaf":  "fc94a79365039d30bb7e1d6b78dd8d82f00d1f5052ae55ed8d2772f953e2369f"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-06",
+                                "network":  "BNB-Smart-Chain",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  139224305,
+                                "block_hash":  "0xdff66794702dcebce70fd503c99197ff6964fb5f80487ce7b3b287805c2e8621",
+                                "commit_leaf":  "19657c63ea78400a0e1a31442d931fba4eaed709a37c4ef1f54787e86821547c"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-07",
+                                "network":  "Avalanche-C-Chain",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  103054103,
+                                "block_hash":  "0x86f5ad525d850d9f798d861a4c71fd9e823b6b7a152f61089df0eaed3b28964c",
+                                "commit_leaf":  "d5265b3236c0adb912cc0026e0b64411dfb4925dd359ac471ac0076d5a436865"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-08",
+                                "network":  "Gnosis-Chain",
+                                "status":  "UNREACHABLE",
+                                "block_height":  "TIMEOUT",
+                                "block_hash":  "NONE",
+                                "commit_leaf":  "a5dbde662513f212d177129096ca4f14d139b59c711dd0a5e9a3e197db665718"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-09",
+                                "network":  "Linea-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  32890163,
+                                "block_hash":  "0x0a6108260e37eb8a6e29519b4c46c4f93889ed96c5a3d34855ff1fe1e52ec69d",
+                                "commit_leaf":  "5684938e697d5d8c78a545b1b145aaf3381a12941a9622488fe4dc8ac3fa2411"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-10",
+                                "network":  "Scroll-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  36695964,
+                                "block_hash":  "0x74a1999fcf155f0e5524facc57d9fbeaf11774e4df1c833066bf290eff433a2e",
+                                "commit_leaf":  "dd06db9e4af9b5895622cf8ec43f6c5fa632e42811e5b77ad701a502cdbd714a"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-11",
+                                "network":  "zkSync-Era",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  73356995,
+                                "block_hash":  "0x6170a76b066827390549b3c9e49d89b6bf12e33cb8caf20030118e63decaef90",
+                                "commit_leaf":  "983a2a146d2e25c95d6bb8f7cfb5dfd21395c6f6804e9d645afbe20dd801a8f6"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-12",
+                                "network":  "Blast-Mainnet",
+                                "status":  "UNREACHABLE",
+                                "block_height":  "TIMEOUT",
+                                "block_hash":  "NONE",
+                                "commit_leaf":  "3832eb2e7ea482267cbea02462540e3712ec3ae19b7e0cd2c9ac25e51563dd6c"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-13",
+                                "network":  "Celo-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  85317440,
+                                "block_hash":  "0x8e47cbf846d37ef6026847715642c112e71b08965ccff7bc4adce386d37b44d8",
+                                "commit_leaf":  "37b97b8c1e3d84c041e8af0b85b67d1b891a10daf1d1ab787ed29d0b2817f83b"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-14",
+                                "network":  "Fantom-Opera",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  124418782,
+                                "block_hash":  "0x0005748a000007692b51cb7cb3d2a03ae1ce9a2aa0989c51cfedf44588103099",
+                                "commit_leaf":  "6675c4d4ee6ab0d9e6f4f56c1d8fc310bff850637dd250e74c3d5ecf14e16069"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-15",
+                                "network":  "Moonbeam",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  16796699,
+                                "block_hash":  "0xb0f26105835bc47af66c29df7a60acd7abda9fb709cd051bc5e65ccec415fb6d",
+                                "commit_leaf":  "2f332f43aa08f2fdb631a3775e41fcd77572252295aa53b4bcdfc65316790fe1"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-16",
+                                "network":  "Moonriver",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  17381654,
+                                "block_hash":  "0xef04725d4d6d61c761bb000f7f3632ed0e504d455bcd68daafcd930074df5997",
+                                "commit_leaf":  "44a43da09216f2a374a4f81ef5716433515706102cf28da69896ca25fec0f493"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-17",
+                                "network":  "Cronos-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  111798823,
+                                "block_hash":  "0xff540d7335f7cb018d0f6a21ed6103fd4aa60b54ff69677cd2daf4f83c602b3b",
+                                "commit_leaf":  "1c93fcf5ea3cfb9c3b6646d90d682d5e4d753ade1121ee3fe3c2d6dc0bce432d"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-18",
+                                "network":  "Metis-Andromeda",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  23517259,
+                                "block_hash":  "0xfd9b529b4839d997e8a933fe87c0a3c779957c807f2e139dfe85a23a52f77001",
+                                "commit_leaf":  "2d79a0fa28e52982679aa71f4eea982ad511e2666203614df2b7213a886450a6"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-19",
+                                "network":  "Mantle-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  104543948,
+                                "block_hash":  "0x71625236987bedbe308c1b382628022d589a5517ee2c42eb2a6663f8c65cb64f",
+                                "commit_leaf":  "b81d018e47c34d29f38dcc74f6305de8511f51e142a56d51276c8070703128e3"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-20",
+                                "network":  "Kava-EVM",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  23937008,
+                                "block_hash":  "0x8ecc13d0327d8340c562dd5604c29f67049191f28627fbbccc908822e1025a7c",
+                                "commit_leaf":  "90d89f75bb0c644b8eda029bfae4c8fbbe6d44b247828db75ebb0f025fd8ca5f"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-21",
+                                "network":  "Mode-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  48525314,
+                                "block_hash":  "0xaad8942ea783bb0030b52cc275665c0382e2e121d5a6aea6eb64345cc3b07e7c",
+                                "commit_leaf":  "c01d33ec1a4a51bfb074e3f117dcb5ff27c915feaf3efaac70cc21351fff1446"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-22",
+                                "network":  "Zora-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  55262186,
+                                "block_hash":  "0xc8e85f94b6a9003fb68cad475866c77efc5812f4c51c99b5ba006b4800aa01b4",
+                                "commit_leaf":  "d07e78a8c918da5a74427a7ca49f397fdb2d19c028b663b0fad6f77d44cbb17e"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-23",
+                                "network":  "Taiko-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  15286935,
+                                "block_hash":  "0xa682a8b0cc6e3a245e04268db6a8eb95eddc595de85b76f8f48fae5ba35268e9",
+                                "commit_leaf":  "2ac98eb5843391560f2cc090a33ae17d5171ced8e4888b0575af845fc3b38266"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-24",
+                                "network":  "Polygon-zkEVM",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  33391890,
+                                "block_hash":  "0x070c57f81880e78cc8a1bee37c927dd44487e6c42d0c6a475bddc76818224b97",
+                                "commit_leaf":  "803582c59b6fa6f802466ad93ebbfc77681bacdd4a2be091b90a8043daac904d"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-25",
+                                "network":  "Ethereum-PublicNode",
+                                "status":  "UNREACHABLE",
+                                "block_height":  "TIMEOUT",
+                                "block_hash":  "NONE",
+                                "commit_leaf":  "e1eac8d6555fca2e36fc6fa82f48dd80645ece617f9f518d717ca4376ce208c5"
+                            },
+                            {
+                                "engine_id":  "BFT-ENG-26",
+                                "network":  "Bitcoin-Mainnet",
+                                "status":  "COMMITTED_LIVE",
+                                "block_height":  980076,
+                                "block_hash":  "00000000000000000000f2baf151ddebd1afa0b6fc9585b13b1c48ed7509458f",
+                                "commit_leaf":  "1aa5c57aec5a807f901b5f34a0dfb16f54447de09bb728ba6963fabf94a575cb"
+                            }
+                        ]
+}

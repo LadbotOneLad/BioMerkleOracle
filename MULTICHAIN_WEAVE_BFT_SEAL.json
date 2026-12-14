@@ -1,0 +1,218 @@
+﻿{
+    "engine":  "MULTI-CHAIN-WEAVE-BFT-v1",
+    "timestamp_utc":  "2026-12-14T03:26:15.5959142Z",
+    "total_chains":  26,
+    "alive_chains":  20,
+    "bft_quorum_reached":  true,
+    "weave_merkle_root":  "a96ce3ddbe1491f288981743f9edcc09bc25b29ff98d916481ec4b592f5cb6fa",
+    "chains":  [
+                   {
+                       "Id":  1,
+                       "Chain":  "Ethereum-Mainnet",
+                       "RPC":  "https://https://llamarpc.com",
+                       "Block":  null,
+                       "Alive":  false,
+                       "LeafHash":  "58cad95ee608f301d368c04741eb19f5e2b108988c1335ef2acbb00687655568"
+                   },
+                   {
+                       "Id":  2,
+                       "Chain":  "Polygon-PoS",
+                       "RPC":  "https://polygon-rpc.com",
+                       "Block":  null,
+                       "Alive":  false,
+                       "LeafHash":  "0fcb0a8c0da7111c40563e609ed3df9f0601ba5558b8e351e2b4ee949518a1f8"
+                   },
+                   {
+                       "Id":  3,
+                       "Chain":  "Arbitrum-One",
+                       "RPC":  "https://arb1.arbitrum.io/rpc",
+                       "Block":  533122376,
+                       "Alive":  true,
+                       "LeafHash":  "6f3cff256cd1d1a982ea534cc600cf581d5d87d5a40f3ed49283114f51532263"
+                   },
+                   {
+                       "Id":  4,
+                       "Chain":  "Optimism-Mainnet",
+                       "RPC":  "https://mainnet.optimism.io",
+                       "Block":  160809986,
+                       "Alive":  true,
+                       "LeafHash":  "6854938b7dca07422696976866fc23e4e93206d69aa82c049a950c6af550f6d3"
+                   },
+                   {
+                       "Id":  5,
+                       "Chain":  "Base-Mainnet",
+                       "RPC":  "https://mainnet.base.org",
+                       "Block":  70141871,
+                       "Alive":  true,
+                       "LeafHash":  "f58d94cab321d81db679f5888f4feaf19b06e67b1ba5036b0a3e06efa7f7c585"
+                   },
+                   {
+                       "Id":  6,
+                       "Chain":  "BNB-Smart-Chain",
+                       "RPC":  "https://bsc-dataseed.binance.org",
+                       "Block":  139225538,
+                       "Alive":  true,
+                       "LeafHash":  "8ff051874e9d8a82a193c75652c03fbb57868107251d63e6230670c89abef245"
+                   },
+                   {
+                       "Id":  7,
+                       "Chain":  "Avalanche-C-Chain",
+                       "RPC":  "https://api.avax.network/ext/bc/C/rpc",
+                       "Block":  103054598,
+                       "Alive":  true,
+                       "LeafHash":  "ffcb2a811d0ef2cf42684e1ee1f8ace207579a064d2040fe17c1729fea0a5975"
+                   },
+                   {
+                       "Id":  8,
+                       "Chain":  "Gnosis-Chain",
+                       "RPC":  "https://https://gnosischain.com",
+                       "Block":  null,
+                       "Alive":  false,
+                       "LeafHash":  "7c076836a888a39c7e5e0efb329ad2dd2cef97dd0ac08ae41ec2b5240eb64d25"
+                   },
+                   {
+                       "Id":  9,
+                       "Chain":  "Linea-Mainnet",
+                       "RPC":  "https://rpc.linea.build",
+                       "Block":  32890208,
+                       "Alive":  true,
+                       "LeafHash":  "6475374e4ba648ca3bd6202ad3d954746685c995a157cfb56a20b8ea19ac8cb0"
+                   },
+                   {
+                       "Id":  10,
+                       "Chain":  "Scroll-Mainnet",
+                       "RPC":  "https://rpc.scroll.io",
+                       "Block":  36696242,
+                       "Alive":  true,
+                       "LeafHash":  "09e6e8ff21f4e04371caceb357b8a8c652a00bbe3494f4916b4b56fdbdfc99ff"
+                   },
+                   {
+                       "Id":  11,
+                       "Chain":  "zkSync-Era",
+                       "RPC":  "https://mainnet.era.zksync.io",
+                       "Block":  73357077,
+                       "Alive":  true,
+                       "LeafHash":  "ac91fe49a7d808c12beda957fc89c15d8de5dbc1f3969397101ac137b1d8b0df"
+                   },
+                   {
+                       "Id":  12,
+                       "Chain":  "Blast-Mainnet",
+                       "RPC":  "https://rpc.blast.io",
+                       "Block":  null,
+                       "Alive":  false,
+                       "LeafHash":  "39aede113bdf6adb3a8b00658ff513c8eb7d70cdf34a10bb33fcdc1d4d25bfd0"
+                   },
+                   {
+                       "Id":  13,
+                       "Chain":  "Celo-Mainnet",
+                       "RPC":  "https://forno.celo.org",
+                       "Block":  85317994,
+                       "Alive":  true,
+                       "LeafHash":  "273cd38181f58ec15740f485740008486c363bcf2c7a5b16aa59364519d25683"
+                   },
+                   {
+                       "Id":  14,
+                       "Chain":  "Fantom-Opera",
+                       "RPC":  "https://rpcapi.fantom.network",
+                       "Block":  124418792,
+                       "Alive":  true,
+                       "LeafHash":  "0c71b9c150f606884bcaa3b49630a7d0945ed693b81870c7f1a73255b47f4670"
+                   },
+                   {
+                       "Id":  15,
+                       "Chain":  "Moonbeam",
+                       "RPC":  "https://rpc.api.moonbeam.network",
+                       "Block":  16796699,
+                       "Alive":  true,
+                       "LeafHash":  "86e041e8be4b7b02f55ad0fd54d03643470b3edd482d6925a3cf280eb480d23e"
+                   },
+                   {
+                       "Id":  16,
+                       "Chain":  "Moonriver",
+                       "RPC":  "https://rpc.api.moonriver.moonbeam.network",
+                       "Block":  17381654,
+                       "Alive":  true,
+                       "LeafHash":  "01198613f5b7caa9603f6dce883035c287e53c25bb12fc7317d67f8fce257ee5"
+                   },
+                   {
+                       "Id":  17,
+                       "Chain":  "Cronos-Mainnet",
+                       "RPC":  "https://evm.cronos.org",
+                       "Block":  111800120,
+                       "Alive":  true,
+                       "LeafHash":  "322af3d0b3e02d7fd36c305bf26a0706dcff53e18dcbcda15d9a45391b38b3b1"
+                   },
+                   {
+                       "Id":  18,
+                       "Chain":  "Metis-Andromeda",
+                       "RPC":  "https://andromeda.metis.io/?owner=1088",
+                       "Block":  23517277,
+                       "Alive":  true,
+                       "LeafHash":  "898b393372c7f7ac85964b955d7d61851d55d79c0757e0b5eb914a6b48538489"
+                   },
+                   {
+                       "Id":  19,
+                       "Chain":  "Mantle-Mainnet",
+                       "RPC":  "https://rpc.mantle.xyz",
+                       "Block":  104544226,
+                       "Alive":  true,
+                       "LeafHash":  "579ebc3a90d9f2b43e5fe88d4487599a71d5738317184e435a93cc5ed618069d"
+                   },
+                   {
+                       "Id":  20,
+                       "Chain":  "Kava-EVM",
+                       "RPC":  "https://evm.kava.io",
+                       "Block":  23937105,
+                       "Alive":  true,
+                       "LeafHash":  "6b7392073eb5e503e5dcb5bb3a0cd9181ad44aa6c763496d66728852bb54dbfe"
+                   },
+                   {
+                       "Id":  21,
+                       "Chain":  "Mode-Mainnet",
+                       "RPC":  "https://mainnet.mode.network",
+                       "Block":  48525593,
+                       "Alive":  true,
+                       "LeafHash":  "7cc657c62b6e2a5215509e0d806a2c4af5758a12c9da75c39bf4e27ef74b46a4"
+                   },
+                   {
+                       "Id":  22,
+                       "Chain":  "Zora-Mainnet",
+                       "RPC":  "https://rpc.zora.energy",
+                       "Block":  55262465,
+                       "Alive":  true,
+                       "LeafHash":  "7bd626310b1bdb975fc574e758bb52b58c86023abb9eace24e89d24ac964ea10"
+                   },
+                   {
+                       "Id":  23,
+                       "Chain":  "Taiko-Mainnet",
+                       "RPC":  "https://rpc.mainnet.taiko.xyz",
+                       "Block":  15287214,
+                       "Alive":  true,
+                       "LeafHash":  "78eb9a6407ed2ccc568f3d8b50464ee35216ecf15ee551001262a3ef9a9b5c3f"
+                   },
+                   {
+                       "Id":  24,
+                       "Chain":  "Polygon-zkEVM",
+                       "RPC":  "https://zkevm-rpc.com",
+                       "Block":  33391890,
+                       "Alive":  true,
+                       "LeafHash":  "22134774b9dbe1c851d0e65cc91938f24d656750e535ea77a48d13548fac2267"
+                   },
+                   {
+                       "Id":  25,
+                       "Chain":  "Ethereum-PublicNode",
+                       "RPC":  "https://https://publicnode.com",
+                       "Block":  null,
+                       "Alive":  false,
+                       "LeafHash":  "4216d41d53f02abbdc54e12cb56f71204d2957b1d817fda3db40f68a7136adea"
+                   },
+                   {
+                       "Id":  26,
+                       "Chain":  "Polygon-PublicNode",
+                       "RPC":  "https://https://publicnode.com",
+                       "Block":  null,
+                       "Alive":  false,
+                       "LeafHash":  "f3d05da6a9c1533cac627422d2b39a06e024ef53cc6dda903a3800fba7fcfb4c"
+                   }
+               ]
+}
