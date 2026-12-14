@@ -1,7 +1,7 @@
 {
   "liquidity_data": {
     "invariant_base": 932808725,
-    "timestamp": "2026-12-14T23:39:41.884850+00:00",
+    "timestamp": "2026-12-14T23:42:31.581741+00:00",
     "pools": {
       "BTC": {
         "volume": 79.08,
@@ -31,6 +31,6 @@
     },
     "system_status": "ABSOLUTE_EQUILIBRIUM"
   },
-  "hyper_seal": "e0da6e0d817567d1f798d87736be72824cc93606b5224a1835efff65419ab27c845d01460667050b0cc8739bdcb5138dfa3575baf7e9ecb7927f14a418706c13",
+  "hyper_seal": "ad86bc29c02b733b5480f66b8a1296677e14f5e5df350eb21b02406e5115310664893fcf96a7a7005ebf3b64a5f4497a412ed85c0c1c4c22d665c7c6daf47dea",
   "seal_algorithm": "SHA-512-CANONICAL"
 }
