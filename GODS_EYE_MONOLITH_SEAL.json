@@ -1,0 +1,17 @@
+﻿{
+    "timestamp":  "2026-12-14T02:08:55.2929156Z",
+    "bitcoin_entropy":  "a7a925dda7f1d0c8930366c1e5b4c1103526dda253f4ca1e3851cda4b0824171",
+    "satellite_merkle_root":  "52adf4638b2427da13d8ad7f2ed0fe932ebd29011263cfc8e04156c3407fac83",
+    "local_workspace_hash":  "85fc2a6dfd742713a4e1eea6d47563f5b85cecb1afd6434bd6fb7c93ed7c45fb",
+    "xyo_payload_hash":  "9ca8d5959996322e993369ab0db707f4e7e642d02b1b6fe42eb67208920e57e6",
+    "bound_witness":  "5ea579348c680a886cecbe6595d8785dad894622a3ba81f3f4ec1f7b7e8aa0db",
+    "cydian_oracle_entropy":  {
+                                  "cydian_cycle":  "882cfc907bb78ebf3b94293d938bdbb71827fd658bef63256674c004b346dc98",
+                                  "oscillation_level":  120,
+                                  "bioelectric_friction":  9,
+                                  "static_charge":  "212af261a8c895db3211f00dfb4604143afc5c8ecbd7cae4db14a6426ba93893",
+                                  "coupling_magnitude":  "d3b2c623bff7f1024c3cb3d549174a512fdd1b6aa7e2e4a8fb18d30604d228e2",
+                                  "mach20_signature":  "bea987324bfc3c3600a6978a09b9750a0e0f53f4c6948d294ecf712744a7975a",
+                                  "entropy_bundle":  "9409a655234008a9a5925b9f378e8a631199f8394b612a5aaa16c438f98a672a"
+                              }
+}
