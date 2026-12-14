@@ -1,0 +1,8 @@
+﻿{
+    "AnchorType":  "GIT_ROOT_SEAL_CHERRY_ANCHOR",
+    "Timestamp":  "2026-12-15T03:31:59.3227075+11:00",
+    "GrandUnifiedRoot":  "919f19e2df7fab64efe6e2e413ef6a26b1c4b856c986d8d64d9557a6544f7e0c",
+    "BTreeRootHash":  "de088b8a34192500e866f783def91329867b8b960725ecca7015c01e21fe5a94",
+    "MerkleDagTip":  "c0350f88bc7b3c75cba0f327636566b7c20fa1bb13425f57e3dd95705296f673",
+    "SourceSealSha256":  "eadb84b860e11d86d90d165879fd380019d6f2a6f8703a4b3edbb923871baf95"
+}
