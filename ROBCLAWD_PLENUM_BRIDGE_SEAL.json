@@ -1,21 +1,21 @@
 {
-    "timestamp_utc":  "2026-12-13T07:57:16Z",
+    "timestamp_utc":  "2026-12-14T06:52:36Z",
     "clock_domain":  "40MHz_PS51_UNIFIED",
     "repositories_sealed":  9,
     "total_files_routed":  13728,
-    "master_plenum_root":  "0x34a851fc586fe430358604209dc1941dac28162b51c2d7b563744ed538c2cf75",
-    "biomerkle_oracle_head":  "6c01ad22295ab51349819d83a02d554348179374",
-    "biomerkle_tags_folded":  125,
-    "biomerkle_tag_merkle_root":  "0xfd236ffd404560de4517bd4b2a73ab22c099b535bfd95d8cdc530c782a8f72ea",
-    "secp256k1_bridge_state":  "0x0d155dcb9633e8836d38995a4c0f9f317fa425ec3e38594f2f1bba15a79e527af",
-    "sovereign_cross_repo_root":  "0x0800f427fb91851ffce723744491a126fb82abd61ea181629d320a26174995a7",
+    "master_plenum_root":  "0xfc8a49c9e4a54cf1cd255157d806cd889ffe8af2a0ca3751d65f466cb26547d0",
+    "biomerkle_oracle_head":  "7853b797eb3a19bc2a04e9c5a05e32365bbffdd1",
+    "biomerkle_tags_folded":  141,
+    "biomerkle_tag_merkle_root":  "0x1dcdf2f06baf5800fa0290b2254a8ae74c55f3fd60deb06bf01eacc28d038c7a",
+    "secp256k1_bridge_state":  "0x0f2b58f1bf4fbfed84d7c3c8c740fe71034dd0fe29479e8c8aab4605e7d3e2f2b",
+    "sovereign_cross_repo_root":  "0x1e1221a144689b74c2adadc0db30972ea757da9cafa3c73b68ab4ddcb12cdb27",
     "channels":  [
                      {
                          "channel":  "bureau_of_meteorology",
                          "status":  "sealed",
                          "head_commit":  "ac96bfaaca22b95b61325b8c4dbcaedcaaac5a22",
                          "file_count":  529,
-                         "root_hash":  "0x3f110fd6e5bc4320137501456aae62a7a54ff029184f73f435625e73c9abe903"
+                         "root_hash":  "0x3323a0a715a419f1904e5145aea92993c82e56f2dcd3d182c0ec2102e721cc01"
                      },
                      {
                          "channel":  "opennem-Archive",
@@ -43,21 +43,21 @@
                          "status":  "sealed",
                          "head_commit":  "6084860c23354cca8f5094c6fe9dc6dc05539b5e",
                          "file_count":  242,
-                         "root_hash":  "0x7f0d00bd7a1ed03f59d69834c56e3528fe38fd10539107562d702a5de2a9c4e1"
+                         "root_hash":  "0xac0e87bb9714baa67920e8bbb13c202ab926938eceae16914b8070aa1af38a7b"
                      },
                      {
                          "channel":  "EnerGi",
                          "status":  "sealed",
                          "head_commit":  "3d5cbf250a43456d91a5927cd09ac9d34c4fb7bf",
                          "file_count":  1987,
-                         "root_hash":  "0xb71196926620530c11c10c6cc507ccf21fa4af2770b8bce41dd964e59246f0b0"
+                         "root_hash":  "0x667ac5ff2883886be29af00d27fc2433027a793372dd7ab1ae1624fa7544b2c3"
                      },
                      {
                          "channel":  "likec4Robdoe",
                          "status":  "sealed",
                          "head_commit":  "f9700621c2bd8cc6c002d54b813a4d251e3f7bd8",
                          "file_count":  7300,
-                         "root_hash":  "0xd2d96addb161c41f69801e91eb9dcece71efd9f1c134470ef7e7d65d720e3114"
+                         "root_hash":  "0x98685e923b88ff0b445475de2f55a4f62cc001164d90dffe32433d0ac2781b42"
                      },
                      {
                          "channel":  "lattice-",
@@ -77,7 +77,7 @@
                          "status":  "sealed",
                          "head_commit":  "0f5a28495aeb9d27388db74c240c56c5c5f5868f",
                          "file_count":  1223,
-                         "root_hash":  "0xcab69e437c094cf703e957ee79027e88a630fad936e82ff1a5bc1d31b6532a00"
+                         "root_hash":  "0x2eb2682a49896263730b8c15f3a3d348f91b85f8f0b4cc5d8e290cd2234537c2"
                      }
                  ]
 }
