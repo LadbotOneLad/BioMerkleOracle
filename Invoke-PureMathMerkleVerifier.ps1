@@ -1,4 +1,15 @@
 ﻿#Requires -Version 5.1
+<#
+.SYNOPSIS
+    aiagency101.xyo — SOVEREIGN HEX-7 & MERKLE CORE ENGINE
+.COPYRIGHT
+    Copyright (c) 2026 Robert Doe (aiagency101.xyo | robdoe.com | aiagency101.pw | robertdoe.pw | NSW, Australia). All Rights Reserved.
+.LICENSE
+    PROPRIETARY & CONFIDENTIAL — ALL RIGHTS RESERVED
+    No permission is granted to copy, modify, redistribute, or use this software
+    commercially without prior written authorization from the Copyright Holder.
+    Governed by the laws of New South Wales, Commonwealth of Australia.
+#>
 [CmdletBinding()]
 param(
     [string]$TargetDir = ""
@@ -122,3 +133,4 @@ Write-Host "  3n+7 (Seed 27)    : Peak $($collatzResult.peak_value) in $($collat
 Write-Host "  Mandelbrot Orbit  : $($mandelbrotResult.iterations) iters | Bounded: $($mandelbrotResult.bounded)" -ForegroundColor Cyan
 Write-Host "  Saved Proof JSON  : $outPath" -ForegroundColor Gray
 Write-Host "==========================================================================" -ForegroundColor Cyan
+

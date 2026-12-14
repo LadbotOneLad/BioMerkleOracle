@@ -1,4 +1,16 @@
-﻿# ==============================================================================
+﻿#Requires -Version 5.1
+<#
+.SYNOPSIS
+    aiagency101.xyo — SOVEREIGN HEX-7 & MERKLE CORE ENGINE
+.COPYRIGHT
+    Copyright (c) 2026 Robert Doe (aiagency101.xyo | robdoe.com | aiagency101.pw | robertdoe.pw | NSW, Australia). All Rights Reserved.
+.LICENSE
+    PROPRIETARY & CONFIDENTIAL — ALL RIGHTS RESERVED
+    No permission is granted to copy, modify, redistribute, or use this software
+    commercially without prior written authorization from the Copyright Holder.
+    Governed by the laws of New South Wales, Commonwealth of Australia.
+#>
+# ==============================================================================
 # ROBDOE PTY TLD / AIAGENCY101.XYO - QIGONG CROWN-TO-PELVIC IRRIGATION ENGINE
 # Meridian Path : Crown (Baihui GV-20) -> Throat -> Solar -> Lower Dantian -> Pelvic Floor (Huiyin CV-1)
 # Fluid Physics : Hydrodynamic Laminar Flow x Aerodynamic Diaphragmatic Compression

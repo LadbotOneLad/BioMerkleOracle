@@ -1,4 +1,16 @@
-﻿param(
+﻿#Requires -Version 5.1
+<#
+.SYNOPSIS
+    aiagency101.xyo — SOVEREIGN HEX-7 & MERKLE CORE ENGINE
+.COPYRIGHT
+    Copyright (c) 2026 Robert Doe (aiagency101.xyo | robdoe.com | aiagency101.pw | robertdoe.pw | NSW, Australia). All Rights Reserved.
+.LICENSE
+    PROPRIETARY & CONFIDENTIAL — ALL RIGHTS RESERVED
+    No permission is granted to copy, modify, redistribute, or use this software
+    commercially without prior written authorization from the Copyright Holder.
+    Governed by the laws of New South Wales, Commonwealth of Australia.
+#>
+param(
     [string]$BaseSeed     = "0e0a311f57c8f26550642e9c70affc7da42f4572c8bce64e1353f556bed88011",
     [string]$Chon72Root   = "e9463c075fda528568b85564abf32ca56f5ef08c21f67e345f71c2a758d0799c",
     [string]$AlignedSeal  = "a730caad0b3b0e17306cb8c65758f916e8019933b9f0d8f5abece88fe81c8b56",
@@ -167,3 +179,4 @@ $EvmWitness = [ordered]@{
 }
 $EvmWitness | ConvertTo-Json -Depth 4 | Set-Content -Path $OutStateJson -Encoding UTF8
 Write-Host "[+] Exported True EVM State Proof -> $OutStateJson" -ForegroundColor Green
+

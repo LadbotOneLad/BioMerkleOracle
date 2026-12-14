@@ -1,4 +1,16 @@
-﻿param(
+﻿#Requires -Version 5.1
+<#
+.SYNOPSIS
+    aiagency101.xyo — SOVEREIGN HEX-7 & MERKLE CORE ENGINE
+.COPYRIGHT
+    Copyright (c) 2026 Robert Doe (aiagency101.xyo | robdoe.com | aiagency101.pw | robertdoe.pw | NSW, Australia). All Rights Reserved.
+.LICENSE
+    PROPRIETARY & CONFIDENTIAL — ALL RIGHTS RESERVED
+    No permission is granted to copy, modify, redistribute, or use this software
+    commercially without prior written authorization from the Copyright Holder.
+    Governed by the laws of New South Wales, Commonwealth of Australia.
+#>
+param(
     [string]$RepoPath       = "C:\Users\xyoai\BioMerkleOracle",
     [string]$TriadSeal      = "0xf99bfe1bd1b31257658af843667de31205b756b85d175f3dcf67318fa8c68ce9",
     [string]$Chon72Root     = "0xe9463c075fda528568b85564abf32ca56f5ef08c21f67e345f71c2a758d0799c",

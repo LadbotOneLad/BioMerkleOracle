@@ -1,4 +1,16 @@
-﻿# ==============================================================================
+﻿#Requires -Version 5.1
+<#
+.SYNOPSIS
+    aiagency101.xyo — SOVEREIGN HEX-7 & MERKLE CORE ENGINE
+.COPYRIGHT
+    Copyright (c) 2026 Robert Doe (aiagency101.xyo | robdoe.com | aiagency101.pw | robertdoe.pw | NSW, Australia). All Rights Reserved.
+.LICENSE
+    PROPRIETARY & CONFIDENTIAL — ALL RIGHTS RESERVED
+    No permission is granted to copy, modify, redistribute, or use this software
+    commercially without prior written authorization from the Copyright Holder.
+    Governed by the laws of New South Wales, Commonwealth of Australia.
+#>
+# ==============================================================================
 # ROBDOE PTY TLD / AIAGENCY101.XYO - FLOW EVM MAINNET DEPLOYER (CHAIN ID 747)
 # Gas Token  : FLOW (18 decimals / EVM wei)
 # Node / EHF : 0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11 (EHF Tier Locked)

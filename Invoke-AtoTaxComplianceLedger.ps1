@@ -1,4 +1,16 @@
-﻿# ==============================================================================
+﻿#Requires -Version 5.1
+<#
+.SYNOPSIS
+    aiagency101.xyo — SOVEREIGN HEX-7 & MERKLE CORE ENGINE
+.COPYRIGHT
+    Copyright (c) 2026 Robert Doe (aiagency101.xyo | robdoe.com | aiagency101.pw | robertdoe.pw | NSW, Australia). All Rights Reserved.
+.LICENSE
+    PROPRIETARY & CONFIDENTIAL — ALL RIGHTS RESERVED
+    No permission is granted to copy, modify, redistribute, or use this software
+    commercially without prior written authorization from the Copyright Holder.
+    Governed by the laws of New South Wales, Commonwealth of Australia.
+#>
+# ==============================================================================
 # ROBDOE PTY TLD / AIAGENCY101.XYO - AU-ATO & ASIC TAX COMPLIANCE LEDGER v1.0.0
 # Jurisdiction : Australia (Sydney, NSW // AEDT UTC+11) // Financial Year 2026-27
 # Standards    : ATO Crypto & Digital Asset Record-Keeping + 10% GST + 12m CGT

@@ -1,6 +1,17 @@
 ﻿#Requires -Version 5.1
 <#
 .SYNOPSIS
+    aiagency101.xyo — SOVEREIGN HEX-7 & MERKLE CORE ENGINE
+.COPYRIGHT
+    Copyright (c) 2026 Robert Doe (aiagency101.xyo | robdoe.com | aiagency101.pw | robertdoe.pw | NSW, Australia). All Rights Reserved.
+.LICENSE
+    PROPRIETARY & CONFIDENTIAL — ALL RIGHTS RESERVED
+    No permission is granted to copy, modify, redistribute, or use this software
+    commercially without prior written authorization from the Copyright Holder.
+    Governed by the laws of New South Wales, Commonwealth of Australia.
+#>
+<#
+.SYNOPSIS
     ROBDOE.INC PTY TLD - Monolithic B-Tree & Merkle DAG Root Hash Aligned Engine (v6.0.0)
 .DESCRIPTION
     Executes a complete monolithic audit of the 72 operational pools, computes the Ngāpuhi
@@ -108,3 +119,4 @@ process {
     Write-Host " [FRACTAL STATE]     100% Equilibrium (z = z^2 + eM^2)" -ForegroundColor Yellow
     Write-Host "------------------------------------------------------------------------" -ForegroundColor DarkGray
 }
+
