@@ -1,0 +1,42 @@
+﻿{
+    "AnchorType":  "EVM_E14_UNIFIED_SEAL",
+    "Timestamp":  "2026-12-15T04:05:37.5995452+11:00",
+    "E14GrandRoot":  "919f19e2df7fab64efe6e2e413ef6a26b1c4b856c986d8d64d9557a6544f7e0c",
+    "EvmMasterRoot":  "0xeab510b0203cf21ae6029e95d7a4475b604a57838f0d9d0666fc6f31f6807e1e",
+    "Evm31334GlobalRoot":  "0x50bff390c16cf95ef1328f0bc8be1d24789b37a6f67e76b40b4837737a7e030c",
+    "AnvilStateSha256":  "ce14c272c35e9b6cc137c4fc70b6a444ba3634453e9bd80a54945aa48fc397be",
+    "Chain31334":  {
+                       "chain_id":  31334,
+                       "rpc_url":  "http://127.0.0.1:8546",
+                       "deployer":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                       "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "master_root":  "0xeab510b0203cf21ae6029e95d7a4475b604a57838f0d9d0666fc6f31f6807e1e",
+                       "global_root":  "0x50bff390c16cf95ef1328f0bc8be1d24789b37a6f67e76b40b4837737a7e030c",
+                       "deployed_utc":  "2026-12-11T06:19:54Z",
+                       "contracts":  {
+                                         "SovereignToken20":  "0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e",
+                                         "SovereignDomainRegistryV2":  "0xA51c1fc2f0D1a1b8494Ed1FE312d7C3a78Ed91C0",
+                                         "RobDoeNFT":  "0x0DCd1Bf9A1b36cE34237eEaFef220932846BCD82",
+                                         "SovereignLattice1155":  "0x9A676e781A523b5d0C0e43731313A708CB607508",
+                                         "SovereignFullArchive":  "0x0B306BF915C4d645ff596e518fAf3F9669b97016",
+                                         "SovereignEquilibriumEngine":  "0x959922bE3CAee4b8Cd9a407cc3ac1C251C2007B1"
+                                     }
+                   },
+    "Chain31337":  {
+                       "chain_id":  31337,
+                       "rpc_url":  "http://127.0.0.1:8545",
+                       "deployer":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                       "treasury":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "master_root":  "0xeab510b0203cf21ae6029e95d7a4475b604a57838f0d9d0666fc6f31f6807e1e",
+                       "deployed_utc":  "2026-12-10T21:40:46Z",
+                       "contracts":  {
+                                         "SovereignToken20":  "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+                                         "SovereignDomainRegistryV2":  "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+                                         "RobDoeNFT":  "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+                                         "SovereignLattice1155":  "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+                                         "SovereignFullArchive":  "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+                                         "SovereignEquilibriumEngine":  "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6"
+                                     }
+                   },
+    "UnifiedEvmE14Root":  "cd725216d101bf2ada844571f3aafe13d9af11b6566db61a6d8eba9518903f5d"
+}
