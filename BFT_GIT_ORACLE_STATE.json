@@ -1,16 +1,16 @@
 {
     "machine":  "BioMerkleOracle-BFT-Git-Node",
     "mode":  "SELF_SUFFICIENT_LOCAL",
-    "timestamp_utc":  "2026-12-14T08:00:00Z",
-    "head_commit":  "2fda8e83351f0fb6053e2b4c0b3c7edb567f7983",
-    "head_tree":  "b40410399f1eb7b31a5bbf334a9ca26b7873a6e8",
-    "commit_depth":  612,
+    "timestamp_utc":  "2026-12-14T08:15:00Z",
+    "head_commit":  "f5c1cd548d86e7707a4224f1a9646e3e144ec28c",
+    "head_tree":  "f84634e3225960ae8ff16b7dcf74c0066a27ea67",
+    "commit_depth":  613,
     "tracked_files":  666,
-    "repo_merkle_root":  "0xfe321a24f4758dbc29d4f214816cfbbfbfa3f8a3de804760c1ef24591792f152",
+    "repo_merkle_root":  "0xbb10e9d162617cfe3c1b0dad15a225c8a540a755437969d06b34cb1e1137a544",
     "bft_consensus":  {
                           "total_validators":  520,
                           "quorum_threshold":  370,
-                          "active_votes":  455,
+                          "active_votes":  400,
                           "status":  "FINALIZED"
                       }
 }
