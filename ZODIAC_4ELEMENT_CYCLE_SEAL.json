@@ -1,0 +1,47 @@
+﻿{
+    "Timestamp":  "2026-12-15T06:43:00.0629575+11:00",
+    "ActiveArcDeg":  50.199999999999989,
+    "ActiveZodiac":  {
+                         "Modality":  "Fixed",
+                         "Deg":  30,
+                         "Sign":  "Taurus",
+                         "Element":  "Earth"
+                     },
+    "ElementTriplicities":  {
+                                "Fire":  [
+                                             "Aries",
+                                             "Leo",
+                                             "Sagittarius"
+                                         ],
+                                "Earth":  [
+                                              "Taurus",
+                                              "Virgo",
+                                              "Capricorn"
+                                          ],
+                                "Wind":  [
+                                             "Gemini",
+                                             "Libra",
+                                             "Aquarius"
+                                         ],
+                                "Water":  [
+                                              "Cancer",
+                                              "Scorpio",
+                                              "Pisces"
+                                          ]
+                            },
+    "TheoremQuadMapping":  {
+                               "Earth":  [
+
+                                         ],
+                               "Water":  [
+
+                                         ],
+                               "Fire":  [
+
+                                        ],
+                               "Wind":  [
+
+                                        ]
+                           },
+    "ZodiacCycleRoot":  "0x12bdb5dddcf569fa09a5fc505161c01b6778f5c01f77ae7a0f4601c06d952bae"
+}
