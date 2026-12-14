@@ -1,0 +1,25 @@
+﻿{
+    "tag":  "ROBDOE // DOCTRINA RECURSIONIS (ENTROPOLY-B1-B2-B3)",
+    "timestamp_utc":  "2026-12-14T01:22:30.3608556Z",
+    "branches":  [
+                     {
+                         "branch":  "B1",
+                         "converged_cycle":  14,
+                         "fixed_meta_H":  3.997953,
+                         "state_sha256":  "cf9c578ce1a5498ef9b63e8914c3b8cfd9c3a6526fc797e95f2bbba37647b721"
+                     },
+                     {
+                         "branch":  "B2",
+                         "converged_cycle":  9,
+                         "fixed_meta_H":  4.309101,
+                         "state_sha256":  "0ae8234074ae75548e1b55c3917f77efcd6b07c6af680c92ce7101fba114cd32"
+                     },
+                     {
+                         "branch":  "B3",
+                         "converged_cycle":  7,
+                         "fixed_meta_H":  4.369707,
+                         "state_sha256":  "fc8d42fd350aa04cc0a7c1e7ee1811e9d7f2df1c35dc0d9c4042a3496ed6b19d"
+                     }
+                 ],
+    "tri_branch_root":  "a0c499384421a04418dd8d7681af2cf201f36287fc736a972aeb369db997281d"
+}

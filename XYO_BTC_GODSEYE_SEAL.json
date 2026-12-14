@@ -1,10 +1,10 @@
 ﻿{
     "oracle_tag":  "ROBDOE // GOD\u0027S EYE VIEW: BITCOIN x XYO x SATELLITE ORACLE",
-    "timestamp_utc":  "2026-12-14T01:02:31.4292596Z",
+    "timestamp_utc":  "2026-12-14T01:04:32.1663630Z",
     "bitcoin_witness":  {
-                            "live":  true,
-                            "block_hash":  "\u003c!DOCTYPE html\u003e\u003chead\u003e\u003cmeta charset=\"utf-8\"\u003e\u003ctitle\u003eBitcoin Explorer - Blockstream.info\u003c/title\u003e\u003cmeta property=\"og:title\" content=\"Bitcoin Explorer - Blockstream.info\"\u003e\u003cmeta name=\"description\" content=\"Blockstream Explorer is an open source block explorer providing detailed blockchain data across Bitcoin, Testnet, and Liquid. Supports Tor and tracking-free.\"\u003e\u003cnoscript\u003e\u003cstyle\u003e.nojs-shim { padding: 15vh 24px; text-align: center }\n\u003c/style\u003e\u003c/noscript\u003e\u003cbase href=\"/\"\u003e\u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1\"\u003e\u003clink rel=\"shortcut icon\" type=\"image/png\" href=\"img/favicon.png\"\u003e\u003clink rel=\"stylesheet\" href=\"style.83c2e0fcdb87.css\" data-ltr=\"style.83c2e0fcdb87.css\" data-rtl=\"style-rtl.c77cceb23d9c.css\"\u003e\u003clink rel=\"search\" href=\"opensearch.xml\" type=\"application/opensearchdescription+xml\" title=\"Bitcoin Explorer - Blockstream.info\"\u003e\u003cmeta property=\"og:image\" content=\"https://blockstream.info/img/social-sharing.png\"\u003e\u003cmeta name=\"twitter:image\" content=\"https://blockstream.info/img/social-sharing.png\"\u003e\u003cmeta name=\"twitter:card\" content=\"summary_large_image\"\u003e\u003cmeta name=\"twitter:site\" content=\"@Blockstream\"\u003e\u003cmeta name=\"og:title\" content=\"Blockstream Block Explorer\"\u003e\u003cmeta name=\"og:site_name\" content=\"blockstream.info\"\u003e\u003cmeta name=\"og:description\" content=\"Blockstream Explorer is an open source block explorer providing detailed blockchain data across Bitcoin, Testnet, and Liquid. Supports Tor and tracking-free.\"\u003e\u003cmeta name=\"twitter:description\" content=\"Blockstream Explorer is an open source block explorer providing detailed blockchain data across Bitcoin, Testnet, and Liquid. Supports Tor and tracking-free.\"\u003e\u003cmeta name=\"twitter:title\" content=\"Blockstream Block Explorer\"\u003e\u003c/head\u003e\u003cbody lang=\"en\" dir=\"ltr\"\u003e\u003cdiv id=\"explorer\"\u003e\u003c/div\u003e\u003cnoscript\u003e\u003cdiv class=\"nojs-shim\"\u003e\u003cp\u003eThis block explorer needs JavaScript to run. Please enable it and reload the page.\u003c/p\u003e\u003c/div\u003e\u003c/noscript\u003e\u003cscript src=\"app.71a4c5c23f70.js\" async\u003e\u003c/script\u003e\u003c/body\u003e",
-                            "block_height":  "\u003c!DOCTYPE html\u003e\u003chead\u003e\u003cmeta charset=\"utf-8\"\u003e\u003ctitle\u003eBitcoin Explorer - Blockstream.info\u003c/title\u003e\u003cmeta property=\"og:title\" content=\"Bitcoin Explorer - Blockstream.info\"\u003e\u003cmeta name=\"description\" content=\"Blockstream Explorer is an open source block explorer providing detailed blockchain data across Bitcoin, Testnet, and Liquid. Supports Tor and tracking-free.\"\u003e\u003cnoscript\u003e\u003cstyle\u003e.nojs-shim { padding: 15vh 24px; text-align: center }\n\u003c/style\u003e\u003c/noscript\u003e\u003cbase href=\"/\"\u003e\u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1\"\u003e\u003clink rel=\"shortcut icon\" type=\"image/png\" href=\"img/favicon.png\"\u003e\u003clink rel=\"stylesheet\" href=\"style.83c2e0fcdb87.css\" data-ltr=\"style.83c2e0fcdb87.css\" data-rtl=\"style-rtl.c77cceb23d9c.css\"\u003e\u003clink rel=\"search\" href=\"opensearch.xml\" type=\"application/opensearchdescription+xml\" title=\"Bitcoin Explorer - Blockstream.info\"\u003e\u003cmeta property=\"og:image\" content=\"https://blockstream.info/img/social-sharing.png\"\u003e\u003cmeta name=\"twitter:image\" content=\"https://blockstream.info/img/social-sharing.png\"\u003e\u003cmeta name=\"twitter:card\" content=\"summary_large_image\"\u003e\u003cmeta name=\"twitter:site\" content=\"@Blockstream\"\u003e\u003cmeta name=\"og:title\" content=\"Blockstream Block Explorer\"\u003e\u003cmeta name=\"og:site_name\" content=\"blockstream.info\"\u003e\u003cmeta name=\"og:description\" content=\"Blockstream Explorer is an open source block explorer providing detailed blockchain data across Bitcoin, Testnet, and Liquid. Supports Tor and tracking-free.\"\u003e\u003cmeta name=\"twitter:description\" content=\"Blockstream Explorer is an open source block explorer providing detailed blockchain data across Bitcoin, Testnet, and Liquid. Supports Tor and tracking-free.\"\u003e\u003cmeta name=\"twitter:title\" content=\"Blockstream Block Explorer\"\u003e\u003c/head\u003e\u003cbody lang=\"en\" dir=\"ltr\"\u003e\u003cdiv id=\"explorer\"\u003e\u003c/div\u003e\u003cnoscript\u003e\u003cdiv class=\"nojs-shim\"\u003e\u003cp\u003eThis block explorer needs JavaScript to run. Please enable it and reload the page.\u003c/p\u003e\u003c/div\u003e\u003c/noscript\u003e\u003cscript src=\"app.71a4c5c23f70.js\" async\u003e\u003c/script\u003e\u003c/body\u003e"
+                            "live":  false,
+                            "block_hash":  "5da1bf30cdd44f79149b868c920e2121eed17241bc90a73aac0736fec53781bd",
+                            "block_height":  "OFFLINE"
                         },
     "satellite_grid":  {
                            "stations":  [
@@ -12,79 +12,79 @@
                                                 "station":  "SAT-01-SYD",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "911c49b45aa5918455e31bfc3f623b0bf29e0c0735349538ab2b1345fd8a7698"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "ccae0049ae9361b73abadc26c2c19ce7c0011854076e2d310918366d20b64b85"
                                             },
                                             {
                                                 "station":  "SAT-02-HAL",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "22604b6e57af44ac8897fe835897e2ac8e25674e49f78b756e8e974a2dba42fd"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "47f72a256f47e2b4b487b3f0a61a269e24b298df8899706d4f5f2a89c56aa338"
                                             },
                                             {
                                                 "station":  "SAT-03-MEL",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "f97f56fba103193bb9630b897e19d0bed5693094efbac16122fdf56023bf6e0b"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "ad03b06b45e0d3470134033e01a4457cbf430cf06845a8065c8e8f91ab664f14"
                                             },
                                             {
                                                 "station":  "SAT-04-BNE",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "95db120bf6d8e803eb55b0d3ea55e170dadf38089f6a15eb7916fe587194206d"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "75f200b2fcdc0f80c311cc78920d5f55ddb0892232cfda899df8ed677ded780c"
                                             },
                                             {
                                                 "station":  "SAT-05-PER",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "bb62f67ae5ff4a81ea08ce6383ecea0cbfcc69d8723e72641f93d1ce412a0799"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "d3b4025e0ab0bdd25452d97ba040ccd619033dcef76c70abe8fc191e82d6aab7"
                                             },
                                             {
                                                 "station":  "SAT-06-ADL",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "56a91bba3c951463ec3ad25e0992a38e67c587ffe058d5b5b39292882df6d210"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "7886fc2ca5e1500b13c01281a13ff4982145d848b52bad1dcdb218a61c0a3750"
                                             },
                                             {
                                                 "station":  "SAT-07-DRW",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "b507b8755ee7b74c618f3a81750108b406973c8ba181a91dc271e168f52c4363"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "a32d54e61e86229903af8fa4b00a8a8f07732a4f130bd31c42d43a54888b86f5"
                                             },
                                             {
                                                 "station":  "SAT-08-CBR",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "166b60069f4f53c9f552b27fe561573161a85fc52b91463f54f82d83add60c8c"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "f8b5691658acfaace302a774e945dfbe1659f19c799e10a7cecb9cb34bdfba59"
                                             },
                                             {
                                                 "station":  "SAT-09-HBA",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "7fd749e927a34cd48d17d69231d35000930d2f7d24c0ab41b20566950ca9922c"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "aca271f201b990f55f218097fc1a08b0522d1bc8c941eb56559aecd4e9103295"
                                             },
                                             {
                                                 "station":  "SAT-10-ASP",
                                                 "temp_c":  22,
                                                 "wind_kmh":  10,
-                                                "source":  "SIMULATED",
-                                                "leaf":  "3a45f852de0c1b6f79f1b516928bcf8e193875bac870b974dc15ec179c25f8fa"
+                                                "source":  "FALLBACK",
+                                                "leaf":  "c5ac107b3458d159d2d4cccbd124ea281735b38c20e90e7a7c32185381aaa07b"
                                             }
                                         ],
-                           "merkle_root":  "fb891ac98a7655146a29feebb5aaa872329c606ca708b907fe0cf24414c12948",
+                           "merkle_root":  "0e85f2c69bbd4fa8b33faabd31ba6f290276b42f87e5c799b91c0f2817d61b75",
                            "online_nodes":  0
                        },
     "xyo_bound_witness":  {
-                              "bound_witness_id":  "f538e6daa4b3c9a19284e48af5056edaed39e48411d35a0f391aa947e438891a",
-                              "payload_hash":  "6d83f85409cfee58721bb11d5d5fbe0f6ad6a494924c5c640317cf58ea78dc33"
+                              "bound_witness_id":  "c2393030f5b6c7b5f29a7c1fe0884c15ea446fe39ec47af8bd9934ee638cd5d8",
+                              "payload_hash":  "f3adf8f12a6aa282760a6988f2a9c19679cda64bb3a8b29a88062ab020b0ba11"
                           },
     "harmonic_seeds_5555":  [
                                 0.034,
