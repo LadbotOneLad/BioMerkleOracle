@@ -1,0 +1,43 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T10:46:50.8857187+11:00",
+    "domain_anchor":  "aiagency101.pty",
+    "chain_id":  31337,
+    "seed_funds_root":  "0xe94f20d4e871d110f4a227655d673c147ce93a04a455f22776799371c4af6941",
+    "validators":  [
+                       {
+                           "Fund":  "250ether",
+                           "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                           "Role":  "BFT-Node-1 (Primary-SelfCustody)"
+                       },
+                       {
+                           "Fund":  "250ether",
+                           "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                           "Role":  "BFT-Node-2 (Secondary-SelfCustody)"
+                       },
+                       {
+                           "Fund":  "250ether",
+                           "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                           "Role":  "BFT-Node-3 (Custody-Lite-Relay)"
+                       }
+                   ],
+    "engines":  [
+                    {
+                        "name":  "PBFTQuorumEngine",
+                        "type":  "CLASSIC_PBFT_3PHASE",
+                        "address":  null,
+                        "finalized_root":  "N/A"
+                    },
+                    {
+                        "name":  "TendermintLockedBFT",
+                        "type":  "TENDERMINT_LOCKED_ROUND_BFT",
+                        "address":  "0x5660BD7b4F29094C7020341C3ad4d8669B1E3c6A",
+                        "last_commit":  "0xe01b917e0156b823143e6813dff279f5e072f070fb717cbb3cab22fd3d627b76"
+                    },
+                    {
+                        "name":  "HotStuffChainedBFT",
+                        "type":  "HOTSTUFF_3CHAIN_PIPELINED_BFT",
+                        "address":  "0x5f718245370000B4a3D8d79A0383AF82E8BddFAe",
+                        "decided_qc":  "0xf241c06e70dd5fec73b47c4e86d0cecc6817007b693c4574abf800c850c2611c"
+                    }
+                ]
+}
