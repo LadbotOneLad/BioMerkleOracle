@@ -1,12 +1,12 @@
 ﻿{
-    "timestamp_sydney":  "2026-12-15T10:02:41.8418656+11:00",
+    "timestamp_sydney":  "2026-12-15T10:16:22.5524785+11:00",
     "domain_anchor":  "aiagency101.pty",
     "chain_id":  31337,
-    "block_number":  6603,
+    "block_number":  6612,
     "erc20_contract":  "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
     "sov_total_supply":  "1000000000000000000000000",
-    "deployer_sov_balance":  "1000000000000000000000000",
-    "owner_sov_balance":  "0",
+    "deployer_sov_balance":  "0",
+    "owner_sov_balance":  "500000000000000000000000",
     "erc721_1of1_contract":  "0x68cAd734a0ff70C35bEB2B6D76aB329B82BE8A30",
     "erc721_1_owner":  "0x84ca4afc3f395ebc0b519680b546cd604c9c2018",
     "erc1155_contract":  "0x0165878A594ca255338adfa4d48449f69242Eb8F",
@@ -16,6 +16,6 @@
                                 "100",
                                 "100"
                             ],
-    "anvil_state_sha256":  "23272f871c85a460c5063e6ff314a5f3f9ecafd1b382246bc7bc1dbce1a16de5",
-    "receipt_merkle_root":  "0xcb4260ad842966c9b1d4b90faafb0e1a78247d490decbd1c80e5a0e8f4723e19"
+    "anvil_state_sha256":  "7b794d1611ee65a06476ab1be6b94d4dd039aa44a721ad079d99bbff4ead809d",
+    "receipt_merkle_root":  "0x264e5263f093ab8370048fa3c4f061952f3de8e463911b1ce59e97c6435b651d"
 }
