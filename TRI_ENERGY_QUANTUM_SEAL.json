@@ -1,0 +1,20 @@
+﻿{
+    "tag":  "ROBDOE PTY TLD // QIGONG x WUSHU x REIKI QUANTUM SEAL",
+    "disciplines":  [
+                        "Qigong (Microcosmic Orbit)",
+                        "Wushu (Dantian Compression)",
+                        "Reiki (Gassho Resonance)"
+                    ],
+    "elements":  [
+                     "Earth",
+                     "Water",
+                     "Fire",
+                     "Wind",
+                     "Void"
+                 ],
+    "terminal_state":  "1/sqrt(2) * (|00\u003e + |11\u003e)",
+    "von_neumann_entropy":  1,
+    "timestamp_utc":  "2026-12-14T02:06:26.0698851Z",
+    "peak_velocity_px":  947.79,
+    "art_sha256":  "84ba8c89befa3778559553d21dd746619c05b764b222ef1de720ac1dc47080bd"
+}
