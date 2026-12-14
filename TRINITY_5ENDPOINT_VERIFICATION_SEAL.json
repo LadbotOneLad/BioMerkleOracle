@@ -1,0 +1,51 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T10:59:06.6718119+11:00",
+    "domain_anchor":  "aiagency101.pty",
+    "release_tag":  "all-assets-sealed-20261215-105158",
+    "verified_endpoints":  5,
+    "anvil_block_height":  6619,
+    "anvil_state_sha256":  "0xb73ea18e3af79dc7839ba76c51214371065e1c051c03e381648006e9674f9088",
+    "trinity_witness_root":  "0xc734aca869ef77c74d6501e8c37dc29722d1807272cb8443562057336bcf83e3",
+    "endpoints":  [
+                      {
+                          "Account":  "LadbotOneLad",
+                          "Repository":  "LadbotOneLad/BioMerkleOracle",
+                          "Status":  "VERIFIED_LIVE",
+                          "AssetCount":  3,
+                          "Assets":  "MASTER_DIGITAL_ASSET_INVENTORY.json, MASTER_DIGITAL_ASSET_INVENTORY.json.sha256, MASTER_DIGITAL_ASSET_INVENTORY.json.sig",
+                          "ReleaseUrl":  "https://github.com/LadbotOneLad/BioMerkleOracle/releases/tag/all-assets-sealed-20261215-105158"
+                      },
+                      {
+                          "Account":  "LadbotOneLad",
+                          "Repository":  "LadbotOneLad/RobDoe-Merkle-Core",
+                          "Status":  "VERIFIED_LIVE",
+                          "AssetCount":  3,
+                          "Assets":  "MASTER_DIGITAL_ASSET_INVENTORY.json, MASTER_DIGITAL_ASSET_INVENTORY.json.sha256, MASTER_DIGITAL_ASSET_INVENTORY.json.sig",
+                          "ReleaseUrl":  "https://github.com/LadbotOneLad/RobDoe-Merkle-Core/releases/tag/all-assets-sealed-20261215-105158"
+                      },
+                      {
+                          "Account":  "backupsonbackupsrobby-cyber",
+                          "Repository":  "backupsonbackupsrobby-cyber/Witnessing_state_layer",
+                          "Status":  "VERIFIED_LIVE",
+                          "AssetCount":  3,
+                          "Assets":  "MASTER_DIGITAL_ASSET_INVENTORY.json, MASTER_DIGITAL_ASSET_INVENTORY.json.sha256, MASTER_DIGITAL_ASSET_INVENTORY.json.sig",
+                          "ReleaseUrl":  "https://github.com/backupsonbackupsrobby-cyber/Witnessing_state_layer/releases/tag/all-assets-sealed-20261215-105158"
+                      },
+                      {
+                          "Account":  "backupsonbackupsrobby-cyber",
+                          "Repository":  "backupsonbackupsrobby-cyber/bitcoin-erc721",
+                          "Status":  "VERIFIED_LIVE",
+                          "AssetCount":  3,
+                          "Assets":  "MASTER_DIGITAL_ASSET_INVENTORY.json, MASTER_DIGITAL_ASSET_INVENTORY.json.sha256, MASTER_DIGITAL_ASSET_INVENTORY.json.sig",
+                          "ReleaseUrl":  "https://github.com/backupsonbackupsrobby-cyber/bitcoin-erc721/releases/tag/all-assets-sealed-20261215-105158"
+                      },
+                      {
+                          "Account":  "LESSGOObitty",
+                          "Repository":  "LESSGOObitty/RobDoe-Merkle-Core",
+                          "Status":  "VERIFIED_LIVE",
+                          "AssetCount":  3,
+                          "Assets":  "MASTER_DIGITAL_ASSET_INVENTORY.json, MASTER_DIGITAL_ASSET_INVENTORY.json.sha256, MASTER_DIGITAL_ASSET_INVENTORY.json.sig",
+                          "ReleaseUrl":  "https://github.com/LESSGOObitty/RobDoe-Merkle-Core/releases/tag/all-assets-sealed-20261215-105158"
+                      }
+                  ]
+}
