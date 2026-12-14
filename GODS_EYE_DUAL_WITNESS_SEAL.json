@@ -1,0 +1,21 @@
+﻿{
+    "schema":  "XYO-STYLE-DUAL-BOUND-WITNESS-v1",
+    "locked_utc_moment":  "2026-12-14T02:14:01Z",
+    "payload_hash":  "9ca8d5959996322e993369ab0db707f4e7e642d02b1b6fe42eb67208920e57e6",
+    "entropy_bundle":  "9409a655234008a9a5925b9f378e8a631199f8394b612a5aaa16c438f98a672a",
+    "witnesses":  [
+                      {
+                          "role":  "Primary",
+                          "account":  "LadbotOneLad (Primary Node)",
+                          "pubkey_xy_b64":  "rTu85fZXQ9Oy4WTTXKJm2Na6149jptJ5iq88kmIJyi8CjJa9iT7Zr2SGXDR5pOzsT1F1ZYReH8ZwyIFwi96CBg==",
+                          "ecdsa_sig_b64":  "NXJ52vXPTmz4AvdCdTaOLyI4rUU0X0/i8B2t5vfrMK7FFx6oi250c2yiC4I4/dzhph7SEHJX9EjfOrUYnpi+Yg=="
+                      },
+                      {
+                          "role":  "Co-Signer",
+                          "account":  "RobDoe-CoSigner (Secondary Account)",
+                          "pubkey_xy_b64":  "0utOQzowh/dz3d13Xg2tXG5VR6pd61qonyIrNCVBmHd1mPrSUPI0+hIZC1SHfzHRmTnlIrmGaTUAcqj/XF7diw==",
+                          "ecdsa_sig_b64":  "iMWrns5d2J46qApEvh1eGYg2S4kI8CeDcPfwgxP6vuxuK2+Kr/OwZ2kv2vOUlXaiehBC7gttknpYNR2p9z8fBg=="
+                      }
+                  ],
+    "dual_bound_witness_root":  "9a7c4ef25f54b3cc7fcd0c5b3f90258eb30659ca62b69712cb9e4f01a2df7d51"
+}
