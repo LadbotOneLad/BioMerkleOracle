@@ -1,0 +1,352 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T10:51:38.5048450+11:00",
+    "domain_anchor":  "aiagency101.pty",
+    "chain_block":  6619,
+    "total_assets_tagged":  49,
+    "master_inventory_root":  "0xe369e8c4231e7e0532fafd1870bdc639b21289c947b26a275f40dfcc81364c7b",
+    "assets":  [
+                   {
+                       "TagSlug":  "domain-aiagency101-xyo",
+                       "Category":  "Web3Domain",
+                       "Identifier":  "aiagency101.xyo",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0x29f28854db5ebc017021d17e0fded30d87945373bf4d7b46a936aeab9e9b481f"
+                   },
+                   {
+                       "TagSlug":  "domain-aiagency101-pty",
+                       "Category":  "SovereignTLD",
+                       "Identifier":  "aiagency101.pty",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0xefe412187ebbd89ac2a1bc5259c8557c978631a61e5ce4e7f01e7feb5ece4edb"
+                   },
+                   {
+                       "TagSlug":  "domain-robdoe-com",
+                       "Category":  "Domain",
+                       "Identifier":  "robdoe.com",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0xd0dfcdc0197f5e54e90c81525188aeb5da28ce8c5fdd9f6fdee8ae8ddad72509"
+                   },
+                   {
+                       "TagSlug":  "domain-aiagency101-pw",
+                       "Category":  "Domain",
+                       "Identifier":  "aiagency101.pw",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0xc9f102d61bba68a0d1a062042ef646b046f1009b93c044f7f838200b116c72fe"
+                   },
+                   {
+                       "TagSlug":  "domain-robertdoe-pw",
+                       "Category":  "Domain",
+                       "Identifier":  "robertdoe.pw",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0x5d64ba9494518683aa1521bb089862b88d46ef3781a5772807d15886c5464eff"
+                   },
+                   {
+                       "TagSlug":  "truth-eric-hadfield",
+                       "Category":  "CoOwnerERC721",
+                       "Identifier":  "eric-hadfield.truth",
+                       "Holder":  "0x721465371",
+                       "ProofHash":  "0xa001f42505c55ed0c90aa2984e6dd0d842c7ed564bcafd94b2caec9300b25f48"
+                   },
+                   {
+                       "TagSlug":  "truth-blake-kakura",
+                       "Category":  "CoOwnerERC721",
+                       "Identifier":  "blake-kakura.truth",
+                       "Holder":  "0x721465349",
+                       "ProofHash":  "0xad4f9c4e3d018c727923032a9e62de2f56c9e6a2bb802cb6c1c0a9945039ec6b"
+                   },
+                   {
+                       "TagSlug":  "truth-michael-deering",
+                       "Category":  "CoOwnerERC721",
+                       "Identifier":  "michael-deering.truth",
+                       "Holder":  "0x721465348",
+                       "ProofHash":  "0x46004f2852bdee74d24dc5e4e6b678219ad8366750202f077b843a457ac2f319"
+                   },
+                   {
+                       "TagSlug":  "truth-james-britton",
+                       "Category":  "CoOwnerERC721",
+                       "Identifier":  "james-britton.truth",
+                       "Holder":  "0x721465392",
+                       "ProofHash":  "0xdfc8c1e606eba915d8f8548fd6ee7358bdaa7b3a1b3bffb6280f0952a3cccde2"
+                   },
+                   {
+                       "TagSlug":  "truth-jason-slade",
+                       "Category":  "CoOwnerERC721",
+                       "Identifier":  "jason-slade.truth",
+                       "Holder":  "0x721465336",
+                       "ProofHash":  "0x8a98ea304be821877707f7e38be9775e51b0d618903f2efc522e33549079a726"
+                   },
+                   {
+                       "TagSlug":  "nft-1of1-aiagency101-pty",
+                       "Category":  "ERC721-1of1",
+                       "Identifier":  "0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0xfe57eab67302da64baf63a255163461a3e7990dffabbeba98b4b013b03737f0e"
+                   },
+                   {
+                       "TagSlug":  "nft-1of1-robdoe-com",
+                       "Category":  "ERC721-1of1",
+                       "Identifier":  "0x68cAd734a0ff70C35bEB2B6D76aB329B82BE8A30",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0x3da75d1bbc8ea5587e494857a64124591b2bbd899f927a6f5cc6c0f7a145532f"
+                   },
+                   {
+                       "TagSlug":  "token-erc20-sov",
+                       "Category":  "ERC20",
+                       "Identifier":  "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0xd4ac180f8b32d780fc5b573ccbf5c6de319468f2951c44df56dd3b637a476165"
+                   },
+                   {
+                       "TagSlug":  "token-erc1155-lattice",
+                       "Category":  "ERC1155",
+                       "Identifier":  "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0x78fa82231c8b1b000f6b68afb86fbc862479c6a58e9eb6786dbcfcbd9cf79698"
+                   },
+                   {
+                       "TagSlug":  "bft-tendermint-locked",
+                       "Category":  "BFT-Engine",
+                       "Identifier":  "0x5660BD7b4F29094C7020341C3ad4d8669B1E3c6A",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0xb51b5ce2f6115d69985045cbaa78d120bc068d6c6e7fd0cf7f654da3dff6bec8"
+                   },
+                   {
+                       "TagSlug":  "bft-hotstuff-chained",
+                       "Category":  "BFT-Engine",
+                       "Identifier":  "0x5f718245370000B4a3D8d79A0383AF82E8BddFAe",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0x4441dcaf193e74ae81a23016fd75c88ea910eda802666a24359e604ebab68f43"
+                   },
+                   {
+                       "TagSlug":  "wallet-primary-selfcustody",
+                       "Category":  "CustodyWallet",
+                       "Identifier":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "Holder":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                       "ProofHash":  "0xe1f4cb466c5fa19ec071284ad58b89eebf8a90a1c6d28ae7f2905eddbd67f80d"
+                   },
+                   {
+                       "TagSlug":  "wallet-secondary-selfcustody",
+                       "Category":  "CustodyWallet",
+                       "Identifier":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                       "Holder":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                       "ProofHash":  "0x27371ad704efac3e096df9f4810d30338637cf4a7662fa28d5f8093807f24724"
+                   },
+                   {
+                       "TagSlug":  "wallet-custody-lite-relay",
+                       "Category":  "CustodyWallet",
+                       "Identifier":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                       "Holder":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                       "ProofHash":  "0x477056e31eee6368f94735f72c5dbaf8a7b3e520a016b5f3221b48a961f116c5"
+                   },
+                   {
+                       "TagSlug":  "wallet-deployer-vault",
+                       "Category":  "CustodyWallet",
+                       "Identifier":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                       "Holder":  "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+                       "ProofHash":  "0x285d708f4147e3d3725aa29e2d42396541a30f574940bcbe5ada6194626b4e09"
+                   },
+                   {
+                       "TagSlug":  "repo-RobclawD",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x61b53d6a1a8b373db9cddfddde4fe57e166c5bc11b6e9056babb849775a17f6e"
+                   },
+                   {
+                       "TagSlug":  "repo-AiAgency-101",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\AiAgency.101",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x192a1ca476d1a793b4518ca14217016abf1a10d0719b97e31b131ccac48a8183"
+                   },
+                   {
+                       "TagSlug":  "repo-Anthropic-Cybersecurity-SkillsftRobdoe-com",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\Anthropic-Cybersecurity-SkillsftRobdoe.com",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x7a4cb97b217516d8c15e617cef471763e773ba6bcfddc94ea91b1e590e4818d0"
+                   },
+                   {
+                       "TagSlug":  "repo-blackhat-python3",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\blackhat-python3",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0xd5bebbafc88c669e418df6625cade0e43cdea81bfebd60b02e883409e388304e"
+                   },
+                   {
+                       "TagSlug":  "repo-bureau_of_meteorology",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\bureau_of_meteorology",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x38f63d6309f26337bd60a552d24eb023daad38e004d881984c4a3ed1ca5125f3"
+                   },
+                   {
+                       "TagSlug":  "repo-common_robotics_utilities",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\common_robotics_utilities",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x775a119f778e35c23f98f7bb6f6e2932862e1956d6547b3e5e2058f1c59866c4"
+                   },
+                   {
+                       "TagSlug":  "repo-EnerGi",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\EnerGi",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0xc603b6c8465a0a158ca97e08026f14c8d763fea7c25acdab6d3d2a2a6b1a89e8"
+                   },
+                   {
+                       "TagSlug":  "repo-forge-std",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\EnerGi\\lib\\forge-std",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x498ec7dda5a71b94ab8c8b176e2c146971ec027dae75705e19e3ff79cca8eaf6"
+                   },
+                   {
+                       "TagSlug":  "repo-likec4Robdoe",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\likec4Robdoe",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x8e0ee988c9ba0bfdd82f54cbf81a1ead2bf6e8b744077aa8c02660416de23dcc"
+                   },
+                   {
+                       "TagSlug":  "repo-RobDoe-Merkle-Core",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\Matrix\\OSINT_Lab\\RobDoe-Merkle-Core",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0xe63e898bd4af852a01abedd9442387e6eba7e7038f1560a1e6312958dd742304"
+                   },
+                   {
+                       "TagSlug":  "repo-MP-SPDZ-Archive",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\MP-SPDZ-Archive",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x0e50fd69bdf83dada608a6d085dc0a8e9aec3ee5ed94873efc7ab53cca0555c5"
+                   },
+                   {
+                       "TagSlug":  "repo-NEMOSIS-Archive",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\NEMOSIS-Archive",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x8e53832fa335877ee7d3af5488f56a88238823c92f35a19e922cadd56cc9a964"
+                   },
+                   {
+                       "TagSlug":  "repo-open-code-review",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\open-code-review",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x5c013d8b508db07c61540bbfc920537710cc041bec4b457ab1ad5b11902efc57"
+                   },
+                   {
+                       "TagSlug":  "repo-opennem-Archive",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\opennem-Archive",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0xa73804c239b9aadd6af9638a6aef6cbbf3009a511ad3e44668832c00164217db"
+                   },
+                   {
+                       "TagSlug":  "repo-Goedel_HF_Lean_robdoed",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\repos\\Goedel_HF_Lean_robdoed",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x9975646afc17b0bcf78314b62cd0efe1743a79be62eb6665fa8dbdba956adb6b"
+                   },
+                   {
+                       "TagSlug":  "repo-home-assistant-core",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\repos\\home-assistant-core",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0xa6afb008d0e15a98c1c358d4f72b83a559aafc2bebd01c0c2f4012d284c79ad2"
+                   },
+                   {
+                       "TagSlug":  "repo-LESSGOObitty_RobclawD",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\repos\\LESSGOObitty_RobclawD",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0xc9c651c1f8cb5992737c2827d3bdba0c5ac477b244dad40afe09920290b793ca"
+                   },
+                   {
+                       "TagSlug":  "repo-Licences",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\repos\\Licences",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x7f67ca6bbc11a3d801db44ee72f1353ca2f8e14ad97a60ac0f671958c7caf015"
+                   },
+                   {
+                       "TagSlug":  "repo-NEMSEER",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\repos\\NEMSEER",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x38b2564341299bb958ca2b795d2b1114b907ad63a789f1ad2620496218acd45f"
+                   },
+                   {
+                       "TagSlug":  "repo-robdoerootauthority",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\robdoerootauthority",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0xffb5f9c468def92bfadc852dc5d512295bdf0336fe520329c36d5d8a2045ecba"
+                   },
+                   {
+                       "TagSlug":  "repo-spaceRobDswarm-Archive",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\spaceRobDswarm-Archive",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x867478d5fd1b83a47477780d5e639100b459e3464c4e658086c29d5f28131dc4"
+                   },
+                   {
+                       "TagSlug":  "repo-spacewasm",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\spacewasm",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x051754f183bce69de9361d764c192a741354ba83a1b6d35dfe4b93c9dd82b545"
+                   },
+                   {
+                       "TagSlug":  "repo-T800-AiGC",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobclawD\\T800-AiGC",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x8db9fdfb2924087bc0fda436963a68384eeec26f5680e4c5602cc9b54c68e327"
+                   },
+                   {
+                       "TagSlug":  "repo-deploy_package",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\SPACE\\deploy_package",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x6fc50fc28f5af2a3fd66b1336bd1ae33665e04a4c6f134566e12d71dcbfc9532"
+                   },
+                   {
+                       "TagSlug":  "repo-Witnessing_state_layer",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\SPACE\\Witnessing_state_layer",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0xc2e8e2dcb51ff457e3146ae92b5dc1a80038ed04e093ea61894f1df018ac4e61"
+                   },
+                   {
+                       "TagSlug":  "repo-bitcoin-erc721",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\bitcoin-erc721",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0xd5acb3a255184bcbbd4d2f186fb39da207d395bb70bfb7296da4627548fe0832"
+                   },
+                   {
+                       "TagSlug":  "repo-RobDoe-Merkle-Core",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\RobDoe-Merkle-Core",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x7d70e2a2c7fc94b7a05041df4c88e6e5351d5a05414acd363b6cffe247ea2183"
+                   },
+                   {
+                       "TagSlug":  "repo-BioMerkleOracle",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\Users\\xyoai\\BioMerkleOracle",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x42c7ad4f93a1196dc2c5f45af617293d1a5d5abdac37d9c1c6af0a8cc732a2ba"
+                   },
+                   {
+                       "TagSlug":  "repo-Anthropic-Cybersecurity-SkillsftRobdoe-com",
+                       "Category":  "GitRepository",
+                       "Identifier":  "C:\\Users\\xyoai\\BioMerkleOracle\\Anthropic-Cybersecurity-SkillsftRobdoe.com",
+                       "Holder":  "LadbotOneLad/backupsonbackupsrobby-cyber",
+                       "ProofHash":  "0x9f5740f91adecc2f5fa8daf252b925ae4ce6e3834f53f4788add3d4c09a4ad79"
+                   }
+               ]
+}
