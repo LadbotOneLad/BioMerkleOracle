@@ -1,0 +1,15 @@
+﻿{
+    "tag":  "ROBDOE PTY TLD // TOPOLOGICAL BRAID TENSOR SEAL",
+    "hilbert_space":  "C^2 (x) C^2",
+    "braid_generators":  [
+                             "sigma_1",
+                             "sigma_2^-1",
+                             "sigma_1"
+                         ],
+    "terminal_state":  "1/sqrt(2) * (|00\u003e + |11\u003e)",
+    "von_neumann_entropy":  1,
+    "bloch_theta_rad":  1.570796,
+    "timestamp_utc":  "2026-12-14T01:00:50.5969252Z",
+    "peak_velocity_px":  947.79,
+    "art_sha256":  "0e966e2570726f9e90dc610b00d6bbd12260d0caf5bba3136d525f33b3be3b7b"
+}
