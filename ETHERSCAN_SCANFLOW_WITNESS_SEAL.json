@@ -1,0 +1,14 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T14:48:03.3877007+11:00",
+    "entity":  "ROBDOE PTY TLD",
+    "platform":  "Etherscan Scan-Flow",
+    "published_slots_used":  "3 / 10",
+    "working_slots_used":  "1 / 5",
+    "binary_merkle_root":  "0xed0b3ed94e389dc0c0d70a81b6aee1acbaffa7756355b67c776f8a48f8a3c7ba",
+    "snapshots":  [
+                      "scanflow_published_1|NFT Mint - Rob doe immutable|2026-08-14 17:20|Active",
+                      "scanflow_published_2|NFT Mint - Robdoe smooth operator|2026-08-14 17:52|Active",
+                      "scanflow_published_3|NFT Mint - Infurstructure|2026-08-24 18:04|Active",
+                      "scanflow_working_1|NFT Mint|2026-08-24 19:17|WorkingCopy_1_of_5"
+                  ]
+}
