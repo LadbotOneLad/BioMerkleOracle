@@ -1,0 +1,114 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T12:03:01.6287191+11:00",
+    "audited_wallet":  "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+    "tokens_scanned":  13,
+    "non_zero_tokens":  [
+                            {
+                                "Chain":  "Arbitrum One",
+                                "Token":  "USDC",
+                                "Balance":  "1.910903 USDC",
+                                "NonZero":  true,
+                                "Contract":  "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
+                            },
+                            {
+                                "Chain":  "Ethereum Mainnet",
+                                "Token":  "USDC",
+                                "Balance":  "46.864931 USDC",
+                                "NonZero":  true,
+                                "Contract":  "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+                            }
+                        ],
+    "full_scan":  [
+                      {
+                          "Chain":  "BNB Smart Chain",
+                          "Token":  "USDT",
+                          "Balance":  "0.000000 USDT",
+                          "NonZero":  false,
+                          "Contract":  "0x55d398326f99059fF775485246999027B3197955"
+                      },
+                      {
+                          "Chain":  "BNB Smart Chain",
+                          "Token":  "USDC",
+                          "Balance":  "0.000000 USDC",
+                          "NonZero":  false,
+                          "Contract":  "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d"
+                      },
+                      {
+                          "Chain":  "BNB Smart Chain",
+                          "Token":  "WBNB",
+                          "Balance":  "0.000000 WBNB",
+                          "NonZero":  false,
+                          "Contract":  "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c"
+                      },
+                      {
+                          "Chain":  "BNB Smart Chain",
+                          "Token":  "BTCB",
+                          "Balance":  "0.000000 BTCB",
+                          "NonZero":  false,
+                          "Contract":  "0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c"
+                      },
+                      {
+                          "Chain":  "BNB Smart Chain",
+                          "Token":  "ETH",
+                          "Balance":  "0.000000 ETH",
+                          "NonZero":  false,
+                          "Contract":  "0x2170Ed0880ac9A755fd29B2688956BD959F933F8"
+                      },
+                      {
+                          "Chain":  "BNB Smart Chain",
+                          "Token":  "CAKE",
+                          "Balance":  "0.000000 CAKE",
+                          "NonZero":  false,
+                          "Contract":  "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82"
+                      },
+                      {
+                          "Chain":  "Arbitrum One",
+                          "Token":  "USDC",
+                          "Balance":  "1.910903 USDC",
+                          "NonZero":  true,
+                          "Contract":  "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
+                      },
+                      {
+                          "Chain":  "Arbitrum One",
+                          "Token":  "USDT",
+                          "Balance":  "0.000000 USDT",
+                          "NonZero":  false,
+                          "Contract":  "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9"
+                      },
+                      {
+                          "Chain":  "Arbitrum One",
+                          "Token":  "ARB",
+                          "Balance":  "0.000000 ARB",
+                          "NonZero":  false,
+                          "Contract":  "0x912CE59144191C1204E64559FE8253a0e49E6548"
+                      },
+                      {
+                          "Chain":  "Arbitrum One",
+                          "Token":  "WETH",
+                          "Balance":  "0.000000 WETH",
+                          "NonZero":  false,
+                          "Contract":  "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1"
+                      },
+                      {
+                          "Chain":  "Arbitrum One",
+                          "Token":  "WBTC",
+                          "Balance":  "0.000000 WBTC",
+                          "NonZero":  false,
+                          "Contract":  "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f"
+                      },
+                      {
+                          "Chain":  "Ethereum Mainnet",
+                          "Token":  "USDC",
+                          "Balance":  "46.864931 USDC",
+                          "NonZero":  true,
+                          "Contract":  "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+                      },
+                      {
+                          "Chain":  "Ethereum Mainnet",
+                          "Token":  "USDT",
+                          "Balance":  "0.000000 USDT",
+                          "NonZero":  false,
+                          "Contract":  "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+                      }
+                  ]
+}
