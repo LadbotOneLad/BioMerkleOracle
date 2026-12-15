@@ -1,0 +1,904 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T18:18:06.7903183+11:00",
+    "canonical_finalized_block":  "26633904",
+    "reorg_filter":  "ReorgDepth=0 (Finalized Epoch)",
+    "holder_wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "indexed_artifacts":  149,
+    "bft_kdp_kaggle_root":  "0x3a1a4140d540f938a0eb68118ef5c0a1d15fa31795b617109f245ae0e865b145",
+    "artifacts":  [
+                      {
+                          "File":  "ARXIV_SUBMISSION_CHECKLIST.md",
+                          "RelPath":  "AiAgency.101\\ARXIV_SUBMISSION_CHECKLIST.md",
+                          "Bytes":  4269,
+                          "Sha256":  "bc7009750cc45d8e5eb820f1a4c778441e0626282a91d4efa60d77e1fb686327"
+                      },
+                      {
+                          "File":  "ARXIV_SUBMISSION_GUIDE.md",
+                          "RelPath":  "AiAgency.101\\ARXIV_SUBMISSION_GUIDE.md",
+                          "Bytes":  3896,
+                          "Sha256":  "4b4148b512151a8e689808e73179000b8a34f09b0df28197cdd820c611ef8ba9"
+                      },
+                      {
+                          "File":  "GITHUB-SUBMISSION-GUIDE.md",
+                          "RelPath":  "AiAgency.101\\docs\\GITHUB-SUBMISSION-GUIDE.md",
+                          "Bytes":  11600,
+                          "Sha256":  "90ca38e8f117fa608bea402856730ef66388a04ae80d3d5297d991f9182a3f16"
+                      },
+                      {
+                          "File":  "SUBMISSION-READY.md",
+                          "RelPath":  "AiAgency.101\\docs\\SUBMISSION-READY.md",
+                          "Bytes":  9084,
+                          "Sha256":  "9b3fcd877c74a8b11e1f1fb300a7d03db8d293e2050903acefd38d625bf960c0"
+                      },
+                      {
+                          "File":  "COLLAPSE_TO_ONE_KAGGLE_SEAL.json",
+                          "RelPath":  "COLLAPSE_TO_ONE_KAGGLE_SEAL.json",
+                          "Bytes":  520,
+                          "Sha256":  "ea6115cc75cca558e8b355dfd75492f927b9dc2aa7af2bcb5ceb5e71d1ac595c"
+                      },
+                      {
+                          "File":  "COLLAPSE_TO_ONE_KAGGLE_SEAL.json.sha256",
+                          "RelPath":  "COLLAPSE_TO_ONE_KAGGLE_SEAL.json.sha256",
+                          "Bytes":  101,
+                          "Sha256":  "4400616642206d1f03912ee895079503c8b8d808194a76183b2d013be203f4fa"
+                      },
+                      {
+                          "File":  "KAGGLE_PHASE_STRATEGY.md",
+                          "RelPath":  "docs\\KAGGLE_PHASE_STRATEGY.md",
+                          "Bytes":  995,
+                          "Sha256":  "d76dcef0e06b4e48885083715bb4533c6287ee792908a20f512f880804d3429b"
+                      },
+                      {
+                          "File":  "collapse_to_one_kaggle.cpython-312.pyc",
+                          "RelPath":  "engine_core\\__pycache__\\collapse_to_one_kaggle.cpython-312.pyc",
+                          "Bytes":  9096,
+                          "Sha256":  "fe237afe0254a8d49d108317308ba96bbfd9d5ad240f480234a19006826b6a43"
+                      },
+                      {
+                          "File":  "collapse_to_one_kaggle.py",
+                          "RelPath":  "engine_core\\collapse_to_one_kaggle.py",
+                          "Bytes":  5267,
+                          "Sha256":  "921c9ab8e8b2914ee4348186d19adc470abae1ebbf389d3d2d7b9c2602a22f37"
+                      },
+                      {
+                          "File":  "KAGGLE_QUIZ_LEDGER.jsonl",
+                          "RelPath":  "KAGGLE_QUIZ_LEDGER.jsonl",
+                          "Bytes":  155,
+                          "Sha256":  "c6c4ff11e981b3dcb379d03d8f050363827031b90c5bec492affa05a2c6e70f5"
+                      },
+                      {
+                          "File":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json",
+                          "RelPath":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json",
+                          "Bytes":  5037,
+                          "Sha256":  "66b46bc8a8cdcf3fcd5e5ca678c3c6cfaa391518606c73ab3b748a379d79c253"
+                      },
+                      {
+                          "File":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json.sha256",
+                          "RelPath":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json.sha256",
+                          "Bytes":  99,
+                          "Sha256":  "1febc3f5a0043058b7d8088252e6128be65e32255ea334cfd3f5ecdff3f1c4d5"
+                      },
+                      {
+                          "File":  "sovereign-math-bioelectric-tai-chi-5d-koru-fractals-a-systems-field-manual-manuscript.md",
+                          "RelPath":  "kdp_publishing\\sovereign-math-bioelectric-tai-chi-5d-koru-fractals-a-systems-field-manual-manuscript.md",
+                          "Bytes":  1248,
+                          "Sha256":  "e52d2ed469afc875994f563914ab251f293b3cca0010c2a557da8043a7baeb7e"
+                      },
+                      {
+                          "File":  "kaggle_greyhound_telemetry_sample.csv",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\inputs\\kaggle_datasets\\kaggle_greyhound_telemetry_sample.csv",
+                          "Bytes":  149,
+                          "Sha256":  "d996d78541810558f9a135f96117871d228fd91992f600864491da5246cf3d04"
+                      },
+                      {
+                          "File":  "kdp_royalties_2026_12.csv",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\inputs\\kdp_royalties\\kdp_royalties_2026_12.csv",
+                          "Bytes":  164,
+                          "Sha256":  "09bd0548aaa4b6ab7b86ae823e996d33a08775372777646dfd7b21007d43c76d"
+                      },
+                      {
+                          "File":  "kdp_publication_witness.json",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\release_bundle\\kdp_publication_witness.json",
+                          "Bytes":  1141,
+                          "Sha256":  "482fcaaada4119a7caa28767f897f2086673e18684bb9873668faaaa12ae2114"
+                      },
+                      {
+                          "File":  "kdp_publication_witness.json.sig",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\release_bundle\\kdp_publication_witness.json.sig",
+                          "Bytes":  310,
+                          "Sha256":  "b099bd48fe114caf615515fe0e979eb64b66f0e82dcb3afea2559d2f2672e9c9"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.docx",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\release_bundle\\KDP_Telemetry_Edition.docx",
+                          "Bytes":  1459,
+                          "Sha256":  "b8fa9c769c01a2c18e7fe1db12147e200415d7eb394942deb2022a4c7229c016"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.docx.sig",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\release_bundle\\KDP_Telemetry_Edition.docx.sig",
+                          "Bytes":  310,
+                          "Sha256":  "90b1dac69e85e9e9b5bc5a772939648338edd88e188b833107abafb1ea4ed3c2"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.md",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\release_bundle\\KDP_Telemetry_Edition.md",
+                          "Bytes":  928,
+                          "Sha256":  "ad3dd6918ca9a2554cce81d210b6a36dccccd24f9db7180797d49c52d2f796c8"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.md.sig",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\release_bundle\\KDP_Telemetry_Edition.md.sig",
+                          "Bytes":  310,
+                          "Sha256":  "ff1756a178d79076e49928c9e200d4c091a56273e2c90da32014a44fd907ab34"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.pdf",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\release_bundle\\KDP_Telemetry_Edition.pdf",
+                          "Bytes":  1461,
+                          "Sha256":  "92e562ac9fddaac68edcaff2fc97d325c5c8d07982e6671e957661ac5671fa58"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.pdf.sig",
+                          "RelPath":  "KDP_Telemetry_Pipeline\\release_bundle\\KDP_Telemetry_Edition.pdf.sig",
+                          "Bytes":  310,
+                          "Sha256":  "b0b07126294cf0c5ceaf679977626683cc233f58ba7216c258e8eb7d6fe12a7c"
+                      },
+                      {
+                          "File":  "azure-workbooks.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\azure\\azure-workbooks.tsx",
+                          "Bytes":  1950,
+                          "Sha256":  "2a77bb20c60d8f19d30b80d16c2413cc62be8253ba142b008b7b82571a7fee08"
+                      },
+                      {
+                          "File":  "e-books.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\azure\\e-books.tsx",
+                          "Bytes":  1917,
+                          "Sha256":  "c37c723c6edbb5c856775ba91ddf1d3d4d3ac2f744713345be3f46d24115bbb1"
+                      },
+                      {
+                          "File":  "workbooks.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\azure\\workbooks.tsx",
+                          "Bytes":  1573,
+                          "Sha256":  "3f7e0a6fb5bd85c8baba210cceae571e2f828fc092b4b5616056d5d211455ed9"
+                      },
+                      {
+                          "File":  "book.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\book.tsx",
+                          "Bytes":  965,
+                          "Sha256":  "2f7d7bcb912c225d73f759516edbb6189386768bb2b45721394f25bf5f014c3a"
+                      },
+                      {
+                          "File":  "book-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\book-fill.tsx",
+                          "Bytes":  713,
+                          "Sha256":  "a8c395a97eb2d97f3aab8c18aae7a190b774a13307e4ec49e151b66b19e09594"
+                      },
+                      {
+                          "File":  "book-half.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\book-half.tsx",
+                          "Bytes":  855,
+                          "Sha256":  "d178544956134871588a9c42dd52b74aa860c621cd88ce563501c008c49e8c36"
+                      },
+                      {
+                          "File":  "bookmark.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark.tsx",
+                          "Bytes":  541,
+                          "Sha256":  "94533da7acdc5679e6106283291ebadbe14c6bb9aa32dfa96f69f08f1d1ad1a7"
+                      },
+                      {
+                          "File":  "bookmark-check.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-check.tsx",
+                          "Bytes":  750,
+                          "Sha256":  "991836e6ee8d530bf58907ad6e40a0daaeb2687bb6938ccc57225a2ee46708c9"
+                      },
+                      {
+                          "File":  "bookmark-check-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-check-fill.tsx",
+                          "Bytes":  651,
+                          "Sha256":  "c8bcdbcac0e591743f4328cf5f194289b8721851fc952446214daad19e650762"
+                      },
+                      {
+                          "File":  "bookmark-dash.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-dash.tsx",
+                          "Bytes":  661,
+                          "Sha256":  "ef0602a2109b3b978c003f3df3e5d1b3f54a9ad6b7233d95b0ff9f16f8370f45"
+                      },
+                      {
+                          "File":  "bookmark-dash-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-dash-fill.tsx",
+                          "Bytes":  581,
+                          "Sha256":  "8ac5ec9d4aa6e4bf54c059a5e88e8a98ca551d4caf9a9aabc66bb5da9052982e"
+                      },
+                      {
+                          "File":  "bookmark-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-fill.tsx",
+                          "Bytes":  480,
+                          "Sha256":  "14d0d077f9ba8905b03b1315355fbbb4132fd352a44acb245ce76af93059717d"
+                      },
+                      {
+                          "File":  "bookmark-heart.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-heart.tsx",
+                          "Bytes":  677,
+                          "Sha256":  "bea2927f0f78fd73de6542e4643af06b319d6143b0e86a2a23882d010b5dbbd1"
+                      },
+                      {
+                          "File":  "bookmark-heart-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-heart-fill.tsx",
+                          "Bytes":  577,
+                          "Sha256":  "61b144a5f94b148627724872be9413f814f5996e5c56ae7ce9ea23fade8814bf"
+                      },
+                      {
+                          "File":  "bookmark-plus.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-plus.tsx",
+                          "Bytes":  688,
+                          "Sha256":  "5e8f1f563ae2968f365b9749c57405ece6d5d54e7330fff8476579bd7ac39ea5"
+                      },
+                      {
+                          "File":  "bookmark-plus-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-plus-fill.tsx",
+                          "Bytes":  633,
+                          "Sha256":  "8ff43c269307c252dd648d51081d3b80253e48f70a241beb495634141fdb1648"
+                      },
+                      {
+                          "File":  "bookmarks.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmarks.tsx",
+                          "Bytes":  661,
+                          "Sha256":  "f70b1b1cb9fde33a023603f277c20ded419ae72a55ad2f61968641f19af0d1e2"
+                      },
+                      {
+                          "File":  "bookmarks-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmarks-fill.tsx",
+                          "Bytes":  596,
+                          "Sha256":  "a2d6d0e21c645dae5e7df6d5d8f49392e642def3805837d937263a7afdf152cb"
+                      },
+                      {
+                          "File":  "bookmark-star.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-star.tsx",
+                          "Bytes":  916,
+                          "Sha256":  "f4823db156fb9c9038a6baf23a5f47f1253534953ad2f27801f27928139dff57"
+                      },
+                      {
+                          "File":  "bookmark-star-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-star-fill.tsx",
+                          "Bytes":  880,
+                          "Sha256":  "fa408552a0c50b27db638f80dadc6804d5017fe2907cbe23af310ce12d5b915c"
+                      },
+                      {
+                          "File":  "bookmark-x.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-x.tsx",
+                          "Bytes":  795,
+                          "Sha256":  "8e97aa1fdb61bdcc501f5142f3ee2bc4e1d076e0fd036cef340d35b9fdb7311f"
+                      },
+                      {
+                          "File":  "bookmark-x-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookmark-x-fill.tsx",
+                          "Bytes":  692,
+                          "Sha256":  "3424ab8a5e1f3160fb96c484d5709830e66e60ba111c5634fdd8136d5b2351c8"
+                      },
+                      {
+                          "File":  "bookshelf.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\bookshelf.tsx",
+                          "Bytes":  508,
+                          "Sha256":  "5b09987c5a00c5e8408850706d9177f2153dc710ba5138fce3626dd51dadf1e2"
+                      },
+                      {
+                          "File":  "facebook.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\facebook.tsx",
+                          "Bytes":  646,
+                          "Sha256":  "cbdb02ae7eb239422f4c05e587ff7f899c07d2584f8a8e7bb1945ba81f1f3493"
+                      },
+                      {
+                          "File":  "journal-bookmark.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\journal-bookmark.tsx",
+                          "Bytes":  916,
+                          "Sha256":  "aa666d91d688944436ce0fa7c61a0940d84c13875bff005223ed799b76b83aaa"
+                      },
+                      {
+                          "File":  "journal-bookmark-fill.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\bootstrap\\journal-bookmark-fill.tsx",
+                          "Bytes":  871,
+                          "Sha256":  "7ffdd78269ce36a63c41caad30733e8d8643f3bbf5e5c55db1da635270975ed9"
+                      },
+                      {
+                          "File":  "facebook.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\tech\\facebook.tsx",
+                          "Bytes":  848,
+                          "Sha256":  "4bd92e5a3a4c3acbb9f201c97da9273e68724c89b6487333d0925aa433bd0bf9"
+                      },
+                      {
+                          "File":  "gitbook.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\tech\\gitbook.tsx",
+                          "Bytes":  2289,
+                          "Sha256":  "c0503ae4fa5d8db94751764bb1ef52d0e53ceeae2803d34d7ac4834a45d6070f"
+                      },
+                      {
+                          "File":  "growth-book.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\tech\\growth-book.tsx",
+                          "Bytes":  3340,
+                          "Sha256":  "49caf46f10f6013483e0374dc944bccedd2fa363595fb09df8efa12b3c1842a0"
+                      },
+                      {
+                          "File":  "growth-book-icon.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\tech\\growth-book-icon.tsx",
+                          "Bytes":  975,
+                          "Sha256":  "72fe58f6dbf6f807a7dad9d35b8fc3927400e0a32da9dc67cf4f02ca5337c156"
+                      },
+                      {
+                          "File":  "kaggle.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\tech\\kaggle.tsx",
+                          "Bytes":  641,
+                          "Sha256":  "540d3470db04e8f6004acc3b1f7f6f088f428f927ea02e0d61f33d5ef10efd66"
+                      },
+                      {
+                          "File":  "storybook.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\tech\\storybook.tsx",
+                          "Bytes":  3731,
+                          "Sha256":  "eb7ff3cdbbc792380faed189f932465e9fd7fe4a812494f224883cb0b8ef9c63"
+                      },
+                      {
+                          "File":  "storybook-icon.tsx",
+                          "RelPath":  "likec4Robdoe\\packages\\icons\\tech\\storybook-icon.tsx",
+                          "Bytes":  1527,
+                          "Sha256":  "56574fa1401322dab0656507adbaeec200cb3495c940b488fdaf6d137346ba6c"
+                      },
+                      {
+                          "File":  "kaggle_phase_pipeline.py",
+                          "RelPath":  "logic\\kaggle_phase_pipeline.py",
+                          "Bytes":  2373,
+                          "Sha256":  "e5ec40899932ed49e3c0407401688a2ea4c422a8effd6f6fe7028847afb03e69"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\alexa\\logbook.py",
+                          "Bytes":  1399,
+                          "Sha256":  "b12bd72448f89a99317b6c3f6f577d6e50e4cf631334699d42ab5c9911393c24"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\assist_pipeline\\logbook.py",
+                          "Bytes":  1215,
+                          "Sha256":  "2535bdd74cd3dd48d502d3b1d29a8c218043c815c4b4b7a7f3836d20343353fd"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\automation\\logbook.py",
+                          "Bytes":  1764,
+                          "Sha256":  "04ed8879ff8742f9493bdadb06caae45e5f943b85458868015de442efe8bc646"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\bthome\\logbook.py",
+                          "Bytes":  1306,
+                          "Sha256":  "f84811d4c8a59217b19026298037a7dc82dcc6ac4d7ef877c38806de842b469b"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\deconz\\logbook.py",
+                          "Bytes":  6280,
+                          "Sha256":  "f90c7b82a522c2942baa47e85d55fa3ac895f1ed0542dcba427d5bd480efc09a"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\doorbird\\logbook.py",
+                          "Bytes":  1275,
+                          "Sha256":  "c9662511254785f9ec722468441bcb37ef7d443ded74f3c8b51397c9c1d7f792"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\elkm1\\logbook.py",
+                          "Bytes":  1122,
+                          "Sha256":  "a16b8a847ef59b9aef4048f76743e92ccf80e1a1c01f18f8c6e890d72cd7daef"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\google_assistant\\logbook.py",
+                          "Bytes":  1013,
+                          "Sha256":  "d70c0a7d7ee25629a6ce945946d011942156f1c9b365e3a3b1b89c87c57715c7"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\homeassistant\\logbook.py",
+                          "Bytes":  1404,
+                          "Sha256":  "293f54cb5bb927351fafa4dc0b595d83d474b31ebe35b70973cf616fd5a079b3"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\homekit\\logbook.py",
+                          "Bytes":  1297,
+                          "Sha256":  "b730d611351b89d1fd130aa790c81a99e917c13941f3486dda08aa67e33bab04"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\lutron_caseta\\logbook.py",
+                          "Bytes":  2446,
+                          "Sha256":  "fc6db61c8f05e13fe804e992cf7a06577acaa9c9da321591cb8e08a64b878dfc"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\mobile_app\\logbook.py",
+                          "Bytes":  2198,
+                          "Sha256":  "18cfb9c53224d8409af315d11428bf03bc0c52db5110a767576ff29192a5502d"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\script\\logbook.py",
+                          "Bytes":  1518,
+                          "Sha256":  "6ef53c90c5dbc63022e4d6d52b909cd652d78a7e75db1b1cdb98fac7ab0bc43c"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\shelly\\logbook.py",
+                          "Bytes":  2159,
+                          "Sha256":  "5c7c9df74dc10bb4d7d12a379b73ec564aadc5141657125151722a285077b42c"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\zha\\logbook.py",
+                          "Bytes":  3175,
+                          "Sha256":  "013f021304faef15452f0e192a99a5123d419ba873524f0e09d485b19f99799a"
+                      },
+                      {
+                          "File":  "logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\homeassistant\\components\\zwave_js\\logbook.py",
+                          "Bytes":  3640,
+                          "Sha256":  "e8a456ab43e572f50f820c3f6831715fbf1f505c7f4b744fee429264f396867e"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\assist_pipeline\\test_logbook.py",
+                          "Bytes":  3502,
+                          "Sha256":  "f63b2fb1c572f1a085fe17e18cb70273a3b27d6a46d04df2a86709c0a00a5573"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\automation\\test_logbook.py",
+                          "Bytes":  2071,
+                          "Sha256":  "31935c2ae350a7306b1c3682a870b2e08d2c69b750e55796e9b6d0c963bc172f"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\bthome\\test_logbook.py",
+                          "Bytes":  2091,
+                          "Sha256":  "45f9ec22559420538cde12737f54df31d8d09cf65a965506a4d05556c9e9ac1b"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\deconz\\test_logbook.py",
+                          "Bytes":  9520,
+                          "Sha256":  "8546c2caacef8376b352c5cfcfe4056923326e80dc6dfd0f6ce1c1a929ea2654"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\elkm1\\test_logbook.py",
+                          "Bytes":  1977,
+                          "Sha256":  "e888deddd5abb9e3dcefc567c30b9cefae73c79ec74a6d26e8b32c5caad7ebb0"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\google_assistant\\test_logbook.py",
+                          "Bytes":  2306,
+                          "Sha256":  "63149d8ef29e5b917a4a1fa4382dbab865d060b3ee2a3baced6fca56b8213e94"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\homeassistant\\test_logbook.py",
+                          "Bytes":  1100,
+                          "Sha256":  "6f544d180a6d44cbc8348b6f69c64bd2deed87b88c18065e0fcb15994088f395"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\lutron_caseta\\test_logbook.py",
+                          "Bytes":  6614,
+                          "Sha256":  "a32a4121c3a9b2ec490557c5310f5340c2d5673fdb4ecd448b27ca814d577a13"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\mobile_app\\test_logbook.py",
+                          "Bytes":  1802,
+                          "Sha256":  "63ac533e5ae6ab11f7281c1f9ba6da8a015449c294150bb5158a194af0df29af"
+                      },
+                      {
+                          "File":  "library_audiobooks.json",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\music_assistant\\fixtures\\library_audiobooks.json",
+                          "Bytes":  12489,
+                          "Sha256":  "561b140511581efd1f015bf2e48a3c728dd2c6276cb7fe60f9c45d46f6407bb0"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\shelly\\test_logbook.py",
+                          "Bytes":  3670,
+                          "Sha256":  "bd90eabd8c16623c2dac7092b977ae14bf28a1def242e6222a6f25953455a31d"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\zha\\test_logbook.py",
+                          "Bytes":  10522,
+                          "Sha256":  "5fddb6821131edfc774d09a3d0ccac28dc2fee10cb82967f41ce5940d36e3d75"
+                      },
+                      {
+                          "File":  "test_logbook.py",
+                          "RelPath":  "repos\\home-assistant-core\\tests\\components\\zwave_js\\test_logbook.py",
+                          "Bytes":  8015,
+                          "Sha256":  "8c8136fd8046d264137b809ebdfdc4874046fcb72494c28563cf24513b73043d"
+                      },
+                      {
+                          "File":  "genius_fiat_kdp_bridge.py",
+                          "RelPath":  "repos\\LESSGOObitty_RobclawD\\atmospheric-truth-layer\\genius_fiat_kdp_bridge.py",
+                          "Bytes":  3073,
+                          "Sha256":  "6a136ebc5664bd23709151bd7f2095200fa9b3c6b9917a273be0ae0832df5d2d"
+                      },
+                      {
+                          "File":  "kdp_coloring_generator.py",
+                          "RelPath":  "repos\\LESSGOObitty_RobclawD\\atmospheric-truth-layer\\kdp_coloring_generator.py",
+                          "Bytes":  4047,
+                          "Sha256":  "d9d2deab1592079abcfcd7021a1cec8a163e341cb28755a15cfe3420b59bee47"
+                      },
+                      {
+                          "File":  "kdp_manifest.json",
+                          "RelPath":  "repos\\LESSGOObitty_RobclawD\\atmospheric-truth-layer\\KDP_Publishing_Packets\\cozy_corner_aesthetic_kdp_pack\\kdp_manifest.json",
+                          "Bytes":  875,
+                          "Sha256":  "d0a45d3085bb3d83080d531cec6b7ef052083deaa4dfbab0ec65e9127c2bbe6f"
+                      },
+                      {
+                          "File":  "fiat_kdp_liquidity_bridge.json",
+                          "RelPath":  "repos\\LESSGOObitty_RobclawD\\atmospheric-truth-layer\\SovereignLedgerLogs\\fiat_kdp_liquidity_bridge.json",
+                          "Bytes":  900,
+                          "Sha256":  "54ce1a024dfa2e1057c8efa4133758cae8f03c17806fc4c8d0d999981a489131"
+                      },
+                      {
+                          "File":  "rob_fiat_kdp_loop.py",
+                          "RelPath":  "repos\\LESSGOObitty_RobclawD\\rob_fiat_kdp_loop.py",
+                          "Bytes":  2227,
+                          "Sha256":  "2b186345a6ea14116b76bad19efcfa6d6b86482e628198c1a7e396bb720d5749"
+                      },
+                      {
+                          "File":  "playbook_tools.py",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\framework\\tools\\playbook_tools.py",
+                          "Bytes":  44504,
+                          "Sha256":  "4d15357690eb035922689527361e6a20c74a1ecafbbe8a6de2a9da41493160e4"
+                      },
+                      {
+                          "File":  "booking_manager.png",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\frontend\\public\\logos\\booking_manager.png",
+                          "Bytes":  7094,
+                          "Sha256":  "2f78367760b781e84147653fb4c97cc9117e2dd97ed6d896d1cf60cabc1f36c0"
+                      },
+                      {
+                          "File":  "facebook_ads.svg",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\frontend\\public\\logos\\facebook_ads.svg",
+                          "Bytes":  461,
+                          "Sha256":  "05f04a6dc8c79d207ac0cb3f2294bc03af567951a64c4229d8ef24dea469ce5b"
+                      },
+                      {
+                          "File":  "facebook_marketing.svg",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\frontend\\public\\logos\\facebook_marketing.svg",
+                          "Bytes":  522,
+                          "Sha256":  "5c65d4901fc9b0d31ff0087fe4cb94ae3ca934ac65e587c3bf647c80dfd03f1e"
+                      },
+                      {
+                          "File":  "facebook_pages.svg",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\frontend\\public\\logos\\facebook_pages.svg",
+                          "Bytes":  605,
+                          "Sha256":  "c92753f8d555f77a6c0a0c5ee81efae0ad639f6bb6915ff52bf102ad33969450"
+                      },
+                      {
+                          "File":  "freshbooks.svg",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\frontend\\public\\logos\\freshbooks.svg",
+                          "Bytes":  611,
+                          "Sha256":  "e8ee0145f35da4009e935f0de1c1668d71ed98426bc430d1084d88585503708e"
+                      },
+                      {
+                          "File":  "quickbooks.svg",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\frontend\\public\\logos\\quickbooks.svg",
+                          "Bytes":  584,
+                          "Sha256":  "bfdf647890a5abed6dec77b758251c0dec65491bbb3099d3c68d97490ac90b5c"
+                      },
+                      {
+                          "File":  "zoho_books.svg",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\frontend\\public\\logos\\zoho_books.svg",
+                          "Bytes":  1287,
+                          "Sha256":  "d1973db660699a81a53525aeabb52e0bf7f35dacb07bbcee197a6f2e73b2ecd4"
+                      },
+                      {
+                          "File":  "test_playbook_runner.py",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\tests\\test_playbook_runner.py",
+                          "Bytes":  15949,
+                          "Sha256":  "7ba8ab4f5f87bb870b8d89cb67ba3638f509a302ec5d7e0f648b11a0c77b68b5"
+                      },
+                      {
+                          "File":  "test_playbook_tools.py",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\core\\tests\\test_playbook_tools.py",
+                          "Bytes":  9269,
+                          "Sha256":  "676f7690cdffc7581733ada37ba00987a5bc0c3ac7a9c92e71630ef7dbd55ad5"
+                      },
+                      {
+                          "File":  "quickbooks.py",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\tools\\src\\aden_tools\\credentials\\quickbooks.py",
+                          "Bytes":  2329,
+                          "Sha256":  "466de0997339485ced74c309a2fa96a7c3543f8d828240cfb4c6df7085fb7b7d"
+                      },
+                      {
+                          "File":  "quickbooks_tool.py",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\tools\\src\\aden_tools\\tools\\quickbooks_tool\\quickbooks_tool.py",
+                          "Bytes":  14241,
+                          "Sha256":  "e8d281b4e8977cee09cb020ddbc9e339ac2a7587abb8863bf156fb633181146c"
+                      },
+                      {
+                          "File":  "test_quickbooks_tool.py",
+                          "RelPath":  "repos\\Licences\\absorbed\\ladbot-hive\\tools\\tests\\tools\\test_quickbooks_tool.py",
+                          "Bytes":  6129,
+                          "Sha256":  "725e9aed4656bf394c79330fea3fdb1ba994a89991adfcce0d75288bd71b4aff"
+                      },
+                      {
+                          "File":  "markov_kdp_financial_balance.jsonl",
+                          "RelPath":  "repos\\Licences\\absorbed\\robdoe-charity\\markov_kdp_financial_balance.jsonl",
+                          "Bytes":  858,
+                          "Sha256":  "d436a8efe5543553d659ee900507ee791237c441c8a5bcfed0bc2bce673c4ddc"
+                      },
+                      {
+                          "File":  "quickbooks.py",
+                          "RelPath":  "repos\\Licences\\absorbed\\turbo-system\\tools\\src\\aden_tools\\credentials\\quickbooks.py",
+                          "Bytes":  2329,
+                          "Sha256":  "466de0997339485ced74c309a2fa96a7c3543f8d828240cfb4c6df7085fb7b7d"
+                      },
+                      {
+                          "File":  "quickbooks_tool.py",
+                          "RelPath":  "repos\\Licences\\absorbed\\turbo-system\\tools\\src\\aden_tools\\tools\\quickbooks_tool\\quickbooks_tool.py",
+                          "Bytes":  14241,
+                          "Sha256":  "e8d281b4e8977cee09cb020ddbc9e339ac2a7587abb8863bf156fb633181146c"
+                      },
+                      {
+                          "File":  "test_quickbooks_tool.py",
+                          "RelPath":  "repos\\Licences\\absorbed\\turbo-system\\tools\\tests\\tools\\test_quickbooks_tool.py",
+                          "Bytes":  6129,
+                          "Sha256":  "725e9aed4656bf394c79330fea3fdb1ba994a89991adfcce0d75288bd71b4aff"
+                      },
+                      {
+                          "File":  "kaggle_games_bft.py",
+                          "RelPath":  "repos\\Licences\\kaggle_games_bft.py",
+                          "Bytes":  3615,
+                          "Sha256":  "34bea297bb9770b955b18f2c8557084482fd3f1317408c8ea943481400cb26f5"
+                      },
+                      {
+                          "File":  "kaggle_games_registry.json",
+                          "RelPath":  "repos\\Licences\\kaggle_games_registry.json",
+                          "Bytes":  690,
+                          "Sha256":  "111d58f12abdaf05443c5fa878b2088d9cffec00f171d2c6fbb1d1b2429e47e8"
+                      },
+                      {
+                          "File":  "kaggle_games_state.json",
+                          "RelPath":  "repos\\Licences\\kaggle_games_state.json",
+                          "Bytes":  881,
+                          "Sha256":  "b3fa8eddae95a969795916b89c6a187e533d7366c9f9101819482cbadab36d7b"
+                      },
+                      {
+                          "File":  "kaggle_games_state.sha256",
+                          "RelPath":  "repos\\Licences\\kaggle_games_state.sha256",
+                          "Bytes":  91,
+                          "Sha256":  "de34edc3d700c3ca622354cfb1c87d52a8be2b289ab7413b14534c1b681bf3a7"
+                      },
+                      {
+                          "File":  "kaggle_games_state.json",
+                          "RelPath":  "repos\\Licences\\mirror_bundle\\kaggle_games_state.json",
+                          "Bytes":  881,
+                          "Sha256":  "4ee7f014088cdb27cdd08509ac6d2143ce5f3e884739b474612a3f1863c0374e"
+                      },
+                      {
+                          "File":  "RobDoeKaggleTrophy.json",
+                          "RelPath":  "robdoenet_chain\\out\\RobDoeKaggleTrophy.sol\\RobDoeKaggleTrophy.json",
+                          "Bytes":  37608,
+                          "Sha256":  "28a6da641277c585886b18f9d557f559c647ca1127a270855499e7371a214235"
+                      },
+                      {
+                          "File":  "RobDoeKaggleTrophy.sol",
+                          "RelPath":  "robdoenet_chain\\src\\RobDoeKaggleTrophy.sol",
+                          "Bytes":  1120,
+                          "Sha256":  "bb60fefa98fe949d1d1492182fb424f1beb97781d91a16833553b29d2b3133c7"
+                      },
+                      {
+                          "File":  "Invoke-ProWealthAndKdpSuite.ps1",
+                          "RelPath":  "Invoke-ProWealthAndKdpSuite.ps1",
+                          "Bytes":  9430,
+                          "Sha256":  "bdeae1697e6fdd740cc0860802602134d3521c05635fb5dc8e5746ed002e07b0"
+                      },
+                      {
+                          "File":  "kdp_ato_hmrc_ledger.jsonl",
+                          "RelPath":  "kdp_ato_hmrc_ledger.jsonl",
+                          "Bytes":  1981,
+                          "Sha256":  "ee5640b6e268f7bfaa43f7ab0881a8a9ca58f9917ee567cf94a73f8b1c35db83"
+                      },
+                      {
+                          "File":  "kdp_ato_hmrc_ledger.jsonl.sha256",
+                          "RelPath":  "kdp_ato_hmrc_ledger.jsonl.sha256",
+                          "Bytes":  92,
+                          "Sha256":  "96e9df23a288294c168af320a762ee0298c607a3086aa5836ae622f11b79e842"
+                      },
+                      {
+                          "File":  "kdp_ato_hmrc_profile.json",
+                          "RelPath":  "kdp_ato_hmrc_profile.json",
+                          "Bytes":  1873,
+                          "Sha256":  "02bd8ebf559509ba3587de862c5e193f618e0005cc500ffa671f4e78507fb792"
+                      },
+                      {
+                          "File":  "kdp_ato_hmrc_profile.json.sha256",
+                          "RelPath":  "kdp_ato_hmrc_profile.json.sha256",
+                          "Bytes":  92,
+                          "Sha256":  "b47b0d05e9f2013547032103f10ad84e97894e97212a3d11778f33cb4059a38e"
+                      },
+                      {
+                          "File":  "kdp_bulk_batches.jsonl",
+                          "RelPath":  "kdp_bulk_batches.jsonl",
+                          "Bytes":  335,
+                          "Sha256":  "339891e097ac8a2ce7a144de2121e5450682b76d265758d0deed4a02616d7515"
+                      },
+                      {
+                          "File":  "kdp_bulk_batches.jsonl.sha256",
+                          "RelPath":  "kdp_bulk_batches.jsonl.sha256",
+                          "Bytes":  89,
+                          "Sha256":  "845df64722780bcc2a8ea5b9f007ea8a8b7a9e1ebf5199828dc7d2aabeaf5dda"
+                      },
+                      {
+                          "File":  "kdp_bulk_summary.json",
+                          "RelPath":  "kdp_bulk_summary.json",
+                          "Bytes":  387,
+                          "Sha256":  "9c7621a628d03674854e2dbe334525178318353e279b3c4aa40c91e0f8bd65c9"
+                      },
+                      {
+                          "File":  "kdp_bulk_summary.json.sha256",
+                          "RelPath":  "kdp_bulk_summary.json.sha256",
+                          "Bytes":  88,
+                          "Sha256":  "3947fe759a393abce005e98d1c59ef23890b54f9ae66900b1b3c1a758dbdaf26"
+                      },
+                      {
+                          "File":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json",
+                          "RelPath":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json",
+                          "Bytes":  5037,
+                          "Sha256":  "66b46bc8a8cdcf3fcd5e5ca678c3c6cfaa391518606c73ab3b748a379d79c253"
+                      },
+                      {
+                          "File":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json.sha256",
+                          "RelPath":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json.sha256",
+                          "Bytes":  96,
+                          "Sha256":  "0454f17eade39deca016d937264fd93ecccc8cfa30845b438a24a12a8c47d5c0"
+                      },
+                      {
+                          "File":  "kaggle_games_bft.py",
+                          "RelPath":  "licenses_baked\\kaggle_games_bft.py",
+                          "Bytes":  3615,
+                          "Sha256":  "34bea297bb9770b955b18f2c8557084482fd3f1317408c8ea943481400cb26f5"
+                      },
+                      {
+                          "File":  "kaggle_games_registry.json",
+                          "RelPath":  "licenses_baked\\kaggle_games_registry.json",
+                          "Bytes":  690,
+                          "Sha256":  "111d58f12abdaf05443c5fa878b2088d9cffec00f171d2c6fbb1d1b2429e47e8"
+                      },
+                      {
+                          "File":  "kaggle_games_state.json",
+                          "RelPath":  "licenses_baked\\kaggle_games_state.json",
+                          "Bytes":  881,
+                          "Sha256":  "b3fa8eddae95a969795916b89c6a187e533d7366c9f9101819482cbadab36d7b"
+                      },
+                      {
+                          "File":  "kaggle_games_state.sha256",
+                          "RelPath":  "licenses_baked\\kaggle_games_state.sha256",
+                          "Bytes":  91,
+                          "Sha256":  "de34edc3d700c3ca622354cfb1c87d52a8be2b289ab7413b14534c1b681bf3a7"
+                      },
+                      {
+                          "File":  "kaggle_games_state.json",
+                          "RelPath":  "licenses_baked\\mirror_bundle\\kaggle_games_state.json",
+                          "Bytes":  881,
+                          "Sha256":  "4ee7f014088cdb27cdd08509ac6d2143ce5f3e884739b474612a3f1863c0374e"
+                      },
+                      {
+                          "File":  "MULTI_ORACLE_ERC20_1155_KDP_KAGGLE.json",
+                          "RelPath":  "MULTI_ORACLE_ERC20_1155_KDP_KAGGLE.json",
+                          "Bytes":  8197,
+                          "Sha256":  "2774033c217545a9863f4543f72bae59f1dde2dda4c637e7b5e306af6818126b"
+                      },
+                      {
+                          "File":  "MULTI_ORACLE_ERC20_1155_KDP_KAGGLE.json.sha256",
+                          "RelPath":  "MULTI_ORACLE_ERC20_1155_KDP_KAGGLE.json.sha256",
+                          "Bytes":  105,
+                          "Sha256":  "14df048b409cdc111ddf4b4bfec7001562c6710d509debdecb3d2d964342d199"
+                      },
+                      {
+                          "File":  "kdp_publication_witness.json",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\live_20261215\\kdp_publication_witness.json",
+                          "Bytes":  1141,
+                          "Sha256":  "482fcaaada4119a7caa28767f897f2086673e18684bb9873668faaaa12ae2114"
+                      },
+                      {
+                          "File":  "kdp_publication_witness.json.sig",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\live_20261215\\kdp_publication_witness.json.sig",
+                          "Bytes":  310,
+                          "Sha256":  "b099bd48fe114caf615515fe0e979eb64b66f0e82dcb3afea2559d2f2672e9c9"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.docx",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\live_20261215\\KDP_Telemetry_Edition.docx",
+                          "Bytes":  1459,
+                          "Sha256":  "b8fa9c769c01a2c18e7fe1db12147e200415d7eb394942deb2022a4c7229c016"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.docx.sig",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\live_20261215\\KDP_Telemetry_Edition.docx.sig",
+                          "Bytes":  310,
+                          "Sha256":  "90b1dac69e85e9e9b5bc5a772939648338edd88e188b833107abafb1ea4ed3c2"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.md",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\live_20261215\\KDP_Telemetry_Edition.md",
+                          "Bytes":  928,
+                          "Sha256":  "ad3dd6918ca9a2554cce81d210b6a36dccccd24f9db7180797d49c52d2f796c8"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.md.sig",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\live_20261215\\KDP_Telemetry_Edition.md.sig",
+                          "Bytes":  310,
+                          "Sha256":  "ff1756a178d79076e49928c9e200d4c091a56273e2c90da32014a44fd907ab34"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.pdf",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\live_20261215\\KDP_Telemetry_Edition.pdf",
+                          "Bytes":  1461,
+                          "Sha256":  "92e562ac9fddaac68edcaff2fc97d325c5c8d07982e6671e957661ac5671fa58"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.pdf.sig",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\live_20261215\\KDP_Telemetry_Edition.pdf.sig",
+                          "Bytes":  310,
+                          "Sha256":  "b0b07126294cf0c5ceaf679977626683cc233f58ba7216c258e8eb7d6fe12a7c"
+                      },
+                      {
+                          "File":  "kdp_publication_witness.json",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\master_20261215\\kdp_publication_witness.json",
+                          "Bytes":  1141,
+                          "Sha256":  "482fcaaada4119a7caa28767f897f2086673e18684bb9873668faaaa12ae2114"
+                      },
+                      {
+                          "File":  "kdp_publication_witness.json.sig",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\master_20261215\\kdp_publication_witness.json.sig",
+                          "Bytes":  310,
+                          "Sha256":  "b099bd48fe114caf615515fe0e979eb64b66f0e82dcb3afea2559d2f2672e9c9"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.docx",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\master_20261215\\KDP_Telemetry_Edition.docx",
+                          "Bytes":  1459,
+                          "Sha256":  "b8fa9c769c01a2c18e7fe1db12147e200415d7eb394942deb2022a4c7229c016"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.docx.sig",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\master_20261215\\KDP_Telemetry_Edition.docx.sig",
+                          "Bytes":  310,
+                          "Sha256":  "90b1dac69e85e9e9b5bc5a772939648338edd88e188b833107abafb1ea4ed3c2"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.md",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\master_20261215\\KDP_Telemetry_Edition.md",
+                          "Bytes":  928,
+                          "Sha256":  "ad3dd6918ca9a2554cce81d210b6a36dccccd24f9db7180797d49c52d2f796c8"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.md.sig",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\master_20261215\\KDP_Telemetry_Edition.md.sig",
+                          "Bytes":  310,
+                          "Sha256":  "ff1756a178d79076e49928c9e200d4c091a56273e2c90da32014a44fd907ab34"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.pdf",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\master_20261215\\KDP_Telemetry_Edition.pdf",
+                          "Bytes":  1461,
+                          "Sha256":  "92e562ac9fddaac68edcaff2fc97d325c5c8d07982e6671e957661ac5671fa58"
+                      },
+                      {
+                          "File":  "KDP_Telemetry_Edition.pdf.sig",
+                          "RelPath":  "Witnessing_state_layer\\anchors\\master_20261215\\KDP_Telemetry_Edition.pdf.sig",
+                          "Bytes":  310,
+                          "Sha256":  "b0b07126294cf0c5ceaf679977626683cc233f58ba7216c258e8eb7d6fe12a7c"
+                      }
+                  ]
+}
