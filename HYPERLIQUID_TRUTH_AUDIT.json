@@ -1,0 +1,12 @@
+﻿{
+    "timestamp_utc":  "2026-12-15T03:10:27.5308732Z",
+    "verdict":  "UNVERIFIED_MANUAL_TRACKER_ENTRY",
+    "csv_math_consistent":  false,
+    "csv_claimed_amount":  4450577.00,
+    "csv_snapshot_price":  58.52,
+    "csv_holdings_usd":  260441656.85,
+    "live_hype_usd":  null,
+    "live_implied_usd":  null,
+    "checked_wallet":  "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+    "onchain_hyperevm":  null
+}
