@@ -1,0 +1,1016 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T21:13:58.8096634+11:00",
+    "entity":  "ROBDOE PTY TLD",
+    "mode":  "Zero-API Pure Offline 4-Way Merkle DAG B-Tree",
+    "previous_git_tag":  "hyper-matrix-unified-20261215-210017",
+    "root_match_status":  "3 / 3 MATCHED",
+    "btree_depth":  5,
+    "btree_leaf_count":  171,
+    "matched_btree_root":  "0xa0b93dcf2d285b7422940bba1d326c8c6294da81bc0ade90a2d055b2e6dd6855",
+    "btree_structure":  [
+                            {
+                                "level":  0,
+                                "count":  171,
+                                "nodes":  [
+                                              {
+                                                  "key":  "00_entity:ROBDOE PTY TLD",
+                                                  "digest":  "0xba076a92b14fcab9fd9e816b83817fb6b020e815205159114166d8f53cce311a"
+                                              },
+                                              {
+                                                  "key":  "01_identity:aiagency101.xyo",
+                                                  "digest":  "0x7a77ef047ea4f5fbb81d98ce0cf464169f8fed05167fa495734196c338ca5dc3"
+                                              },
+                                              {
+                                                  "key":  "02_prev_git_tag:hyper-matrix-unified-20261215-210017",
+                                                  "digest":  "0xa5691cb7af0359f7d6519dff9087665c8b60c6fc799aad45a6993c6870d6f5fd"
+                                              },
+                                              {
+                                                  "key":  "03_vault_1:0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                  "digest":  "0x06265ecd359f3465cd8a73ffce7559c345a7a8decb280d4cae79adadeee7df08"
+                                              },
+                                              {
+                                                  "key":  "04_vault_2:0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                                                  "digest":  "0x8be459c237936e13cf9be9c2aa172de6fccd634448850251eee0fd2ec6fa109f"
+                                              },
+                                              {
+                                                  "key":  "05_custody_lite:0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                                  "digest":  "0x8df8e10a4a08c46584aa27a60a87187dfcaee83d1962c1b56a995ea719633b64"
+                                              },
+                                              {
+                                                  "key":  "06_scanner_evm:0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+                                                  "digest":  "0x2e51501cca0d5f0599a679d5a9dd061245d9abb16f5f084f14898cda45326bf5"
+                                              },
+                                              {
+                                                  "key":  "07_scanner_sol:3sZ2G9spssmLMZDMcZF5FMca4udBWNQkGLiaeBEzUPHn",
+                                                  "digest":  "0x973589ee895def6c8107eb5ccf459998509bd9ba6191c27708e8c04d62e863d2"
+                                              },
+                                              {
+                                                  "key":  "08_vyper_oracle:0x04c35d42BC55E869Ac8577F9029f4139900fCaF4",
+                                                  "digest":  "0xa94764564438b7fc9231f37888e44df9233db46c27012e7c537b7a6a2929787c"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:APEX_SOVEREIGN_TRICK_TREAT_SEAL.json:0x0c192c1c81dec3584a6db6ff4dc7843120313765f11d092bd07de1cf94273abe",
+                                                  "digest":  "0x988053141c9f255ff3ea45d11593dbf5b8424ef948ef8d0fbbf520c51ad8743e"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ASIC_5D_ERC721_NFT_SEAL.json.sig:0xbbbf0c21c6848ef5ac44467ee6cc98f293c99e3ea90e4b2d727e4e1f2851d601",
+                                                  "digest":  "0xc874253cd8db2fb805e5663b11655d012bdeb1445f7c243857be7f8ba4a40c77"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ASIC_5D_ERC721_NFT_SEAL.json:0xe6ed1125cfd061bf72036fcd4f9ddeb900c35659c74581c5f812688fb6d7d0bc",
+                                                  "digest":  "0xceca24ecb48e193c2a17952d4f2a63c970a491e6c92f4904010eb1e344a80a4d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ATO_AUD_MARKET_ORACLE.json.sig:0xe295a768c389f79f9e5735fcf54060d9ee03d7ee3018d3ea21fe713833122c4b",
+                                                  "digest":  "0x3b41c697a44adc210b5b1372d222a2457be5a8c6bbdd0a32f3e71c853d3f89e5"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ATO_MULTI_ASSET_LEDGER.csv.sig:0x4d3d4fafd4bf486a2d0036f4b8ce4a38771fce60d019305b4e82a6690099df52",
+                                                  "digest":  "0xceabd203768395d84f2db53428e68f83552a7f29b7e361330f31fb1fc8e2d61b"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ATO_SOLANA_HOLDINGS_LEDGER.csv.sig:0x98761cd36948129e0a9eaafe7fdba1a6257c4d454855ee46027cddea00d9763c",
+                                                  "digest":  "0x96a8d864741bb41922ba4d872c17d19dd4b688710749631afefaebd7c93a8c2a"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:AUTHORSHIP_LICENSE_SEAL.json:0x4d7c312401549bf5cc37d2a3bbc158093611bcdbe7d76b31849653ce05b07713",
+                                                  "digest":  "0x7caa8ccdc4ce59a0a4fc98cb13fdd7eeed165a5ecc849ea319baf45be6396d92"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_26_BYZANTINE_QUORUM_SEAL.json:0xd5483efdcced2da4d97582b056fcc4b58bcdbc7cc37ed625cea7f54eb8476123",
+                                                  "digest":  "0x9ea5b56fd02d919e6e4683ce69c53dc61cece12e35e194165c5f7a0d787e0a36"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_26_REALWORLD_EVM_SEAL.json:0xab841f20ff54f7561d7b2ec8324a0c45a2bbe57f362e39be30ec6039db4c15c2",
+                                                  "digest":  "0xb370fb589c4e7a41b1164e9bb031b45d96b9546e948412b72bbabcd9b62b14cd"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_3ENGINE_QUORUM_VERIFIED_SEAL.json.sig:0x8c96fbebdb1113da851cb299c0373dc53db80ad25f9a57ba7315670932285b6b",
+                                                  "digest":  "0x8556a61ba601de46221bb336ddf755adedec4989f851e119173607ac213d18c6"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_3ENGINE_QUORUM_VERIFIED_SEAL.json:0x0a4e6f1ebc2029010a6fbbb90f412fe31691050b2786e57e1bea7a79684c38d4",
+                                                  "digest":  "0xc39ce07ca44b3736bd9c3594db0989f340b045eaecb9c96535217ba6e210d342"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_8ENGINE_COMPOUND_KERNEL_SEAL.json.sig:0x9445cfa49bbe1ae2c5ec153b7c1a0e482b3c2f39444b6c03c93d6fe3e05fffaa",
+                                                  "digest":  "0x30fa9ce837a7c5f635b03c04b40d96e84d00f8f9d046bcf51999904d36d2b1f5"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_8ENGINE_COMPOUND_KERNEL_SEAL.json:0x67cf7d755b0b2ee373d384d89f57d58a0325b4a4949c45f16005c1e74b547277",
+                                                  "digest":  "0xfd0d3c1a238e164a76fe94978c51309c9b1bc6151c669901568ee8a789ce44a8"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_TRINITY_3ENGINE_SEAL.json.sig:0x2a7c0639297c54b7b1b577dee731df3c48dd7499ca9cf882b143ec949c880307",
+                                                  "digest":  "0x1adc365cf2bcfed531883d7cd93cba065f6359824fee9e739e85956312794882"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_TRINITY_3ENGINE_SEAL.json:0x7e9b44af8141731072e3bb808d1ecbf0dd8835befc82dd2c529d522c2e64b63d",
+                                                  "digest":  "0xb218fc96ac2ef8279bb16ea3fb1533fde2af739bc881a2efceaedf35a6c8f7d2"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT3_DOMAIN_ANCHOR_SEAL.json.sig:0xaeb86e2b7ace3012417316c409fb6c761e0dcf01c1bb6380ca0023decfcd5b9e",
+                                                  "digest":  "0xeed57a6da17e9908e6e0efeba2b0f8cf98cc89b169038ad12312681b90c9cf9b"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT3_DOMAIN_ANCHOR_SEAL.json:0x1b7b492c53e7718436753d892026d942e27725a5988c756c772b70d28736eec0",
+                                                  "digest":  "0xa30bdad927af89a0a0e47f41a3c70f1dac93b5d2d1e04c991850a79b1e0b24f1"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BINARY_ORACLE_3N7_MARKOV_SEAL.json:0x8d975453e0168b2bce977d72870bc96c3b7e839a87922b98a60dd4ff47ba2358",
+                                                  "digest":  "0x96576d9e1737d9137aa2ff70ac43f0d1b6bbc5ab6f8955fbee878a227580347e"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BIOMECHANICS_RESEARCH_SEAL.json:0xac0b204fb3366b5209d9dbe2397baf32c968172180ed104f1851c3584c732ef7",
+                                                  "digest":  "0x1fa4c9a19a620c690bd87fef724f1832ebce7ca5c1d31d65350edb538b85b4d5"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BITCOIN_GENESIS_WITNESS_SEAL.json.sig:0xe4ca42ab0600e0216f1564e5f74f96f3ad09c799e355707d5be0f84229ba684d",
+                                                  "digest":  "0x552c64618c9452db18e00341d35b8e73d4f8036d9d0bf59ba27d6eff4d76b0b3"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BITCOIN_GENESIS_WITNESS_SEAL.json:0xb6738d868ac211fa5253156242a0ddc3c4aac98a4ae4ee9e0e20aff9ecfd9451",
+                                                  "digest":  "0x8c62084d02b6dd9ae0714960de2357c50e38b93d5af40f899ea669b4dabcdc26"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:CHEST_RIG_CRUX_ENTROPY_SEAL.json:0x9576c390c0cc4ea0a9adba175f0d72f26a7364f15bfd723e5daf418667bd3f05",
+                                                  "digest":  "0x400334da09aaf7bb02b83bf86afda4d70aff6fef028d5e7c73fb342fd50d0db1"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:Chon72_Roothash_Seal.json:0xaca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe",
+                                                  "digest":  "0x330b45671afa3c788f864f6f2cb37c413a1a7c7f1d48644b00613ec65e5cd8d8"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:CONTRACT_DIFF_4821.json.sig:0x559c3c066cc5ab9490d002c250d5494acf140113c9c0b79b2d7ff267a2b2b667",
+                                                  "digest":  "0x93378e6f8f71101a2e934d4434f12fc194dfc271a84abadc6bbda692079fa369"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:COOWNER_ERC721_TRUTH_BRIDGE.json.sig:0xa1204240068fd37914731fa503f6e3d25e964e94cc8812040be8102639586623",
+                                                  "digest":  "0x54e816c410ccf72a32dc9d91be955b068daf7545121355ad01bdb4f5f869fa2d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:CROSS_CHAIN_STRING_CHAIN_SEAL.json.sig:0x249e2298b3e71465c2b96bf04b4f2249a5bbabc7b71357cd24dd6430bc6ec4a5",
+                                                  "digest":  "0xeb923f314c776c5793803d9aa05664daec70b49acbe53776acfde9f1558efb56"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:CROSS_CHAIN_STRING_CHAIN_SEAL.json:0xa7e814bc966de58c72c5b66e21c9bc111545c5c74ba8aff75d203112796a9118",
+                                                  "digest":  "0x7e78c7dd7713515e9f587b56e175d57b45bc07ecf84bd39e2ad26860b9f1b843"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:CROSS_WORKSPACE_GRAND_BRIDGE_SEAL.json:0xfb97b7ddb1ccb6a95643c0aa1135a07fd57a4571fff3a0493969429ea96823fb",
+                                                  "digest":  "0xc6991c6523b5a3020bf87231b1852a691c799c13e5653e20c2345e2ff59c37fb"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:deployment_1of1_31337.json.sig:0x01fb6d4377ea1677310e4b43a4dc17f3d56a9328b78ce2a88a326132b1b7aa1a",
+                                                  "digest":  "0x53c184e22ee74547678d0f395cd33a00ba286f39fc112579fb893d4f4eaa6b74"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:deployment_chain_31334.json.sig:0xb727cfc98910cbb5b07efa64dce542c0b47f85c296679c9c5ed3e65a9aec7948",
+                                                  "digest":  "0xaf8be32c3964e476c3bb9e07d79294e0e95b84e9aafe96897c93703b83a576b0"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:deployment_chain_31337.json.sig:0x63fd7b9793c806e9179075695eac02fe54dca5417f488bd104c305426b1f3dd6",
+                                                  "digest":  "0xd72c07f415c7468018f3cb49ca8911e5c722c2db4bacb4e2738bb4cf2ef2b1d9"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:deployment_com_1of1_31337.json.sig:0x83a46ba2cb795499a9bfb0264865bb7525c523c1f2f7dccaf11a157b03556fd8",
+                                                  "digest":  "0x33804d6efc2b204339f3f5e9cece913649ad17a0cad7f046e02b2909fb5db7a8"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOMAIN_PORTFOLIO_AUDIT.json.sig:0x8b98a1746bbae22db39be39b264165d9f7e916a648266959ab9155a622f53bc3",
+                                                  "digest":  "0x99a82c00d02e76e0591bf3aa8ec17c36efebe4307e9be77e1f0ce470570790c4"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOMAIN_PORTFOLIO_MERKLE_SEAL.json.sig:0x4adeb96acaedcc3718efe10ea7264629473a680cf9f2f1ca7cfc76fa20ca77ea",
+                                                  "digest":  "0x4d68f22925d5e25083306cca16be84462c781aa7f4af95203d9d6dbe6fc94e73"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOMAIN_PORTFOLIO_MERKLE_SEAL.json:0xf495840d320461fdf85852242fa14148e832c63aeec8c4b7547c672317bfa3ea",
+                                                  "digest":  "0xeec5f45de986d9a59475408eb4bf724aa68e043d7dc63e78f4f018bacc562a8d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOOZY_WITNESS_MASTER_SEAL.json.ladbot.sig:0x2f789ce0cc3dc3c791b2207fe119f0fa8dc11a0b0a306afc2c418d618d1e9164",
+                                                  "digest":  "0xbd280bb65e2f585d7d916e34e500bf7aff0c8d3aec70c03dd3781e5005631e9e"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOOZY_WITNESS_MASTER_SEAL.json.robdoe-signer.sig:0xe067ae4bd8f69acd362c1b7204233408392b496e6dabda390be2961eea3ffb26",
+                                                  "digest":  "0xcba8da37e3f61358120aa18ae0dd3eb40efc3ed21a14a7faeb489636434630f8"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOOZY_WITNESS_MASTER_SEAL.json.witness.sig:0xae44c7aeccf25fa84e0c85412a3a219bcfd341f3c352c95e201e0afde7b786ad",
+                                                  "digest":  "0xd2a14c779c1aed3403df035f5fce1d99d99170a5eb92521c3821b42debe02a94"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOOZY_WITNESS_MASTER_SEAL.json:0xb7e3fe1d682502c4f6d762d9e55c85d037663907fef492c41cd68541191fb4da",
+                                                  "digest":  "0x637c6bfb6b4a0eceb6e1be80a0c4183901ded48044b67cb89b37524851bc8745"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DRIFT_QUANTUM_7200_SEAL.json.sig:0xc186ae6cbd422294706e05a85868aea277853aa2c061a31768a148245d8394f6",
+                                                  "digest":  "0x4c39d74119b7cedba0b7d18e9553c9931dc24070d67ee1603e028c045f85e45e"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DRIFT_QUANTUM_7200_SEAL.json:0xa9c5ebd91b6bdd1be724a439716a149456ef4acb178776b95aa333fbf32881f4",
+                                                  "digest":  "0xbbb514d05a04d7997cc9e3afd3b55dda05d16ea0299ad43580f8487262b8141f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:E14_GRAND_ROOT_SEAL.json:0xb702eae2ad8e78b0ed3d08dee6a203a6febaa606364f2260ecac2cecbef2b12c",
+                                                  "digest":  "0xb3c4fa9c84d16127711070d704fe0f0d21c0ba6e2b9501095d79a60b8f9bdf3f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ECOSYSTEM_9WALLET_ALIGNED_SEAL.json.sig:0x4cd5f8205b9e10c466aaf0289a69f8a13c08c652783d55dd8ef05f124c8682f7",
+                                                  "digest":  "0x72f0b332b357672c9257147a087e633f3cd0c77528c6ec316387b5ed2ee4ad0f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ECOSYSTEM_9WALLET_ALIGNED_SEAL.json:0x12025ba2ba11cbbdb71f1236eadc1969cb876fb28b424e7753ef5f280ddd60dd",
+                                                  "digest":  "0xd0161bc7728165321ebe2a5168e39b74034c76be79923592300f9d111b42f43a"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ECOSYSTEM_FUNDS_SEAL.json.sig:0xf19795b4f2d47a66d848ae7296b915ba1c521b11672edc68cfd8b0f72e8a0035",
+                                                  "digest":  "0x7011f3254bf8de95ee2cc1ba2347589852bc79467547c228edc298bebd4223c0"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ECOSYSTEM_FUNDS_SEAL.json:0x70e5c0adf3fc510c95991c7b0528624c7d5cd922ad562840b0cd58686624a173",
+                                                  "digest":  "0xc21e65f39929b449966e7d51a173cd94fb4cf90d2ac1ba1c8ea7e96810732d9e"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ENERGY_EQUIVALENCE_SEAL.json:0x428fa96c8d0b0e4bfdcc3a10d551ade4e63d4d11492b7663b0bfbf7e776d7d9d",
+                                                  "digest":  "0x885b9cfd23e92f3916138de29afc4483d3d7597a72baed20f39e410a2b6feb52"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ERC20_MAINNET_TOKEN_SCAN.json.sig:0x2aeeffcb354f46d87322f878fac178803f4ad90c0f3a9355aef62fdfbe0a4dc2",
+                                                  "digest":  "0x15684b7647f17b580a43470f377858b854c4d235fc01e19e0b45378f24b17bd0"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ETHERSCAN_SCANFLOW_WITNESS_SEAL.json.sig:0x0a9f47a6c84794dedbd806b1f16062352429798ed15daaec9bf12f1a83c85987",
+                                                  "digest":  "0xe384855c1df182075ed7f5c349caeaaaf37a10b2f3be9a5e84bcf15d02ac7183"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ETHERSCAN_SCANFLOW_WITNESS_SEAL.json:0x87236314a7f59aa8c3f46fa1f9bbdd956e86075a2d001f809da8f651f1af24d8",
+                                                  "digest":  "0xfe8129d50cfdc14744b3868dcd1fcdabd4678eba12454ac800500e0cdcfa6dee"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:EVM_E14_UNIFIED_SEAL.json:0x9d09fb2278d8c6cfef798c3546e2fbfd40b699c94cfe73488e4782104a088425",
+                                                  "digest":  "0x4a27bd22df11bebe44d32c3336a2ceb0ce6acbf4da6b4626fbf4a78ef23fab4f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:FOUNDRY_COM5_3FLOW_VALIDATED_SEAL.json.sig:0x0848d945d9ca65d4ad3782a4b810ca38fbd092d0e7763f238cda1f3c90f8b9c6",
+                                                  "digest":  "0x9d0219b0948eff8fda2dabe0efbbad74b5178181655ae52b5399ec8b648a04c9"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:FOUNDRY_COM5_3FLOW_VALIDATED_SEAL.json:0x1f0d815ea89a4c3349ad0ac1f3f63990fb6cbfbebcf3ff14ee52ad0a59611811",
+                                                  "digest":  "0x712ae7dae9d58e97df783b10c8b1622f27107547eaa39b2027bf095a72a80570"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:FULL_SYSTEM_SECURITY_BASELINE_SEAL.json:0xac8c56795486cd8d67d355b79d860f10827e0da2806a97e1bdb22be190a1a6ae",
+                                                  "digest":  "0xdb49e918d6d3db2877f28853a66fc39cff08466a8dd8bc0284ee20745fd90334"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:FULL_THROTTLE_MASTER_SEAL.json:0x526afb15902cd26005e3c035192dfc1b7dcb9e7784bff4337634b4a7b6d05ade",
+                                                  "digest":  "0x27bb6ca4df0432fe1057f4fe336e098d78c26cdbdd703d58dc9645101e8bf68f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GIT_DAG_MERKLE_TAG_SEAL.json:0x085ef94f6cc0a2eba0a3d85444462f4f28924ea0bf4a85225e21460bb1e634ff",
+                                                  "digest":  "0x864481d7de8b0fde9b8b41c8ad2d7cd16848d02c681d40f1a3a2d31b25687e83"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GIT_FSCK_MERKLE_DAG_SEAL.json.sig:0x941b036a992d51360de64802b03158b2c4a6dd4e0d73ac01f0f589c9e26066db",
+                                                  "digest":  "0x458c31f2f3a290acad53ae03ac8ba700d930a78988576d60909d0e778bcb3a3f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GIT_FSCK_MERKLE_DAG_SEAL.json:0x1e4cd423e6bc57b0f0ed7553802c8393b5de661a3c09eceeabf69b7885054bb4",
+                                                  "digest":  "0xb9b82b66877cb3ce1b1d147e671c8852a4bfe6b3e8c8fb4c8c522c587f8ed4be"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GODS_EYE_CONSTITUTIONAL_APEX_SEAL.json.sig:0xd72fd294dae255aba4552eefe4e9a396a96927fbbcb02ebc41412f38e293f0ff",
+                                                  "digest":  "0xe52fa6068a3251e7d128549a86b1492bd143ec51d9d0aa10390dc0ef9777893d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GODS_EYE_CONSTITUTIONAL_APEX_SEAL.json:0x13066827078c70224f9d5b5005f45ddde061dd30bfb86b350965885c5e79bd15",
+                                                  "digest":  "0x27184b8242c8f1bedd2d9a5374a790e791bdac11debd4b288df8f033ab5ddac9"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GODS_EYE_DUAL_WITNESS_SEAL.json:0x7c43a03fc530e42533500a65abc905b2452c4c6701da731d008c6d44e5ca0aa9",
+                                                  "digest":  "0x384e3e02810df1d44048992bc6cf07faa3d44a056d0560090d025b1150b2fe3d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GODS_EYE_MERKLE_ROOT_ORACLE.json.sig:0xabaecc92fb9f469b098f16e49b92a0a1a2c4498c7d583257272c06eda936318b",
+                                                  "digest":  "0x5968aafe9f130f3437f64c7578bd515063877e1079467c12d220958ade389f89"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GODS_EYE_MONOLITH_SEAL.json:0xea1b16e160549df4aff7d9463a79c94ad54cde86262c913687306ae064429d63",
+                                                  "digest":  "0x94ea4f33f076f9faa786528701574f16d750da7f24a4c0f3359ba383b46905fc"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:HYDRO_DAM_HAMSTER_VORTEX_SEAL.json:0x6167d164feefdcdd53358867d332a51ea32c8b775608dc0c4d58a24ec1a63296",
+                                                  "digest":  "0xe5b1e688b243002fba0ccc478f7d6c50540823862e13c3f6add0a72070c396a3"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:HYPERLIQUID_L1_BALANCE_AUDIT.json.sig:0xdbad72339c6fe513f47b9dde9f3ec26eead4dbda650ede721813c3f9cb8bfb2d",
+                                                  "digest":  "0x0235e873339e7a9f9a7048d2d6b610a6a9b59b97a8d960192fdcd8928323fba5"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:HYPERLIQUID_TRUTH_AUDIT.json.sig:0x0b6ae2afbba2325cb9df7fde0c537626cb4c971ad2b7a99735fa4b59bd7a1b8c",
+                                                  "digest":  "0x05cc90236ae797cc198d7b8ed3b2384af0dcfa25fb03df915c9b17fae4457d49"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:JARVIS_NEXUS_FUSION_SEAL.json:0x61d4bc22bd095a38e526e293b59f3c02221517f774120612ae852028629f218a",
+                                                  "digest":  "0x2584674f336023f1b0c6d3c3f71b5ed3756937f02b1f47e513fb4cdd6ad6380b"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:KDP_KAGGLE_BFT_FINALITY_SEAL.json.sig:0x8398db225d32039ac4f218f5e1e17981e70d0e7a639489edc90d803857dcfea6",
+                                                  "digest":  "0x66c39cf705bf5af91ca5851aa6eec2e3f93bdafea0dbb604a8f63b5f67f147a8"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:KDP_KAGGLE_BFT_FINALITY_SEAL.json:0x8fc4d4b14f73831d5fc70dddabb1624acb97e85465347c138567ee867a668c86",
+                                                  "digest":  "0xb3cf5ae32df0cc15a2e5d0ed118f25e65687e3f1c0ca33ebaf839211d3cf1f21"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:KDP_KAGGLE_ECOSYSTEM_SEAL.json:0x66b46bc8a8cdcf3fcd5e5ca678c3c6cfaa391518606c73ab3b748a379d79c253",
+                                                  "digest":  "0xcd06c3db4fcc03cb4f4451044644d7a0ec41739baa440e5db12f718e3a0ddcf1"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:LIVE_LIQUIDITY_HYPER_SEAL.json:0x030ce9e515e81dbfea2db4d53f1aeecc62450aab3050db686084415ce175e4d2",
+                                                  "digest":  "0x8bd78a1342c90f391dd9a52b22a742d9fd75e5a7d0140c26879f438cd4cfa069"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:LUCY_COM6_RESONANCE_SEAL.json:0x9afb09d758a946b299f74fe1c5adcbf3d3a0b81da0428ad125d533a89fa6539a",
+                                                  "digest":  "0xa63fb1fe2f828c73da9e462f5793c55f96ae186a58488f7b031239f4951add55"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MANGA_5D_ACSA_ORACLE_SEAL.json:0x0e44b3286ab79b3d26589d44f9a877636e42f8444d60eb41e9b6da6ec95a845a",
+                                                  "digest":  "0xcf2702218fed6cbcc8e7db286b718b044238ac540829d393f331da660933701e"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MANGA_5D_MOTION_NFT_SEAL.json:0xb29925eda2baa164f124fee9bfeafaa940b3648ebed20acd5bac96e1806e9d45",
+                                                  "digest":  "0xddba0a7427dfa6678207fdd79727cb84e20a37234ee2049f12f3e30f5dc3120d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MASTER_DIGITAL_ASSET_INVENTORY.json.sig:0x1412d449fcc0b04953d7e09777d497316816049b1fe782e8164c75c91e2dfa69",
+                                                  "digest":  "0x959b50407f57ac4f75aa4a0a25b07337bc794c6ab24374acb32dffe82943cd08"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MASTER_EVERYTHING_SEAL.json:0xb7a0decc35dbbb16726844f71263b12448432267bafc791a90514db69b46d0b8",
+                                                  "digest":  "0xd6e1c9debaeedbe4c6867f6e6d04255278091c52ae6221b6ce6b69fda92b51bd"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MERKLE_DAG_BTREE_POW_SEAL.json:0xf61305b4bfb4f4dedfab981f8e666e1d8307eaf7d5b0dbe1614fcd44948dee70",
+                                                  "digest":  "0x08e76748b882e042672c4fba1c5cb0c19617fd1af76a0673a23284da569f244c"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MERKLE_MARKOV_3N7_GIT_SEAL.json:0x688ce120e47132eecf635c670b655fd3295c4a6c6667c14f30486baadff19961",
+                                                  "digest":  "0x04c7b1cc67556f4581a9686e0c9398bf6d0c3acdcae5a228c53f1195359e2020"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MERKLE_ROOT_SEAL.json:0xb6349ddc9a405b3ed0d8b5095c57bc0a7035572fa9e9a847bfac51d7a1615b08",
+                                                  "digest":  "0x9bd60ffa3cbf725cd733257a9ea3ae3ca47e5b11307353392a131c8f9a2c9c9f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MULTICHAIN_WEAVE_BFT_SEAL.json:0xc9924c259cf4d48009e3f762bef47e39aefe00464c127f19ba7bd5caee30db02",
+                                                  "digest":  "0x2336b67fe54e211ab97afa5f44332793974b14cc816cc8c721f61cd975ed3273"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:NASA_TRI_AERO_CELESTIAL_SEAL.json:0xbb4c14deca33a74695face31435ed8cea517031fa5c5df3cbb62a62579fe86d4",
+                                                  "digest":  "0xba4c0c508d4d64be3d8684a956a96ea9757c35c51e266adf3a929c72e90766fb"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:NATIVE_SPECTRUM_FLOW_SEAL.json:0x82a5adbf38fd5984b9fc8c5c42c85b096a81a2f6a13b1d01c2da17e5758c721b",
+                                                  "digest":  "0xa288730d8526827456cbc69b68cead25ee98a91a37c2a818c3286e25b89352bc"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:NSW_FEDERAL_OVERSIGHT_LICENSE_SEAL.json:0x13112294d9d051811a28c2cdff14033ff797733bca4b80567467b2a67af3518d",
+                                                  "digest":  "0x8efbe3fc40e1d2096c4b3d9bd145f5ed4cc7f2a4495ce674d706344859dbcb81"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:PERIMETER_FIREWALL_AUDIT_SEAL.json:0xb8ce2511d34d6c4224a4c5004aff4c22a08849e399e574d3caf10bad9ea35deb",
+                                                  "digest":  "0xc4ed7d43cec9cd6f88d1db3382a5b28753b11c3c46217834c7deae827520e4f0"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:PIEQUARTZ_86400_ROTATIONAL_SEAL.json:0xdd3a623f882ee51a2729bd0c1802601d50c955c0f9546302026f72722d739075",
+                                                  "digest":  "0x7c5d42d5799523310198027010f897e1562c312a5f3c52df94f64bf181c5825c"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:POLYGON_21_DOMAINS_VERIFIED_SEAL.json.sig:0xba02a6c675e9fa66aac40b875bb3a37f1585c75adcfbcb006d3030820f6bd489",
+                                                  "digest":  "0x6e4fb7177f3e36c4d8ccb286f10466de2d637837b50c8c649b1557fb6cd4bf1f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:POLYGON_21_DOMAINS_VERIFIED_SEAL.json:0x5d41c36393e19cdb3d5c4267d2ec69c0cf1b76aa562882017d1da5b1be635f85",
+                                                  "digest":  "0x911247289449f5f8cc6a45c97216db0def376cb44b934bf55a2752d1fda42745"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:PORTFOLIO_TX_MERKLE_SEAL.json:0xef8ad3f2146b630a761a76885c9aebbfb5a64e29a6f01992ec9424269684baa9",
+                                                  "digest":  "0x28f50e2fcdc12aea5f58519b076680e05aa5f655e5dc87d0ed9d84398328e9a4"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QIDUE_72_LYMPH_SEAL.json:0x51fd7ca8d7cd1e70167e5483e1d3467d3e42bab8c3e88c1018fc5a2d75c55c46",
+                                                  "digest":  "0x10f647e116b2cdf4c6655452728492559990bf7f30e5ca0ad3a586f41d7e589d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QIGONG_PELVIC_IRRIGATION_SEAL.json:0x649b7b4e9a71fbb6f016c3c3c074d0588bc7ee1704067c9ebe9ac51770d48d99",
+                                                  "digest":  "0xfc25c3ec6cd75e3ec49ea78fa43ed5c40a20738a40f63746bd7ea38296bebac3"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QUAD_SOVEREIGN_GRAND_UNIFICATION_SEAL.json:0xdf6df41981f5c68d5e8ec1cb1f24206dd7a104b2a51131d227ebe776fcb5bf01",
+                                                  "digest":  "0x3cde0f07464c1799c18d27df20f0485f31af938a78afbcb5b0b9908535f96df1"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QUANTUM_BRAID_TENSOR_SEAL.json:0x2a694471d206b46dfa8c544c0066cd861dc1dbe738581af94429a44b23e02268",
+                                                  "digest":  "0xeadc1ad292bbd753d47e968499ddedddecb4d171360c6d077a60bf65e27fec14"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QUANTUM_COLLAPSE_SEAL.json.sig:0x18f60499ac9b467abfef977130d55e2cf7a599a3ffffdc9d2fc26effb7315be1",
+                                                  "digest":  "0x7748f68efc7aa96154c99bb7c297d7f039ef5f86f3f1e65a984d429ca51a5f54"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QUANTUM_COLLAPSE_SEAL.json:0x09508886dd5ace2a30adfe71facb4a849e95012b4b5c9f5285f3a6c847a83b32",
+                                                  "digest":  "0xa41aff1bcf3c90d87226bd4c83a42eeb707e658780987e51d971754494d91522"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QUANTUM_QUBIT_5D_BRIDGE_SEAL.json.sig:0xe570657ae8e3af101a9c8eb4bbb9ef57da9da8fe25bf8df0d177a6ace6fb367b",
+                                                  "digest":  "0xa597aefdafdae0b1016e7a41502fc88f8b0cb64ddc635457aaa85d736803d8ce"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QUANTUM_QUBIT_5D_BRIDGE_SEAL.json:0x90f1fbc0a58d6d1e7bd193d02abcb5694f831615cd18cff0b2d0f1ee3968763c",
+                                                  "digest":  "0x981607a980dbdc65b786f924dd0e50e1feec71420274fc9d8c3382ac7fb23459"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:RBDOENET_4STACK_KERNEL_SEAL.json.sig:0x2a740eba0944a6d2d0c828503900ef86883f82f61b14c8c0d14bccb5ce8b2038",
+                                                  "digest":  "0x48a839c5435273b3884ab7ba0abca5c9f6faf292535705e1428a9454c62cc6d7"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:RBDOENET_4STACK_KERNEL_SEAL.json:0x495ad2cb677ed12ab22097b1dd1b3825c28843bfb77bafe58efeca03ecb23b3f",
+                                                  "digest":  "0x4c321584d7a3a42615bf35b5ac74ad6dc7b0ec56d293545de0195aaf2e879d0d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:RBDOENET_ONCHAIN_ALIGNED_SEAL.json.sig:0x61f38d1f8a8bb48e8c130e38dcaae365f1f7fbe45be13448c4c85e9bf7f3df86",
+                                                  "digest":  "0x7f884fe386ad5a987a87e7bb0ff2de1eceedc6cdcd76a64e71d2fad220467d16"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:RBDOENET_ONCHAIN_ALIGNED_SEAL.json:0x4993774a57c1155ef245fb60a3daeed19e360c1cd8cf24a31829c135d15c7580",
+                                                  "digest":  "0xcf8c232bd55ba41cf71cc3452760d5b6c4336f3b9484ccb961ae94c3277367ba"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:REAL_MAINNET_BALANCE_AUDIT.json.sig:0x24ab17053c94af8c66269067f2cababdec26cbbeabe599d4dd22c6ccf816e258",
+                                                  "digest":  "0x479583040439f32b04e64582d77d7621709333c55d4bb0f57b43636291171d53"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:REAL_MAINNET_TOKEN_SCAN.json.sig:0xe68868a272c060e9af5313682081240e7c23198f0376d01d0b47a313d9a642e8",
+                                                  "digest":  "0xd2431d6a1a8734b79a7a937ea2e0e501abffad4df242a18d43ee6ff0c1946faa"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:REAL_WORLD_VERIFIED_ASSETS_ONLY.json.sig:0x2461f5a329a04e4d74660e0c13776350029416c564d7a03fae0999eace254e59",
+                                                  "digest":  "0x86dec40eccf563409bc9f8d54976ce0e773d6cd1e472f2bc38379c4eaf0535c2"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ROBCLAWD_PLENUM_BRIDGE_SEAL.json:0x900f65366659c25f7a70f97bd1b9078be213a4cd4d57933aa04875b57126a32c",
+                                                  "digest":  "0xb867e29dd314e3941a3dece846879e53a487e073893f0d1f2249145a132e07e7"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ROBDOENET_CONTRACT_DIFF_SEAL.json.sig:0xa6f7734d8d2756452306d05aef029050677ac32dd876a8da3cd15b5cf322974f",
+                                                  "digest":  "0xa8829c532f37668ca4e0415bdd9c35035bf1da9b93322f2e570c59537bfe79ab"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ROBDOENET_CONTRACT_DIFF_SEAL.json:0x04b9f29540841ab0fe80d57661783ffa90fc55de08ee023ec46543fc5219152e",
+                                                  "digest":  "0x13cec21a5ce7e5d96695fd445bf539bdf189af765467626367191bf502e8ab8a"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ROBDOENET_TOPOLOGY_SEAL.json:0x9df766e99cd2fe9bafe11b5e7783c26bf57831060cec84de5d16122fee567ce3",
+                                                  "digest":  "0xeb77b59517a8f2df68dda993df77ba674fdf2510d6ffb7c3bb3a9f6d5e979f45"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:roothash_seal.json:0x660db5bd6d57db9399e669217c2e77cd6df68d5e479d0988714eab53ed4e843a",
+                                                  "digest":  "0xdefc48ffdbd3f6cd57349b10b934336f3061246d8970355708b5a9664a11e307"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ROYAL_PYRAMID_RING_ROUTE_SEAL.json.sig:0xdd46b5d2b97e78695afdac4dd998a917f2732cd4dd078e45d7346565f65d503b",
+                                                  "digest":  "0x567e19121ea384449952a1a8206076b9d3680aa0e07fbe0e22e32084c59de4e8"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ROYAL_PYRAMID_RING_ROUTE_SEAL.json:0x7a3abfb5711de8204979a230efd65085a289075e94048f669ad98e5fa48e6c61",
+                                                  "digest":  "0x444d2b4503cf99716e73d64ec17a0667b36ec0365bcb052e6cddaa49456abb89"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SATELLITE_17_GENESIS_PYRAMID_SEAL.json.sig:0x446d7896fab023b9d789d8cda1e0d0a45593ec34991a5dbc4582dbba69ef9583",
+                                                  "digest":  "0x34bb23fa7915ce66d7fe52c4ecfcba3b955a2d925b726bb1a1c25e76a393f3b9"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SATELLITE_17_GENESIS_PYRAMID_SEAL.json:0xf6ba75e390647e390c1afa8e74c0e410df7f7bf3254590b71316662eb4399d5c",
+                                                  "digest":  "0x67de6e4d0773f850021fc2e91d256fc4bc62f6fae73e9409339f31bd14aaab23"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_CONSTITUTIONAL_ANCHOR_SEAL.json.sig:0xac76f5dd97264ac38da75df6427722f2608dbd2a641227e8db12427a5ccac82d",
+                                                  "digest":  "0x0dc69008d22628103a8ed7acf7b4ed33f6d3adb3bac791b345e4412b317d5ced"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_CONSTITUTIONAL_ANCHOR_SEAL.json:0x599931a824d6367895176289d305372c848d728d681e0d6c07ba56b0914b65ac",
+                                                  "digest":  "0x0d3cbe6697496580f901716d8bb93400d7fcb33c118c4e21ca4d887aad7d5e80"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_GRANDMASTER_APEX_SEAL.json.sig:0xbe00c240f0a9692140f0a6cbe8e4e6315cd0cd370e44b6a986de3ebecad84758",
+                                                  "digest":  "0xdbe5545e2b88c220aa9297d2cfe6572a606098e09fdef6090350725e0c1a9aa0"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_GRANDMASTER_APEX_SEAL.json:0xaf3dfe8818d4c4a6786bf545a9540cb714824854c41fd21520ff222bc3340193",
+                                                  "digest":  "0x9426af1ff03ff2b1fde3e765b57e719465fd63c8435b89ec92de29f21cb47b08"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_MONEY_RECEIPT_SEAL.json.sig:0xe500174c05a5bb50f286e41948531e9f2288417ea82b3ec662d1f9568c32579f",
+                                                  "digest":  "0x630143738d359cf075992997d630e94cd13a178314b56882b075093d2555bdbb"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_MONEY_RECEIPT_SEAL.json:0x85643ed76e35ff4f6dca8596693a0f5181bbb8075503f2bbe71ebd2b49089d8c",
+                                                  "digest":  "0xa60a514fc5a4dfea9d0f2ec4ee99ff1029658825bdd09a98f9dfaea1ac70fc2b"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_ORACLE_MASTER_SEAL.json:0x4f17ba753cdd3bdaa234842aa6da355a0ff6ec1b07478338d0f1d0ba0b36b1a2",
+                                                  "digest":  "0x469ff4958426bf47726bd4183f06b570433fe314ace0e34fe85bc131bb85045a"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_UNIFIED_HYPER_MATRIX_SEAL.json.sig:0x7fa22f34a6893447d6d83d25a28af415b458ce34ff6a5546d564024f503a7d32",
+                                                  "digest":  "0x87892cf445288939ce655b933f611a5001f0fee247979a89e293962e1b7f5ae8"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_UNIFIED_HYPER_MATRIX_SEAL.json:0xf2832a33dc45595fa6d398be0bb0fbea92f382e2459e7835ab97b6186efbd840",
+                                                  "digest":  "0x7a9324cd2d62414300e22eaef42fa63bc19d988a779840095aac36a7b3c02fcc"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SYMBOLIC_MOTION_2026_NFT_SEAL.json:0x67e2b7cb3d1f1536b2e4043419d8c60284789f643ea159a3d466f3b873c19904",
+                                                  "digest":  "0x7eb684fdecbaa996b00a2889103ff4ab2749f08eba8a6465dc26882c206eca00"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SYMBOLIC_SHADOW_2026_NFT_SEAL.json:0xbdb57dac60022629f7ad83d6038d4c2cebad3d7f2e94e753f091b104f1b9927a",
+                                                  "digest":  "0x874f19b77d48f787c7e89427627bb9b947171635a140d3c98a1b992a6758ae82"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TAG_50_MERKLE_CONTINUATION_SEAL.json:0xebff9d048ca03e1b58bbde157b91a0261695166e808f58494e358c8eefb98197",
+                                                  "digest":  "0xca73b5300dd322449c25071ab1b4ed69eb54d68aa2e8364703807f1d9a00f71b"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TENET_5D_ASSIST_PATTERN_NFT_SEAL.json:0xa6e5cf7feedc2cf55d273622b72d385f8d3360d96be4c99ea421177638000db3",
+                                                  "digest":  "0xc62dc701b25f53bb8b7c10999552e817f1263d63fb49a7f9b972134324b0b1e8"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TENET_RESONANCE_SEAL.json:0x0e75a3f6cf8b99f83e2b2785b525cb5fc6b656c59d4dcb9e8bab5b307d729392",
+                                                  "digest":  "0xee60167cafdc5bbc0149ce8f89c8b7278ea8bce5fa2721f843ca12a3f47be559"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TETRAD_7CIRCLE_BFT_DAG_SEAL.json:0x96f5d776e6b4f1df44498870858a807bdc7c2d17f41e46773ab04701ae9397c2",
+                                                  "digest":  "0x458f6de48621452519fb5780a5f39a93c44ea1b4760286b12bd4b0c4444c3c5d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TETRAD_7CIRCLE_SCHEMA_SEAL.json:0xf0f9cead633e68dd6a45488ff1518fe039edebeed84214672dffc775c26109e6",
+                                                  "digest":  "0x6dc40070ce76c257c13cba9838b2a102838a25bddfce2392bd49936d8577820c"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TORCH_SHADOW_SEAL.json:0x2feb75226e7fb59a98401906b6a3c9f29cc065c09f08a82a7f2cac759b0ad588",
+                                                  "digest":  "0xdc5976a70f6736ab522822d997aa887decc6d253b8368c89c306538defa57681"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRI_ENERGY_QUANTUM_SEAL.json:0x4a1a8992e5582307421bead288405a4d5d875360188e690ed3eb9dd9b178b0c1",
+                                                  "digest":  "0x3dfdbf4ee00968ced6aeeca2afa84a2d9c544ecaa62f53d9e9bd562e5804a62b"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRINITY_3X_FLOW_VALIDATION_REPORT.json.sig:0x9d057167e5218004892b45a847ad43406b1ba6f916e987c61d5969568df91818",
+                                                  "digest":  "0xa0b43706e1dafdc278b1d7230ff627be13e24d552e2541e80dcd1920667d98b4"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRINITY_5ENDPOINT_VERIFICATION_SEAL.json.sig:0x394897cf3863b8ba584e9e4730946cfd187739f64c8035720586550ad3d4dc55",
+                                                  "digest":  "0x498e188952aeb3dc024fb050f4208fc1b6c2bf3219eca13b68b6f49a0f8becc0"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRINITY_5ENDPOINT_VERIFICATION_SEAL.json:0x339029bf8b34298a5592a6b8299583c995e9ec446ff62573c0d6c738db53d19b",
+                                                  "digest":  "0xa33517c865ff4b73ec98a8e2231e9613d5faa20ff218a5135ee292d7f7eeb418"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRINITY_SATELLITE_GENESIS_SEAL.json:0xc7e862afe8d514f755e32c42f858f4ca963463162fac40a29ff4fdeb20725b55",
+                                                  "digest":  "0xf08aaf7795fa1af6858dd545b00f5d405a4192d155cddf1d9676d5eabeaf91a2"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRIPLE_GIT_MASTER_SEAL.json.sig:0x7702967ef503f06c33a66e4251a0bf7042d640d06e0a02bec511b758bd904002",
+                                                  "digest":  "0x7a8dd71d2ad273ee3ef657806d968ef63225672a2017a18907fee8f8eb8df62d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRIPLE_GIT_MASTER_SEAL.json:0xd6718c4e9c6bea8e3cd06db8920fe60bb4f2e6e3742fad6931356053dbf1ac22",
+                                                  "digest":  "0xa67cdceafd9d8618a781c20fa9e1c06412e27789500bcaacd4411a1c36cf9f16"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRON_GRID_WORKSPACE_BRIDGE_SEAL.json.sig:0xfbadca9acbb3db37f9885952d14f8daada8b15c7068f9a691135491275251003",
+                                                  "digest":  "0x8e41df416e644d48bfa1b646665c53e36b7618a54ea9ba91d088190d4608a9c6"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRON_GRID_WORKSPACE_BRIDGE_SEAL.json:0x56b547e7f56b85a990b878b4e6c0a47ea3d46ceec03fd5621ed60075f6191904",
+                                                  "digest":  "0x951ba927ebd3b7ae1d1e311bce5bec93b1747615821e2b7d27910c1bfa5ac188"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRUTH_TRIANGLE_345_LIGHT_SEAL.json:0x140c5c4bb32917bd3159e9d1ad8dd830ff4466cd0b32a6fe1238f262d9d0eff5",
+                                                  "digest":  "0x74f79a0f0a163d51f88d378e644ce58829a121fc0b0471c8873e9845eca2d424"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:UNIFIED_BRIDGE_MERKLE_SEAL.json:0x077e8c4fc5a417000d31d353dbbf0ff3182bcf42e7c61627aea3fa038c9478ec",
+                                                  "digest":  "0x2846f7befc61c3b855d54f2641cdf45b720f81ffdff21fefe439b21cbad398bb"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:UNSTOPPABLE_24_DOMAINS_MASTER_SEAL.json.sig:0xf51b98a6281f49d3ac0646dd2dc7214409a0e61f24de12f54b9b190ddb2ed409",
+                                                  "digest":  "0xcd71151a9716ba8fb4c94d3ab6a701c0d0638179f22793d13f4763e956116db2"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:UNSTOPPABLE_24_DOMAINS_MASTER_SEAL.json:0x25f5c68704d3dccb33a77c88637dcd860af42814a1df8c0c35c51837e947336e",
+                                                  "digest":  "0x19afe417cd372c7f23663145be0436a05ebab51a3a57249c5456e7a50a69a652"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:UNSTOPPABLE_25_DOMAINS_MASTER_SEAL.json.sig:0xef0f8db6b2dcf9b3e7193682da481ac2d3aa079bfbd2c87dc65982f0b92b8f93",
+                                                  "digest":  "0x204ffbabd4b3d8340f33ce84e5f22206593a262583c00eb3e6aad19b4fdba452"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:UNSTOPPABLE_25_DOMAINS_MASTER_SEAL.json:0x783879661a60a8f85ce0eeedcad01cc74819804f19d214e9e5c46b3a8ca010e7",
+                                                  "digest":  "0x440fe26d56df2cae7523c1a5dc2aa82112a7352f70dc8dfe7514002dd5781a8a"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:UNSTOPPABLE_PORTFOLIO_SEAL.json.sig:0x7d3ce2ca6e80e283f7e590a3ae65d0e9053591d70fc1944190f855db65880b32",
+                                                  "digest":  "0x7af2e434d5b0d6cf3a0f7132c5855cc5c5416247b415390340a1d40ff3ce6e8a"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:UNSTOPPABLE_PORTFOLIO_SEAL.json:0x82d7ef3df3129d29746b00d4ead950c13d4dcd06589780961a298767a27b3485",
+                                                  "digest":  "0x8475fa760f76a5055af7cbdd520d625c356d9691449ebf37fbb600c516c3b907"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:VERIFIED_LEDGER_BLK_6619.json.sig:0x705c44abba153590a73736e642304375232529ffae74bab6904c7b0d510b183a",
+                                                  "digest":  "0xcc3fb2bcfe84143e2945e9beeabbab6a42545d9c31f5b80e3b6feac11bcb0390"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:VYPER_BFT_ORACLE_SEAL.json.sig:0xa91de7dc6633b865b39f049a95580c8771e37872d0251dd3950f918801c01744",
+                                                  "digest":  "0xe4ff6e456f3bf322fca7e51909b504f9769fab18d812b1119af229a030497119"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:VYPER_BFT_ORACLE_SEAL.json:0xa8d2b23b8e2ebc3fd9f15f59de487742561590f44dc00f0ef25da36bc62d8ff8",
+                                                  "digest":  "0xe100d76eea3d800f771cd40901e0566fa24fb0b147252a78e787675b9ac95da6"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:WOVEN_BASKET_TENSION_SEAL.json:0x8f28308fd2b37756ab3745656f236dbb0e0a3b1457a7efb4c592eb3e02566e5d",
+                                                  "digest":  "0x0c67fe9e5f41382019090de3d840c256b55c89a2b7dd144fce66ed9c8c7ccadf"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:WUSHU_CIRCADIAN_BIOELECTRIC_SEAL.json:0xd3df6a416165b4533cedbf522dd8e9a79b14fd34975d9017ca81cccbcb38ee51",
+                                                  "digest":  "0x600d165e31a39f1808fd0fb7938ec759050268652f3dcdf7c4647d6346675f6e"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:WUSHU_DELTA_020GHZ_ZMACH_SEAL.json:0x3efab30174d8e743c4290c1c00af1a40f06e13fbd9ab53f01377470e36c9e647",
+                                                  "digest":  "0xdabb8e1fa50be4b6be3b83fc5afe23985de12be7fed068c6c7df7c3f11cd7234"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:WUSHU_MOMENTUM_FLOW_SEAL.json:0x71a6d92df332993ba3e7511c45a64b468b9019e8a48b6b1c949fef838bb0ecd0",
+                                                  "digest":  "0xdab3afac81ea6e905ad9ceaeb881588a18b3c36ea8ee8c22c7569951bb060d3c"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:WUSHU_QI_MOTION_SEAL.json:0xf9034a5b1efe609e73a5a9af05bbe233eeafae53e13f98c8c17e8b269d54801f",
+                                                  "digest":  "0x6284d9dd1159fa96bdc0c27759338caa7ec4ada08989820ed7b56dfc77109398"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:WUSHU_QIGONG_RESONANCE_SEAL.json:0x5e72028be8d3141c62b233eb00d7669627f19acdf111565fac632597bcc16ec5",
+                                                  "digest":  "0xa0ece986195196cb7a04834eb26b9d198e37d71e9339df9a135ac3a65a30f0cb"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:XYO_BOM_16SAT_EXTERNAL_WITNESS_SEAL.json.sig:0x8de3489086786245eb3f3381e42beb0d587a95cecd3c41f89d80525a478baf44",
+                                                  "digest":  "0xe3ee65534f3597833daa4a9e5e7234b3584cbc34ac0cf8c4037a346ade545406"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:XYO_BOM_16SAT_EXTERNAL_WITNESS_SEAL.json:0x914b025085f0a74d3a88b2719376f81dff0ed9c027fccb688964b6b778673941",
+                                                  "digest":  "0x0e9b2ef97a0cc255b0060270d4a72568eff6481b76522d2338445ad219134063"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:XYO_BTC_GODSEYE_SEAL.json:0xad78d121968a321da8c9efa7cab05ee6915ead631694e5f50080836f0fc583aa",
+                                                  "digest":  "0x5316e8a0f910c01dd724c5e544e77764931535f38ff075c620c1e86992103f99"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:XYO2_SESSION_SEAL.json.sig:0x81951a278e1577203017850c3245612737e975c6b88bc9b96ac705bd22742190",
+                                                  "digest":  "0xbadcc899de7cae6114e0edb39b09a18398c372b435759613b7b18fadd7f9d3b6"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:XYO2_SESSION_SEAL.json:0xcb867beaa4d1179c89f7f72bad360bc8e10f4ae873696e8268a7d5362e9a7e47",
+                                                  "digest":  "0x28d344901876f062f1194cd45ec5489440ceeacbcbf637ab4b1e8a63bb9dc595"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:XYO2_WUSHU_MOMENTUM_LEDGER.json.sig:0xda60c33e714a310b8df324dc568176b51cdd6e54a69f3d5b1a5355d7a9a9061d",
+                                                  "digest":  "0x28d52a39e0ae3c9a779246100bd40a1b8971c89bf7f893bc9f3a2fd837ec16f8"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ZODIAC_4ELEMENT_CYCLE_SEAL.json:0x3818a7a4b3126f95baf210f596e8f82141a5bd8a77933498662e0037fd507dea",
+                                                  "digest":  "0x233ea2a7512f20b2e91ff3ec680da8c46dbb724d5225e5196b93973616918838"
+                                              }
+                                          ]
+                            },
+                            {
+                                "level":  1,
+                                "count":  43,
+                                "nodes":  [
+                                              {
+                                                  "key":  "03_vault_1:0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                                  "fanout":  4,
+                                                  "digest":  "0xdd9578743f4b7edff517affcf08e59ad2591d036ef70e8252016ad5128568a62"
+                                              },
+                                              {
+                                                  "key":  "07_scanner_sol:3sZ2G9spssmLMZDMcZF5FMca4udBWNQkGLiaeBEzUPHn",
+                                                  "fanout":  4,
+                                                  "digest":  "0x776c969db9e760e2d581bbc383367cff530a086b29537c265c8e9e8685d30c81"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ASIC_5D_ERC721_NFT_SEAL.json:0xe6ed1125cfd061bf72036fcd4f9ddeb900c35659c74581c5f812688fb6d7d0bc",
+                                                  "fanout":  4,
+                                                  "digest":  "0x8dff306156bf970e7f74cf394c9debc76f928847dc23857a72430d6e3eb9ce9a"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:AUTHORSHIP_LICENSE_SEAL.json:0x4d7c312401549bf5cc37d2a3bbc158093611bcdbe7d76b31849653ce05b07713",
+                                                  "fanout":  4,
+                                                  "digest":  "0xb03b9075ec00c25aa58a095e1992c9d951fc59e81362cf229ca244f63af864d1"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_3ENGINE_QUORUM_VERIFIED_SEAL.json:0x0a4e6f1ebc2029010a6fbbb90f412fe31691050b2786e57e1bea7a79684c38d4",
+                                                  "fanout":  4,
+                                                  "digest":  "0x0e52d90ab6304df142084afc6c2ec190ccc27975e771e8c14fd24bff0e639a0f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BFT_TRINITY_3ENGINE_SEAL.json:0x7e9b44af8141731072e3bb808d1ecbf0dd8835befc82dd2c529d522c2e64b63d",
+                                                  "fanout":  4,
+                                                  "digest":  "0x36d4d655bf06476df77ab41bff82ff7f12666030b40e0dcf7c2a2baf4de199cd"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:BIOMECHANICS_RESEARCH_SEAL.json:0xac0b204fb3366b5209d9dbe2397baf32c968172180ed104f1851c3584c732ef7",
+                                                  "fanout":  4,
+                                                  "digest":  "0x0644f0a4bdddb9f14fc7b12aa8db1b7b7a5b49b625d80d9b2db9aabe41bf2d18"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:Chon72_Roothash_Seal.json:0xaca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe",
+                                                  "fanout":  4,
+                                                  "digest":  "0x40ab6db65a54a37d6033fe137114889441619ee5741cee275bdf996dfe8b6978"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:CROSS_CHAIN_STRING_CHAIN_SEAL.json:0xa7e814bc966de58c72c5b66e21c9bc111545c5c74ba8aff75d203112796a9118",
+                                                  "fanout":  4,
+                                                  "digest":  "0x5a9be8590b4fb86fb39700019c47d57a7dd70df60f477262d813faf48eddf2cd"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:deployment_chain_31337.json.sig:0x63fd7b9793c806e9179075695eac02fe54dca5417f488bd104c305426b1f3dd6",
+                                                  "fanout":  4,
+                                                  "digest":  "0xb052979836b77b9cb85e5f804b5d4a916ff14cd826953728ddf23aac3542eea3"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOMAIN_PORTFOLIO_MERKLE_SEAL.json:0xf495840d320461fdf85852242fa14148e832c63aeec8c4b7547c672317bfa3ea",
+                                                  "fanout":  4,
+                                                  "digest":  "0xd04f82823f116b4eacd3f1b17321e0c05ebf138b69d10b563011429a3ca9d7d1"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOOZY_WITNESS_MASTER_SEAL.json:0xb7e3fe1d682502c4f6d762d9e55c85d037663907fef492c41cd68541191fb4da",
+                                                  "fanout":  4,
+                                                  "digest":  "0xcf9421586e508f06d619e98a40185ca90067a972cfa7ea808b9f7856c2ca8271"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ECOSYSTEM_9WALLET_ALIGNED_SEAL.json.sig:0x4cd5f8205b9e10c466aaf0289a69f8a13c08c652783d55dd8ef05f124c8682f7",
+                                                  "fanout":  4,
+                                                  "digest":  "0x0e3e3fc5eaa1047c1ddfbc77446f4572cae813743a9f22e3ff1ae6582c19f7c5"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ENERGY_EQUIVALENCE_SEAL.json:0x428fa96c8d0b0e4bfdcc3a10d551ade4e63d4d11492b7663b0bfbf7e776d7d9d",
+                                                  "fanout":  4,
+                                                  "digest":  "0xf4696331eda56fbb29e91b065742902260337ed903d5d6ab9046cd6daa54869f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:EVM_E14_UNIFIED_SEAL.json:0x9d09fb2278d8c6cfef798c3546e2fbfd40b699c94cfe73488e4782104a088425",
+                                                  "fanout":  4,
+                                                  "digest":  "0x0d02044a80749c24e5d5c691692023405fbe63b3b5b3fe7a79dee1c50e8a9afe"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:FULL_THROTTLE_MASTER_SEAL.json:0x526afb15902cd26005e3c035192dfc1b7dcb9e7784bff4337634b4a7b6d05ade",
+                                                  "fanout":  4,
+                                                  "digest":  "0x241e45a6125c71d919ab2cbb28a5596db570b65871ae03afd3d071f296540c4c"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GODS_EYE_CONSTITUTIONAL_APEX_SEAL.json.sig:0xd72fd294dae255aba4552eefe4e9a396a96927fbbcb02ebc41412f38e293f0ff",
+                                                  "fanout":  4,
+                                                  "digest":  "0xf90efbbdc64f69a5e2f19434f680c6e1b4945e4051a1b12694bc39db1ebb2b11"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:GODS_EYE_MONOLITH_SEAL.json:0xea1b16e160549df4aff7d9463a79c94ad54cde86262c913687306ae064429d63",
+                                                  "fanout":  4,
+                                                  "digest":  "0xb0c77a6f01a02ba7b136e85bcdd4892cf9491b930fc8514abf75dd7bd3e895df"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:JARVIS_NEXUS_FUSION_SEAL.json:0x61d4bc22bd095a38e526e293b59f3c02221517f774120612ae852028629f218a",
+                                                  "fanout":  4,
+                                                  "digest":  "0x4a3c8dbd752f45c318832089097b9796131cfa1281c9ba7131366b669fd49aca"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:LIVE_LIQUIDITY_HYPER_SEAL.json:0x030ce9e515e81dbfea2db4d53f1aeecc62450aab3050db686084415ce175e4d2",
+                                                  "fanout":  4,
+                                                  "digest":  "0x36b59fd8f66dd0cf4d9d429c67a1801bcc78936339801bc68c4fc780680dfc43"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MASTER_DIGITAL_ASSET_INVENTORY.json.sig:0x1412d449fcc0b04953d7e09777d497316816049b1fe782e8164c75c91e2dfa69",
+                                                  "fanout":  4,
+                                                  "digest":  "0xb9f33b0602820a93f31a8576ec5c461cf4b9efc72be9c73dbf9b9de5e4c9b3ce"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:MERKLE_ROOT_SEAL.json:0xb6349ddc9a405b3ed0d8b5095c57bc0a7035572fa9e9a847bfac51d7a1615b08",
+                                                  "fanout":  4,
+                                                  "digest":  "0xc9d97cd539dc071a4296e12a26406dc2db2486a68c46b5b86142a46785d72d0b"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:NSW_FEDERAL_OVERSIGHT_LICENSE_SEAL.json:0x13112294d9d051811a28c2cdff14033ff797733bca4b80567467b2a67af3518d",
+                                                  "fanout":  4,
+                                                  "digest":  "0x2410c907ffba386f9152e490e1260cc0b12af1daca6c1510a15be4bed340f8fd"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:POLYGON_21_DOMAINS_VERIFIED_SEAL.json:0x5d41c36393e19cdb3d5c4267d2ec69c0cf1b76aa562882017d1da5b1be635f85",
+                                                  "fanout":  4,
+                                                  "digest":  "0xc3801a0fd02bdcc67c92105af7555ef433fe2c8ddf71648b5bf9ad7802e65129"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QUAD_SOVEREIGN_GRAND_UNIFICATION_SEAL.json:0xdf6df41981f5c68d5e8ec1cb1f24206dd7a104b2a51131d227ebe776fcb5bf01",
+                                                  "fanout":  4,
+                                                  "digest":  "0x00aac3e2172278b8f31b8715b524c94d63488448ba767606262b9809bca92bed"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:QUANTUM_QUBIT_5D_BRIDGE_SEAL.json.sig:0xe570657ae8e3af101a9c8eb4bbb9ef57da9da8fe25bf8df0d177a6ace6fb367b",
+                                                  "fanout":  4,
+                                                  "digest":  "0x49a8d56f8d7541f6ee36a2885e3a62d90d2dff03c89fb5198ac32d907bc9e9ae"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:RBDOENET_ONCHAIN_ALIGNED_SEAL.json.sig:0x61f38d1f8a8bb48e8c130e38dcaae365f1f7fbe45be13448c4c85e9bf7f3df86",
+                                                  "fanout":  4,
+                                                  "digest":  "0xc1c876f85c354b64099d6e54c398dd9ff4c7efe5900e35f870d5b4d52577059a"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:REAL_WORLD_VERIFIED_ASSETS_ONLY.json.sig:0x2461f5a329a04e4d74660e0c13776350029416c564d7a03fae0999eace254e59",
+                                                  "fanout":  4,
+                                                  "digest":  "0x7487d80846fcb1b332119b399835cfd05445cdf817195f971d81e5ade925cc3c"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ROBDOENET_TOPOLOGY_SEAL.json:0x9df766e99cd2fe9bafe11b5e7783c26bf57831060cec84de5d16122fee567ce3",
+                                                  "fanout":  4,
+                                                  "digest":  "0x528c97802bb2b1a7f6ad7293fd649f0060bc8b7b21ffbf5aeeb93bc07d23e948"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SATELLITE_17_GENESIS_PYRAMID_SEAL.json.sig:0x446d7896fab023b9d789d8cda1e0d0a45593ec34991a5dbc4582dbba69ef9583",
+                                                  "fanout":  4,
+                                                  "digest":  "0xaac72d678bfd7bc464b921bb911af7678aa5e885ae49413a10e5a85dfaaa42e1"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_GRANDMASTER_APEX_SEAL.json.sig:0xbe00c240f0a9692140f0a6cbe8e4e6315cd0cd370e44b6a986de3ebecad84758",
+                                                  "fanout":  4,
+                                                  "digest":  "0x93b60e8c00970dd4ccf19b6746e1ab3d52b39f4534ef9af44da0cc82170f9b03"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_ORACLE_MASTER_SEAL.json:0x4f17ba753cdd3bdaa234842aa6da355a0ff6ec1b07478338d0f1d0ba0b36b1a2",
+                                                  "fanout":  4,
+                                                  "digest":  "0x15e4fb62a55682cb48f84a5d60c9910e07fe9b4e637aeccfb8a0f31dfab1794d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SYMBOLIC_SHADOW_2026_NFT_SEAL.json:0xbdb57dac60022629f7ad83d6038d4c2cebad3d7f2e94e753f091b104f1b9927a",
+                                                  "fanout":  4,
+                                                  "digest":  "0x7ff07aa560f2cda05ccbd7bcd7d58b98844e052862b7bbccfb49aa91f785bb12"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TETRAD_7CIRCLE_BFT_DAG_SEAL.json:0x96f5d776e6b4f1df44498870858a807bdc7c2d17f41e46773ab04701ae9397c2",
+                                                  "fanout":  4,
+                                                  "digest":  "0x4442f7038c913ac89708c7d2c6fc5f0b00b110bda2a9c27705bbe18f946c1e96"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRINITY_3X_FLOW_VALIDATION_REPORT.json.sig:0x9d057167e5218004892b45a847ad43406b1ba6f916e987c61d5969568df91818",
+                                                  "fanout":  4,
+                                                  "digest":  "0x534acbb472070f490f8d6715f779717f6693e8049b736ca6916e61d195e7ccea"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRIPLE_GIT_MASTER_SEAL.json.sig:0x7702967ef503f06c33a66e4251a0bf7042d640d06e0a02bec511b758bd904002",
+                                                  "fanout":  4,
+                                                  "digest":  "0x13487314c685e9513178e703f5622104b89b0a3094770fd07b393561a484af3b"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRUTH_TRIANGLE_345_LIGHT_SEAL.json:0x140c5c4bb32917bd3159e9d1ad8dd830ff4466cd0b32a6fe1238f262d9d0eff5",
+                                                  "fanout":  4,
+                                                  "digest":  "0x4b6fd7c93588576e879ba4d240f8c924d1e5da8842f403b132be483063f5b596"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:UNSTOPPABLE_25_DOMAINS_MASTER_SEAL.json.sig:0xef0f8db6b2dcf9b3e7193682da481ac2d3aa079bfbd2c87dc65982f0b92b8f93",
+                                                  "fanout":  4,
+                                                  "digest":  "0x4b2c6fb25da3ec091eb19c920891ca95d0fdaae2dd7d02ed583d04aaefb8685e"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:VERIFIED_LEDGER_BLK_6619.json.sig:0x705c44abba153590a73736e642304375232529ffae74bab6904c7b0d510b183a",
+                                                  "fanout":  4,
+                                                  "digest":  "0x9bdc28c26d11c763a6aba76e40df435e77bc945c6e93a00e4061b309fca8cdfa"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:WUSHU_CIRCADIAN_BIOELECTRIC_SEAL.json:0xd3df6a416165b4533cedbf522dd8e9a79b14fd34975d9017ca81cccbcb38ee51",
+                                                  "fanout":  4,
+                                                  "digest":  "0x593b6da2c74978590a188ebef567bb9fba1c8adb0255dbdf5ef1b3ccb3a46d7d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:WUSHU_QIGONG_RESONANCE_SEAL.json:0x5e72028be8d3141c62b233eb00d7669627f19acdf111565fac632597bcc16ec5",
+                                                  "fanout":  4,
+                                                  "digest":  "0xf7aee21703ffddf8df419c01c32df9f55137c647b946a6bb0d59cb8b5c13d2fa"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:XYO2_SESSION_SEAL.json.sig:0x81951a278e1577203017850c3245612737e975c6b88bc9b96ac705bd22742190",
+                                                  "fanout":  4,
+                                                  "digest":  "0x29d5c04ca6a200060dfe316b2f14f68f238cda9209f289d009f510cf1f1b4421"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ZODIAC_4ELEMENT_CYCLE_SEAL.json:0x3818a7a4b3126f95baf210f596e8f82141a5bd8a77933498662e0037fd507dea",
+                                                  "fanout":  3,
+                                                  "digest":  "0x84440c4eaefe2b4b956a5b9769b1d8bd5b174234854369f25e24de3a9c1d3512"
+                                              }
+                                          ]
+                            },
+                            {
+                                "level":  2,
+                                "count":  11,
+                                "nodes":  [
+                                              {
+                                                  "key":  "seal_artifact:AUTHORSHIP_LICENSE_SEAL.json:0x4d7c312401549bf5cc37d2a3bbc158093611bcdbe7d76b31849653ce05b07713",
+                                                  "fanout":  4,
+                                                  "digest":  "0xca9273d9885e52eb31969a788c8654ecd154a13561eb54cfc7378f586be97c86"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:Chon72_Roothash_Seal.json:0xaca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe",
+                                                  "fanout":  4,
+                                                  "digest":  "0x20c3c2261051292db64408fb93f80f4311678c0040cae2efba1a4cb51f8d2568"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:DOOZY_WITNESS_MASTER_SEAL.json:0xb7e3fe1d682502c4f6d762d9e55c85d037663907fef492c41cd68541191fb4da",
+                                                  "fanout":  4,
+                                                  "digest":  "0x580973505128be1f569cbb62471c0bdf26604e8228dce5afb0bdf79c5a0d31b6"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:FULL_THROTTLE_MASTER_SEAL.json:0x526afb15902cd26005e3c035192dfc1b7dcb9e7784bff4337634b4a7b6d05ade",
+                                                  "fanout":  4,
+                                                  "digest":  "0x8c15b9d43fb393f307e11314c8c5c8e632941dec168479c5150b05681d60a835"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:LIVE_LIQUIDITY_HYPER_SEAL.json:0x030ce9e515e81dbfea2db4d53f1aeecc62450aab3050db686084415ce175e4d2",
+                                                  "fanout":  4,
+                                                  "digest":  "0x94e53abbd10416f981059c29401d38fc09444c4c001b6c82e5b288762d4f327d"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:POLYGON_21_DOMAINS_VERIFIED_SEAL.json:0x5d41c36393e19cdb3d5c4267d2ec69c0cf1b76aa562882017d1da5b1be635f85",
+                                                  "fanout":  4,
+                                                  "digest":  "0xb8d00a915be44f9e224fb80c74a298817862d713aae836f9ee84f50a2df95909"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:REAL_WORLD_VERIFIED_ASSETS_ONLY.json.sig:0x2461f5a329a04e4d74660e0c13776350029416c564d7a03fae0999eace254e59",
+                                                  "fanout":  4,
+                                                  "digest":  "0x5c6d942d1ac238742ad87a2d0f5aedf6242b2e6ba4ffa27554a73b76a98374f6"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_ORACLE_MASTER_SEAL.json:0x4f17ba753cdd3bdaa234842aa6da355a0ff6ec1b07478338d0f1d0ba0b36b1a2",
+                                                  "fanout":  4,
+                                                  "digest":  "0xf584bc4bea5f292678a2bbea978b80e8579d94394102555e7f1fcfe683ec9c9c"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:TRIPLE_GIT_MASTER_SEAL.json.sig:0x7702967ef503f06c33a66e4251a0bf7042d640d06e0a02bec511b758bd904002",
+                                                  "fanout":  4,
+                                                  "digest":  "0x7dc67a1311560380d1a59824a6f80d898031f02b9d518fb1dd3a9cd5d847b08c"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:WUSHU_CIRCADIAN_BIOELECTRIC_SEAL.json:0xd3df6a416165b4533cedbf522dd8e9a79b14fd34975d9017ca81cccbcb38ee51",
+                                                  "fanout":  4,
+                                                  "digest":  "0x06807ef0a44b0e0989c334924597c449b8e43f65df9030861d90ebc6158ffa48"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ZODIAC_4ELEMENT_CYCLE_SEAL.json:0x3818a7a4b3126f95baf210f596e8f82141a5bd8a77933498662e0037fd507dea",
+                                                  "fanout":  3,
+                                                  "digest":  "0x8b0c08987d086d1a98c42c039bd564ae16f8a15d441dbebb0da526758086b7d1"
+                                              }
+                                          ]
+                            },
+                            {
+                                "level":  3,
+                                "count":  3,
+                                "nodes":  [
+                                              {
+                                                  "key":  "seal_artifact:FULL_THROTTLE_MASTER_SEAL.json:0x526afb15902cd26005e3c035192dfc1b7dcb9e7784bff4337634b4a7b6d05ade",
+                                                  "fanout":  4,
+                                                  "digest":  "0xcc8f44ba5cc8949f64c2c0cee2fe026bab265d1d93ccecf8981060997fc16ba9"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:SOVEREIGN_ORACLE_MASTER_SEAL.json:0x4f17ba753cdd3bdaa234842aa6da355a0ff6ec1b07478338d0f1d0ba0b36b1a2",
+                                                  "fanout":  4,
+                                                  "digest":  "0x6867d4b89478e7e981ccaf55375c15d1e9805d24670604b60682be3f0763099f"
+                                              },
+                                              {
+                                                  "key":  "seal_artifact:ZODIAC_4ELEMENT_CYCLE_SEAL.json:0x3818a7a4b3126f95baf210f596e8f82141a5bd8a77933498662e0037fd507dea",
+                                                  "fanout":  3,
+                                                  "digest":  "0x788ccc23a29d1ca76ff793365af693338fe6caf423265c41fb1e91a4a8d78245"
+                                              }
+                                          ]
+                            },
+                            {
+                                "level":  4,
+                                "count":  1,
+                                "nodes":  [
+                                              {
+                                                  "key":  "seal_artifact:ZODIAC_4ELEMENT_CYCLE_SEAL.json:0x3818a7a4b3126f95baf210f596e8f82141a5bd8a77933498662e0037fd507dea",
+                                                  "fanout":  3,
+                                                  "digest":  "0xa0b93dcf2d285b7422940bba1d326c8c6294da81bc0ade90a2d055b2e6dd6855"
+                                              }
+                                          ]
+                            }
+                        ]
+}
