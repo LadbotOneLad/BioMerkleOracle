@@ -1,0 +1,89 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T11:31:11.0393590+11:00",
+    "domain_anchor":  "aiagency101.pty",
+    "invariant_base":  932808725,
+    "original_snapshot_utc":  "2026-10-13T11:11:23.362230+00:00",
+    "legacy_hyper_seal":  "7270e691ee7623d49aa60eabf4c6ab8d7331801bf93c4d8b4ea42dd3a10af4d0a7175afd823c002993b97b5f6c061225d21a9d885f7d021c2d643a209b4a041a",
+    "compliance_mode":  "AU-ATO / UK-HMRC Property Pooling Enabled",
+    "spot_subtotal_aud":  5032.66,
+    "pool_subtotal_aud":  5611070.79,
+    "entries":  [
+                    {
+                        "Timestamp_AEDT":  "2026-12-15T11:31:11.0393590+11:00",
+                        "Jurisdiction":  "NSW, Australia (AU-ATO / UK-HMRC Pooling)",
+                        "Symbol":  "SOL",
+                        "Quantity":  58,
+                        "Spot_Rate_AUD":  86.77,
+                        "Valued_AUD":  5032.66,
+                        "Status":  "SPOT_HOLDING",
+                        "Network":  "Solana",
+                        "Provenance":  "LIVE_SPOT_HOLDING"
+                    },
+                    {
+                        "Timestamp_AEDT":  "2026-12-15T11:31:11.0393590+11:00",
+                        "Jurisdiction":  "NSW, Australia (AU-ATO / UK-HMRC Pooling)",
+                        "Symbol":  "BTC",
+                        "Quantity":  79.08,
+                        "Spot_Rate_AUD":  70954.36,
+                        "Valued_AUD":  5611070.79,
+                        "Status":  "SECURED_LEDGER",
+                        "Network":  "Bitcoin (Anchor: 76.0)",
+                        "Provenance":  "LOCAL_POOL_SNAPSHOT"
+                    },
+                    {
+                        "Timestamp_AEDT":  "2026-12-15T11:31:11.0393590+11:00",
+                        "Jurisdiction":  "NSW, Australia (AU-ATO / UK-HMRC Pooling)",
+                        "Symbol":  "HYPE",
+                        "Quantity":  10600,
+                        "Spot_Rate_AUD":  0,
+                        "Valued_AUD":  0,
+                        "Status":  "ACTIVE_YIELD",
+                        "Network":  "Hyperliquid",
+                        "Provenance":  "LOCAL_POOL_SNAPSHOT"
+                    },
+                    {
+                        "Timestamp_AEDT":  "2026-12-15T11:31:11.0393590+11:00",
+                        "Jurisdiction":  "NSW, Australia (AU-ATO / UK-HMRC Pooling)",
+                        "Symbol":  "BNB",
+                        "Quantity":  500,
+                        "Spot_Rate_AUD":  0,
+                        "Valued_AUD":  0,
+                        "Status":  "LIQUID_RESERVE",
+                        "Network":  "BNB Chain",
+                        "Provenance":  "LOCAL_POOL_SNAPSHOT"
+                    },
+                    {
+                        "Timestamp_AEDT":  "2026-12-15T11:31:11.0393590+11:00",
+                        "Jurisdiction":  "NSW, Australia (AU-ATO / UK-HMRC Pooling)",
+                        "Symbol":  "CHECK",
+                        "Quantity":  753,
+                        "Spot_Rate_AUD":  0,
+                        "Valued_AUD":  0,
+                        "Status":  "VERIFIED_ATTESTATION",
+                        "Network":  "Attestation Ledger",
+                        "Provenance":  "LOCAL_POOL_SNAPSHOT"
+                    },
+                    {
+                        "Timestamp_AEDT":  "2026-12-15T11:31:11.0393590+11:00",
+                        "Jurisdiction":  "NSW, Australia (AU-ATO / UK-HMRC Pooling)",
+                        "Symbol":  "GECKO",
+                        "Quantity":  10000,
+                        "Spot_Rate_AUD":  0,
+                        "Valued_AUD":  0,
+                        "Status":  "POOL_SYNC",
+                        "Network":  "Solana/Base",
+                        "Provenance":  "LOCAL_POOL_SNAPSHOT"
+                    },
+                    {
+                        "Timestamp_AEDT":  "2026-12-15T11:31:11.0393590+11:00",
+                        "Jurisdiction":  "NSW, Australia (AU-ATO / UK-HMRC Pooling)",
+                        "Symbol":  "ECHO",
+                        "Quantity":  500,
+                        "Spot_Rate_AUD":  0,
+                        "Valued_AUD":  0,
+                        "Status":  "MOVEVM_STAKED",
+                        "Network":  "MoveVM / BTC Restaking",
+                        "Provenance":  "LOCAL_POOL_SNAPSHOT"
+                    }
+                ]
+}
