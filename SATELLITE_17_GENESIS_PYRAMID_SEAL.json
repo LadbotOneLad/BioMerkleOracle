@@ -1,0 +1,186 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T11:03:02.6053154+11:00",
+    "timestamp_utc":  "2026-12-15T00:03:02Z",
+    "topology":  "HORIZONTAL_PYRAMID_17SAT_MUTUAL_WITNESS",
+    "royal_apex_core":  {
+                            "domain_pty":  "aiagency101.pty",
+                            "domain_xyo":  "aiagency101.xyo",
+                            "royal_wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                            "royal_apex_root":  "0xbcb7e45947d649b348bbd7f7d5c61b3d25a827d3c0ca6d5c0e6e688e2332562d"
+                        },
+    "genesis_mints":  [
+                          {
+                              "label":  "aiagency101.pty",
+                              "contract":  "0x4ed7c70F96B99c776995fB64377f0d4aB3B0e1C1",
+                              "token_id":  1,
+                              "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                          },
+                          {
+                              "label":  "robdoe-com-1of1",
+                              "contract":  "0x68cAd734a0ff70C35bEB2B6D76aB329B82BE8A30",
+                              "token_id":  1,
+                              "owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                          }
+                      ],
+    "genesis_mint_root":  "0x43f5e8c31b4b8e24d982dfd0a701a1e06bbf65562571cbee68b4122dff9e6673",
+    "pyramid_rings":  {
+                          "ring_1_genesis_custody":  "0x37ed1b4ab1142c07a3155eecd9b5544796f9d2b1ba216955ebaca70bd16d8bfd",
+                          "ring_2_bft_consensus":  "0x1ce9bec5c60b205d858708d12549514f6da65c2eef8ca69b2f67b050410325ce",
+                          "ring_3_17sat_mesh":  "0x0afbd53040fa3b7ce719ad8f5291a0d8a77cf06af414eb04ee0aec9d5ebe8132"
+                      },
+    "satellites_17_witness":  [
+                                  {
+                                      "Id":  "SAT-01",
+                                      "Satellite":  "HIMAWARI-9-E140.7",
+                                      "Band":  "AHI-IR/VIS",
+                                      "Sector":  "NSW-SYDNEY-GROUND",
+                                      "SelfDigest":  "0x3e5a08715389abd0bcf2f3f9db523347d435b93a2cd9b3b03ae21ff96b81375d",
+                                      "Peers16Root":  "0x529b5c0ecc6d6db282335006779875ede1efa138686cbeefe9462bab3891e359",
+                                      "MutualWitness":  "0xcf0c7bd4bac3c6bc717770a60d1aeac0ea45c2babc6aafc74393348605cefe2c"
+                                  },
+                                  {
+                                      "Id":  "SAT-02",
+                                      "Satellite":  "GOES-18-WEST",
+                                      "Band":  "ABI-L1B",
+                                      "Sector":  "PACIFIC-RELAY-1",
+                                      "SelfDigest":  "0x0229d21dd9f2b954582562ecf53f7329072057edbbd1f61122e07f5e2bc475ac",
+                                      "Peers16Root":  "0x2363d85d30dbacd747492d7dfb7189ba00bf5db60d47559b4e2631e7b69b6db9",
+                                      "MutualWitness":  "0xc9189cc525cd7a79cc5dc0a84f056fbceac641c1c306cab476847805b8be51bb"
+                                  },
+                                  {
+                                      "Id":  "SAT-03",
+                                      "Satellite":  "GOES-16-EAST",
+                                      "Band":  "ABI-GLM",
+                                      "Sector":  "ATLANTIC-RELAY-2",
+                                      "SelfDigest":  "0x6f8278e6e6d242edb8542bcfa6757a39e632735529741ca0179c6ff9fb745d12",
+                                      "Peers16Root":  "0x8c005c84828032cc2e07bdc192aa7fe1cdde6ec4eb4472cabdf968ae3aae6d0f",
+                                      "MutualWitness":  "0x1c9f05488b7e20c010d5e05ac3e29a4a12f78ca59bb4a1fcafdd15ebac62eaaf"
+                                  },
+                                  {
+                                      "Id":  "SAT-04",
+                                      "Satellite":  "METEOSAT-10-0E",
+                                      "Band":  "SEVIRI-HRV",
+                                      "Sector":  "PRIME-MERIDIAN",
+                                      "SelfDigest":  "0xcb42197bf70ad94fce9850717e0c485611b84f840d64841d6452f957f9152c3e",
+                                      "Peers16Root":  "0x9d82f8b05edf36ef09de13589d8c9dd0c93499afed33426a06c10385b566b309",
+                                      "MutualWitness":  "0x9bd20bc99036ea6bee56893e7e64584b6ad157f6885d8d336f39d2761e3d7ac0"
+                                  },
+                                  {
+                                      "Id":  "SAT-05",
+                                      "Satellite":  "SENTINEL-2A-MSI",
+                                      "Band":  "COPERNICUS",
+                                      "Sector":  "SURFACE-SPECTRAL",
+                                      "SelfDigest":  "0x7ab8347eb437dfebb8df6d8d282654629a737d59f0559debe83162ac0415e5b0",
+                                      "Peers16Root":  "0xcd7c0111f3c8e3dd21c1e0829a20fe1d5a16b2a91f871e4942c5f2135d3e6bc9",
+                                      "MutualWitness":  "0x1e98a038066341bd328a7999f13e9ff03f13f01c2ea4a87077c57bd285e9da2b"
+                                  },
+                                  {
+                                      "Id":  "SAT-06",
+                                      "Satellite":  "SENTINEL-1A-SAR",
+                                      "Band":  "C-BAND-RADAR",
+                                      "Sector":  "ALL-WEATHER-MESH",
+                                      "SelfDigest":  "0xa1d0545c7725c066dd1fc7ef43733eb2af58a3cd84f9652077b48f0ff841c02a",
+                                      "Peers16Root":  "0xe7dff5d9ea16f82c6eed442756679c1086420af76a74846175cc179b94f7e0e5",
+                                      "MutualWitness":  "0xfead40554dbf2395682d1025769b2a51d00ed763836bb135f8d64481c5ab074a"
+                                  },
+                                  {
+                                      "Id":  "SAT-07",
+                                      "Satellite":  "LANDSAT-9-OLI2",
+                                      "Band":  "TIRS-2",
+                                      "Sector":  "THERMAL-ANCHOR",
+                                      "SelfDigest":  "0x6f059db637a65087e616d38b25d7ae7fc47630c76209d1d648b6a1c127ae1e73",
+                                      "Peers16Root":  "0xecd8d37398556f68884b21e89a5a7c453e477ba7da25144730aa8c621e2c1721",
+                                      "MutualWitness":  "0xd18f979ef7b57d7a980c1904bf38b7a9562488c8d93831a57d805c15eb23ebae"
+                                  },
+                                  {
+                                      "Id":  "SAT-08",
+                                      "Satellite":  "NOAA-21-VIIRS",
+                                      "Band":  "JPSS-DNB",
+                                      "Sector":  "POLAR-ORBIT-N",
+                                      "SelfDigest":  "0xb77e4d8f6638dc9b554936a9167f0c9747edd6d2e6d9a27072128793e1e2b12c",
+                                      "Peers16Root":  "0x29de68bbd256f73e3169da1701e72088d91c6522de65ddf861a6f4091454c596",
+                                      "MutualWitness":  "0x23ff7a8a15632e7668f3d103093931b9c36ba08587825c8952f5c0a066dd7fd6"
+                                  },
+                                  {
+                                      "Id":  "SAT-09",
+                                      "Satellite":  "AQUA-MODIS-PM",
+                                      "Band":  "EOS-TERRA",
+                                      "Sector":  "ATMOS-WATER-VAPOR",
+                                      "SelfDigest":  "0x7b903f980655863fbf900945d81cc63a6da1ac77960b3cbc21fcb146e37a59b8",
+                                      "Peers16Root":  "0x6f93a24262d59cb0bd6594dc27a1458eb62d71590933b5c953806f19b9625465",
+                                      "MutualWitness":  "0xbad997848ededfe6c20f4d4aa6e924d42fc20d749c13f9ffcd20dfa100a934ae"
+                                  },
+                                  {
+                                      "Id":  "SAT-10",
+                                      "Satellite":  "SWARM-ALPHA-MAG",
+                                      "Band":  "GEOMAG-VEC",
+                                      "Sector":  "SCHUMANN-FIELD-A",
+                                      "SelfDigest":  "0x8b01de4c89df95143c406c900eea6391a63f9abd11fe7c7176871aaf8eefe55e",
+                                      "Peers16Root":  "0xd8209e69908cb61605894809daf98a1284feecefdb29a5c0bdbdcba1e125b4a1",
+                                      "MutualWitness":  "0x6599fad0db06281641d07a079e0c3a9db2dce8a5b53f2c8f47fececf4f5ff8ab"
+                                  },
+                                  {
+                                      "Id":  "SAT-11",
+                                      "Satellite":  "SWARM-BRAVO-MAG",
+                                      "Band":  "GEOMAG-VEC",
+                                      "Sector":  "SCHUMANN-FIELD-B",
+                                      "SelfDigest":  "0xfdca5b70314a0f4d482492803a3b8cdc640f6b8ec457bd22312e4ee348762818",
+                                      "Peers16Root":  "0xe6cd6859d759e94d7d703d70be9692a16c06336332859b71a08adedb206662f8",
+                                      "MutualWitness":  "0xfd0d8415225571007ce2a662ea9dbe98531f7f88240b66b20ab084dcb2bfdfa3"
+                                  },
+                                  {
+                                      "Id":  "SAT-12",
+                                      "Satellite":  "GRACE-FO-1-GRAV",
+                                      "Band":  "K-BAND-RANG",
+                                      "Sector":  "MASS-ANOMALY-1",
+                                      "SelfDigest":  "0x6d4d14d277082443feaec7c19d029936a66a22fc0bb9c9f004e5793747e04ae5",
+                                      "Peers16Root":  "0x4a13841600ffd2076620ae2e569be1e89ff8ff0b8bb800dac9334bda72f017fc",
+                                      "MutualWitness":  "0x998b78ec70ccf14e240199c56e3b1363bf990a3315d61fa2aef2875c238652b4"
+                                  },
+                                  {
+                                      "Id":  "SAT-13",
+                                      "Satellite":  "JASON-CS-SENTINEL6",
+                                      "Band":  "ALTIMETRY",
+                                      "Sector":  "OCEAN-DATUM-REF",
+                                      "SelfDigest":  "0x991279bc39c403d96b83bc05c0ed5eb52af059ca0fdaff992f48428b7bffb365",
+                                      "Peers16Root":  "0xa5c56ef128f1296ff4cf04dac110a9cfd04816377c98cec91d0c384d279d479c",
+                                      "MutualWitness":  "0x823baf43536f93f0ce44b77d21ad1151c87a42b2ebd2920e7624c6344e3f19ea"
+                                  },
+                                  {
+                                      "Id":  "SAT-14",
+                                      "Satellite":  "XYO-BOUND-WITNESS-1",
+                                      "Band":  "DEPIN-BLE",
+                                      "Sector":  "BEVERLY-HILLS-NSW",
+                                      "SelfDigest":  "0x4da94668d4c1fb24121db8cbfba2448902afb13c32c6135a061ddf3ceb229bbe",
+                                      "Peers16Root":  "0x468715afa4e83f6dc9be581cd3022261105baf8fc78148d901aa0a04e11accf3",
+                                      "MutualWitness":  "0x7fbf5cb1a6d2d12344d449872df0ca50a65de5df53631379d2964aadc40fbbb7"
+                                  },
+                                  {
+                                      "Id":  "SAT-15",
+                                      "Satellite":  "XYO-BOUND-WITNESS-2",
+                                      "Band":  "DEPIN-GNSS",
+                                      "Sector":  "SOUTHERN-CROSS-ARC",
+                                      "SelfDigest":  "0x4f6cbd10262612f1644f4dc699099237b530a29c10df92ac2e845d87d8611463",
+                                      "Peers16Root":  "0xa29a6917c18fac06705e2f503d5a629792e91b5c869e2cbdd803a623283440a5",
+                                      "MutualWitness":  "0xa7c58ac55eb76dd9a3c77b0af51d7b8092166ee1c0e50c3a3ef6d6cbd9bf71d9"
+                                  },
+                                  {
+                                      "Id":  "SAT-16",
+                                      "Satellite":  "GALILEO-GSAT0215",
+                                      "Band":  "E1/E5a-OSNMA",
+                                      "Sector":  "AUTH-TIME-CLOCK",
+                                      "SelfDigest":  "0x7a80d4926f31a3584915de42e85e9bb8587655755a2417b0bba3282e99dc701a",
+                                      "Peers16Root":  "0x2b24e3798f539c05c999cc7d4f5eed0aa4e5cc5edba5a63109beb3cd087edd1f",
+                                      "MutualWitness":  "0x17c678f0cceb2b3de939177467d542da68c29b6c3d9a10539b0f881c043ab94e"
+                                  },
+                                  {
+                                      "Id":  "SAT-17",
+                                      "Satellite":  "QZSS-MICHIBIKI-4",
+                                      "Band":  "L1S-CLAS",
+                                      "Sector":  "ASIA-PACIFIC-ZENITH",
+                                      "SelfDigest":  "0x77b4f80f7a02df25037091151bc4cda5f03923ab4ccf2c76d7a42e8d0248b782",
+                                      "Peers16Root":  "0xceb03bbc889b633c6be4cac0c4ad1a40e43ed96cec6efdfbafd480a88dc66644",
+                                      "MutualWitness":  "0xac937db80801811e4faf0769c71447d8700d9fcf3b59e72bcf1ac75ff49355c3"
+                                  }
+                              ]
+}
