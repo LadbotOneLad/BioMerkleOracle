@@ -1,0 +1,209 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T14:24:06.0856334+11:00",
+    "registry_contract":  "0xB5A296FAc05Fa8B5e8707E5E525b8C51aa6137F1",
+    "self_custody":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "polygon_uns_count":  21,
+    "total_portfolio":  25,
+    "domains":  [
+                    {
+                        "Domain":  "1.com",
+                        "Tag":  "ICANN-1OF1",
+                        "Expiry":  "N/A",
+                        "ListPrice":  "-",
+                        "TokenID":  "86067514962278926268467228819665812683736586709027547847106728842286126058813",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "aiagency101.pw",
+                        "Tag":  "ICANN-HOSTED",
+                        "Expiry":  "2027-05-24",
+                        "ListPrice":  "-",
+                        "TokenID":  "1043085057694669875075220367798022440205874827651424084918424991153375097284",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "aiagency101.xyo",
+                        "Tag":  "TENETAIAGENCY101",
+                        "Expiry":  "PERPETUAL",
+                        "ListPrice":  "-",
+                        "TokenID":  "38426643239422819907991662887448175381901851904507828931789421316884886955920",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "bundlco.bio",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-06-02",
+                        "ListPrice":  "-",
+                        "TokenID":  "20561731123564490120415352575024349185119318092271123966456615646950908342284",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "fleecedoe.brave",
+                        "Tag":  "TENETAIAGENCY101",
+                        "Expiry":  "PERPETUAL",
+                        "ListPrice":  "-",
+                        "TokenID":  "48650253427971645765490862469244852145240404452800172336211584704169920571313",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "fleecedoe.pw",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-07-14",
+                        "ListPrice":  "-",
+                        "TokenID":  "112430215797556278742285517121283047329203527640735238380505172968014412830009",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "orchardappletree.com",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-06-01",
+                        "ListPrice":  "-",
+                        "TokenID":  "54075617430282726592257702034740138667905574805079630793954486428201795914033",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "orchardappletree.info",
+                        "Tag":  "ICANN-301",
+                        "Expiry":  "2027-06-01",
+                        "ListPrice":  "-",
+                        "TokenID":  "44549715901893052496126622602480739830059996329902101678545870673930042353705",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "orchardappletree.link",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-06-01",
+                        "ListPrice":  "-",
+                        "TokenID":  "11293662514158100988162552890293386708275305182815079168431631953485505538364",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "robdoe.brave",
+                        "Tag":  "TENETAIAGENCY101",
+                        "Expiry":  "PERPETUAL",
+                        "ListPrice":  "-",
+                        "TokenID":  "94990040796385850939844103606862236757720430921744284637640145755437414957813",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "robdoe.com",
+                        "Tag":  "TENETAIAGENCY101",
+                        "Expiry":  "2027-02-23",
+                        "ListPrice":  "$200,000 USD",
+                        "TokenID":  "26437496258747013079224907621893462658980146604804805468280250972106565148256",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "robdoe.pw",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-07-14",
+                        "ListPrice":  "-",
+                        "TokenID":  "40301469889683156031547069106801162924037783312316303229345248798547858765399",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "robertdoe.pw",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-02-24",
+                        "ListPrice":  "-",
+                        "TokenID":  "97883026947509399397299880282731157879564483217338643324399807573585236068102",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "robertdoe.zil",
+                        "Tag":  "TENETAIAGENCY101",
+                        "Expiry":  "PERPETUAL",
+                        "ListPrice":  "-",
+                        "TokenID":  "27201202991865914611760315240904414605524856979649703616301707646234464458580",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "romanticio.com",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-06-01",
+                        "ListPrice":  "-",
+                        "TokenID":  "25119549763729010463752750471305288809078763679808527081582506829845556346563",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "romanticio.info",
+                        "Tag":  "ICANN-301",
+                        "Expiry":  "2027-06-01",
+                        "ListPrice":  "-",
+                        "TokenID":  "98669155047876261745480878605615252002188053096008302265750560155197177168784",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "romanticio.link",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-06-01",
+                        "ListPrice":  "-",
+                        "TokenID":  "67838218128539659798966785590616885017653341295860094946859404300160878715008",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "soakdoe.her",
+                        "Tag":  "TENETAIAGENCY101",
+                        "Expiry":  "PERPETUAL",
+                        "ListPrice":  "-",
+                        "TokenID":  "27296994369889457670330356176782142064788449386206308088009842635579094727315",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "soakdoe.pw",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-07-14",
+                        "ListPrice":  "-",
+                        "TokenID":  "61839289023605335021007518392210744750347212157791615728530113270243172543353",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "surchargedoe.her",
+                        "Tag":  "TENETAIAGENCY101",
+                        "Expiry":  "PERPETUAL",
+                        "ListPrice":  "-",
+                        "TokenID":  "80229012805223868583769106894623998526588468444564711949095363116917081665599",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "surchargedoe.pw",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-07-14",
+                        "ListPrice":  "-",
+                        "TokenID":  "47333150756486574880244508545208248074286553810139183872106668694113095745313",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "theonlyio.com",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-06-01",
+                        "ListPrice":  "-",
+                        "TokenID":  "12280892476785577291542529491074429049383173246402631059352529045296524206583",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "theonlyio.info",
+                        "Tag":  "ICANN-301",
+                        "Expiry":  "2027-06-01",
+                        "ListPrice":  "-",
+                        "TokenID":  "64063716547427915875019454947562309697998878346620846056741517023761392815530",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "theonlyio.link",
+                        "Tag":  "ICANN-302",
+                        "Expiry":  "2027-06-01",
+                        "ListPrice":  "-",
+                        "TokenID":  "115121645146696530327249303678703113935529106315081611393905186800183238108247",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    },
+                    {
+                        "Domain":  "web3io.pw",
+                        "Tag":  "ICANN-PW",
+                        "Expiry":  "ACTIVE",
+                        "ListPrice":  "-",
+                        "TokenID":  "33741959262968280737440612791832675693808738803628972139973091577446622729655",
+                        "Owner":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018"
+                    }
+                ]
+}
