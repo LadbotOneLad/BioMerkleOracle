@@ -1,0 +1,31 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T14:42:02.5429061+11:00",
+    "verification_standard":  "PUBLIC_MAINNET_RPC_ONLY_NO_SIMULATION",
+    "owner_identity":  "Robert Doe (NSW, Australia)",
+    "ed25519_key_fingerprint":  "SHA256:FU2Ye8i+3XsfUVCiOG9owcFBh2Jh871xJ9A+cVWynvI",
+    "verified_mainnet_balances":  [
+                                      {
+                                          "Network":  "Ethereum Mainnet",
+                                          "Address":  "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+                                          "Verified_Balance":  "0.026195 ETH"
+                                      },
+                                      {
+                                          "Network":  "BNB Smart Chain",
+                                          "Address":  "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+                                          "Verified_Balance":  "0.056765 BNB"
+                                      },
+                                      {
+                                          "Network":  "Arbitrum One",
+                                          "Address":  "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+                                          "Verified_Balance":  "0.000272 ETH"
+                                      }
+                                  ],
+    "verified_polygon_domains":  {
+                                     "network":  "Polygon PoS Mainnet (Chain ID 137)",
+                                     "registry_contract":  "0xa9a6A3626993D487d2Dbda3173cf58cA1a9D9e9f",
+                                     "custody_address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                                     "target_self_custody":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                                     "live_minted_nft_count":  21,
+                                     "registrar_portfolio":  25
+                                 }
+}
