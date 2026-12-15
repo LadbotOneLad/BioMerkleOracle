@@ -1,0 +1,63 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T17:13:47.2012752+11:00",
+    "domain_anchor":  "aiagency101.pty",
+    "wushu_momentum_sha256":  "0x6c9276f43f6b93fe187e2ecf87122f62838542b120bc7ee99060d3746177f2ae",
+    "plenum_bridge_tags":  [
+                               "2740b874744ddeb8",
+                               "a7ad01d5ba91fc23",
+                               "f7f6a34781fbae75"
+                           ],
+    "string_chain_expression":  "LINK-00[Plenum-Genesis:0x16d5a3fd1a] -\u003e LINK-01[Ethereum-Mainnet:0x71c2c00527] -\u003e LINK-02[BNB-Smart-Chain:0xd2e81b6cf9] -\u003e LINK-03[Arbitrum-One:0x7cf55553e2] -\u003e LINK-04[Polygon-PoS:0x604c879c3f] -\u003e LINK-05[Local-Anvil-EVM:0xb741afe062] -\u003e LINK-06[Bitcoin-Mainnet:0x7b02ff89cf]",
+    "final_string_chain_root":  "0x7b02ff89cf9f13bf6f3bfbaba43e2a5038406310905e1491d09f11106d908c6b",
+    "links":  [
+                  {
+                      "Step":  "LINK-00",
+                      "Chain":  "Plenum-Genesis",
+                      "ChainId":  0,
+                      "StateRef":  "0x6c9276f43f6b93fe187e2ecf87122f62838542b120bc7ee99060d3746177f2ae",
+                      "LinkHash":  "0x16d5a3fd1a29fd1e050efa81e6dc96e10331238687c29473e5cab0f5e51f6cde"
+                  },
+                  {
+                      "Step":  "LINK-01",
+                      "Chain":  "Ethereum-Mainnet",
+                      "ChainId":  1,
+                      "StateRef":  "BLK#26633834|BAL:0x5d11161f3bfa81",
+                      "LinkHash":  "0x71c2c00527e30255df0a883dad74b5f1c0c85ec550ca92a849aae572b4988d5c"
+                  },
+                  {
+                      "Step":  "LINK-02",
+                      "Chain":  "BNB-Smart-Chain",
+                      "ChainId":  56,
+                      "StateRef":  "BLK#139439641|BAL:0xc9abefdc880614",
+                      "LinkHash":  "0xd2e81b6cf9d45a216cc58a5b11318acec5e5be2de7c5d3a1801004dd23101a04"
+                  },
+                  {
+                      "Step":  "LINK-03",
+                      "Chain":  "Arbitrum-One",
+                      "ChainId":  42161,
+                      "StateRef":  "BLK#533455676|BAL:0xf7b9184da643",
+                      "LinkHash":  "0x7cf55553e2b14c1f9cd7d8705c73f0a1e8c2deeb3f023daeedaaf7d3a66af944"
+                  },
+                  {
+                      "Step":  "LINK-04",
+                      "Chain":  "Polygon-PoS",
+                      "ChainId":  137,
+                      "StateRef":  "BLK#99073138|BAL:0x0",
+                      "LinkHash":  "0x604c879c3fe876e853589c37608cd7fc695a2ae179bc9176f162b7bc166b4b34"
+                  },
+                  {
+                      "Step":  "LINK-05",
+                      "Chain":  "Local-Anvil-EVM",
+                      "ChainId":  31337,
+                      "StateRef":  "BLK#6677",
+                      "LinkHash":  "0xb741afe062328ab73e6a4847f1e5711b5a877cc81dd43e54acae17398a5a1f2f"
+                  },
+                  {
+                      "Step":  "LINK-06",
+                      "Chain":  "Bitcoin-Mainnet",
+                      "ChainId":  0,
+                      "StateRef":  "00000000000000000001ed10edda453d76a23a18f8a84fbcbfb330986be0cd0a",
+                      "LinkHash":  "0x7b02ff89cf9f13bf6f3bfbaba43e2a5038406310905e1491d09f11106d908c6b"
+                  }
+              ]
+}
