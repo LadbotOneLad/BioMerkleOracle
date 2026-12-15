@@ -1,0 +1,12 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T16:35:14.2176726+11:00",
+    "entity":  "ROBDOE PTY TLD",
+    "primary_domain":  "aiagency101.xyo",
+    "vyper_oracle_contract":  "0x04c35d42BC55E869Ac8577F9029f4139900fCaF4",
+    "vyper_onchain_verified":  "true",
+    "git_head_commit":  "0d125c9d0560ac6ca813159e17c610589535bb94",
+    "git_root_tree":  "46b975d5aa5fe1e1b308963001a3bc5b6148cb86",
+    "git_total_tags":  276,
+    "unique_leaf_count":  162,
+    "grandmaster_apex_root":  "0x18cd52693fba2aace66ea491ee16798e325ec5d15cc46519f54e7324065f78c5"
+}
