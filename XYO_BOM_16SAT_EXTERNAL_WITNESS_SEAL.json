@@ -1,0 +1,143 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T15:34:38.3650396+11:00",
+    "timestamp_utc":  "2026-12-15T04:34:38Z",
+    "domain_anchor":  "aiagency101.pty",
+    "xyo_anchor":  "aiagency101.xyo",
+    "royal_wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "fsck_merkle_dag_root":  "0x6ed828cdb710115a58fd213ab39632a8b2e57c4b79004b8e7aa14e803dd478e4",
+    "bom_status":  "LOCAL_FALLBACK_DATUM",
+    "xyo_bom_ground_datum":  {
+                                 "xyo_domain":  "aiagency101.xyo",
+                                 "ground_station":  "Beverly Hills NSW (-33.9497, 151.0805)",
+                                 "bom_station":  "Sydney Observatory Hill (94768)",
+                                 "bom_obs_utc":  "2026-12-15T15:34:38.3650396+11:00",
+                                 "air_temp":  "N/A",
+                                 "pressure_msl":  "N/A",
+                                 "rel_humidity":  "N/A",
+                                 "wind_vector":  "N/A",
+                                 "fsck_dag_root":  "0x6ed828cdb710115a58fd213ab39632a8b2e57c4b79004b8e7aa14e803dd478e4"
+                             },
+    "xyo_bom_root":  "0x585658dd59784f88f6ebda0372b075c21dfa39e056e9244e8b759a48e55b52c1",
+    "external_witness_root":  "0x5e17a2c6ea7fa4cecce5b00b9e61db9b6e7c46ed9ae38608c375030e7e086790",
+    "witness_nodes_17":  [
+                             {
+                                 "NodeId":  "WITNESS-00",
+                                 "ExternalWitness":  "XYO-BOM-SYDNEY-DATUM",
+                                 "TelemetrySource":  "XYO Bound-Witness + BoM NSW Live",
+                                 "SelfDigest":  "0x7fc80873951b8343a3809c9ac27fc8830460e03d2fb62f40e346a7a6ed8f7c93",
+                                 "CoWitnessHash":  "0x928be56961bc0d8847af6b71ddf0e5f66ed50c06222038a85e824a05bedf6c96"
+                             },
+                             {
+                                 "NodeId":  "SAT-01",
+                                 "ExternalWitness":  "HIMAWARI-9-E140.7",
+                                 "TelemetrySource":  "JMA/BoM AHI Geostationary IR",
+                                 "SelfDigest":  "0x412ec7dee1cd70572236c940a31207b94da8cf9eb3b5b5854a13545fbcd7c510",
+                                 "CoWitnessHash":  "0xca8233548273a6cab5905c11ecc6a7c12e3f295b90de43c0baa236026ddb0bd2"
+                             },
+                             {
+                                 "NodeId":  "SAT-02",
+                                 "ExternalWitness":  "GOES-18-WEST",
+                                 "TelemetrySource":  "NOAA ABI Pacific Sector",
+                                 "SelfDigest":  "0x4674d286dcd8700037a8bcb0fe6ffa8fcf710bed1fd3a4b180fb751f68bd929b",
+                                 "CoWitnessHash":  "0xa4c964fbc44406f149482f0f78bf5699ccfd2df54733301988dde64ab8bbcb0b"
+                             },
+                             {
+                                 "NodeId":  "SAT-03",
+                                 "ExternalWitness":  "GOES-16-EAST",
+                                 "TelemetrySource":  "NOAA ABI Atlantic Sector",
+                                 "SelfDigest":  "0xb14602f5b1c593b20921ec6b56c34960ae97331cc99a3d48301cdb8051303641",
+                                 "CoWitnessHash":  "0x51544676f29eed401dd7ead129535a2d2a32d2c9db818766edd99c520867f5fe"
+                             },
+                             {
+                                 "NodeId":  "SAT-04",
+                                 "ExternalWitness":  "METEOSAT-10-0E",
+                                 "TelemetrySource":  "EUMETSAT SEVIRI Prime",
+                                 "SelfDigest":  "0x7f61127dc81c621859b78462ee226a1b82c84e7e0db4a98af25eed86c72550e0",
+                                 "CoWitnessHash":  "0x0eb3e90bdfd25f97ae747ca40ee12264445c07987bfe07ccf9712761026bf432"
+                             },
+                             {
+                                 "NodeId":  "SAT-05",
+                                 "ExternalWitness":  "SENTINEL-2A-MSI",
+                                 "TelemetrySource":  "ESA Copernicus Multispectral",
+                                 "SelfDigest":  "0x6b0b447816e31d2614a25eafcaa97a7ac5d9f681fdd410c3740fe6c523589735",
+                                 "CoWitnessHash":  "0x2a450f72e8342c914a1866140d46deffa717b32837eb00348cd11333371ef012"
+                             },
+                             {
+                                 "NodeId":  "SAT-06",
+                                 "ExternalWitness":  "SENTINEL-1A-SAR",
+                                 "TelemetrySource":  "ESA C-Band Synthetic Aperture Radar",
+                                 "SelfDigest":  "0x185aa2bd51d6d65c0010c3b17ecfc1b8a1babccd3008541d613ddcb46277c656",
+                                 "CoWitnessHash":  "0x481e9ba669f973938e4370450b3e1a82173b42ea65b9b03d6bef8c39978c24af"
+                             },
+                             {
+                                 "NodeId":  "SAT-07",
+                                 "ExternalWitness":  "LANDSAT-9-OLI2",
+                                 "TelemetrySource":  "USGS/NASA Thermal \u0026 Optical",
+                                 "SelfDigest":  "0xfcec5134d69d7a2a8f618bd1bdf0e3bafefe0c41712e7c8eff92eca71fe91558",
+                                 "CoWitnessHash":  "0x129fd32cb47673a8ce889213735c6cb2ca1c5fb1b47acdc169f7f550879677f0"
+                             },
+                             {
+                                 "NodeId":  "SAT-08",
+                                 "ExternalWitness":  "NOAA-21-VIIRS",
+                                 "TelemetrySource":  "JPSS Polar Orbiting Radiometer",
+                                 "SelfDigest":  "0x8560d0a390fcc5742d1ea6718655bd2bd4bc2ad57f8dbca6f034183e478c25b4",
+                                 "CoWitnessHash":  "0xdfe8c13dc0581b603a7f3d7d2aa5f7e4f4c730dee23fd9875ba7b09dcaee7c21"
+                             },
+                             {
+                                 "NodeId":  "SAT-09",
+                                 "ExternalWitness":  "AQUA-MODIS-PM",
+                                 "TelemetrySource":  "NASA EOS Atmospheric Sounder",
+                                 "SelfDigest":  "0x8a94c454e233a0bd49a4ebad7599e3f3bebb37936cbb5478997f98410f4a5ea9",
+                                 "CoWitnessHash":  "0x83446fca86848d4f5b5fa8766197880d9674b894fc5b9fe973a42b706d2344cc"
+                             },
+                             {
+                                 "NodeId":  "SAT-10",
+                                 "ExternalWitness":  "SWARM-ALPHA-MAG",
+                                 "TelemetrySource":  "ESA Geomagnetic Vector Field A",
+                                 "SelfDigest":  "0xc7c82a8ac2b3e97eca5dfab1f33655b0bb3d989be4bc272ec8077b45f1780111",
+                                 "CoWitnessHash":  "0x5511293645c0078635453667fa933224eeb4f9b9e581c9c9ef4c2e1e9d8fe807"
+                             },
+                             {
+                                 "NodeId":  "SAT-11",
+                                 "ExternalWitness":  "SWARM-BRAVO-MAG",
+                                 "TelemetrySource":  "ESA Geomagnetic Vector Field B",
+                                 "SelfDigest":  "0xbfb5b2444231b2282a14dec876f2812be10a0797d95cb352c1977af31326fa45",
+                                 "CoWitnessHash":  "0xee0e062025616a398a2ca194d9ad9a6601c4b64032172a9c72d026612a29cd7d"
+                             },
+                             {
+                                 "NodeId":  "SAT-12",
+                                 "ExternalWitness":  "GRACE-FO-1-GRAV",
+                                 "TelemetrySource":  "NASA/GFZ Gravity Anomaly Ranging",
+                                 "SelfDigest":  "0x4b53dcf9c78433118b09ba8d87bd23d57f186033e6fac6a42edf5f328fb82d10",
+                                 "CoWitnessHash":  "0xe0282fcd01b9d81715b009fd5caae55128d316254902eb0182b8d78c1006d70a"
+                             },
+                             {
+                                 "NodeId":  "SAT-13",
+                                 "ExternalWitness":  "JASON-CS-SENTINEL6",
+                                 "TelemetrySource":  "Ocean Surface Altimetry Datum",
+                                 "SelfDigest":  "0xcef783e88b6e5a413172b840f507458efb565a3eb70cf2de345e5766dc85e498",
+                                 "CoWitnessHash":  "0xf6693ff06f07d299bb05f808801b393815036b331b5f5a9bab192849b91f9131"
+                             },
+                             {
+                                 "NodeId":  "SAT-14",
+                                 "ExternalWitness":  "GALILEO-GSAT0215",
+                                 "TelemetrySource":  "EU OSNMA Authenticated Timing",
+                                 "SelfDigest":  "0x15a1053bf7c8524d937f8edb615ed3b0c35a1d1620c3c4c1030f3b7b3baff20a",
+                                 "CoWitnessHash":  "0xa3e07aed9c5323349f36c072e17fd64f88a2a61215a860e9a9eb803df581ae66"
+                             },
+                             {
+                                 "NodeId":  "SAT-15",
+                                 "ExternalWitness":  "QZSS-MICHIBIKI-4",
+                                 "TelemetrySource":  "JAXA CLAS Asia-Pacific Zenith",
+                                 "SelfDigest":  "0xd780ea99ec8dcab7a886779f26d61a442e22891073fc239f271b544365010401",
+                                 "CoWitnessHash":  "0xbab5f7ae29da4dd136a406c66fcb39fc2afdf3fc1c492e6c079f1de2c139de5b"
+                             },
+                             {
+                                 "NodeId":  "SAT-16",
+                                 "ExternalWitness":  "FENGYUN-4B-AGRI",
+                                 "TelemetrySource":  "CMA Geostationary Sounder",
+                                 "SelfDigest":  "0x647aeb9eb5546b4c24470984791c85f47ab14e4eed9c23e60ae4e887e4423bf1",
+                                 "CoWitnessHash":  "0xc1f4c21d62dd51d6d3ce6ef16c01ec8786678b24a32254b5586bf2bd2b0a1a06"
+                             }
+                         ]
+}
