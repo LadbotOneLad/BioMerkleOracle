@@ -1,0 +1,50 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T20:09:36.5848382+11:00",
+    "source_workspace":  "C:\\Tron-grid",
+    "domain_anchor":  "aiagency101.pty",
+    "tron_grid_root":  "0x715a3d1071a5660ffdc1ce298be5916dd484c1a7228eb3f3d51b40e0615ff88c",
+    "bridged_artifacts":  [
+                              {
+                                  "Artifact":  "DOMAIN_CUSTODY_MINT_REGISTRY.json",
+                                  "Bytes":  2070,
+                                  "SHA256":  "0x9b1d277f06531be638737a8a86935819787800e0af4743fa513f84bdf7c50b02",
+                                  "Signed":  true
+                              },
+                              {
+                                  "Artifact":  "SATOR_625_MATRIX_SEAL.json",
+                                  "Bytes":  338,
+                                  "SHA256":  "0x94841f6ccb665c7b08eb547caf96005ff6dd393313685bea38ac7f26d4a4d6a4",
+                                  "Signed":  true
+                              },
+                              {
+                                  "Artifact":  "SATOR_9LEVEL_TENET_SEAL.json",
+                                  "Bytes":  5045,
+                                  "SHA256":  "0x39941a8c2a47b7cd0d5040ec770488fe7752c790b88d8e01d860c10d9cd2992a",
+                                  "Signed":  false
+                              },
+                              {
+                                  "Artifact":  "POW_GRAND_MERKLE_ROOT.json",
+                                  "Bytes":  207282,
+                                  "SHA256":  "0x7f68f7ec10d47e6b411b6ddcf83e04febe6e1a61cee67c5e9667dde90ad35b9d",
+                                  "Signed":  false
+                              },
+                              {
+                                  "Artifact":  "QUAD_SOVEREIGN_GRAND_UNIFICATION_SEAL.json",
+                                  "Bytes":  1227,
+                                  "SHA256":  "0xd68a3cefd27ec75817a4c6af92c3bd775503dc642d71ac49cc249a21102b6a3d",
+                                  "Signed":  false
+                              },
+                              {
+                                  "Artifact":  "MILKYWAY_BIOELECTRIC_SEAL.json",
+                                  "Bytes":  618,
+                                  "SHA256":  "0x74c6a1dfd84006bc023081130a8b53f94c6c77c84ae5ba495bccb0ffee80381b",
+                                  "Signed":  false
+                              },
+                              {
+                                  "Artifact":  "TRUTH_ORACLE_VERDICT.json",
+                                  "Bytes":  1111,
+                                  "SHA256":  "0x16130f60c7eb2b4a50bbcddf5c7e009df93c4c48c58c74c55cc477c3dc6b89b0",
+                                  "Signed":  false
+                              }
+                          ]
+}
