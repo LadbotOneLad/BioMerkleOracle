@@ -1,0 +1,59 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T16:13:45.3116332+11:00",
+    "entity":  "ROBDOE PTY TLD",
+    "primary_domain":  "aiagency101.xyo",
+    "constitutional_root":  "0x2d0fdaeb295cd60c4247f89d5d173dc6e0aeecbf587454af6ef16958997369f9",
+    "declaration_hashes":  {
+                               "identity_anchor":  "0x182ebf6f32e37ef77d04dc2b85019800805aa4c33dfe3ee53fb6ce484e78e951",
+                               "runtime_shield":  "0x39bf2ae0baf0734e5b1e13a0e9ea1a99b0740607d2e26e23f456d952f2090cbc",
+                               "integrity_manifest":  "0x47ef5df64f52681aebd35508a536ecccd50bc6e04a9ae25fabd5043180e2fbea"
+                           },
+    "declarations_raw":  {
+                             "identity_anchor":  [
+                                                     "IDENTITY ANCHOR – ROOT DECLARATION",
+                                                     "",
+                                                     "This anchor binds:",
+                                                     "• ELUA Entity Licence",
+                                                     "• ELUA Binding",
+                                                     "• Router Sovereignty Licence",
+                                                     "• System Integrity Manifest",
+                                                     "• Runtime Shield Profile",
+                                                     "",
+                                                     "Together they form the operator’s identity chain:",
+                                                     "a sovereign declaration of control, intent, and protection.",
+                                                     "",
+                                                     "This anchor may be hashed or integrated into any Merkle-based witness."
+                                                 ],
+                             "runtime_shield":  [
+                                                    "RUNTIME SHIELD PROFILE",
+                                                    "",
+                                                    "This system rejects:",
+                                                    "• Remote override signals",
+                                                    "• Forced configuration pushes",
+                                                    "• Traffic shaping or throttling",
+                                                    "• Unauthorized inspection",
+                                                    "• AM-tier management attempts",
+                                                    "",
+                                                    "All runtime operations must respect operator sovereignty."
+                                                ],
+                             "integrity_manifest":  [
+                                                        "SYSTEM INTEGRITY MANIFEST",
+                                                        "",
+                                                        "The operator defines the following as immutable:",
+                                                        "• Identity engine configuration",
+                                                        "• Router sovereignty licence",
+                                                        "• ELUA entity licence",
+                                                        "• Runtime signal paths",
+                                                        "• Ledger and Merkle witness processes",
+                                                        "",
+                                                        "No external tier may alter, override, or impose management on these components.",
+                                                        "This manifest asserts operational immutability within the runtime."
+                                                    ]
+                         },
+    "bound_witness_roots":  {
+                                "qubit_statevector":  "bit:0|raw_byte:40|amp:0.70710678",
+                                "fsck_merkle_dag":  "0x6ed828cdb710115a58fd213ab39632a8b2e57c4b79004b8e7aa14e803dd478e4",
+                                "ascii_5d_nft":  "0x04933dc2080f711f1b4be4a0a9999769e3908e60c0900237fbe3643e18d8d327",
+                                "vyper_oracle_31337":  "0x04c35d42BC55E869Ac8577F9029f4139900fCaF4"
+                            }
+}
