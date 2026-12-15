@@ -1,0 +1,32 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T15:34:07.7155405+11:00",
+    "domain_anchor":  "aiagency101.pty",
+    "foundry_contract":  "0xC7C029275aBa12AD2d6f7be264f052eB31e76C94",
+    "transaction_hash":  "0x9925ccf9e0cfc2b09ceeb9f1979b193d1bc2e01c76b303dfb5984cecac4c4a7c",
+    "com_port":  "COM5",
+    "com_tx_status":  "TRANSMITTED_HARDWARE_OK (COM5 @ 115200)",
+    "com_frame_payload":  "{\"timestamp_sydney\":\"2026-12-15T15:34:07.6374341+11:00\",\"bus\":\"COM5\",\"baud_rate\":115200,\"foundry_contract\":\"0xC7C029275aBa12AD2d6f7be264f052eB31e76C94\",\"tx_hash\":\"0x9925ccf9e0cfc2b09ceeb9f1979b193d1bc2e01c76b303dfb5984cecac4c4a7c\",\"token_id\":4821,\"minter\":\"0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11\",\"nft_owner\":\"0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11\",\"mint_value_eth\":\"0.08\",\"treasury_received\":\"0.076\",\"treasury_wallet\":\"0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018\",\"flows_validated\":\"3/3\"}",
+    "flows":  [
+                  {
+                      "Flow":  "1. Mint Token #4821 (Value)",
+                      "Amount":  "0.08 ETH",
+                      "Route":  "Minter -\u003e 0xC7C029275aBa12AD2d6f7be264f052eB31e76C94",
+                      "TxHash":  "0x9925ccf9e0cfc2b09ceeb9f1979b193d1bc2e01c76b303dfb5984cecac4c4a7c",
+                      "Status":  "VALIDATED"
+                  },
+                  {
+                      "Flow":  "2. Mint Token #4821 (1 NFT)",
+                      "Amount":  "1 NFT",
+                      "Route":  "Contract -\u003e 0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11",
+                      "TxHash":  "0x9925ccf9e0cfc2b09ceeb9f1979b193d1bc2e01c76b303dfb5984cecac4c4a7c",
+                      "Status":  "VALIDATED"
+                  },
+                  {
+                      "Flow":  "3. Treasury Proceeds Split",
+                      "Amount":  "0.076 ETH",
+                      "Route":  "0xC7C029275aBa12AD2d6f7be264f052eB31e76C94 -\u003e Treasury (0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018)",
+                      "TxHash":  "0x9925ccf9e0cfc2b09ceeb9f1979b193d1bc2e01c76b303dfb5984cecac4c4a7c",
+                      "Status":  "VALIDATED"
+                  }
+              ]
+}
