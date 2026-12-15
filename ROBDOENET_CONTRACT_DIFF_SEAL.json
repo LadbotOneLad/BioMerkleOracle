@@ -1,0 +1,89 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T15:41:57.6478935+11:00",
+    "ecosystem":  "RobDoeNet",
+    "rpc":  "http://127.0.0.1:8545",
+    "contract_count":  8,
+    "diff_merkle_root":  "0x4064dabfeb99c22a2df58be8ba2913079a51d78617c27cf7779269758fe42618",
+    "contracts":  [
+                      {
+                          "Standard":  "ERC-20",
+                          "Contract":  "SovereignToken20",
+                          "Compiler":  "Solidity",
+                          "Live31337":  true,
+                          "Bytes":  4634,
+                          "CodeSha16":  "d4ac180f8b32d780",
+                          "ChainDiff":  "NONCE-OFFSET",
+                          "Addr31337":  "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9"
+                      },
+                      {
+                          "Standard":  "ERC-721",
+                          "Contract":  "RobDoeNFT",
+                          "Compiler":  "Solidity",
+                          "Live31337":  true,
+                          "Bytes":  10991,
+                          "CodeSha16":  "04420cbe75275e5d",
+                          "ChainDiff":  "NONCE-OFFSET",
+                          "Addr31337":  "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707"
+                      },
+                      {
+                          "Standard":  "ERC-721-1of1",
+                          "Contract":  "SovereignOneOfOne",
+                          "Compiler":  "Solidity",
+                          "Live31337":  true,
+                          "Bytes":  2079,
+                          "CodeSha16":  "3da75d1bbc8ea558",
+                          "ChainDiff":  "31337-ONLY",
+                          "Addr31337":  "0x68cAd734a0ff70C35bEB2B6D76aB329B82BE8A30"
+                      },
+                      {
+                          "Standard":  "ERC-721-COM",
+                          "Contract":  "SovereignDomainRegistryV2",
+                          "Compiler":  "Solidity",
+                          "Live31337":  true,
+                          "Bytes":  13799,
+                          "CodeSha16":  "2818172d7eab6561",
+                          "ChainDiff":  "NONCE-OFFSET",
+                          "Addr31337":  "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9"
+                      },
+                      {
+                          "Standard":  "ERC-1155",
+                          "Contract":  "SovereignLattice1155",
+                          "Compiler":  "Solidity",
+                          "Live31337":  true,
+                          "Bytes":  8993,
+                          "CodeSha16":  "78fa82231c8b1b00",
+                          "ChainDiff":  "NONCE-OFFSET",
+                          "Addr31337":  "0x0165878A594ca255338adfa4d48449f69242Eb8F"
+                      },
+                      {
+                          "Standard":  "CORE-ARCHIVE",
+                          "Contract":  "SovereignFullArchive",
+                          "Compiler":  "Solidity",
+                          "Live31337":  true,
+                          "Bytes":  4567,
+                          "CodeSha16":  "c547986d58be7759",
+                          "ChainDiff":  "NONCE-OFFSET",
+                          "Addr31337":  "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853"
+                      },
+                      {
+                          "Standard":  "CORE-EQUIL",
+                          "Contract":  "SovereignEquilibriumEngine",
+                          "Compiler":  "Solidity",
+                          "Live31337":  true,
+                          "Bytes":  3977,
+                          "CodeSha16":  "29834926f3cc5ac3",
+                          "ChainDiff":  "NONCE-OFFSET",
+                          "Addr31337":  "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6"
+                      },
+                      {
+                          "Standard":  "BFT-ORACLE",
+                          "Contract":  "VyperBFTOracle",
+                          "Compiler":  "Vyper",
+                          "Live31337":  true,
+                          "Bytes":  752,
+                          "CodeSha16":  "f3ca1c4d8b636075",
+                          "ChainDiff":  "31337-ONLY",
+                          "Addr31337":  "0x04c35d42BC55E869Ac8577F9029f4139900fCaF4"
+                      }
+                  ]
+}
