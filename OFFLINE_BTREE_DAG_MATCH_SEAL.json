@@ -1,12 +1,12 @@
 ﻿{
-    "timestamp_sydney":  "2026-12-15T21:19:33.9276645+11:00",
+    "timestamp_sydney":  "2026-12-15T21:39:02.1561920+11:00",
     "entity":  "ROBDOE PTY TLD",
     "mode":  "Zero-API Pure Offline 4-Way Merkle DAG B-Tree",
-    "previous_git_tag":  "btree-dag-20261215-211359-a0b93dcf2d28",
+    "previous_git_tag":  "btree-dag-20261215-211934-a7b3957c5731",
     "root_match_status":  "3 / 3 MATCHED",
     "btree_depth":  5,
     "btree_leaf_count":  171,
-    "matched_btree_root":  "0xa7b3957c5731a8aa84a904dba7f97a4837738a9511e6ca2fcc2c562cfefdd7cc",
+    "matched_btree_root":  "0x495151535f8311a379160651c6ccc89f2cba06af75be8640980e1339a1bb8b22",
     "btree_structure":  [
                             {
                                 "level":  0,
@@ -21,8 +21,8 @@
                                                   "digest":  "0x7a77ef047ea4f5fbb81d98ce0cf464169f8fed05167fa495734196c338ca5dc3"
                                               },
                                               {
-                                                  "key":  "02_prev_git_tag:btree-dag-20261215-211359-a0b93dcf2d28",
-                                                  "digest":  "0x009cff023d35644a5f568850ed967b23e36dd2693286ac1fddb9652cae41eb44"
+                                                  "key":  "02_prev_git_tag:btree-dag-20261215-211934-a7b3957c5731",
+                                                  "digest":  "0x848ed1991e2715b61458e03be705ae7fee629c6f69f7b0309a9b0ba57327629e"
                                               },
                                               {
                                                   "key":  "03_vault_1:0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
@@ -705,7 +705,7 @@
                                               {
                                                   "key":  "03_vault_1:0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
                                                   "fanout":  4,
-                                                  "digest":  "0x47d6e458062ba8afe2906c56a22462d1ada788c779785a8bff75de42eb4a9036"
+                                                  "digest":  "0xacd7aa62938f2d9ecf5093c64bde7dc104242ccc398a734b7bb53ed00553b132"
                                               },
                                               {
                                                   "key":  "07_scanner_sol:3sZ2G9spssmLMZDMcZF5FMca4udBWNQkGLiaeBEzUPHn",
@@ -926,7 +926,7 @@
                                               {
                                                   "key":  "seal_artifact:AUTHORSHIP_LICENSE_SEAL.json:0x4d7c312401549bf5cc37d2a3bbc158093611bcdbe7d76b31849653ce05b07713",
                                                   "fanout":  4,
-                                                  "digest":  "0xda9b056baa496e4a377da0c872f35997172b1c87b95f56beabd2943997d8ab84"
+                                                  "digest":  "0x013304f76f0db47bbf74568a69b31fbdecc736b930fc1d14ee3ea40651a2e292"
                                               },
                                               {
                                                   "key":  "seal_artifact:Chon72_Roothash_Seal.json:0xaca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe",
@@ -987,7 +987,7 @@
                                               {
                                                   "key":  "seal_artifact:FULL_THROTTLE_MASTER_SEAL.json:0x526afb15902cd26005e3c035192dfc1b7dcb9e7784bff4337634b4a7b6d05ade",
                                                   "fanout":  4,
-                                                  "digest":  "0x18c2aa42a501d1a3f10d4909643aaefec7cd6b819d26de44fa37f84e6edb6553"
+                                                  "digest":  "0x641a5ec916ca69ed182fe5594080a24087c7889cbcd859534f1650b22f64899b"
                                               },
                                               {
                                                   "key":  "seal_artifact:SOVEREIGN_ORACLE_MASTER_SEAL.json:0x4f17ba753cdd3bdaa234842aa6da355a0ff6ec1b07478338d0f1d0ba0b36b1a2",
@@ -1008,7 +1008,7 @@
                                               {
                                                   "key":  "seal_artifact:ZODIAC_4ELEMENT_CYCLE_SEAL.json:0x3818a7a4b3126f95baf210f596e8f82141a5bd8a77933498662e0037fd507dea",
                                                   "fanout":  3,
-                                                  "digest":  "0xa7b3957c5731a8aa84a904dba7f97a4837738a9511e6ca2fcc2c562cfefdd7cc"
+                                                  "digest":  "0x495151535f8311a379160651c6ccc89f2cba06af75be8640980e1339a1bb8b22"
                                               }
                                           ]
                             }
