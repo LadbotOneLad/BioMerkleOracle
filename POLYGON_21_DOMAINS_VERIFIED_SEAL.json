@@ -1,0 +1,9 @@
+﻿{
+    "timestamp_sydney":  "2026-12-15T14:06:03.5435089+11:00",
+    "network":  "Polygon PoS Mainnet (Chain ID 137)",
+    "uns_registry_contract":  "0xa9a6A3626993D487d2Dbda3173cf58cA1a9D9e9f",
+    "custody_lite_wallet":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+    "target_self_custody":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "verified_minted_count":  21,
+    "reverse_resolution":  "aiagency101.xyo"
+}
