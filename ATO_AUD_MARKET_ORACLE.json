@@ -1,15 +1,15 @@
 ﻿{
-    "timestamp_sydney":  "2026-12-15T11:24:29.6863149+11:00",
+    "timestamp_sydney":  "2026-12-15T11:24:59.3917344+11:00",
     "source_feed":  "CoinSpot Australia (pubapi/v2/latest)",
     "rates_aud":  {
-                      "SOL_AUD":  86.74,
+                      "SOL_AUD":  86.735,
                       "ETH_AUD":  2145,
                       "BTC_AUD":  70640
                   },
-    "reference_55_sol":  {
-                             "expected_sol":  55,
-                             "valued_aud":  4770.7,
-                             "onchain_sol":  "UNCHECKED_NO_ADDRESS",
-                             "solana_address":  "PASTE_YOUR_SOLANA_BASE58_ADDRESS_HERE"
-                         }
+    "holdings_58_sol":  {
+                            "quantity_sol":  58,
+                            "valued_aud":  5030.63,
+                            "onchain_sol":  "UNCHECKED_NO_ADDRESS",
+                            "solana_address":  "PASTE_YOUR_SOLANA_BASE58_ADDRESS_HERE"
+                        }
 }
