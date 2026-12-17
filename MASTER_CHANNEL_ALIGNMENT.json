@@ -1,0 +1,12 @@
+{
+    "Protocol":  "SOVEREIGN-CHANNEL-ALIGN-BFT14",
+    "Anchor":  "aiagency101.pty",
+    "Target":  "aiagency101.xyo",
+    "Tick":  4913865469005,
+    "ClarityPhase":  0.200062,
+    "WushuBftRoot":  "0xd5ac49ff96fc0d2fb31649be2edbb4daf77f9e60b7e814ba2c5d9619b4bd896f",
+    "TronGridRoot":  "0x68931a6d425cf6620a79565ae5fdcc9764aaddd2f9ced85c9a05c51377d04182",
+    "TronCorpusRoot":  "0xa5cdfea53237fecdab7d52a7a9a968a65f5bdea6303163c8e3d10f5d741dedeb",
+    "ContractAddress":  "0x7294a8BC646c1371c50fb15b5217807eF92FE151",
+    "UnifiedSeal512":  "2b90e3c8d8c64de275a2ac1a2eed2aef5502da6cf95f24214342b251d4f19997f011ac61bf09334e60a8f938dcbab87b74ae426e0911a59a63a5ab590ae3d819"
+}
