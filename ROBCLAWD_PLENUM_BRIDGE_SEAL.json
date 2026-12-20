@@ -1,14 +1,14 @@
 {
-    "timestamp_utc":  "2026-12-20T15:29:03Z",
+    "timestamp_utc":  "2026-12-20T15:29:28Z",
     "clock_domain":  "40MHz_PS51_UNIFIED",
     "repositories_sealed":  9,
     "total_files_routed":  13728,
     "master_plenum_root":  "0xfc8a49c9e4a54cf1cd255157d806cd889ffe8af2a0ca3751d65f466cb26547d0",
-    "biomerkle_oracle_head":  "fc9a50d0c8666d290bd7f64988de114fbc2fab0d",
-    "biomerkle_tags_folded":  433,
-    "biomerkle_tag_merkle_root":  "0x5772c90c8d180dda3510970fa88b74162c9c0e53d5d40999629ea188f3adb78d",
-    "secp256k1_bridge_state":  "0x2b47744caf36fb19edb970c210f5894b714640b0803dba577d39c7e601307f55",
-    "sovereign_cross_repo_root":  "0x0cb28ca3a81a6075e8b2ce9d7ca7f289c38ec77e8051ada4c3aca2c89c40840a",
+    "biomerkle_oracle_head":  "c3a0ed00695d88465ea8f1f2fea7812d29814753",
+    "biomerkle_tags_folded":  434,
+    "biomerkle_tag_merkle_root":  "0x412f0a3078cb55d54cec3ad0467c6b6c1032d8894612c309b20c97c4e4577298",
+    "secp256k1_bridge_state":  "0x0da7b5cad79c2140c043474639aeffda100c9e5c83175819e46a5673194867541",
+    "sovereign_cross_repo_root":  "0x5578f331b886a3d4a9bcc48eb1d39f8884dceb85605411d223e5a3c9436a3aa9",
     "channels":  [
                      {
                          "channel":  "bureau_of_meteorology",
