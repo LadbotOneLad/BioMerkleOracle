@@ -1,0 +1,3013 @@
+{
+    "generated_utc":  "2026-12-21T22:10:48.7881056Z",
+    "root_path":  "C:\\Users\\xyoai\\BioMerkleOracle",
+    "file_count":  751,
+    "sealed_now":  199,
+    "merkle_root":  "09b0d7967bc29eb5508be158f90d8dfbfdfcdf5ee82f31217d4ebccf88484831",
+    "entries":  [
+                    {
+                        "key":  ".gitattributes",
+                        "sha256":  "9a14131955685330bbace22970cd2f58ca160df610c32557cc62b6d81f92a27a"
+                    },
+                    {
+                        "key":  ".github/workflows/verify-merkle.yml",
+                        "sha256":  "2904f5bda58f36bbe8b32e88f20eb95a01a2d5ff37b20dae6b9d9ceeef0ac186"
+                    },
+                    {
+                        "key":  ".gitignore",
+                        "sha256":  "432d20329baa96a7b6bdf46b3c09c15bed6b176cd8f94fc70ec4edc0b2d21fa1"
+                    },
+                    {
+                        "key":  ".oracle",
+                        "sha256":  "5dde011cef47c0697c989e7007f63e3fb5131bf6a5183c0e650c72373255e3c1"
+                    },
+                    {
+                        "key":  "_cold_bundles_20261212-085826/BioMerkleOracle-20261212-085826.bundle",
+                        "sha256":  "91c1055e9f544142ba36ef10a9e9cd005b5b9e8d8b9b617228f05e2c6551a83d"
+                    },
+                    {
+                        "key":  "_cold_bundles_20261212-085826/RobDoe-Merkle-Core-20261212-085826.bundle",
+                        "sha256":  "61eb8040b72d3b9b2a5de55d13ccbf41a09366bf5c79407a3fd0fc85e836b2e3"
+                    },
+                    {
+                        "key":  "_cold_bundles_20261212-085826/Tron-grid-20261212-085826.bundle",
+                        "sha256":  "17ebbb23bc1a7015c4368d1f1c5e0658cdcff052ea0781a579f46ef2111c5e58"
+                    },
+                    {
+                        "key":  "_evm_live/evm_live_snapshot.json",
+                        "sha256":  "46e52c019643148890b92948821dfc2a2ac53126d7fce62558bf9fad98eb827a"
+                    },
+                    {
+                        "key":  "_magnetic_proof/magnetic_field_proof.json",
+                        "sha256":  "b5a2cddfd26a70e13021ef0a06b98149fa1e1901d4a24045bb817f07fb50c520"
+                    },
+                    {
+                        "key":  "_oracle_ledger/bio_merkle_dir_inventory.csv",
+                        "sha256":  "c2f1dc3645e9a5a5b4d1a32031e833eed5b867819c988e78adffdefa10978bdb"
+                    },
+                    {
+                        "key":  "_oracle_ledger/bio_merkle_dir_oracle_dag.jsonl",
+                        "sha256":  "81b334056885c43f99fccbb764975e95f92aee575a88f91154ad5b1688bffc5d"
+                    },
+                    {
+                        "key":  "_oracle_ledger/BIO_MERKLE_DIR_ORACLE_SEAL.json",
+                        "sha256":  "055c03a74e45babe1afe76baf866ab20af4f3504223cc07ef2ffaf63d77dd1d2"
+                    },
+                    {
+                        "key":  "_orb_web/lattice_orb_web.json",
+                        "sha256":  "db58f80a80c498fc2e004656f79e18e6cd079d00558cd5cdd18c8effa3326ec1"
+                    },
+                    {
+                        "key":  "_orb_web/orb_web.html",
+                        "sha256":  "31fdfeacc51c81bdb7414218909fec72b8cf600a60ba390782774e83e6db8803"
+                    },
+                    {
+                        "key":  "_sovereign_manifest/sovereign_manifest_sealed.json",
+                        "sha256":  "51b45f9d0c3cc99be4bbe5d6fc0eb947722618e6f626e3f913f343f266f4b044"
+                    },
+                    {
+                        "key":  "ACOUSTIC_WUSHU_TELEMETRY.json",
+                        "sha256":  "e620e47c95d98342e94343a0795d14f9a038406eb6ad1ed7f831fb863aa9c9ec"
+                    },
+                    {
+                        "key":  "AiAgency101_GlobalEntity.log",
+                        "sha256":  "0dcfeb680b16764358a5a906049b6d0656f3dde1dc040cc73b395a511d9ce9a5"
+                    },
+                    {
+                        "key":  "AiAgency101_IntegratedMatrix.log",
+                        "sha256":  "5d2c57d4f68cddc8c33ac6c38d9b0c8cddbc9481dd67c6995622d1141b9520db"
+                    },
+                    {
+                        "key":  "AiAgency101_Supreme_Presence.json",
+                        "sha256":  "48801a553736260007464b0f685b25eede035d0256ea830f60476d6d1aa18017"
+                    },
+                    {
+                        "key":  "AiAgency101_Supreme_Presence.jsonl",
+                        "sha256":  "7a68a07d683549b7bab42a5a5d62319f0a81d3dfe95208346727e497b63f489d"
+                    },
+                    {
+                        "key":  "AiAgency101_Supreme_Presence.log",
+                        "sha256":  "580d7c8f06172e64dedf838a9b28034f8de8e037ce3ed9728f56d8cb4f24e77b"
+                    },
+                    {
+                        "key":  "aiwa_bt_archive_channel.json",
+                        "sha256":  "98e478a4654efb270c102324d3795250f77d84e6c31aef7805d8441a0d285277"
+                    },
+                    {
+                        "key":  "aiwa_bt_stream_channel.json",
+                        "sha256":  "56ed61a40ad5a388532ed5cc31335bc3950c3cd339244d6bcc0bd9525f627bd5"
+                    },
+                    {
+                        "key":  "APEX_SOVEREIGN_TRICK_TREAT_SEAL.json",
+                        "sha256":  "0c192c1c81dec3584a6db6ff4dc7843120313765f11d092bd07de1cf94273abe"
+                    },
+                    {
+                        "key":  "ASIC_5D_ERC721_NFT_SEAL.json",
+                        "sha256":  "e6ed1125cfd061bf72036fcd4f9ddeb900c35659c74581c5f812688fb6d7d0bc"
+                    },
+                    {
+                        "key":  "ASIC_5D_ERC721_NFT_SEAL.json.sig",
+                        "sha256":  "bbbf0c21c6848ef5ac44467ee6cc98f293c99e3ea90e4b2d727e4e1f2851d601"
+                    },
+                    {
+                        "key":  "asset_tracker.py",
+                        "sha256":  "e5c13dab2a4a41970f3cd74fd2537657201732c88e592c46cfa50dded844f167"
+                    },
+                    {
+                        "key":  "ATO_AUD_MARKET_ORACLE.json",
+                        "sha256":  "8255ae043798b69212581f216c51e7420b04141e02a54f46988b4c758b782348"
+                    },
+                    {
+                        "key":  "ATO_AUD_MARKET_ORACLE.json.sig",
+                        "sha256":  "e295a768c389f79f9e5735fcf54060d9ee03d7ee3018d3ea21fe713833122c4b"
+                    },
+                    {
+                        "key":  "ATO_MULTI_ASSET_LEDGER.csv",
+                        "sha256":  "e9ccfd8fc610b9e4dd6dc4cdbf01f3c4ee48c13b96df99e6cebf0495d777d82c"
+                    },
+                    {
+                        "key":  "ATO_MULTI_ASSET_LEDGER.csv.sig",
+                        "sha256":  "4d3d4fafd4bf486a2d0036f4b8ce4a38771fce60d019305b4e82a6690099df52"
+                    },
+                    {
+                        "key":  "ato_royal_witness.json",
+                        "sha256":  "d29ae5ee408827c237dfc3300452e9d63696a93d6df18d5d60a5f92eca5053de"
+                    },
+                    {
+                        "key":  "ATO_SOLANA_HOLDINGS_LEDGER.csv",
+                        "sha256":  "a53bcff456ee538f32e4b00e0042311c14b9230d5501e0756e134b47b77ba198"
+                    },
+                    {
+                        "key":  "ATO_SOLANA_HOLDINGS_LEDGER.csv.sig",
+                        "sha256":  "98761cd36948129e0a9eaafe7fdba1a6257c4d454855ee46027cddea00d9763c"
+                    },
+                    {
+                        "key":  "ATO_TAX_COMPLIANCE_LEDGER.csv",
+                        "sha256":  "e17c04abe9f11f855aed9986cca3c10de668d6d074ae446f47f500b5b315b616"
+                    },
+                    {
+                        "key":  "ATO_TAX_COMPLIANCE_LEDGER.json",
+                        "sha256":  "6546d6346fb3b451f903a3ac8c5de06314c56a783dc835408cd55c961561d426"
+                    },
+                    {
+                        "key":  "AUTHORSHIP_LICENSE_SEAL.json",
+                        "sha256":  "4d7c312401549bf5cc37d2a3bbc158093611bcdbe7d76b31849653ce05b07713"
+                    },
+                    {
+                        "key":  "BFT_26_BYZANTINE_QUORUM_SEAL.json",
+                        "sha256":  "d5483efdcced2da4d97582b056fcc4b58bcdbc7cc37ed625cea7f54eb8476123"
+                    },
+                    {
+                        "key":  "BFT_26_REALWORLD_EVM_SEAL.json",
+                        "sha256":  "ab841f20ff54f7561d7b2ec8324a0c45a2bbe57f362e39be30ec6039db4c15c2"
+                    },
+                    {
+                        "key":  "BFT_3ENGINE_QUORUM_VERIFIED_SEAL.json",
+                        "sha256":  "0a4e6f1ebc2029010a6fbbb90f412fe31691050b2786e57e1bea7a79684c38d4"
+                    },
+                    {
+                        "key":  "BFT_3ENGINE_QUORUM_VERIFIED_SEAL.json.sig",
+                        "sha256":  "8c96fbebdb1113da851cb299c0373dc53db80ad25f9a57ba7315670932285b6b"
+                    },
+                    {
+                        "key":  "BFT_8ENGINE_COMPOUND_KERNEL_SEAL.json",
+                        "sha256":  "67cf7d755b0b2ee373d384d89f57d58a0325b4a4949c45f16005c1e74b547277"
+                    },
+                    {
+                        "key":  "BFT_8ENGINE_COMPOUND_KERNEL_SEAL.json.sig",
+                        "sha256":  "9445cfa49bbe1ae2c5ec153b7c1a0e482b3c2f39444b6c03c93d6fe3e05fffaa"
+                    },
+                    {
+                        "key":  "BFT_GIT_ORACLE_STATE.json",
+                        "sha256":  "9ac3cb279b2492aa8819550228aa9f4283c3f313d4f2becf7c7936e06687aa0e"
+                    },
+                    {
+                        "key":  "BFT_TRINITY_3ENGINE_SEAL.json",
+                        "sha256":  "7e9b44af8141731072e3bb808d1ecbf0dd8835befc82dd2c529d522c2e64b63d"
+                    },
+                    {
+                        "key":  "BFT_TRINITY_3ENGINE_SEAL.json.sig",
+                        "sha256":  "2a7c0639297c54b7b1b577dee731df3c48dd7499ca9cf882b143ec949c880307"
+                    },
+                    {
+                        "key":  "BFT3_DOMAIN_ANCHOR_SEAL.json",
+                        "sha256":  "1b7b492c53e7718436753d892026d942e27725a5988c756c772b70d28736eec0"
+                    },
+                    {
+                        "key":  "BFT3_DOMAIN_ANCHOR_SEAL.json.sig",
+                        "sha256":  "aeb86e2b7ace3012417316c409fb6c761e0dcf01c1bb6380ca0023decfcd5b9e"
+                    },
+                    {
+                        "key":  "BINARY_ORACLE_3N7_MARKOV_SEAL.json",
+                        "sha256":  "8d975453e0168b2bce977d72870bc96c3b7e839a87922b98a60dd4ff47ba2358"
+                    },
+                    {
+                        "key":  "BIOMECHANICS_RESEARCH_SEAL.json",
+                        "sha256":  "ac0b204fb3366b5209d9dbe2397baf32c968172180ed104f1851c3584c732ef7"
+                    },
+                    {
+                        "key":  "BioMerkle_Resonance_Game.html",
+                        "sha256":  "886b3ec2452d29cac9e616f0c9260421fc63395aeed532b97a7ca0b31a5a1e3a"
+                    },
+                    {
+                        "key":  "biomerkle-full-manifest.json",
+                        "sha256":  "f467596976256c1cd666c0bc795842b8903572fd119ffa5e24f93eb66ed4780e"
+                    },
+                    {
+                        "key":  "BioMerkleGenesisNFT.sol",
+                        "sha256":  "15cc6221e44f109727e9c5c5a848f265ee1d9ab68dd787c6c3863202cf684371"
+                    },
+                    {
+                        "key":  "BioMerkleGenesisRoot.sol",
+                        "sha256":  "8deb2160d883210507fbf096630258e0b242742d1b632ae99720661fefad616c"
+                    },
+                    {
+                        "key":  "BioMerkleOracle_Cockpit.html",
+                        "sha256":  "747a60e56bcea9bcfd00156c5265e1bace12aedbaeb5d8076406ad76c4847e27"
+                    },
+                    {
+                        "key":  "BioMerkleOracle_Master_51.ps1",
+                        "sha256":  "b9bf7bcb617b4b12dc565ba381da4a9ceac9638951c427b9ebaa29035f14a554"
+                    },
+                    {
+                        "key":  "bom_satellite_witness.json",
+                        "sha256":  "da0985ce83bf308c5eb59e97359826dde5f094f784cd799b22bd273b01a6b0cd"
+                    },
+                    {
+                        "key":  "Build-EcoTokenAndTangleManifest.ps1",
+                        "sha256":  "fe31e0d09da75be4e885cdebdd92492a18e1a3260c9deab65ca1469d575be82d"
+                    },
+                    {
+                        "key":  "Build-EcoWitnessAndTangle.ps1",
+                        "sha256":  "2e1e0fa8a6d45ce0b71cf0fddc8d8626d0b9759249fb6d5a109288fcc2cd2ca8"
+                    },
+                    {
+                        "key":  "Build-Sator9x9-BTree.ps1",
+                        "sha256":  "335d0856dbe7241115eb4a17845da785cca96404c9044829f54a73cfee94b522"
+                    },
+                    {
+                        "key":  "Build-SovereignWealthLedger.ps1",
+                        "sha256":  "fb4776489ae0dd285119f7714294296559af3413fce25308b90ed7bb812ea94c"
+                    },
+                    {
+                        "key":  "cache/solidity-files-cache.json",
+                        "sha256":  "2f513c9f99be5d0de27ed3bd8d5c8e8d865b42766dff3d3f8927c08815b84991"
+                    },
+                    {
+                        "key":  "Check-AiAgencyWallets.ps1",
+                        "sha256":  "d9078d40139cb350e059deb3e727168e9e72d93d697ba043d4c83e938f24af5f"
+                    },
+                    {
+                        "key":  "Check-OnChainBalance.ps1",
+                        "sha256":  "bf4eb5553f21aa8e97784c0276fb4bb80ec9931c0ffb425129b7800c7ea6735d"
+                    },
+                    {
+                        "key":  "CHEST_RIG_CRUX_ENTROPY_SEAL.json",
+                        "sha256":  "9576c390c0cc4ea0a9adba175f0d72f26a7364f15bfd723e5daf418667bd3f05"
+                    },
+                    {
+                        "key":  "Chon72_Roothash_Seal.json",
+                        "sha256":  "aca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe"
+                    },
+                    {
+                        "key":  "COM5_TELEMETRY_CHAIN.jsonl",
+                        "sha256":  "e622b7b8c4dde3b7469f2fffb12baeb2d0f8a9489ac3fab0ba2d89970eab73df"
+                    },
+                    {
+                        "key":  "contracts/BioMerkleERC1155.sol",
+                        "sha256":  "ead34fed6dba1bcf5a91baf6121d2c86033871a0d21a5318371dc827c6ab3ab6"
+                    },
+                    {
+                        "key":  "contracts/RobDoeERC20.sol",
+                        "sha256":  "9e646459cea9501f8a027c00c1f0016c05da335ebfa7cbef8dd9cd3573379886"
+                    },
+                    {
+                        "key":  "contracts/RobDoeGenesisMint.sol",
+                        "sha256":  "6746336675f53724af589660c03cf70fd7f29d0f618d94d9cf4d8f214a9c3c5c"
+                    },
+                    {
+                        "key":  "contracts/RobDoeLiquidityVault.sol",
+                        "sha256":  "e99fa5075da2159c640fead33fffaf93fd3215c7ff1e98482107763129b7fede"
+                    },
+                    {
+                        "key":  "COOWNER_ERC721_TRUTH_BRIDGE.json",
+                        "sha256":  "ada8d137782a4bc2941231384cb6638c35f1f29604f57099fe0412863d1e4ef0"
+                    },
+                    {
+                        "key":  "COOWNER_ERC721_TRUTH_BRIDGE.json.sig",
+                        "sha256":  "a1204240068fd37914731fa503f6e3d25e964e94cc8812040be8102639586623"
+                    },
+                    {
+                        "key":  "CROSS_CHAIN_STRING_CHAIN_SEAL.json",
+                        "sha256":  "a7e814bc966de58c72c5b66e21c9bc111545c5c74ba8aff75d203112796a9118"
+                    },
+                    {
+                        "key":  "CROSS_CHAIN_STRING_CHAIN_SEAL.json.sig",
+                        "sha256":  "249e2298b3e71465c2b96bf04b4f2249a5bbabc7b71357cd24dd6430bc6ec4a5"
+                    },
+                    {
+                        "key":  "CROSS_WORKSPACE_GRAND_BRIDGE_SEAL.json",
+                        "sha256":  "fb97b7ddb1ccb6a95643c0aa1135a07fd57a4571fff3a0493969429ea96823fb"
+                    },
+                    {
+                        "key":  "dag_objects/03f746b2cc772464640eda8d9e2302ad91a2f9d4",
+                        "sha256":  "32d6182a75dcdf613444d9f05efd2bea53c302bfb1379333fb413b1c79e02ca5"
+                    },
+                    {
+                        "key":  "dag_objects/0499dece14a32f598c014eaa8b32dea87d996872",
+                        "sha256":  "27147e385f4f99e4fa7bc7a9ade9220d28bca1b716118f4bdcf53ff2af9f3712"
+                    },
+                    {
+                        "key":  "dag_objects/1c089010627202f8dab3785c3415c267fe80aa4c",
+                        "sha256":  "5003630d13ca3068117d5852c6cdeee76736f6944a6961392c4e63305e4d2c94"
+                    },
+                    {
+                        "key":  "dag_objects/38c8b9ec25d927cb1ce01e9ce6cf6b95c2d74bf5",
+                        "sha256":  "3ce299ec282523ab9a79bce30b31281d95cfb3a1b66a7175d8196f7d14a75dbe"
+                    },
+                    {
+                        "key":  "dag_objects/3ec06f9f8c222d8b348abd9e06b2ff19e5daef30",
+                        "sha256":  "728a7181a258b53e1941145cf369584dc1c70d2af3a24224f3a2284eb71f23fa"
+                    },
+                    {
+                        "key":  "dag_objects/40cb4b1b148ae12447640ca72380dcacf2354065",
+                        "sha256":  "29bf9801eb53c5e7158bedbe1086bf0f7bca0e24c7f56052510eedbe1ed0af7a"
+                    },
+                    {
+                        "key":  "dag_objects/41330a05280d35e274538f0635fe5ec51b05ea71",
+                        "sha256":  "465d23462943b030dd667a3914d222ad420815685233e643fcc1fcf14ffb63b9"
+                    },
+                    {
+                        "key":  "dag_objects/45a7d314f19f8b7dda6b7855d8945b1487304c0d",
+                        "sha256":  "b23a43bd6fbf8c714df927c2d359d7f8db4d0fe4dff33021ae565925b0b8d602"
+                    },
+                    {
+                        "key":  "dag_objects/4fa45079b6c19ba2ed82d90e0d68988cb267f883",
+                        "sha256":  "ec7ae6473e93fe9a56ef68ebbf759e2e274c224c3de206bd04509559a4d98261"
+                    },
+                    {
+                        "key":  "dag_objects/611cb161859b027042288aa4e405e0495287a63d",
+                        "sha256":  "f4fc5d6d0f3eda50fc28354835ae9f053f653cb5801b9bea813d4df01dcb0579"
+                    },
+                    {
+                        "key":  "dag_objects/63b9e926a900c4a18fa295c584b25fecd01a596d",
+                        "sha256":  "c1d2df56af924c037f06a94e897c788566c74c7bff0ab90f4d77b96b2bb55abd"
+                    },
+                    {
+                        "key":  "dag_objects/651384c2153294d95f1dfbbb1fad96f33ddc9ee1",
+                        "sha256":  "37f8ee388f467598bd0148ed1255627c85e886ea918e617c205b0005ec718835"
+                    },
+                    {
+                        "key":  "dag_objects/6782c77f72acb19be4c73a8582a3cb59b5234d42",
+                        "sha256":  "37cae8ffcb567d0aee383bdbf395bcf423a7923b8434a690381a74d7e2903346"
+                    },
+                    {
+                        "key":  "dag_objects/6a6e95bd73c0228024dd435e762ad5a10a05dd90",
+                        "sha256":  "40d5473968b3a2803e4da01b8cb65d3094f093d7377ed6a4423e376d61951dfc"
+                    },
+                    {
+                        "key":  "dag_objects/70eeb609b716ab63d91dc6a80c9833f137d1310a",
+                        "sha256":  "5cd484298c8be9e51d5981b86e5f4cdfff19ed949e569c155f165a8b3fa229e1"
+                    },
+                    {
+                        "key":  "dag_objects/75fe759a8b42c5dcf1ab621e8252295c89cc4e94",
+                        "sha256":  "d8f90372bf6b6b7037b7ef24d0555faaaa736194ec5df08d3f2e6e7f0e17cee4"
+                    },
+                    {
+                        "key":  "dag_objects/77ebdcba535e54bea146ad59728cacf117e15d5e",
+                        "sha256":  "83207a2481c50336092a996a7fd5feaf7707a762cda534e8f57870a53b9ae471"
+                    },
+                    {
+                        "key":  "dag_objects/86224e41542a2112d0f3fbb0d002b8f648de6348",
+                        "sha256":  "00803096e4b2ba2b9d01a587bb2cfde649dfeb36141ac7585a3ecc87b3297e9a"
+                    },
+                    {
+                        "key":  "dag_objects/88e039dcc102ea45cccb9bd1f3bdcb3443fd77a1",
+                        "sha256":  "0a8a271e89128aa4d0e40f3d2c8edac7c2ad39b4960fa5a09d48c7cdc5daccd0"
+                    },
+                    {
+                        "key":  "dag_objects/89641363ab637fa0041c5196349d7249cac19136",
+                        "sha256":  "7b5d4aa14fdfe080fac415bd180d2a933c577ce441a4fdfbd3340241e9318f30"
+                    },
+                    {
+                        "key":  "dag_objects/8ac38279df04923c9be3131a0bc9b82e1d169a56",
+                        "sha256":  "d502048a23409f861c5d20ab7ddb5ec5989d6fa562f97e22c2253361249a3368"
+                    },
+                    {
+                        "key":  "dag_objects/8b137891791fe96927ad78e64b0aad7bded08bdc",
+                        "sha256":  "4c0d52d180c61d01ce1a91dec5ee58f0cbe65fd59433aea803ab927965493fd7"
+                    },
+                    {
+                        "key":  "dag_objects/8df2a96b97ebcc6f7bbcf3c45f60fbe9f3d50cd7",
+                        "sha256":  "35a9de8723c8999da1f9a49a78fbab60cfcc142e87bd69803f28321363dc7b32"
+                    },
+                    {
+                        "key":  "dag_objects/9032050a5c6a38a25f7a5e94366cd5d24a895555",
+                        "sha256":  "95ba852227fa94b104295832446f8be29d2c92f17c1ee66f11c99e11b620fd82"
+                    },
+                    {
+                        "key":  "dag_objects/9f4309d14997d73ddb8f7f90b3123f7637edd5fb",
+                        "sha256":  "9d664cf111bd7577cd82814f2079eaad0980291f21d082b6e002fa53c9b187ba"
+                    },
+                    {
+                        "key":  "dag_objects/afe437e2c1b770f37d84fdad5345defb7e2b3dbd",
+                        "sha256":  "08237f802fd87dc95ed14ddde869cf03e3185beace252cd43406cb948578b361"
+                    },
+                    {
+                        "key":  "dag_objects/bc3a460d8d8fbf681b88cb0d1be3f6372db2e6b0",
+                        "sha256":  "00b4a15b57a10e531d6aee24e1303a0dfffc5c3b4e5e3bdce1635d0d52e59b03"
+                    },
+                    {
+                        "key":  "dag_objects/bd881d57c7c03b29b06ea84ddd01de8260aad00b",
+                        "sha256":  "88d056905c4ac91ac55bda199dc81b9d153d81924c679882a7fe0442005cf98b"
+                    },
+                    {
+                        "key":  "dag_objects/c296d93dd36ec45853ed8a4387854167bc6039b5",
+                        "sha256":  "46e0dd012cdd817d2cfa3736f72c5507774a5bcc514e0421bd23c3aa247285e1"
+                    },
+                    {
+                        "key":  "dag_objects/c39e12d8c954d08cb4b6107c0f21ec87c725a362",
+                        "sha256":  "7a8b5aa705abb0e2c9ae7644bd589062f92cb415af5cdbef3dfca11bebf1fdc6"
+                    },
+                    {
+                        "key":  "dag_objects/c78142e82e4fd42d3e159629cf3c6130273ed4f8",
+                        "sha256":  "9b39d6d35a75df6a05987fa346997eea692bf4bc80e8bfb7b2907dd49471f436"
+                    },
+                    {
+                        "key":  "dag_objects/ca64f1509a953523c044333d3c085f4d82aaaf1b",
+                        "sha256":  "7b2bc36c0549693fd10465e8578fdbf4bb311ecd138e7c563500a361a5722c03"
+                    },
+                    {
+                        "key":  "dag_objects/dacad6a625b28dd037948fdd286a627e99927432",
+                        "sha256":  "77337c6a7455be66e49659b39ade0e01f8d3bc0dc45e60cac7f3bb14f5fe9c38"
+                    },
+                    {
+                        "key":  "dag_objects/dbf8ca15fa8b11876b8374372688ca2b00638b8d",
+                        "sha256":  "0c8a336c3b6a8f0e222fe3fd39836ca1f15f266d3e234910f75b4844b1cc6a81"
+                    },
+                    {
+                        "key":  "dag_objects/dee03cc8013d879d6f6626f64abd88a15342e782",
+                        "sha256":  "fcb81e55586e7107a9747efe690233e91a6938e6a8d4c19a43b0de963d3e1cd9"
+                    },
+                    {
+                        "key":  "dag_objects/df0f09aefa699e5a1c94289008d6ffe41b860198",
+                        "sha256":  "837fc4cc53171d17f676be2451b1b7c9eac13d12fa19e916c1cb745acec3d13a"
+                    },
+                    {
+                        "key":  "dag_objects/e2e0a82390f97456b2caa5ced89b4da672baee0c",
+                        "sha256":  "7db133ecb488cb834f021688df8ac14a12fe2c738afb07f6b00f82aaec2aa3bd"
+                    },
+                    {
+                        "key":  "dag_objects/e3997d9aaf5228197e9c339f20b06bbb85511108",
+                        "sha256":  "b81686c94974de4e053b04b2efa84dc176a424953458668a78c4db7d90873813"
+                    },
+                    {
+                        "key":  "dag_objects/ec541c0011bc41b3f2f47403dbe1a481c65a968a",
+                        "sha256":  "030e59bbed6ecdd1aa4961b3f76c447f35e361ef4cfa214ccaaf0c5e5061581a"
+                    },
+                    {
+                        "key":  "dag_objects/f1d98bb2128eb7f4e27878141db61deb4aaddac0",
+                        "sha256":  "748fecf17fd43e698763ebbfe0a741d0a1dddd43b7536b62e1fdad3b806a6ea6"
+                    },
+                    {
+                        "key":  "dag_objects/f82ffe5067dec14a91d792adaae42d914ad008e7",
+                        "sha256":  "fe2beb7a8bef6787dfb3a11248969e4eff37de332123e316a7d526b3bbe8eedf"
+                    },
+                    {
+                        "key":  "dag_objects/f9e7ba8d889dce0c98ab2d8efe0d6eaf80cb04f2",
+                        "sha256":  "5b7088d0da9dbeeb5ad94c643ce450a070b694346db242156c97f8abf464a321"
+                    },
+                    {
+                        "key":  "dag_objects/ff1f12551c8e75dce347bc0d20d8d8acf0400a93",
+                        "sha256":  "21f0e9d9269b275b029a7f2f18441c4057f3dddc1dfebffcad53e246cf38597a"
+                    },
+                    {
+                        "key":  "dag_objects/ff704ed7d033a6e3aa020d972b6dcd32d02c1ceb",
+                        "sha256":  "d30b801ccd2b5b3a96d169efa1a397c198b512a52218d07074f73a845d940356"
+                    },
+                    {
+                        "key":  "deploy_package_witness_bridge.json",
+                        "sha256":  "1b2b12a0985161bd777c1aef20a6d0beba6117da4d76e2efd06b184bd9bf1f73"
+                    },
+                    {
+                        "key":  "DIMENSIONLESS_FLOW_STATE.json",
+                        "sha256":  "c2ace3db089deb82b5e85ffa6e09554f7e1d48205b801d1e1e5423498a7c7c0c"
+                    },
+                    {
+                        "key":  "domain_genesis_witness/DOMAIN_GENESIS_MINT_WITNESS.json",
+                        "sha256":  "0cdc14cdcb8e8eb4e42bc4a69e081eca72de6d796ea50a1658e4e616400b89f3"
+                    },
+                    {
+                        "key":  "DOMAIN_PORTFOLIO_AUDIT.json",
+                        "sha256":  "79985a573d6ccedbd10641a68e56b64d0a84733faaca6f2e8427153090c83331"
+                    },
+                    {
+                        "key":  "DOMAIN_PORTFOLIO_AUDIT.json.sig",
+                        "sha256":  "8b98a1746bbae22db39be39b264165d9f7e916a648266959ab9155a622f53bc3"
+                    },
+                    {
+                        "key":  "DOMAIN_PORTFOLIO_MERKLE_SEAL.json",
+                        "sha256":  "1cefb2f39e9b37bc9d34aae287e4a73c64851e34118379cee07d3950864d3400"
+                    },
+                    {
+                        "key":  "DOMAIN_PORTFOLIO_MERKLE_SEAL.json.sig",
+                        "sha256":  "4adeb96acaedcc3718efe10ea7264629473a680cf9f2f1ca7cfc76fa20ca77ea"
+                    },
+                    {
+                        "key":  "DOOZY_WITNESS_MASTER_SEAL.json",
+                        "sha256":  "b7e3fe1d682502c4f6d762d9e55c85d037663907fef492c41cd68541191fb4da"
+                    },
+                    {
+                        "key":  "DOOZY_WITNESS_MASTER_SEAL.json.ladbot.sig",
+                        "sha256":  "2f789ce0cc3dc3c791b2207fe119f0fa8dc11a0b0a306afc2c418d618d1e9164"
+                    },
+                    {
+                        "key":  "DOOZY_WITNESS_MASTER_SEAL.json.robdoe-signer.sig",
+                        "sha256":  "e067ae4bd8f69acd362c1b7204233408392b496e6dabda390be2961eea3ffb26"
+                    },
+                    {
+                        "key":  "DOOZY_WITNESS_MASTER_SEAL.json.witness.sig",
+                        "sha256":  "ae44c7aeccf25fa84e0c85412a3a219bcfd341f3c352c95e201e0afde7b786ad"
+                    },
+                    {
+                        "key":  "DREAMTIME_JULIA_ASCII_NFT.json",
+                        "sha256":  "c61c290790358d0a8b7b5d26005619f8d934a958ea5b574e63e9811a2734ee6f"
+                    },
+                    {
+                        "key":  "DRIFT_QUANTUM_7200_SEAL.json",
+                        "sha256":  "a9c5ebd91b6bdd1be724a439716a149456ef4acb178776b95aa333fbf32881f4"
+                    },
+                    {
+                        "key":  "DRIFT_QUANTUM_7200_SEAL.json.sig",
+                        "sha256":  "c186ae6cbd422294706e05a85868aea277853aa2c061a31768a148245d8394f6"
+                    },
+                    {
+                        "key":  "E14_GRAND_ROOT_SEAL.json",
+                        "sha256":  "b702eae2ad8e78b0ed3d08dee6a203a6febaa606364f2260ecac2cecbef2b12c"
+                    },
+                    {
+                        "key":  "eco_token_tangle_manifest.json",
+                        "sha256":  "9cb6bc03b4ba1ade09c08a195de4f97659d9e3d2754de59e46f9502ffc2a1cd5"
+                    },
+                    {
+                        "key":  "ECOSYSTEM_9WALLET_ALIGNED_SEAL.json",
+                        "sha256":  "12025ba2ba11cbbdb71f1236eadc1969cb876fb28b424e7753ef5f280ddd60dd"
+                    },
+                    {
+                        "key":  "ECOSYSTEM_9WALLET_ALIGNED_SEAL.json.sig",
+                        "sha256":  "4cd5f8205b9e10c466aaf0289a69f8a13c08c652783d55dd8ef05f124c8682f7"
+                    },
+                    {
+                        "key":  "ECOSYSTEM_ALIGNED_CHAIN.jsonl",
+                        "sha256":  "42ec9351824b0e2a0d6a2c9653e97c3a14fa27491541d9725a101538d27f6e5c"
+                    },
+                    {
+                        "key":  "ECOSYSTEM_FUNDS_SEAL.json",
+                        "sha256":  "70e5c0adf3fc510c95991c7b0528624c7d5cd922ad562840b0cd58686624a173"
+                    },
+                    {
+                        "key":  "ECOSYSTEM_FUNDS_SEAL.json.sig",
+                        "sha256":  "f19795b4f2d47a66d848ae7296b915ba1c521b11672edc68cfd8b0f72e8a0035"
+                    },
+                    {
+                        "key":  "EHF_INTEGRATION_GUIDE.md",
+                        "sha256":  "ceb830fc42295dd2a963fd69f4cb5dadaaf61dd23364a2e92974c2035d6dfc84"
+                    },
+                    {
+                        "key":  "EHF_TRON_ALIGNMENT_STATE.json",
+                        "sha256":  "2436f905226b7cd77c172f07cb4dcc9d19a46d102bd53be693e6b253d56eeea7"
+                    },
+                    {
+                        "key":  "ENERGY_EQUIVALENCE_SEAL.json",
+                        "sha256":  "428fa96c8d0b0e4bfdcc3a10d551ade4e63d4d11492b7663b0bfbf7e776d7d9d"
+                    },
+                    {
+                        "key":  "engine_core/chinese_device_database.py",
+                        "sha256":  "188b2099c4d873eecf1b49d3e8e32970b4de464ba4e0cf396eab955e162fdf51"
+                    },
+                    {
+                        "key":  "engine_core/zha_unified.py",
+                        "sha256":  "40a3e83a0396396e4d410829d808b9cdc3245db35dc9f42b961fbf7145cb5fd9"
+                    },
+                    {
+                        "key":  "engine_core/ZHA_UNIFIED_STATE.json",
+                        "sha256":  "6ac1fc2abc5004061aa53c256024805a1ff25fc1ac8bde718958e4868a117b26"
+                    },
+                    {
+                        "key":  "ENTROPOLY_B1B2B3_ATTRACTOR.json",
+                        "sha256":  "311a9ca55423e86bcb3030b87925ae729e302c6c2e86e03e02ce62e57752ccc9"
+                    },
+                    {
+                        "key":  "ERC20_MAINNET_TOKEN_SCAN.json",
+                        "sha256":  "f8e31eeab9465fa9d4ebc2916558405cc8de18277bccfcbc530fdb3837ccafac"
+                    },
+                    {
+                        "key":  "ERC20_MAINNET_TOKEN_SCAN.json.sig",
+                        "sha256":  "2aeeffcb354f46d87322f878fac178803f4ad90c0f3a9355aef62fdfbe0a4dc2"
+                    },
+                    {
+                        "key":  "ERC721_REPO_WITNESS.json",
+                        "sha256":  "7e29e3c68b5e368be0a53cb25dc5d4c3a74c4ef9731198832a0871b272550b42"
+                    },
+                    {
+                        "key":  "ETHERSCAN_SCANFLOW_WITNESS_SEAL.json",
+                        "sha256":  "87236314a7f59aa8c3f46fa1f9bbdd956e86075a2d001f809da8f651f1af24d8"
+                    },
+                    {
+                        "key":  "ETHERSCAN_SCANFLOW_WITNESS_SEAL.json.sig",
+                        "sha256":  "0a9f47a6c84794dedbd806b1f16062352429798ed15daaec9bf12f1a83c85987"
+                    },
+                    {
+                        "key":  "evm_audit_chain.jsonl",
+                        "sha256":  "7ad423095ab5a6a6235d2e0666f8edba6647b6b7cc6b8bdb65ad88704574cad7"
+                    },
+                    {
+                        "key":  "EVM_E14_UNIFIED_SEAL.json",
+                        "sha256":  "9d09fb2278d8c6cfef798c3546e2fbfd40b699c94cfe73488e4782104a088425"
+                    },
+                    {
+                        "key":  "evm_live_snapshot.json",
+                        "sha256":  "0326da4abe6bbb1b393385c4cc5ed5b6627f9985a8708d3205d7df685fff51d6"
+                    },
+                    {
+                        "key":  "EvmStateProof.json",
+                        "sha256":  "5312c5e0cf43fafc9ba254e1cf239e2addbadbe95414634beb890367d542451a"
+                    },
+                    {
+                        "key":  "Fold-PackageBridge.ps1",
+                        "sha256":  "fa6a9504e893a1c05031474ecc8575ebc66c1a0dc9c84aa766eb164ca229f1a8"
+                    },
+                    {
+                        "key":  "FOUNDRY_COM5_3FLOW_VALIDATED_SEAL.json",
+                        "sha256":  "1f0d815ea89a4c3349ad0ac1f3f63990fb6cbfbebcf3ff14ee52ad0a59611811"
+                    },
+                    {
+                        "key":  "FOUNDRY_COM5_3FLOW_VALIDATED_SEAL.json.sig",
+                        "sha256":  "0848d945d9ca65d4ad3782a4b810ca38fbd092d0e7763f238cda1f3c90f8b9c6"
+                    },
+                    {
+                        "key":  "FRACTAL_COLLATZ_NETWORK_20261209_184108Z.json",
+                        "sha256":  "c676c54459e19a2223fd9ab899b00b8ea3813832a920aac463782199a50b157d"
+                    },
+                    {
+                        "key":  "FULL_SYSTEM_SECURITY_BASELINE_SEAL.json",
+                        "sha256":  "ac8c56795486cd8d67d355b79d860f10827e0da2806a97e1bdb22be190a1a6ae"
+                    },
+                    {
+                        "key":  "FULL_THROTTLE_MASTER_SEAL.json",
+                        "sha256":  "526afb15902cd26005e3c035192dfc1b7dcb9e7784bff4337634b4a7b6d05ade"
+                    },
+                    {
+                        "key":  "GENESIS_MINT_ROOTHASH.json",
+                        "sha256":  "5549f6b9736e1ec2297d0c3cd6e193254eca2368d1c6e5d29ab1574fec754d7c"
+                    },
+                    {
+                        "key":  "GENESIS_TRINITY_MINT_WITNESS.json",
+                        "sha256":  "c7e5d3a399640ae6541f429f9a7718f7795132b57745411bc863710c4a5f7661"
+                    },
+                    {
+                        "key":  "Get-BioMerkleStatus.ps1",
+                        "sha256":  "9b08cf9e8bec6884144f652c51818f886dd3d840677012636d5564a44666c544"
+                    },
+                    {
+                        "key":  "GIT_DAG_MERKLE_TAG_SEAL.json",
+                        "sha256":  "085ef94f6cc0a2eba0a3d85444462f4f28924ea0bf4a85225e21460bb1e634ff"
+                    },
+                    {
+                        "key":  "GIT_FSCK_MERKLE_DAG_SEAL.json",
+                        "sha256":  "1e4cd423e6bc57b0f0ed7553802c8393b5de661a3c09eceeabf69b7885054bb4"
+                    },
+                    {
+                        "key":  "GIT_FSCK_MERKLE_DAG_SEAL.json.sig",
+                        "sha256":  "941b036a992d51360de64802b03158b2c4a6dd4e0d73ac01f0f589c9e26066db"
+                    },
+                    {
+                        "key":  "GODS_EYE_CONSTITUTIONAL_APEX_SEAL.json",
+                        "sha256":  "13066827078c70224f9d5b5005f45ddde061dd30bfb86b350965885c5e79bd15"
+                    },
+                    {
+                        "key":  "GODS_EYE_CONSTITUTIONAL_APEX_SEAL.json.sig",
+                        "sha256":  "d72fd294dae255aba4552eefe4e9a396a96927fbbcb02ebc41412f38e293f0ff"
+                    },
+                    {
+                        "key":  "GODS_EYE_DUAL_WITNESS_SEAL.json",
+                        "sha256":  "7c43a03fc530e42533500a65abc905b2452c4c6701da731d008c6d44e5ca0aa9"
+                    },
+                    {
+                        "key":  "GODS_EYE_MERKLE_ROOT_ORACLE.json",
+                        "sha256":  "97ec7bf2a907d32b1b1ef47677e960297d3e2dadf15c29870394698abb1b5477"
+                    },
+                    {
+                        "key":  "GODS_EYE_MERKLE_ROOT_ORACLE.json.sig",
+                        "sha256":  "abaecc92fb9f469b098f16e49b92a0a1a2c4498c7d583257272c06eda936318b"
+                    },
+                    {
+                        "key":  "GODS_EYE_MONOLITH_SEAL.json",
+                        "sha256":  "ea1b16e160549df4aff7d9463a79c94ad54cde86262c913687306ae064429d63"
+                    },
+                    {
+                        "key":  "honeypot_stream.log",
+                        "sha256":  "fa1450ab68445fdcff0b51d2e50da759624c9e49ae51537eebb4f520fdac1526"
+                    },
+                    {
+                        "key":  "HYDRO_DAM_HAMSTER_VORTEX_SEAL.json",
+                        "sha256":  "6167d164feefdcdd53358867d332a51ea32c8b775608dc0c4d58a24ec1a63296"
+                    },
+                    {
+                        "key":  "hydro_wushu_qi_model.json",
+                        "sha256":  "fbdfd4df6a70029d2795b26cb7c48a236af8ea10d5a7e4584c7a2587fe6ba2ba"
+                    },
+                    {
+                        "key":  "HYPERLIQUID_L1_BALANCE_AUDIT.json",
+                        "sha256":  "e4d35f5686c6407746f559e229bedbfb2238ab587b59f7d63607350699190e85"
+                    },
+                    {
+                        "key":  "HYPERLIQUID_L1_BALANCE_AUDIT.json.sig",
+                        "sha256":  "dbad72339c6fe513f47b9dde9f3ec26eead4dbda650ede721813c3f9cb8bfb2d"
+                    },
+                    {
+                        "key":  "HYPERLIQUID_TRUTH_AUDIT.json",
+                        "sha256":  "94fbbbc48ec6eba02bb8c053d2b493fab5c45c31a1ac9b34efe7b1f12a0e4326"
+                    },
+                    {
+                        "key":  "HYPERLIQUID_TRUTH_AUDIT.json.sig",
+                        "sha256":  "0b6ae2afbba2325cb9df7fde0c537626cb4c971ad2b7a99735fa4b59bd7a1b8c"
+                    },
+                    {
+                        "key":  "Install-Doctrine72.ps1",
+                        "sha256":  "9808ba7c72c4f3e4ecbeed7b2579fa14e4b5fd7d97a35a82bfbf9ef6eede762f"
+                    },
+                    {
+                        "key":  "Invoke-17SatXyoPixelWitness.ps1",
+                        "sha256":  "a81e766a32f9b42d8938c094219abd07028b66b39bb8427cc2579ae32da3c8aa"
+                    },
+                    {
+                        "key":  "Invoke-247CircadianBftMagneticOracle.ps1",
+                        "sha256":  "b184a5e61c9f0e7a5c333376f292e0f7bbae88be793f89147b7fee976a19eb3b"
+                    },
+                    {
+                        "key":  "Invoke-72QiDueLymphSeal.ps1",
+                        "sha256":  "03f6c0fe84c1b6da5b0d176ffd78345ecd87d0960b565769af03304c9c645013"
+                    },
+                    {
+                        "key":  "Invoke-AcousticTelemetryMatrix.ps1",
+                        "sha256":  "eadca9117d44af58d0dc055b2a430d3b9a7866b94710a865b371f2cb80ab2e0e"
+                    },
+                    {
+                        "key":  "Invoke-AllSovereignPro.ps1",
+                        "sha256":  "838a6f48f3a4f2bd74eae6002e8c80c255fc45fc451d985b00ff76751991d976"
+                    },
+                    {
+                        "key":  "Invoke-AtoTaxComplianceLedger.ps1",
+                        "sha256":  "af2eb0d4dca9221052affd6937f1e04efa90cfea5b180ba782d7bfc9d6154499"
+                    },
+                    {
+                        "key":  "Invoke-BioMechanicsResearchCrawler.ps1",
+                        "sha256":  "10172e7a0ed76bfee42ded50ea5d93f00d54e41fd3429de44da75be9180871c9"
+                    },
+                    {
+                        "key":  "Invoke-BioMerkleEvmAudit.ps1",
+                        "sha256":  "c301b2fb75a6e35141293bda6d14b57e66463b0a5bc69b44892b5ea006d0c640"
+                    },
+                    {
+                        "key":  "Invoke-BioMerkleInventory.ps1",
+                        "sha256":  "feeba3dd4d3c928063bf88a223851d94d09bbcdc316f661daa5613499852a562"
+                    },
+                    {
+                        "key":  "Invoke-BioMerkleMonolith.ps1",
+                        "sha256":  "6ea282eabee7dedaa583cd62b0648a3e70c9a64c197998ebd11abce8979ef2e5"
+                    },
+                    {
+                        "key":  "Invoke-BioMerklePostPushSuite.ps1",
+                        "sha256":  "bcbb13b62ba29b766f7d163158a6e8a14a2cad8abceee0e34ad55b338374c24f"
+                    },
+                    {
+                        "key":  "Invoke-BioMerkleSync.ps1",
+                        "sha256":  "717186c8cc7aa1b741b07d459096e961cd6c58d6e50a8b1b67c8508434837e79"
+                    },
+                    {
+                        "key":  "Invoke-BlackHoleCrawlerCockpit.ps1",
+                        "sha256":  "6aba3f9d8eb481f17bb132301700b3a23605791ff8658315ab1da433fab03b41"
+                    },
+                    {
+                        "key":  "Invoke-Chon72EluaEntitySeal.ps1",
+                        "sha256":  "492e686f5e1ae2270a86d8451e295e8385975f278b83d0b87e38318ee4d45d20"
+                    },
+                    {
+                        "key":  "Invoke-CircadianTrinityGenesis.ps1",
+                        "sha256":  "3bce1528d703a036cac160fc4be35b1902ca34daa6b899c6a7f27e8c4fcde220"
+                    },
+                    {
+                        "key":  "Invoke-CoOwnerErc721TruthBridge.ps1",
+                        "sha256":  "78c2086cf8691c47ff0864e7cf29d575310844cf203fea617513234f6ea11959"
+                    },
+                    {
+                        "key":  "Invoke-DoozyAutomationAndVerify.ps1",
+                        "sha256":  "408deb985e57f01f719056ce719fc86bdc50fe8872e0fde7859fc346d6af6ba8"
+                    },
+                    {
+                        "key":  "Invoke-DoozyWitnessSentinel.ps1",
+                        "sha256":  "f1e667b240af989ec0ca268ce17c3e8c5a6701de37e879e6c4665d5732957944"
+                    },
+                    {
+                        "key":  "Invoke-DreamtimeJuliaNftSeal.ps1",
+                        "sha256":  "c2c7044b6912b9efa4bc2810cd039ccfc2c072ee67422cc54fb8c0d9933011cd"
+                    },
+                    {
+                        "key":  "Invoke-EhfMainnetBroadcast.ps1",
+                        "sha256":  "5ca688ad55a21b376bca8a0ec7cdbc580f877f990bdf73422b5302fd360c82e6"
+                    },
+                    {
+                        "key":  "Invoke-EhfTronAlignmentOracle.ps1",
+                        "sha256":  "a126ec3f410a309a172d98e2763c14b04f5582b6022082012b7fe34a8d9c8839"
+                    },
+                    {
+                        "key":  "Invoke-EvmMerkleStateEngine.ps1",
+                        "sha256":  "d9f99b2bb2defe858c6385057156071d20affd62ff170a37b54503146206bbb0"
+                    },
+                    {
+                        "key":  "Invoke-FinalMasterRelease.ps1",
+                        "sha256":  "688df29dd77762f0e466cf4e8a34b39db1ed470e1e58023f488540528c973aeb"
+                    },
+                    {
+                        "key":  "Invoke-FlowMainnetDeploy.ps1",
+                        "sha256":  "2417cfbc3722a6ae5b61a1f515c1e562d892e2fbfec364ff6086e689234293e4"
+                    },
+                    {
+                        "key":  "Invoke-FractalCollatzCockpit.ps1",
+                        "sha256":  "e590ec040280a6225eef960508bfeedf3991c45e181f83badd0bd329db4aec1d"
+                    },
+                    {
+                        "key":  "Invoke-GenesisRootMintSeal.ps1",
+                        "sha256":  "c333bc61b451bc4b1dc5daed3b8c149f7273a8f4f9d77761a6044ebc3fdfec30"
+                    },
+                    {
+                        "key":  "Invoke-GitDagBTreeOracle.ps1",
+                        "sha256":  "3fc1ace90bbb584408ff8647ee8cd3dd1a07ddf916a65137949d7dc868464024"
+                    },
+                    {
+                        "key":  "Invoke-HexadecadTop3MerkleSeal.ps1",
+                        "sha256":  "df285d4a11aa60de6e82996a8c0b94e11540006fcaf2a81fceade011b441d6f6"
+                    },
+                    {
+                        "key":  "Invoke-Icosakaitriad23TenetSeal.ps1",
+                        "sha256":  "6840291c9f363c5c39cb83abbe4ee40f45b7b8dcb9d2899081803e33230883ca"
+                    },
+                    {
+                        "key":  "Invoke-KuramotoBlackHoleCockpit.ps1",
+                        "sha256":  "dc29ca7bb7b851a59aed8cbbbfde9c2bdaf250f9501e23d1b4e13f481fea548a"
+                    },
+                    {
+                        "key":  "Invoke-LiquidityBlackHoleCockpit.ps1",
+                        "sha256":  "dea1bd03f6d3a63c136dd8278deb0e7a184d02d7704836a0fcf147babeda40b1"
+                    },
+                    {
+                        "key":  "Invoke-MandelbrotMotionSensorNft.ps1",
+                        "sha256":  "2be023645dbcf22b28d504c47a3684c3fc7259bd1af151cf3e5bc9a3dd9a740a"
+                    },
+                    {
+                        "key":  "Invoke-MandelbrotTrinityGenesis.ps1",
+                        "sha256":  "1c8cde3e9d61ea16fb4c871b295131334d7bc7c32eed4147df64a271b73fb517"
+                    },
+                    {
+                        "key":  "Invoke-MasterGenesisMintPush.ps1",
+                        "sha256":  "bd01ecb0b28bae54c7d7dcf407401516094b0031d8165a49e09286902655c46d"
+                    },
+                    {
+                        "key":  "Invoke-MasterMerkleDagSeal.ps1",
+                        "sha256":  "117281c751cc879c17f9eb30c02abd7cccd35824c7335301ec5dab8d8235894e"
+                    },
+                    {
+                        "key":  "Invoke-NativeSpectrumFlowCore.ps1",
+                        "sha256":  "3703ad79691ed0c891ee73b2e0c60cb70d98eee406548d8333a31aeffbb72841"
+                    },
+                    {
+                        "key":  "Invoke-Pentacontatetrad54RobdoeSeal.ps1",
+                        "sha256":  "3d705af86a26e67d50eec33540db8da5e051ba5f99ffb6b80456965dc8ae0218"
+                    },
+                    {
+                        "key":  "Invoke-PieQuartz86400Seal.ps1",
+                        "sha256":  "689bd178b70d0881387edd94631b6039fa0a45fa7b36ec3c459157a673fe8fbf"
+                    },
+                    {
+                        "key":  "Invoke-ProCertAndLicenseSuite.ps1",
+                        "sha256":  "0c8bee03446159c4d776842d8788676ab109c5d510ff6eaedfb7314435449bd5"
+                    },
+                    {
+                        "key":  "Invoke-ProWealthAndKdpSuite.ps1",
+                        "sha256":  "bdeae1697e6fdd740cc0860802602134d3521c05635fb5dc8e5746ed002e07b0"
+                    },
+                    {
+                        "key":  "Invoke-PureMathMerkleVerifier.ps1",
+                        "sha256":  "679a5abaea8149862defe3e93e96b9afe7cd9a7a24adac69bed8bf0d75073822"
+                    },
+                    {
+                        "key":  "Invoke-QiGongChannelIrrigation.ps1",
+                        "sha256":  "c447f4afae7b8066db7b5100fbe78c3f3e907cae390c1b80409b6760366db740"
+                    },
+                    {
+                        "key":  "Invoke-RealEvmJuliaSigner.ps1",
+                        "sha256":  "1cae75a22c2ac1bfe0d46957bf0d7aba934d526ecedc853a90d63c680ef7c191"
+                    },
+                    {
+                        "key":  "Invoke-RecursiveGitFsckMerkle.ps1",
+                        "sha256":  "3daf1d5a63824f260bf5e4bf91518c95e3c550f75cfa00811326a4ebec17b751"
+                    },
+                    {
+                        "key":  "Invoke-RobDoeNetMesh.ps1",
+                        "sha256":  "934ceb5b536a9b7dc339c6667183e05940bdca96301faadc2be6f94ced822488"
+                    },
+                    {
+                        "key":  "Invoke-SelfSufficientBftGitMachine.ps1",
+                        "sha256":  "34de4b74ededd261f40f264685f30fd0e89381b34bbe753169109cb387ad4603"
+                    },
+                    {
+                        "key":  "Invoke-SupremePresenceGuard.ps1",
+                        "sha256":  "11fb74004e29a50b4dd9e5f6e5a339a99024ff8dcb49b8a0667827e1be4cffd7"
+                    },
+                    {
+                        "key":  "Invoke-Tetracontatetrad44MerkleSeal.ps1",
+                        "sha256":  "8a6fab57c7e1c089efa8eea67dd4bd1203b846c26b159dde2a4de47acb8d6d9e"
+                    },
+                    {
+                        "key":  "Invoke-Tetrad7CircleSeal.ps1",
+                        "sha256":  "99a800486fea5069be853948bc127d8f5bb88e76540f2cf33d9759c9540fc8e0"
+                    },
+                    {
+                        "key":  "Invoke-Triacontahexad36GordonSeal.ps1",
+                        "sha256":  "4a5325ed4653f66e1848cdc8eac7c07bf843c9724551c5babceddc52fd8042bf"
+                    },
+                    {
+                        "key":  "Invoke-TridecadEluaMeshSeal.ps1",
+                        "sha256":  "3240c31e68df432c4212fa2adfccba5a0e70654252210a1a658ea6009ed75755"
+                    },
+                    {
+                        "key":  "Invoke-TrinityMerkleDagWitness.ps1",
+                        "sha256":  "877589e4f65eecb7a66e5e3d541787b1e0024b7a99a9e76ab59e44ddaedb02dd"
+                    },
+                    {
+                        "key":  "Invoke-VoiceHydroDamVortex.ps1",
+                        "sha256":  "bbcb68a9620be5c8dc1723177bd925f7db1a7f2034d6f7a482b0d948b7a48103"
+                    },
+                    {
+                        "key":  "Invoke-VpnDnsIpfsWushuObfuscationSeal.ps1",
+                        "sha256":  "a738ad83de928634f4547fb61f79f28b3cfb6f0b91ab2ff125b25df8107324e5"
+                    },
+                    {
+                        "key":  "Invoke-WushuDelta020GhzZMachSeal.ps1",
+                        "sha256":  "b6deb499d372c349bba0c1c556552c61bcf972429657f4ebabac6c7751c076ef"
+                    },
+                    {
+                        "key":  "Invoke-ZhaTronGridSeal.ps1",
+                        "sha256":  "cdc7037e3c4ee484fb810d14cdbf9c674119194ead572c4ec038b4d802f16cc5"
+                    },
+                    {
+                        "key":  "Invoke-ZhaUnifiedSouthernHemisphereSeal.ps1",
+                        "sha256":  "5d8d806f0ed5c9caba544e84d5bd832172fafdbb582ab6665154aac23b55bd0a"
+                    },
+                    {
+                        "key":  "JARVIS_NEXUS_FUSION_SEAL.json",
+                        "sha256":  "61d4bc22bd095a38e526e293b59f3c02221517f774120612ae852028629f218a"
+                    },
+                    {
+                        "key":  "JULIA_5D_EMC2_MOTION_NFT.json",
+                        "sha256":  "26c058e986e13e87170e0543b3cf7400cea735183f51497a7e194c5c3f5e9297"
+                    },
+                    {
+                        "key":  "karen_folder_steward.py",
+                        "sha256":  "41cd14be6ff967307eb139189138e4bd587ed3434177a23be7c9221a25ebf146"
+                    },
+                    {
+                        "key":  "kdp_ato_hmrc_ledger.jsonl",
+                        "sha256":  "ee5640b6e268f7bfaa43f7ab0881a8a9ca58f9917ee567cf94a73f8b1c35db83"
+                    },
+                    {
+                        "key":  "kdp_ato_hmrc_profile.json",
+                        "sha256":  "02bd8ebf559509ba3587de862c5e193f618e0005cc500ffa671f4e78507fb792"
+                    },
+                    {
+                        "key":  "kdp_bulk_batches.jsonl",
+                        "sha256":  "339891e097ac8a2ce7a144de2121e5450682b76d265758d0deed4a02616d7515"
+                    },
+                    {
+                        "key":  "kdp_bulk_summary.json",
+                        "sha256":  "9c7621a628d03674854e2dbe334525178318353e279b3c4aa40c91e0f8bd65c9"
+                    },
+                    {
+                        "key":  "KDP_KAGGLE_BFT_FINALITY_SEAL.json",
+                        "sha256":  "8fc4d4b14f73831d5fc70dddabb1624acb97e85465347c138567ee867a668c86"
+                    },
+                    {
+                        "key":  "KDP_KAGGLE_BFT_FINALITY_SEAL.json.sig",
+                        "sha256":  "8398db225d32039ac4f218f5e1e17981e70d0e7a639489edc90d803857dcfea6"
+                    },
+                    {
+                        "key":  "KDP_KAGGLE_ECOSYSTEM_SEAL.json",
+                        "sha256":  "66b46bc8a8cdcf3fcd5e5ca678c3c6cfaa391518606c73ab3b748a379d79c253"
+                    },
+                    {
+                        "key":  "kernel_src/boot.asm",
+                        "sha256":  "b3a7f27e17c39eed84ff38ecafa4e95308ef8c616fe270fb51fb848dd8008480"
+                    },
+                    {
+                        "key":  "kernel_src/Driver.c",
+                        "sha256":  "78e841f553afaaaf35746c7e8a0cfe29c8878dced0995334dbb79120bfad0dc3"
+                    },
+                    {
+                        "key":  "kernel_src/kernel.c",
+                        "sha256":  "e0776803c3e82fecb7102acff0dddb5b6b37b43eb6318f9fa01bcc271ca50935"
+                    },
+                    {
+                        "key":  "kernel_src/linker.ld",
+                        "sha256":  "ad0fd3173a46bc1cf45611c5dbfc06e7a51c3a313851d546299464fbc94f485d"
+                    },
+                    {
+                        "key":  "kernel_src/rbdoeNet_Stack_Kernel.ps1",
+                        "sha256":  "f710d2accc662f044d06a2d166094ed6e95c9fb47f91277f8b0a1006c43008ac"
+                    },
+                    {
+                        "key":  "KORU_5D_ASCII_NFT_83d101111f364893.json",
+                        "sha256":  "8d36bea375f954247c9124fdcb23f2fc6b81974c3e5bacf8a51f48aa29700083"
+                    },
+                    {
+                        "key":  "LICENSE.txt",
+                        "sha256":  "38979024ec923786d648a656c849b1a7a64d483d7613816d637d50121fe2fb10"
+                    },
+                    {
+                        "key":  "LICENSE-APACHE",
+                        "sha256":  "ba4bb6fc7bef431b447d1ecfe73935907df7ef442a6a46cc68937e16c8f56252"
+                    },
+                    {
+                        "key":  "LICENSE-APACHE-2.0",
+                        "sha256":  "708e9294a7b15d2add9922260d143c556f5605ca42f51df2badc41f8ba91ddae"
+                    },
+                    {
+                        "key":  "LICENSE-MIT",
+                        "sha256":  "40bae54702dd29e748dae6e99b409a4b3c3fb6e758b439eb26506a2d742849a6"
+                    },
+                    {
+                        "key":  "licenses_baked/.env.lock",
+                        "sha256":  "c30b575999726d31449b3967cf58854aedf1276dfa6a59f005240908be6ced43"
+                    },
+                    {
+                        "key":  "licenses_baked/.gitattributes",
+                        "sha256":  "90d286789bd68ba1b8104c7ad26cb527c05e2a685ee95731ad1ba612ce32c794"
+                    },
+                    {
+                        "key":  "licenses_baked/.github/workflows/generator-generic-ossf-slsa3-publish.yml",
+                        "sha256":  "291d0ca204b835f4344d48c94e15bdd181176e766fc9381c2c5fcd7a6681ef99"
+                    },
+                    {
+                        "key":  "licenses_baked/.github/workflows/jekyll-docker.yml",
+                        "sha256":  "29b82d5cc24f93dd583c7260b7a3b51b6793e42983a5d1006f088633dde3b8d9"
+                    },
+                    {
+                        "key":  "licenses_baked/.github/workflows/lattice-ci.yml",
+                        "sha256":  "92e89ae999b67d04abf96e29892666361e5ab9bc48066381024a2e495f8a0d78"
+                    },
+                    {
+                        "key":  "licenses_baked/.last_local_seal.json",
+                        "sha256":  "ec9e8c8f17c0815cfa9215765048c2ff6add878f37483b436515e9d69d9d7ff5"
+                    },
+                    {
+                        "key":  "licenses_baked/.last_root_hex_tag.json",
+                        "sha256":  "26c03bf44d2991be0e6929282b1f2accb9d330de12df44c6624af69b42b8144e"
+                    },
+                    {
+                        "key":  "licenses_baked/.merkle_anchor.csv",
+                        "sha256":  "dc542384eddac3a70d9e599f6f3f9a1d890a204e506d7942d70bcba77f4543c9"
+                    },
+                    {
+                        "key":  "licenses_baked/12_cycle_grid_runner.py",
+                        "sha256":  "6d8b3afcc6b41d4bd781c1e7febd90212a02da16eaf896a406322fe71d20c2d5"
+                    },
+                    {
+                        "key":  "licenses_baked/80yr_durability_seal.json",
+                        "sha256":  "deb187bdd7d61dc85d9e8d5e7d5331820701ad840955567e6c61d97e7310cd27"
+                    },
+                    {
+                        "key":  "licenses_baked/ANCHOR.json",
+                        "sha256":  "b5c2df3033b3879a43b544dc72ae645819ea3af211a44b3f54a1dcc3cb2f55b5"
+                    },
+                    {
+                        "key":  "licenses_baked/ARCHITECTURE.md",
+                        "sha256":  "efa7596df8abd61b9dd0d6bba1df94cb13995b730f42220688dd1b108817f997"
+                    },
+                    {
+                        "key":  "licenses_baked/atmospheric_entity_manifest.json",
+                        "sha256":  "0f8716390cafb2a060f76dc74797a840bb535e77292f20a99f7a8ef26df8595f"
+                    },
+                    {
+                        "key":  "licenses_baked/ATMOSPHERIC_TRUTH_STATE.json",
+                        "sha256":  "2b1baeafcb78dbe249a0c36354852d5e8c84170569743b8abd5d7deb7f9231bf"
+                    },
+                    {
+                        "key":  "licenses_baked/atmospheric_truth_state.jsonl",
+                        "sha256":  "50fd9e806b5a297c1f2be1347b07d2acc3c6db6d71173b52e1f9de07a6abfb48"
+                    },
+                    {
+                        "key":  "licenses_baked/atmospheric_truth_stream.jsonl",
+                        "sha256":  "0a818551e9ccecc9d5be57813a026bf08b4e861c6f0760b4ef5905709db5ada4"
+                    },
+                    {
+                        "key":  "licenses_baked/atmospheric_truth_telemetry.log",
+                        "sha256":  "7770d0bfef9aaf2078caf9325a7609d3216dadb206e269c1640993fab7044677"
+                    },
+                    {
+                        "key":  "licenses_baked/atmospheric-entropy-log.json",
+                        "sha256":  "dea43f453ea45378efb081ad34788d5e461bf2e9cadacf9f13f8026a3c2d3c03"
+                    },
+                    {
+                        "key":  "licenses_baked/AU_ATO_COMPLIANCE_LEDGER.md",
+                        "sha256":  "f4ce8da68d9c023f9c4f8b2d835c82f43ea62a503830ce1821f11d7a1bb3be39"
+                    },
+                    {
+                        "key":  "licenses_baked/BFT_CONVERSION_MANIFEST.md",
+                        "sha256":  "01aa67d9292d69266e46b1595cee48053d17a4b111dc7d60984117b20a4cba5f"
+                    },
+                    {
+                        "key":  "licenses_baked/bft_quorum_engine.py",
+                        "sha256":  "b1bd9638fc20b517f8de147674cf755f270e27c60ded6959d4fe9481877fc6af"
+                    },
+                    {
+                        "key":  "licenses_baked/bft_quorum_log.jsonl",
+                        "sha256":  "0752b8fb6007a0834a206f1bccd29c10808d50eda32316323f3e691c792e49b3"
+                    },
+                    {
+                        "key":  "licenses_baked/bft_quorum_state.json",
+                        "sha256":  "034fce854d268e0ae0c3b56b726bcdef854ead39b9aa58d10d7c43f640a1c2c8"
+                    },
+                    {
+                        "key":  "licenses_baked/bioelectric_circadian_ledger.json",
+                        "sha256":  "91b62bcc72548a6c446b5ec2358181ead1e15f2a3d9e312e663c41f0f1da6be0"
+                    },
+                    {
+                        "key":  "licenses_baked/bio-magnetic-delta-ledger.json",
+                        "sha256":  "6814034d671405dba34ac7e014b17ab332f185c99bc57e80b6fafb4849b0c038"
+                    },
+                    {
+                        "key":  "licenses_baked/bonsai_merkle_state.json",
+                        "sha256":  "7416f8a9261ad350436a2936fe207aee56211860943cbc3100e8cf9cf6723ea7"
+                    },
+                    {
+                        "key":  "licenses_baked/btree-root-ledger.json",
+                        "sha256":  "99898b8c9b4639023e3fbbf5a91e2de139d02830389232d960d5f2a32c97673c"
+                    },
+                    {
+                        "key":  "licenses_baked/build_licence_stack.py",
+                        "sha256":  "16dd98ab1060f3e8e004ed03254d2d09bb9bfee27b72d03096db42f983ab05fa"
+                    },
+                    {
+                        "key":  "licenses_baked/C_DRIVE_ABSOLUTE_SOVEREIGN_ANCHOR.json",
+                        "sha256":  "f94074fb7bbbde2fa4fd9b3ddf7a1fce9dbfce3e07d11356d267629907ecf2d0"
+                    },
+                    {
+                        "key":  "licenses_baked/C_ROOT_ARTIFACT_MESH.json",
+                        "sha256":  "7f34d85e703b9b13a40e3e58dea99cb1dc180337bd859dcc68c3ca956c008a50"
+                    },
+                    {
+                        "key":  "licenses_baked/C_SECONDARY_ROOT_ARTIFACT_MESH.json",
+                        "sha256":  "d56789a7187327b6e9a5bdcb756ad716c5075748ef1abb8c46c5b78b0b7d45a7"
+                    },
+                    {
+                        "key":  "licenses_baked/C_TERTIARY_ROOT_ARTIFACT_MESH.json",
+                        "sha256":  "6229fe3aa6511081dcceec2a4c76a15c7ed618b591ab4ed2605c33c72ac19e26"
+                    },
+                    {
+                        "key":  "licenses_baked/CAPITAL_POSITIONS_LEDGER.md",
+                        "sha256":  "20a4b3e14daba29551b16c0551e16a9dd920098cc29d6d8cd9ff66aec7b57b1b"
+                    },
+                    {
+                        "key":  "licenses_baked/chain.truth",
+                        "sha256":  "3a75055cc4df62893451d84c83ddfdc436d2fc0afe4403d3c7db752d271d5a69"
+                    },
+                    {
+                        "key":  "licenses_baked/chain_ledger.jsonl",
+                        "sha256":  "1407aad37d7e588b3cfda20f32411e74db0603b3768cbce762b44ea11ddda66d"
+                    },
+                    {
+                        "key":  "licenses_baked/chakra_mesh_audit.log",
+                        "sha256":  "8c94edcf8afc26e5c555b03ae88b95cef1ca64e6f50ecfa3d424c3f5b8c9b3c4"
+                    },
+                    {
+                        "key":  "licenses_baked/chakra-damp-sync-ledger.json",
+                        "sha256":  "b0fbab10ae6903eb8b0c86ca1e07cd116be2cf9cb415fa5cd88ea945058f2a6b"
+                    },
+                    {
+                        "key":  "licenses_baked/CHANGELOG.md",
+                        "sha256":  "2f81a679ee03e6d4f76cf7acc0b6739f77af5c581b237ee7145256cb52d3f3ae"
+                    },
+                    {
+                        "key":  "licenses_baked/check_grid.sh",
+                        "sha256":  "5481a3a622cb72bc76941416d2010da2a2710251ae8f1cbc4109f378673b81c9"
+                    },
+                    {
+                        "key":  "licenses_baked/check_grid.sh.bak",
+                        "sha256":  "5d092b3d72a2ea5d4a5e49fd627be60183aaca8ad1f6257c7431495f565e9cc5"
+                    },
+                    {
+                        "key":  "licenses_baked/chon-darkmatter-ledger.json",
+                        "sha256":  "eb4aab27b5dace47fae9db3ff619933a1e6913d7424cd6a25b60bcb8447f53c4"
+                    },
+                    {
+                        "key":  "licenses_baked/chon-river-flow-ledger.json",
+                        "sha256":  "258dedf1b8c94bc739296bf2bf094c7336112ed637ce30e07637809b2c63a498"
+                    },
+                    {
+                        "key":  "licenses_baked/CODE_OF_CONDUCT.md",
+                        "sha256":  "586c91b61c022e36035b0dc72cbb8dd1b02853b092f09afed00299286e091440"
+                    },
+                    {
+                        "key":  "licenses_baked/config/postgres/init.sql",
+                        "sha256":  "204f165b5ffb8092211b544fa5086df99ee6b05fe492c13e5c2ed8d53e627416"
+                    },
+                    {
+                        "key":  "licenses_baked/CONTRIBUTING.md",
+                        "sha256":  "981b4306ef1feb1403d4de019e1935de50a1c5c51f930365c0dbf15766a8ed6c"
+                    },
+                    {
+                        "key":  "licenses_baked/dns_monitor.ps1",
+                        "sha256":  "dd9ebfe9cd166fc36271b92fcfaa3c50e391f5a9cb325ea45adcf3f053bed4b7"
+                    },
+                    {
+                        "key":  "licenses_baked/DNS_SOVEREIGN_ZONE_MANIFEST.json",
+                        "sha256":  "363106a83072bcb90b7ad7fcc12a85db015f038d116eb0f81fc29a331b2fb78f"
+                    },
+                    {
+                        "key":  "licenses_baked/docker-compose.yml",
+                        "sha256":  "10c6404d85292addbc59d565a97c0c763fc4308fc96da690374dcb67e9dba1e1"
+                    },
+                    {
+                        "key":  "licenses_baked/domain_grid_sync.sh",
+                        "sha256":  "5df6818927f31449c67b9865a026467fb56a8318891689bae2894e8bf79339ae"
+                    },
+                    {
+                        "key":  "licenses_baked/domain_ownership_history.jsonl",
+                        "sha256":  "9463fcf526f1d48df994526dd804e143833d24053b75e88ad35d9b08e500faba"
+                    },
+                    {
+                        "key":  "licenses_baked/domain_ownership_snapshot.json",
+                        "sha256":  "dab2b5da6199a831ce0287c2ac12e91bb7143f4f9e246c666da5b204277a76f1"
+                    },
+                    {
+                        "key":  "licenses_baked/engine-365-days-anchor.json",
+                        "sha256":  "271287764a7c30f9fb92eacdeb13aebc486d2c543d96aa8095331111864e8e0c"
+                    },
+                    {
+                        "key":  "licenses_baked/ENHANCED_BTREE_DAG_LOCK.json",
+                        "sha256":  "8b73ef79cbe973db1676040c59bc43e5761892fa3de59ea2ea7080a5a0174f51"
+                    },
+                    {
+                        "key":  "licenses_baked/ENHANCED_RADIATION_SPECTRUM_TELEMETRY.json",
+                        "sha256":  "01f5f8bad21c15873eb22653dbf8e43808e20aecb282076fdce4c05d7285c5ce"
+                    },
+                    {
+                        "key":  "licenses_baked/ENTERPRISE_EULA.txt",
+                        "sha256":  "07a8933f353dad7582c3054f2c6d1f4407dd25cbd912633dccf34fe0427843c3"
+                    },
+                    {
+                        "key":  "licenses_baked/ENTERPRISE_SYSTEM_MANIFEST.md",
+                        "sha256":  "e692a0c174c2035e7c6d8eb8115b53d0135dd24ae45b1268b393bd64455ea82c"
+                    },
+                    {
+                        "key":  "licenses_baked/entity-alignment-ledger.json",
+                        "sha256":  "1b6ea52c3db424d981953ce39011802d09672a7a87ce0de6aa53500c92b95b4f"
+                    },
+                    {
+                        "key":  "licenses_baked/erc721_domains/blake-kakura.truth.json",
+                        "sha256":  "d3bdd7f0d2cb1554ab3934084359cf10fa2c4ff6dfbb1901dcc7f1616bb8321f"
+                    },
+                    {
+                        "key":  "licenses_baked/erc721_domains/eric-hadfield.truth.json",
+                        "sha256":  "9c5c436e6988c81a00b97cde51bdc62bb5c4a1e5717b1bdeca99b1c658a7ee83"
+                    },
+                    {
+                        "key":  "licenses_baked/erc721_domains/james-britton.truth.json",
+                        "sha256":  "ff9a3185a430c4e53c9c66a3a35db32591fd41cfb4c1100e8b4faa259cbaf8ad"
+                    },
+                    {
+                        "key":  "licenses_baked/erc721_domains/jason-slade.truth.json",
+                        "sha256":  "209875ab75dcfbb8b19b8447c52625b8eaec15c571f11526299513954831d668"
+                    },
+                    {
+                        "key":  "licenses_baked/erc721_domains/michael-deering.truth.json",
+                        "sha256":  "9b6778a292a0df849c772ea2debd216a4c1025c16ad9a873483551786c081ba6"
+                    },
+                    {
+                        "key":  "licenses_baked/ERC721_SOVEREIGN_DOMAINS.md",
+                        "sha256":  "3205ef320163912ca561228efae3a05c8411c298984309b2628b17c626aa63a7"
+                    },
+                    {
+                        "key":  "licenses_baked/eula_entity_license.json",
+                        "sha256":  "53b1fc7a7da0b2fbcd27431f55fbc8e838e0446d023958709fd1750c38c1f25e"
+                    },
+                    {
+                        "key":  "licenses_baked/EULA_ENTITY_LICENSE.md",
+                        "sha256":  "6e7bea52f47169a0987de592642b44c4734d101db4be4d89f7b492091ab1f074"
+                    },
+                    {
+                        "key":  "licenses_baked/evm_anchors.jsonl",
+                        "sha256":  "d7bd66f6d973a50f5c76cf3901b3620985947b59d01cf8bbebd1ab18e983eba6"
+                    },
+                    {
+                        "key":  "licenses_baked/evm_anchors.seal.json",
+                        "sha256":  "ffabec36fdbafdef31188ec5a8c8a352977a8e15d7d0ccb8c6e7f562c49a991f"
+                    },
+                    {
+                        "key":  "licenses_baked/evm_tx_ledger.jsonl",
+                        "sha256":  "0d99dde25306ed61b34766eb77ac6a84ea66f9d9dc967cddb5db107091ff99d4"
+                    },
+                    {
+                        "key":  "licenses_baked/fourteen-chakra-unified-ledger.json",
+                        "sha256":  "f716d0b844f65b2209bab946135fcc1be3e553738a7043b5e23a7ec99c51dec7"
+                    },
+                    {
+                        "key":  "licenses_baked/fractal_merkle_seal.log",
+                        "sha256":  "83a2ca6444b9662ce3ab246b49f0aaaed1d8ed4e6113fa9dd332cc53b65b87e4"
+                    },
+                    {
+                        "key":  "licenses_baked/generate_entity_eula.py",
+                        "sha256":  "03eb153dd1545db9b2c7f4206fa269da1a41d05a20fe34937c71827462a3074a"
+                    },
+                    {
+                        "key":  "licenses_baked/GENESIS_ANCHOR.json",
+                        "sha256":  "4d5d3d80312af38fabbad59bfceb96410ea2a954d653ab41ff67680f558a02cc"
+                    },
+                    {
+                        "key":  "licenses_baked/GENESIS_BTREE_INDEX.json",
+                        "sha256":  "15ddc787a5334a22102f23897be050d37180d8c612927e93ef55020f51d745e7"
+                    },
+                    {
+                        "key":  "licenses_baked/genesis_mint_archive/bft_firewall_quorum.jsonl",
+                        "sha256":  "99ba17cda76f410412e24a203bf9fc4a468adcdd9ff352f203ba1057563a42ad"
+                    },
+                    {
+                        "key":  "licenses_baked/genesis_mint_archive/dormammu_timeloop_ledger.jsonl",
+                        "sha256":  "3b6313c20f06ec85daf33ea2d2a2db581f1afaac9b844422cf8a9fab263cc994"
+                    },
+                    {
+                        "key":  "licenses_baked/genesis_mint_archive/GENESIS_MINT_SEAL.json",
+                        "sha256":  "4692adcad71faab9e8ea6a5342000b8e7dacc67f32deab76ef491576b47497d9"
+                    },
+                    {
+                        "key":  "licenses_baked/genesis_mint_archive/momentum_session_20261116_200304.json",
+                        "sha256":  "45ff25b74afc6e9ba291bae3eb5b7061377055ef76682b75383e18ba718ee904"
+                    },
+                    {
+                        "key":  "licenses_baked/genesis_mint_archive/robdoenet_alignment_matrix.jsonl",
+                        "sha256":  "a06f6cc6f7a492a2dd1d314da827c2557a058ed2a1f47904c8bf4db86b66b360"
+                    },
+                    {
+                        "key":  "licenses_baked/genesis_mint_archive/UNIFIED_SOVEREIGN_MASTER_INDEX.json",
+                        "sha256":  "0cc3a177dc224bc4f0e1ddd5c967bafcbc2e6a6def537296b38405370f0bbff1"
+                    },
+                    {
+                        "key":  "licenses_baked/genesis_mint_archive/wushu_resonance_log.jsonl",
+                        "sha256":  "f145afb9d49f2507286aa7cd6a260905a00ea8221df78cd7366e208d16a94a90"
+                    },
+                    {
+                        "key":  "licenses_baked/genesis_mint_archive/wushu_root_ingestion.jsonl",
+                        "sha256":  "a04c51ddb22c6d0fb55ef52ff9be659d4b144175df19fd24a744a14159455159"
+                    },
+                    {
+                        "key":  "licenses_baked/GENESIS_MINT_RECORD.json",
+                        "sha256":  "26a7ff3b02c91d900be287114ffdabf31d0018ea2b77ae7f033d0b1612ff3aca"
+                    },
+                    {
+                        "key":  "licenses_baked/GHOST_PROFILE_SHIRE_ILLARWARRA.json",
+                        "sha256":  "8d8f9a7f74a48931ae8bc3b9992b2befd9f79d8619f61b17e3be9289e8dc31ce"
+                    },
+                    {
+                        "key":  "licenses_baked/git-tag-verification-report.json",
+                        "sha256":  "3e9335c39414e347da04d40d0fc4f5118a6423d0f05058a1c827c8286ccb418a"
+                    },
+                    {
+                        "key":  "licenses_baked/grand-root-chakra-ledger.json",
+                        "sha256":  "e75a1a919f54c2539c612fe925674f7f035f0c5e531ea26f694f43c2e39d10c5"
+                    },
+                    {
+                        "key":  "licenses_baked/grid_full_hardening_audit.py",
+                        "sha256":  "695c458cf79909efe75f18ac529ac669aed29e2ec9e8317d3050f78f679f75a8"
+                    },
+                    {
+                        "key":  "licenses_baked/grid_master_history.jsonl",
+                        "sha256":  "8e8600640d43759daf16c4ed0f520bbb9d602c1c096534a605f1ab383d721b04"
+                    },
+                    {
+                        "key":  "licenses_baked/grid_master_snapshot.json",
+                        "sha256":  "4cfeba890e1288bd0e32d7213aadd37b7edf386dfe0e4b6cca899656f4ade646"
+                    },
+                    {
+                        "key":  "licenses_baked/grid_master_snapshot.md",
+                        "sha256":  "8bc9f773a490b07a60ca2d4907ac229c86429dc2193922f61353959c0dcb3754"
+                    },
+                    {
+                        "key":  "licenses_baked/grid_master_sync.sh",
+                        "sha256":  "a1c829efcf7d8f1c7702f0bdb617a244579e2f2cc7fdba8989bd548eb26b81bc"
+                    },
+                    {
+                        "key":  "licenses_baked/grid_pulse_watch.sh",
+                        "sha256":  "c8924418443ce621eea9b53d2c601b5cb4c0bb2d1283e6238516db90d24e9644"
+                    },
+                    {
+                        "key":  "licenses_baked/grid_quick_status.sh",
+                        "sha256":  "e11568b38d1d80648a95e876121fe835a9df17470e672942e6190de75532ed8c"
+                    },
+                    {
+                        "key":  "licenses_baked/grid_run_tracker.jsonl",
+                        "sha256":  "72a7d143ec03e10d31bb0ad3e370723611d68db35db97f253101c964aa5c43bf"
+                    },
+                    {
+                        "key":  "licenses_baked/grid_status.py",
+                        "sha256":  "f615b16b7071be49dd252e6c17237d3e2bd7f690825b0eb00584d8cef6c2fc45"
+                    },
+                    {
+                        "key":  "licenses_baked/hardening_audit_report.json",
+                        "sha256":  "f2cfd04d895a8c6cf144f571ca3ebb5a510e9a20bad74ae11cab5bfa88df33be"
+                    },
+                    {
+                        "key":  "licenses_baked/high-entropy-thermodynamics-ledger.json",
+                        "sha256":  "c8a888013f07dafb2cbe77d83271c159d1a21c0ba9c2defd7c4af49cea1dcfe3"
+                    },
+                    {
+                        "key":  "licenses_baked/ICANN_ROOT_ZONE_TLD.md",
+                        "sha256":  "cd2d797429fb08477f57e5ca28d606cea1b3101dbd1a1e449ab02912f20f1b57"
+                    },
+                    {
+                        "key":  "licenses_baked/ILLAWARRA_SHAREHOLDER_LEDGER.json",
+                        "sha256":  "d4e7fb1f5b5f063eeae27ee4f548060a674610eeb307f7bef8bb222d8edaea4d"
+                    },
+                    {
+                        "key":  "licenses_baked/impossible_seal_log.jsonl",
+                        "sha256":  "547a0643718b5928400cb67c3b7aa97efd5b69201793b8c06d55361e46d46ee5"
+                    },
+                    {
+                        "key":  "licenses_baked/index.html",
+                        "sha256":  "3c13f6be1ba0a442f04b0409dc93d99d62a88ec81e4bcaecdccf9dc65f642145"
+                    },
+                    {
+                        "key":  "licenses_baked/internal-clarity-somatic-ledger.json",
+                        "sha256":  "b33ec6370c2c2f8628915cb842ac730bccff47487d10b7831b0e39f3594ce268"
+                    },
+                    {
+                        "key":  "licenses_baked/kaggle_games_bft.py",
+                        "sha256":  "34bea297bb9770b955b18f2c8557084482fd3f1317408c8ea943481400cb26f5"
+                    },
+                    {
+                        "key":  "licenses_baked/kaggle_games_registry.json",
+                        "sha256":  "111d58f12abdaf05443c5fa878b2088d9cffec00f171d2c6fbb1d1b2429e47e8"
+                    },
+                    {
+                        "key":  "licenses_baked/kaggle_games_state.json",
+                        "sha256":  "6ec53f104d84684398dc6a4df46a44e25533f05d9f3ae98521a865b02acbd38f"
+                    },
+                    {
+                        "key":  "licenses_baked/kinetic_friction_matrix.json",
+                        "sha256":  "3f2f8993f16dccf53597f2665f8eca990a9b7bf14523917d659d37189f4bfa84"
+                    },
+                    {
+                        "key":  "licenses_baked/kinetic_momentum_commit.py",
+                        "sha256":  "928cba51fcc62493018c43654cd4a8789cf3f18ebf2b245a1d965bb58c3a3f3f"
+                    },
+                    {
+                        "key":  "licenses_baked/kinetic_momentum_commit.py.bak",
+                        "sha256":  "a620151b792859a4aaad3ead8d3b47dcd09e66bd7dea98eede0602c820d8e2dd"
+                    },
+                    {
+                        "key":  "licenses_baked/kuramoto_coupling_state.json",
+                        "sha256":  "36e2b287199e4a070b626d8e9dc66d4ea7abc82dc6492efadc15c7aaa67aca37"
+                    },
+                    {
+                        "key":  "licenses_baked/latest_grid_tracker.json",
+                        "sha256":  "cc18a4f07033c3d6dea1be3e5a346a399b5e70672fe9b77a0b13b21fc7de4655"
+                    },
+                    {
+                        "key":  "licenses_baked/ledger_integrity_manifest.json",
+                        "sha256":  "ae7b73b41a99e267f89d0484d104f02388265f147d26de0c47f163b74406462d"
+                    },
+                    {
+                        "key":  "licenses_baked/licence-stack.erc.json",
+                        "sha256":  "320153c9fb773ec16c7b1dfa3744380288864afb1e4250c659d8fd450be53a94"
+                    },
+                    {
+                        "key":  "licenses_baked/LICENSE",
+                        "sha256":  "895269b6dd8a77110cc397bd516c25ee4b0a1b05b75629983c811b5d7d23b12b"
+                    },
+                    {
+                        "key":  "licenses_baked/LICENSE.md",
+                        "sha256":  "698f72fffa533750156c61bcdce1b04d5715160404b4ee8d69ae2ca2682541d7"
+                    },
+                    {
+                        "key":  "licenses_baked/LICENSE_BUREAUCRACY_TAX.md",
+                        "sha256":  "f5ef719a946da10725ed0af238261394598baff31d1dce8f6b604455e9705a97"
+                    },
+                    {
+                        "key":  "licenses_baked/LICENSE_FAIR_SCALE.md",
+                        "sha256":  "1605e0f5429580fe9e6975b3bbe44e36d71622d630387adbaed5c80fcfab44a4"
+                    },
+                    {
+                        "key":  "licenses_baked/LICENSE_LIQUIDITY_TAX.md",
+                        "sha256":  "9df2ec6e8ad2f61777cf897f9f63e57ccb1c611237e87e94e6f0c0137e035bfa"
+                    },
+                    {
+                        "key":  "licenses_baked/LICENSE_PS_GATEWAY.md",
+                        "sha256":  "49a6ccfc835a54def331d7ffe31229ab0e9a14bedf8e6a8d3501eea1c5bfd0b8"
+                    },
+                    {
+                        "key":  "licenses_baked/LICENSE_SHAMEWARE.md",
+                        "sha256":  "aee2a2ddff903d99a08bc4d270d5378d81487fea23ab57acd2c3527ae7a2db7a"
+                    },
+                    {
+                        "key":  "licenses_baked/liquidity_manifest.json",
+                        "sha256":  "0a4725f9f14bd9c02d37b28a8b6a0b1cab3bad26ed4225ba3964eb779c2fc6f1"
+                    },
+                    {
+                        "key":  "licenses_baked/live_ledger_audit.json",
+                        "sha256":  "2167e15d0e4b058a41a6336a5cdb083f4aa716961baee964f3ffdd122aba09e6"
+                    },
+                    {
+                        "key":  "licenses_baked/live_liquidity_state.json",
+                        "sha256":  "aa78b07ca25fe3b4362faae5a47621cd76c926c31e3f40485a7e6b2462f6e8e1"
+                    },
+                    {
+                        "key":  "licenses_baked/live_portfolio_history.jsonl",
+                        "sha256":  "1e39f333b82793a7794c24b8bb84a1f5b9a783e9c045bcb0400c2f25a398ce18"
+                    },
+                    {
+                        "key":  "licenses_baked/live_portfolio_snapshot.json",
+                        "sha256":  "89555830d5a72da5296644e1f8d75d5f3c806034ce75765bdc8723b6b8f68de7"
+                    },
+                    {
+                        "key":  "licenses_baked/live_portfolio_snapshot.md",
+                        "sha256":  "7700053e894d0614a6421f80c5472d9a0684e70904201f934cd58b999efc9b2a"
+                    },
+                    {
+                        "key":  "licenses_baked/live_portfolio_snapshot.sh",
+                        "sha256":  "ddd29cb22cb727809c0489b971b02faee4c278bd73a55892891605d16af6dd08"
+                    },
+                    {
+                        "key":  "licenses_baked/LOCAL_CONTRACT_INITIALIZATION.md",
+                        "sha256":  "12e71cdf53f97cf410d628b0017f83a4516153e3ddba9f7ec4a0b48a147225f5"
+                    },
+                    {
+                        "key":  "licenses_baked/log_pool_deposit.sh",
+                        "sha256":  "adfa85a2439ca53464f3038435c0b90d9afd735c64ca849dae099746756e6249"
+                    },
+                    {
+                        "key":  "licenses_baked/mach10-pelvic-sync.json",
+                        "sha256":  "88a33c9bbc87d567e4bf2dd3a5f4070bd61bd35670f82679499028e2df5ea93d"
+                    },
+                    {
+                        "key":  "licenses_baked/mana_sovereign_anchor.json",
+                        "sha256":  "2384ded98a6445b54b84691aea11e6b0ba340f5c875fc68bb8965ec7cb3c3ef2"
+                    },
+                    {
+                        "key":  "licenses_baked/manifest.json",
+                        "sha256":  "aa063421b85351581be97334e7a16d58efce127a049abefb268323355530149c"
+                    },
+                    {
+                        "key":  "licenses_baked/master_lattice_manifest.json",
+                        "sha256":  "c342d443b6f71943891faca0bfbdf4142693cd52b5252f5e9faa08fc574834a5"
+                    },
+                    {
+                        "key":  "licenses_baked/MASTER_SOVEREIGN_MONOLITH_PROOF.json",
+                        "sha256":  "ad5896a605de0da5b615d4d90565e23e6186ce38dbf386fce71aab0a4f2fe08c"
+                    },
+                    {
+                        "key":  "licenses_baked/master-1qunit-bridge-ledger.json",
+                        "sha256":  "0085dad6d9971889872bfdb3ba34a52801b45084d212b55c54ea8965babf5e9c"
+                    },
+                    {
+                        "key":  "licenses_baked/merkle_audit_manifest.csv",
+                        "sha256":  "8222ad5fd96064616ad65ec088cc6020e157760022ab10c07ab70096d3a1b93c"
+                    },
+                    {
+                        "key":  "licenses_baked/merkle_dag_state.log",
+                        "sha256":  "e0f3ebc153200342c0d4255d58bf475a3ee92e2e92fd6e867b89d11316f3d2d3"
+                    },
+                    {
+                        "key":  "licenses_baked/merkle_root_state.json",
+                        "sha256":  "36df747dd58257f1bf7cb2e01a0e6ece5904a06f21c0bf09b194fde2c15c8f24"
+                    },
+                    {
+                        "key":  "licenses_baked/mesh_enterprise_vault.log",
+                        "sha256":  "83f4f272bf3da2b1501c08e56df443744e65b48938f9778bab24bbbc9344cf00"
+                    },
+                    {
+                        "key":  "licenses_baked/mesh_ps_registry.log",
+                        "sha256":  "e1305ee967375e62af1de5f7c60289329c2936c4f509e477ba2e54a770f33d1f"
+                    },
+                    {
+                        "key":  "licenses_baked/MINTED.md",
+                        "sha256":  "4084e66cf257c503c7d9e0608863c592afe8425ccd4e615e82d4be962649af8c"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/bft_quorum_state.json",
+                        "sha256":  "d6908fd133c3a4c46f081fdc80a24017bb81fe849b44d658334206ce061ef5e9"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/domain_ownership_snapshot.json",
+                        "sha256":  "fa0e2a724b73b1cd25cfb7f0868bdce187862478f28e30bc8d7eb30731e24958"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/eula_entity_license.json",
+                        "sha256":  "53b1fc7a7da0b2fbcd27431f55fbc8e838e0446d023958709fd1750c38c1f25e"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/EULA_ENTITY_LICENSE.md",
+                        "sha256":  "6e7bea52f47169a0987de592642b44c4734d101db4be4d89f7b492091ab1f074"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/evm_tx_ledger.jsonl",
+                        "sha256":  "a7dbef45a9ef08ad0db5f1e67e75121a7119a45935957ea9fa21426788313366"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/grid_master_snapshot.json",
+                        "sha256":  "ebd9432c19c3526a6620328e43b650149ea73ade07611c42e34b21ea4f63e623"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/impossible_seal_log.jsonl",
+                        "sha256":  "547a0643718b5928400cb67c3b7aa97efd5b69201793b8c06d55361e46d46ee5"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/kaggle_games_state.json",
+                        "sha256":  "4ee7f014088cdb27cdd08509ac6d2143ce5f3e884739b474612a3f1863c0374e"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/live_portfolio_snapshot.json",
+                        "sha256":  "e7515bded2e974fce48e03b862fdffb2ae71a1181be0c1dec01d6a9b3e783bae"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/merkle_root_state.json",
+                        "sha256":  "288229c97670b5a41aac5f68b48c4dfe4a32da0f20166a845b176d1e182c1088"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/parallel_mirror_manifest.json",
+                        "sha256":  "1040f3af269a5f79755056b6f4ccbcf1e4d2e2403d8fe5236ce841c8e933d492"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/parallel_mirror_manifest.json.bak.1796277428",
+                        "sha256":  "e154f6cd84e5ad923b7631db6581d538efbbeb00263b6b3f90584b10eb34522d"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/resonance_resistance_state.json",
+                        "sha256":  "99ae2f5c06dcc19c6a458179cf137b03914dc4040741ff5286599e4261bd478a"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/robdoe_scraper_state.json",
+                        "sha256":  "d128a5756a4078678bb97e5e6f39fa890d1dd4806c4950aa20e3c8b757841566"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/seven_chakras_state.json",
+                        "sha256":  "e10f48db51f3be8d5534612fcbb7121da0896b38fa97123a0e0e8f9c1eee45e0"
+                    },
+                    {
+                        "key":  "licenses_baked/mirror_bundle/seven_stations_state.json",
+                        "sha256":  "a052aa5d125a9ce8584c77c413e3001ab7b39b5047c974035d114447e43b29e4"
+                    },
+                    {
+                        "key":  "licenses_baked/monolithic_ledger_archive_20261031_132201.zip",
+                        "sha256":  "e9ddf544978ca0e2581437b05a1e54128f1b457173397cf33b61a84c3e57ad8b"
+                    },
+                    {
+                        "key":  "licenses_baked/monolithic_ledger_archive_20261115_180639.zip",
+                        "sha256":  "5ff0831dd01379db631a41f0c726a77ae7c08e8be7ecab8c4386315fc108dde5"
+                    },
+                    {
+                        "key":  "licenses_baked/monolithic_ledger_archive_20261115_180729.zip",
+                        "sha256":  "f41d778fb8762001febd1f70d5013c54fa97928d1132404ac26a485a69507e8c"
+                    },
+                    {
+                        "key":  "licenses_baked/mystique_pincer.py",
+                        "sha256":  "7810d6c07a562dab59a5963a44df68baf59ee597d9b9099b4792194fbf9f8395"
+                    },
+                    {
+                        "key":  "licenses_baked/nexus-sync.js",
+                        "sha256":  "bee76d6325e04fd234917402ed74f60de2b74d1c2058c37471a179b0d99d2d0b"
+                    },
+                    {
+                        "key":  "licenses_baked/NGAPUHI_SPIRAL_DAG_LOCK.json",
+                        "sha256":  "48bf9e937fd2543847ab5843e4536694c92126763801fdf57fca18a745d2dc55"
+                    },
+                    {
+                        "key":  "licenses_baked/node_daemon_state.json",
+                        "sha256":  "743bc59c94fe424fd4fc6a85cd0ff80326b91f9b248c9196a8612e766e171c66"
+                    },
+                    {
+                        "key":  "licenses_baked/node_distribution_map.json",
+                        "sha256":  "534c5e630a702c9a66c2463168bd66c81c212c83cb35d09dfa0bb954c66b7bae"
+                    },
+                    {
+                        "key":  "licenses_baked/node_distribution_sealed.json",
+                        "sha256":  "ca6569c95de2c5cbf76903593d9d7e44657145f6d190c43d85248061246d6cbd"
+                    },
+                    {
+                        "key":  "licenses_baked/node_manifest.json",
+                        "sha256":  "57d9f40b638e43ab851177ea927805d8e6087e0ed4e23ab91b7ab97a05dbae16"
+                    },
+                    {
+                        "key":  "licenses_baked/Nodes/AU-EAST-02/node_manifest.json",
+                        "sha256":  "d682cdffda98fcdcbddc98b608086a8739d2771b0e4eda9b25030e84c66d190e"
+                    },
+                    {
+                        "key":  "licenses_baked/OLLAMA_ORCHESTRATION_PROOF.md",
+                        "sha256":  "559cbf4da0a17dcca3d30cd33eab51c0ff05ecdc4172604b277c1f0ab34672fb"
+                    },
+                    {
+                        "key":  "licenses_baked/omni_asset_compound_ledger.json",
+                        "sha256":  "6d73275001f9d37c2a4ee2c59f58a90381353e971b65b891baa649ec5ffeca32"
+                    },
+                    {
+                        "key":  "licenses_baked/OMNI_COMBINED_ENGINE_SOVEREIGN_MANIFEST.md",
+                        "sha256":  "4456991479df3e74d354e059470fec7ab1e9ece3d3e292c9ecd14ed011a265a9"
+                    },
+                    {
+                        "key":  "licenses_baked/onchain_anchor_payload_3aaf483.json",
+                        "sha256":  "ce8b918343289cc9d5cbcbce3b94678180d19e78f3f409bafd912674272515ea"
+                    },
+                    {
+                        "key":  "licenses_baked/owned_domains.json",
+                        "sha256":  "6ca0da9d01317c4be1c66f220104e3e78ecb258b9c33d9050c831ad958d8618f"
+                    },
+                    {
+                        "key":  "licenses_baked/ownership.meta",
+                        "sha256":  "cf7f741a54b5ea1c7cec997efc01789e002c01cd24cf8ac53fad90095705adb4"
+                    },
+                    {
+                        "key":  "licenses_baked/package.json",
+                        "sha256":  "63939cf76324a99c6426d76ac86a31037d92792d15330e49554bc9b4791cf4a2"
+                    },
+                    {
+                        "key":  "licenses_baked/parallel_multi_mirror.py",
+                        "sha256":  "82589d1125c05fef238b79e8b002e9ef98fde721a63d522d9cef32823e86ce89"
+                    },
+                    {
+                        "key":  "licenses_baked/parallel_multi_mirror.py.bak.1796277209",
+                        "sha256":  "4b4c9eb199c0b4a0dc1cd5813330b23631d51808d3e0ce53808ca6a5e73b67ca"
+                    },
+                    {
+                        "key":  "licenses_baked/partnership.ledger",
+                        "sha256":  "eb7a080e6e90d55249b4b71088498f1870fe7d29afb1c958abd0c2f65bce563e"
+                    },
+                    {
+                        "key":  "licenses_baked/passion_ledger.json",
+                        "sha256":  "e5c9a9f953ef97ba1d5e4ee6fdbd1aa7dbef3af8102669e3a31e4e413de887b9"
+                    },
+                    {
+                        "key":  "licenses_baked/pelvic-force-ledger.json",
+                        "sha256":  "2b435954333c27d6292a627c6ab99477aea3ff3553b4a59acbc12e1638c3389c"
+                    },
+                    {
+                        "key":  "licenses_baked/portfolio_audit.json",
+                        "sha256":  "7e7c49c7cd09a7e2d6da787aacc10d0b6a5e23e608e2c4f71f05f42837c20f1e"
+                    },
+                    {
+                        "key":  "licenses_baked/portfolio_holdings.json",
+                        "sha256":  "90a46c444373262b8a162ba1611a5a7f4c7b2cfc5db98fc05889f0c7418f8172"
+                    },
+                    {
+                        "key":  "licenses_baked/PORTFOLIO_LEDGER.json",
+                        "sha256":  "3d914a8696a113ba0a3162ce5cc9d36450012d4dc6e5c5add9fb517f921ee5ef"
+                    },
+                    {
+                        "key":  "licenses_baked/port-niranda-glitch-ledger.json",
+                        "sha256":  "da325d43d6e2d7a6e6e43514cc91b01bfc931e7d0a2d26c328c5dd6203cb460f"
+                    },
+                    {
+                        "key":  "licenses_baked/PROFILE_README.md",
+                        "sha256":  "c01b1fe68d29cb6e5957ac4ec79190cf97ad74f31c6e33c4fc72451d270f63b0"
+                    },
+                    {
+                        "key":  "licenses_baked/qunit_ledger.json",
+                        "sha256":  "3c385e3c34fc6136c12e17a5799449a3027ca06804b3ee03cee61b87e746fec8"
+                    },
+                    {
+                        "key":  "licenses_baked/README.md",
+                        "sha256":  "f31883d703fd6d02238fc11d281db67928eb02960edb72c89c24c0e85da3b3b5"
+                    },
+                    {
+                        "key":  "licenses_baked/REALITY_BOUNDARY_AUDIT.md",
+                        "sha256":  "b44aefb6072cfa9b20edf93259ebe86b0383fc622cfed4ced20706a8e21d2f6e"
+                    },
+                    {
+                        "key":  "licenses_baked/requirements.engine365.txt",
+                        "sha256":  "eb96343e67d30b778e142587894297485fbb857a371f718f662afb8a58263888"
+                    },
+                    {
+                        "key":  "licenses_baked/requirements.gateway.txt",
+                        "sha256":  "c300d7917adad3495393b953d1185d258307214f76bcf6345b2d1f9af65e5bf7"
+                    },
+                    {
+                        "key":  "licenses_baked/requirements.tenet.txt",
+                        "sha256":  "3bf6279bf8ad1d4f3e273dcddac6b794235548bfb4bbae91f6f89a060926fae2"
+                    },
+                    {
+                        "key":  "licenses_baked/requirements.ultimate.txt",
+                        "sha256":  "3bf6279bf8ad1d4f3e273dcddac6b794235548bfb4bbae91f6f89a060926fae2"
+                    },
+                    {
+                        "key":  "licenses_baked/requirements.xyo.txt",
+                        "sha256":  "f051b7f8af36cb9b65228cbe6c3083165f4a1e9b3e715465d266dc6f1d582da6"
+                    },
+                    {
+                        "key":  "licenses_baked/resonance_resistance_engine.py",
+                        "sha256":  "2aef3597c1897e64984ada1b8dca1d73e04f2ce4fd4c6203e5742022b2c4fec3"
+                    },
+                    {
+                        "key":  "licenses_baked/resonance_resistance_log.jsonl",
+                        "sha256":  "7ed526e5398f1252dc01eabf251afebdded7d75ae7174e68b5e47469468a8ab1"
+                    },
+                    {
+                        "key":  "licenses_baked/resonance_resistance_state.json",
+                        "sha256":  "0f7fffbe4d07ad6181555c65e59345d2765f3425e773dfbbe0e868d64349c609"
+                    },
+                    {
+                        "key":  "licenses_baked/RobDoe.Franchise.json",
+                        "sha256":  "8fe08d2090b70c5391f9bc8b9a55a968cae466eb1b729b209569b26dc14e2a76"
+                    },
+                    {
+                        "key":  "licenses_baked/robdoe_circadian_bioelectric_scraper.py",
+                        "sha256":  "4b690c41ea17d634cc7324fd41d1a096c1dc73a743c55e023d93fc25afea8084"
+                    },
+                    {
+                        "key":  "licenses_baked/robdoe_scraper_cycle_log.jsonl",
+                        "sha256":  "0d369e5ec80bbc5f7bebc282f1e87a9f17f215c3cbaa505d6509c3212a4aedbd"
+                    },
+                    {
+                        "key":  "licenses_baked/robdoe_scraper_state.json",
+                        "sha256":  "91b7d37c2c27ea388a2edb19d5ad99c0f58caf39f48faadceda22e137ecf8436"
+                    },
+                    {
+                        "key":  "licenses_baked/ROYAL_BTREE_MERKLE_DAG_GENESIS.json",
+                        "sha256":  "a2dcf56d53f6d00c01889d063d94449111c80161c9d47e1bf93d8390ce050c5c"
+                    },
+                    {
+                        "key":  "licenses_baked/rpc_sink.log",
+                        "sha256":  "0958e9db04e5a2f54dee6d0ce106533b4fc6be6954c0c2d0b6edb37a6fc242eb"
+                    },
+                    {
+                        "key":  "licenses_baked/seal_pin_manifest.json",
+                        "sha256":  "d1d58ab8c1c9950c75973553fa2a2d32e1355bb324ae26aae6dd8b3c184533e8"
+                    },
+                    {
+                        "key":  "licenses_baked/SECTION_146_EVIDENCE_CERTIFICATE.txt",
+                        "sha256":  "0304a9d81d2110ce3f77b010a633529aab453fbd8fecd92a27e4f5d5886930d5"
+                    },
+                    {
+                        "key":  "licenses_baked/SECURITY.md",
+                        "sha256":  "9421f277bb1444a7477f0fff9286ac0f8650513a5919318ef58cdf04d71a703d"
+                    },
+                    {
+                        "key":  "licenses_baked/SERIES_A_PITCH.md",
+                        "sha256":  "0f425640ec91a22f10aa4b94882cc8d167251f5b1f3b450a81f76c27c674b57b"
+                    },
+                    {
+                        "key":  "licenses_baked/SETTLEMENT_LEDGER.json",
+                        "sha256":  "847c8f0d9293ef2cdaca9b2e763d37747b19661bc65697258cee8fc085453b28"
+                    },
+                    {
+                        "key":  "licenses_baked/seven_chakras_grid.py",
+                        "sha256":  "8fbb0a4a85310da73598b82a8ffc283516da16f0bda9c5119197d917a29540fa"
+                    },
+                    {
+                        "key":  "licenses_baked/seven_chakras_log.jsonl",
+                        "sha256":  "20ec4b2d88b4a6e20eb4de747d29decc79c2ae65abeade1edfbfbe201a01dd46"
+                    },
+                    {
+                        "key":  "licenses_baked/seven_chakras_state.json",
+                        "sha256":  "b1993c672c7ee3a7633cfa0b8f64fe5888be97449f7ff5a4d56ddb1839f53e11"
+                    },
+                    {
+                        "key":  "licenses_baked/seven_stations_state.json",
+                        "sha256":  "9db54fe221f475a2bcb3bb8451c5212042fffcc38895253739d10e86195524d6"
+                    },
+                    {
+                        "key":  "licenses_baked/SOVEREIGN_AUDIT_LEDGER.md",
+                        "sha256":  "65c9ffa722b755f650ca9be379137d792201455c33b9e9bcb544c76e9c99b3d5"
+                    },
+                    {
+                        "key":  "licenses_baked/SOVEREIGN_FREQUENCY_ATTAL.md",
+                        "sha256":  "a8c4bc34089560fd9a58b5753715e3ef4e8dfaf4a939fc8367d08622b396084e"
+                    },
+                    {
+                        "key":  "licenses_baked/SOVEREIGN_HYBRID_OMNI_MANIFEST.md",
+                        "sha256":  "e2878032b7ba6bab9669a263eb067030b4b85d820a3b082b36eb50a413b781ba"
+                    },
+                    {
+                        "key":  "licenses_baked/SOVEREIGN_MASTER_MANIFEST.md",
+                        "sha256":  "451c4ecd4df23423b3dfe4a11f3b9582ae4f1cad1495b69e9f85a71d298fc1e4"
+                    },
+                    {
+                        "key":  "licenses_baked/sovereign_state.thuth",
+                        "sha256":  "d145994820a5b1953107300eee16ddfccf151037520f3b7dc0baef832bd3b253"
+                    },
+                    {
+                        "key":  "licenses_baked/sovereign_witness_bundle.json",
+                        "sha256":  "32ff9d45678df0e4eee76de4764eff4fce078d2db00a545dfc462e872c15d0be"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/chain_ledger_atmospheric.jsonl",
+                        "sha256":  "7f6a2502c716eb35e02ba571d437bf9dee2e29daf9fc04d78d3eaec7f21eafeb"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/erc721_master_dag_20261031_122600.json",
+                        "sha256":  "d3a6fc949bf3a0a5947d8bf50afa7d1160fe44e4b0db9674f038b37935f70da5"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/GenesisMintTaneLedger_20261031_120212.json",
+                        "sha256":  "ae0f6d3a610e4231f078e52848e1d13bb0486cd367f3b335ed73d5c813e56cfd"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/mana_ingestion.log",
+                        "sha256":  "e62fdf065257f749a924daff4e75f0ba20db525aea79c03fc54cb34659affd4e"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/monolithic_btree_dag_20261031_131303.json",
+                        "sha256":  "452675ae94dddee49f893c2b9aa4c2da1d0145729511fac01c8bc9e3945a0587"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/monolithic_ledger_archive_20261031.zip",
+                        "sha256":  "fdf5a345ff4ed6dfa1b854f8d7b17efa6c9f0f363d2326939512b6dc9b89d823"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/monolithic_ledger_archive_20261031_132125.zip",
+                        "sha256":  "9f93b6a935dda0d409f7b81c5af205cbd9b30672c15bfeefe542bafffbc11ffa"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/npp_sealed_manifest_20261031_151237.json",
+                        "sha256":  "72bf9224c5b5a8f2b46fbb980be08c6f2af03129761c0701f51cbbf4135e6731"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/robdoe_grounded_manifest_20261031_150107.json",
+                        "sha256":  "d3faaa86e82f5c71a495f34e0b6ca33395d2a6a770a0acc02e992b20e815445f"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/SovereignBridge_96_4_TrueRatio_20261031_021456.log",
+                        "sha256":  "707638d5d6aacae95203ab02687d5a26b9d5544bcd30638053e95d0bf91beec6"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/SovereignBridge_DualGitHub_RootHashes_20261031_021037.log",
+                        "sha256":  "dd18e70aa0dcda1b1623bf927ec9f60d8e836d9328488aae8c4979b5af3cd5d5"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/SovereignBridge_ThanosSnap_MasterBalance_20261031_021154.log",
+                        "sha256":  "b4ca35f75aa82a7084fef93e2e1020d0a324a9affa800ff0d8934de673f22bce"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/TaneMerkleLedger_20261031_123920.json",
+                        "sha256":  "b9d20a01e7ce9054cea24b2ebc79ab993a2755dee0275ea7a301de88a2959f40"
+                    },
+                    {
+                        "key":  "licenses_baked/SovereignLedgerLogs/WholeDriveVaultLedger_20261031_125808.json",
+                        "sha256":  "628a37d34969b7819d2637bbca87922ae56c2f8c0a8fa932e82c2713809c23cd"
+                    },
+                    {
+                        "key":  "licenses_baked/SPIDER_WEB_C_DRIVE_INDEX.json",
+                        "sha256":  "5a80ffcb03bb2df1fa83a7643ae21aa60e700ea4d39efc8344821a0ff967d3a4"
+                    },
+                    {
+                        "key":  "licenses_baked/src/api/main.py",
+                        "sha256":  "94bfefa8acc3adb1501dcdc651c31440f2bcad6f06b93b9222c03893ca06284b"
+                    },
+                    {
+                        "key":  "licenses_baked/src/engines/Dockerfile.engine365",
+                        "sha256":  "a68e73191d1b549e6e066d7a376bd16e2cb1072cebf087a9497f4df30ea513a7"
+                    },
+                    {
+                        "key":  "licenses_baked/src/engines/Dockerfile.tenet",
+                        "sha256":  "4312a77689305308e9260209df6617ab1ec090359e91baa93315018c633f6784"
+                    },
+                    {
+                        "key":  "licenses_baked/src/engines/Dockerfile.ultimate",
+                        "sha256":  "c25dc22768a4bed37d5f2f86ef168c962758ca9ca027f5ad081984a8ca245b2c"
+                    },
+                    {
+                        "key":  "licenses_baked/src/engines/engine_365_days.py",
+                        "sha256":  "16e322eb1823ff873643c0b0abb885e12b244ee7b9fc74be7b1d08916e9ce37c"
+                    },
+                    {
+                        "key":  "licenses_baked/src/engines/tenet_agency_101.py",
+                        "sha256":  "f61966d181c51cfcdf818352da3dc679a243b6428ca06307c409861b1f2321fa"
+                    },
+                    {
+                        "key":  "licenses_baked/src/engines/ultimate_engine.py",
+                        "sha256":  "c01c0063522e6566fe1ac4e2554810ef2232f586fc79f23ae925504ca4951b0a"
+                    },
+                    {
+                        "key":  "licenses_baked/src/witness/Dockerfile",
+                        "sha256":  "0653d71bdd1b431f1854809fd15143d9c9804b0beb50fd0d216ff4c76e31c86d"
+                    },
+                    {
+                        "key":  "licenses_baked/src/witness/xyo_sympy.py",
+                        "sha256":  "2db4e7172ca169254398c7ae5bdc2004d48aa084ecd96f569140e447a5342b61"
+                    },
+                    {
+                        "key":  "licenses_baked/state_manifest.json",
+                        "sha256":  "0b465743eaa440693a0864f7f2c221e3b9a8e73b7cb734c4a313338a310de4a3"
+                    },
+                    {
+                        "key":  "licenses_baked/suncorp_spatial_ledger.json",
+                        "sha256":  "458f73dd22303e7a251b89812fe4d5a9b7a3b506ec44c08128c4cc86fca0e3f3"
+                    },
+                    {
+                        "key":  "licenses_baked/SUPREME_ATMOSPHERIC_TRUTH_GENESIS.json",
+                        "sha256":  "f2a670dd2b823d7f4a70d175c8a541fa51aaab785508171bd13f4d2854959a11"
+                    },
+                    {
+                        "key":  "licenses_baked/SUPREME_LEGAL_SAFETY_INTEGRATION_MANIFEST.json",
+                        "sha256":  "421432bff3bfde3e452fe442365f6d3b57ef5264cda2890534865e58135aa741"
+                    },
+                    {
+                        "key":  "licenses_baked/SWISS_VAULT_SHA512_18_MANIFEST.json",
+                        "sha256":  "26e4092d4c2a6aeddb6e9541a870d439612530a7103a7ba4e948914d85234da1"
+                    },
+                    {
+                        "key":  "licenses_baked/SYDNEY_WORKSPACE_INDEX.md",
+                        "sha256":  "48fd200be4fd1d9b2f7c59e2d564f184ee33b15d6a14623c64d0d5c156c82011"
+                    },
+                    {
+                        "key":  "licenses_baked/SYSTEM_BTREE_LOCK.json",
+                        "sha256":  "22e092fd2c4d6de17b0c15827608c7de93be345066edddfbb1fe03101eb3ec32"
+                    },
+                    {
+                        "key":  "licenses_baked/SYSTEM_QUARTZ_LOCK.json",
+                        "sha256":  "d339f7532929699fac831078354e16ed6bd9dafa1535a05d2d6f44ef4da36287"
+                    },
+                    {
+                        "key":  "licenses_baked/t800_sentinel_core.ps1",
+                        "sha256":  "b9e69e833304af96354f1e9ae9743a9b3840579352117862d81faf498472f1e7"
+                    },
+                    {
+                        "key":  "licenses_baked/telemetry/radio_mesh_bridge.log",
+                        "sha256":  "ebc084f2caa577b475d15f94a5462b31e8a3a275a02b00635b7f915d0b2d36d1"
+                    },
+                    {
+                        "key":  "licenses_baked/TENET_MASTER_SEAL.md",
+                        "sha256":  "24107ba3652ad3f4b1154cd2ee4ccd2be24e4c72bc5933a0817e5a30a433df93"
+                    },
+                    {
+                        "key":  "licenses_baked/tenetaiagency-101-anchor.json",
+                        "sha256":  "6bca9f337b79826ac6c232e72aae11378a6211234bb2175c368f729f9cdac104"
+                    },
+                    {
+                        "key":  "licenses_baked/tenet-gravity-ledger.json",
+                        "sha256":  "998c548557e04978ab7d1e004220ebb810a08958c6ae74c51c5c2be062161eaf"
+                    },
+                    {
+                        "key":  "licenses_baked/TOKENIZED_WEB3_LEDGER.json",
+                        "sha256":  "c7f0e0ea90d06df0c81c6fc53812c8567fd16b513e353adb542b7bbfb12cd5af"
+                    },
+                    {
+                        "key":  "licenses_baked/tools/Build-MonolithicBTreeMerkleDag.ps1",
+                        "sha256":  "afdde3867057dd9dcf211c26c995de26ba548d271a6c97e023772d86fe6911f2"
+                    },
+                    {
+                        "key":  "licenses_baked/tools/RobDoe.Franchise.psm1",
+                        "sha256":  "379312d7e9e1d87001d64db7093cbbf9faa4e151a0c2d3a7b5774817790255f9"
+                    },
+                    {
+                        "key":  "licenses_baked/tron_grid_toolkit.sh",
+                        "sha256":  "163b831417124036d3eec70faa0770b9a4ba3ef2f409b5a8cbf59d7ffe6e28e2"
+                    },
+                    {
+                        "key":  "licenses_baked/ultimate-engine-anchor.json",
+                        "sha256":  "8e11de3bb4e7eb7a8d0a218b033b70a0101c3ad574a2f9100ff772b472024657"
+                    },
+                    {
+                        "key":  "licenses_baked/unified_energy_ledger.json",
+                        "sha256":  "6552732a08d365dbeec19ce004d721db57414b35563c6003311a4d8d0acde300"
+                    },
+                    {
+                        "key":  "licenses_baked/verify_ledger_chain.py",
+                        "sha256":  "65b29f4f8054ca91a198738a8967fbb7bce1dd5ca9560023bc59085613a57ad9"
+                    },
+                    {
+                        "key":  "licenses_baked/WALLETS.json",
+                        "sha256":  "618fc807cbf29635ee63e1fe4d03b26bbb68d4f1dc104c4ba7a350637f4dcbfd"
+                    },
+                    {
+                        "key":  "licenses_baked/water_flow_kuramoto_state.json",
+                        "sha256":  "38cda0641c283e66b8153668110c168cc73be63f932498025e2d5e8c6572598d"
+                    },
+                    {
+                        "key":  "licenses_baked/wave_yield_ledger.json",
+                        "sha256":  "91addfd16be059bd18809caa00d67e658c477194c0312c3f6029135ec0562abb"
+                    },
+                    {
+                        "key":  "licenses_baked/witness_stack.py",
+                        "sha256":  "ab7492f4a163d175072e2483d8f748434f9f9e223defe41d082b9c6bd56eef53"
+                    },
+                    {
+                        "key":  "licenses_baked/WITNESS-ANCHORS.md",
+                        "sha256":  "8f24c0227e279e18958d53203dd2da7bc22195cbdf7795aeba5aab90a1d4b38d"
+                    },
+                    {
+                        "key":  "licenses_baked/wushu_fractal_ledger.json",
+                        "sha256":  "69332f37fa840cfb63588f7452817d788684fb675c645587507a494db3238b77"
+                    },
+                    {
+                        "key":  "liquidation_ledger.jsonl",
+                        "sha256":  "ac81831ecb62bf34247393a21b5b4d73c5e26a3701767878ad4fb02615da22e6"
+                    },
+                    {
+                        "key":  "liquidation_snapshot.json",
+                        "sha256":  "7cc1d691e977db2df93df9ad397c9677e8b1ae1ee9a6cd2ffd9a4220b2c895b5"
+                    },
+                    {
+                        "key":  "liquidity_manifest.json",
+                        "sha256":  "854c452fbacc1569e97fe0ea4a6760b67c4da9d3e31720992ed8f84c38c16af5"
+                    },
+                    {
+                        "key":  "LIVE_DOMAIN_CIRCULATION.json",
+                        "sha256":  "c0dce57672b2d50228f47892e3d230b4d2b222d564b0d3b6996afb4c92db2c90"
+                    },
+                    {
+                        "key":  "LIVE_ECOSYSTEM_STREAM.jsonl",
+                        "sha256":  "27e9ed61e6109dbb7d1be78985af18f078f653e68681e9edeccaa6a8ae0abfd3"
+                    },
+                    {
+                        "key":  "LIVE_LIQUIDITY_HYPER_SEAL.json",
+                        "sha256":  "030ce9e515e81dbfea2db4d53f1aeecc62450aab3050db686084415ce175e4d2"
+                    },
+                    {
+                        "key":  "live_liquidity_state.json",
+                        "sha256":  "f777e75986da14110ce3dc34a98912087b248b90035baf3fa6d451a463d5964e"
+                    },
+                    {
+                        "key":  "LUCY_COM6_RESONANCE_SEAL.json",
+                        "sha256":  "9afb09d758a946b299f74fe1c5adcbf3d3a0b81da0428ad125d533a89fa6539a"
+                    },
+                    {
+                        "key":  "MAGNETIC_247_BFT_ORACLE.json",
+                        "sha256":  "9bb79fe4a22920dbe0380358d86004765a88c785e76a4c9e27ecf6e305be3bde"
+                    },
+                    {
+                        "key":  "magnetic_field_engine.py",
+                        "sha256":  "9f5e8057597dd5dd1661da434a9c1a7bd937b7be7edd35420e60d6b84f858a6d"
+                    },
+                    {
+                        "key":  "magnetic_field_proof.json",
+                        "sha256":  "5c59cc173df3906a09a9b55b8963401bec2ba624c1c54aa72f724d0ebb930db4"
+                    },
+                    {
+                        "key":  "mandelbrot_merkle_root.json",
+                        "sha256":  "4e280d46016e73fd9224712834f5e348296302407c8395b5ce1e80a6ac3f7983"
+                    },
+                    {
+                        "key":  "MANDELBROT_MOTION_SENSOR_NFT.json",
+                        "sha256":  "3fc73be3e82af0b6b7c163eaf0ada15b0c5d2aa25d651fa9390b2b6397aca115"
+                    },
+                    {
+                        "key":  "MANGA_5D_ACSA_ORACLE_SEAL.json",
+                        "sha256":  "0e44b3286ab79b3d26589d44f9a877636e42f8444d60eb41e9b6da6ec95a845a"
+                    },
+                    {
+                        "key":  "MANGA_5D_MOTION_NFT_SEAL.json",
+                        "sha256":  "b29925eda2baa164f124fee9bfeafaa940b3648ebed20acd5bac96e1806e9d45"
+                    },
+                    {
+                        "key":  "MASTER_CHANNEL_ALIGNMENT.json",
+                        "sha256":  "218d66d86035b84d896a89af54d86bffc57526372e0921a2e838ebdebb617b97"
+                    },
+                    {
+                        "key":  "MASTER_DIGITAL_ASSET_INVENTORY.json",
+                        "sha256":  "c7ab456b40130c2afff146f97811e34407edb13267c5aca64e3f6537e3443286"
+                    },
+                    {
+                        "key":  "MASTER_DIGITAL_ASSET_INVENTORY.json.sig",
+                        "sha256":  "1412d449fcc0b04953d7e09777d497316816049b1fe782e8164c75c91e2dfa69"
+                    },
+                    {
+                        "key":  "MASTER_EVERYTHING_SEAL.json",
+                        "sha256":  "b7a0decc35dbbb16726844f71263b12448432267bafc791a90514db69b46d0b8"
+                    },
+                    {
+                        "key":  "MASTER_GENESIS_MINT_WITNESS.json",
+                        "sha256":  "396fd03b1458cef68b35efb969d890c537bca32201ceef5da5167dee2d3dd936"
+                    },
+                    {
+                        "key":  "MASTER_MERKLE_DAG_ROOTHASH.json",
+                        "sha256":  "02cfd1a29ca866a53314943a3f85b6777633081dead0e442681bd3a7def6b9b5"
+                    },
+                    {
+                        "key":  "MATH_MERKLE_VERIFICATION_773eba63a206.json",
+                        "sha256":  "3792e5dc61aae123d49533bd90a4f3f989e0e79b98e4f515bd20270521307d06"
+                    },
+                    {
+                        "key":  "MATH_MONK_AIRBENDER_FLOW.json",
+                        "sha256":  "ad5935be28a687006100ba70e6f1fbd7a8885e9456e1715227ba9ef5051abc52"
+                    },
+                    {
+                        "key":  "MERKLE_DAG_BTREE_POW_SEAL.json",
+                        "sha256":  "f61305b4bfb4f4dedfab981f8e666e1d8307eaf7d5b0dbe1614fcd44948dee70"
+                    },
+                    {
+                        "key":  "MERKLE_MARKOV_3N7_GIT_SEAL.json",
+                        "sha256":  "688ce120e47132eecf635c670b655fd3295c4a6c6667c14f30486baadff19961"
+                    },
+                    {
+                        "key":  "MERKLE_ROOT_SEAL.json",
+                        "sha256":  "b6349ddc9a405b3ed0d8b5095c57bc0a7035572fa9e9a847bfac51d7a1615b08"
+                    },
+                    {
+                        "key":  "MIRABELLA_52_CRAWLER_COGNITION.json",
+                        "sha256":  "baf74fc043abc3b51dccdf334b8176a916305a86fb87b96446f71d29fc5f2afd"
+                    },
+                    {
+                        "key":  "monolith_seals/BIO_MERKLE_MONOLITH_SEAL_000000000000.json",
+                        "sha256":  "dfdc69f9a31ecd1f1eeab7e4a4ad75dfae13dd8b64525944d9d3061a3fd56a49"
+                    },
+                    {
+                        "key":  "MULTI_ORACLE_ERC20_1155_KDP_KAGGLE.json",
+                        "sha256":  "2774033c217545a9863f4543f72bae59f1dde2dda4c637e7b5e306af6818126b"
+                    },
+                    {
+                        "key":  "MULTICHAIN_WEAVE_BFT_SEAL.json",
+                        "sha256":  "c9924c259cf4d48009e3f762bef47e39aefe00464c127f19ba7bd5caee30db02"
+                    },
+                    {
+                        "key":  "NASA_TRI_AERO_CELESTIAL_SEAL.json",
+                        "sha256":  "bb4c14deca33a74695face31435ed8cea517031fa5c5df3cbb62a62579fe86d4"
+                    },
+                    {
+                        "key":  "NATIVE_SPECTRUM_FLOW_SEAL.json",
+                        "sha256":  "82a5adbf38fd5984b9fc8c5c42c85b096a81a2f6a13b1d01c2da17e5758c721b"
+                    },
+                    {
+                        "key":  "New-Licenses.ps1",
+                        "sha256":  "495d6d8baa9e7f362cc2450081b458698d43f6bbb45ac674bc4f9539481d3365"
+                    },
+                    {
+                        "key":  "nft_drop/AIRBENDER-3D-09894B4E4BF5436B.json",
+                        "sha256":  "6381ffd7fd573411c6eab53d5710d89ef796cb803d8cf7913a8b8246982df615"
+                    },
+                    {
+                        "key":  "nft_drop/BFT_GIT_ORACLE_STATE.json",
+                        "sha256":  "2d420e3aeb7bfc2d09c093deec9dd2f7b077f7fdc8cf895117e35a4ac2000273"
+                    },
+                    {
+                        "key":  "nft_drop/biomerkle_baseline.json",
+                        "sha256":  "5b2cfd8e4fce8fb0042516fffdeb9b2ce3255254fec98d9e10d621e5cd81d716"
+                    },
+                    {
+                        "key":  "nft_drop/BioMerkleGenesisNFT.sol",
+                        "sha256":  "15cc6221e44f109727e9c5c5a848f265ee1d9ab68dd787c6c3863202cf684371"
+                    },
+                    {
+                        "key":  "nft_drop/BioMerkleGenesisRoot.sol",
+                        "sha256":  "8deb2160d883210507fbf096630258e0b242742d1b632ae99720661fefad616c"
+                    },
+                    {
+                        "key":  "nft_drop/BioMerkleOracle_Cockpit.html",
+                        "sha256":  "747a60e56bcea9bcfd00156c5265e1bace12aedbaeb5d8076406ad76c4847e27"
+                    },
+                    {
+                        "key":  "nft_drop/Chon72_Roothash_Seal.json",
+                        "sha256":  "aca1a8eb7888f215a7f426870e3c1c3a46dc43716c1adf14cbacf6147be958fe"
+                    },
+                    {
+                        "key":  "nft_drop/contracts/RobDoeGenesisMint.sol",
+                        "sha256":  "6746336675f53724af589660c03cf70fd7f29d0f618d94d9cf4d8f214a9c3c5c"
+                    },
+                    {
+                        "key":  "nft_drop/contracts/RobDoeLiquidityVault.sol",
+                        "sha256":  "e99fa5075da2159c640fead33fffaf93fd3215c7ff1e98482107763129b7fede"
+                    },
+                    {
+                        "key":  "nft_drop/FRACTAL_COLLATZ_NETWORK_20261209_184108Z.json",
+                        "sha256":  "c676c54459e19a2223fd9ab899b00b8ea3813832a920aac463782199a50b157d"
+                    },
+                    {
+                        "key":  "nft_drop/GENESIS_MINT_ROOTHASH.json",
+                        "sha256":  "5549f6b9736e1ec2297d0c3cd6e193254eca2368d1c6e5d29ab1574fec754d7c"
+                    },
+                    {
+                        "key":  "nft_drop/gods_eye_frame96_nft.json",
+                        "sha256":  "fd1bf7ff25cd2fd9db5752ae93d843746f78791e73b47c1d42cfd273240cd150"
+                    },
+                    {
+                        "key":  "nft_drop/gods_eye_frame96_nft.json.sig",
+                        "sha256":  "93dae9f0876159102f1328f640191b7d88ffc0a8557c270372848941f7fcc96a"
+                    },
+                    {
+                        "key":  "nft_drop/ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185335Z.json",
+                        "sha256":  "7020dfb965ff1ef61bc8e8bbde60a817381cbf5f2c4ca7c040e8c99fc32e97c7"
+                    },
+                    {
+                        "key":  "nft_drop/SIGNED_LIQUIDITY_BLACKHOLE_20261209_212330Z.json",
+                        "sha256":  "5c0b5bcae1cb563cab76ee3fef052fe1c7901a4550678cdc01f2c7fd05e2f9c3"
+                    },
+                    {
+                        "key":  "nft_drop/taichi_root.json",
+                        "sha256":  "77158685f25387b3cfb0a5998b005c99d5b7544872976561b3c2660220f78387"
+                    },
+                    {
+                        "key":  "NSW_FEDERAL_OVERSIGHT_LICENSE_SEAL.json",
+                        "sha256":  "13112294d9d051811a28c2cdff14033ff797733bca4b80567467b2a67af3518d"
+                    },
+                    {
+                        "key":  "OFFLINE_BTREE_DAG_MATCH_SEAL.json",
+                        "sha256":  "28b4880c832b8bfc9c8cfcfa96ec8a0322784f9abe936a342686d20eddd152c0"
+                    },
+                    {
+                        "key":  "OFFLINE_BTREE_DAG_MATCH_SEAL.json.sig",
+                        "sha256":  "5e1200f2f255975cd2d55306f9b5f0ff713bbc31522383014e202bb98f1e2805"
+                    },
+                    {
+                        "key":  "ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185038Z.json",
+                        "sha256":  "f9e0c2e4c81e534f426b0a11090a1595ed58399b6ef1cfab0c793b5f99bf3d75"
+                    },
+                    {
+                        "key":  "ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185049Z.json",
+                        "sha256":  "b6f4dd5fa056bfd0aa2bd4298b60cfc2e38d7f1428a9e1ce272f03b66afed384"
+                    },
+                    {
+                        "key":  "ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185135Z.json",
+                        "sha256":  "cf6697ed5b407731c668d624ed232e8f2cd8006dc3bdfd6528df18cead4067fe"
+                    },
+                    {
+                        "key":  "ONCHAIN_WALLET_DOMAIN_CHECK_20261209_185335Z.json",
+                        "sha256":  "7020dfb965ff1ef61bc8e8bbde60a817381cbf5f2c4ca7c040e8c99fc32e97c7"
+                    },
+                    {
+                        "key":  "oracle_data/sator9x9_btree.json",
+                        "sha256":  "dee648ddd82714490bd6a5677447a6b3a72c8d311b763ba90d8f68f99b3a16a5"
+                    },
+                    {
+                        "key":  "out/build-info/e79123ae1cacf12e.json",
+                        "sha256":  "8f032a8b1dd1e3352a4ad98080b356f9a0eb63bd8619adf64cfa30fd34f12505"
+                    },
+                    {
+                        "key":  "out/RobdoeNetTriTokenVault.sol/RobdoeNetTriTokenVault.json",
+                        "sha256":  "7986e48050f2544bbb997b26184b104c50784bd9a5540fb580089b07dc8350b6"
+                    },
+                    {
+                        "key":  "PERIMETER_FIREWALL_AUDIT_SEAL.json",
+                        "sha256":  "b8ce2511d34d6c4224a4c5004aff4c22a08849e399e574d3caf10bad9ea35deb"
+                    },
+                    {
+                        "key":  "piequartz_3d4d5d_ascii.json",
+                        "sha256":  "f143be2916ef908fd149749e5c1f896f15c0ad67e6d099584c3b5168a900b773"
+                    },
+                    {
+                        "key":  "PIEQUARTZ_86400_ROTATIONAL_SEAL.json",
+                        "sha256":  "dd3a623f882ee51a2729bd0c1802601d50c955c0f9546302026f72722d739075"
+                    },
+                    {
+                        "key":  "POLYGON_21_DOMAINS_VERIFIED_SEAL.json",
+                        "sha256":  "5d41c36393e19cdb3d5c4267d2ec69c0cf1b76aa562882017d1da5b1be635f85"
+                    },
+                    {
+                        "key":  "POLYGON_21_DOMAINS_VERIFIED_SEAL.json.sig",
+                        "sha256":  "ba02a6c675e9fa66aac40b875bb3a37f1585c75adcfbcb006d3030820f6bd489"
+                    },
+                    {
+                        "key":  "portfolio_exports/cmc_manual_portfolio_20261211.csv",
+                        "sha256":  "5915a85683a8e850c95eaacd0f16b9c05d30dc6b62dd05859a0cc98acd099459"
+                    },
+                    {
+                        "key":  "portfolio_exports/cmc_manual_portfolio_20261211.csv.sig",
+                        "sha256":  "7af7d9102401cab6241b2c3dc10bed9ae55738674a758ddb979eacf71eaaf2f4"
+                    },
+                    {
+                        "key":  "portfolio_exports/cmc_manual_portfolio_20261211_witness.json",
+                        "sha256":  "71bd407fd0abfa6173901ff2ead0478f4526ebe642b72408bb1b2be5185d8be8"
+                    },
+                    {
+                        "key":  "portfolio_exports/cmc_manual_portfolio_20261211_witness.json.sig",
+                        "sha256":  "7a0c244865130dd0680e0757d3d21781f9b25b0aa75db5ba864817071dacea3f"
+                    },
+                    {
+                        "key":  "portfolio_exports/cmc_manual_transactions_20261017.csv",
+                        "sha256":  "22ddd4ca48d513106cc3c3c808007d5b35f6f8460b745073a2a056cf923d5e4c"
+                    },
+                    {
+                        "key":  "portfolio_exports/cmc_manual_transactions_20261017.csv.sig",
+                        "sha256":  "227e27b7f534f79e3aacb60935cd0d295426e62a327e72fee10471190a074f98"
+                    },
+                    {
+                        "key":  "PORTFOLIO_TX_MERKLE_SEAL.json",
+                        "sha256":  "ef8ad3f2146b630a761a76885c9aebbfb5a64e29a6f01992ec9424269684baa9"
+                    },
+                    {
+                        "key":  "POW_GRAND_MERKLE_ROOT.json",
+                        "sha256":  "7f68f7ec10d47e6b411b6ddcf83e04febe6e1a61cee67c5e9667dde90ad35b9d"
+                    },
+                    {
+                        "key":  "PRESENCE_WORKSPACE_AUDIT.json",
+                        "sha256":  "246c887940c39218a6ef3751b11003a972467ae0fe53274035ec2e80d762a1cf"
+                    },
+                    {
+                        "key":  "ps1_manifest.json",
+                        "sha256":  "a4720e71c29311fd4100b8d6775cfdf1de70ddbac3ddf6cd36382c9dbcdfc7c0"
+                    },
+                    {
+                        "key":  "QIDUE_72_LYMPH_SEAL.json",
+                        "sha256":  "51fd7ca8d7cd1e70167e5483e1d3467d3e42bab8c3e88c1018fc5a2d75c55c46"
+                    },
+                    {
+                        "key":  "QIGONG_PELVIC_IRRIGATION_SEAL.json",
+                        "sha256":  "649b7b4e9a71fbb6f016c3c3c074d0588bc7ee1704067c9ebe9ac51770d48d99"
+                    },
+                    {
+                        "key":  "QUAD_SOVEREIGN_GRAND_UNIFICATION_SEAL.json",
+                        "sha256":  "df6df41981f5c68d5e8ec1cb1f24206dd7a104b2a51131d227ebe776fcb5bf01"
+                    },
+                    {
+                        "key":  "QUANTUM_BRAID_TENSOR_SEAL.json",
+                        "sha256":  "2a694471d206b46dfa8c544c0066cd861dc1dbe738581af94429a44b23e02268"
+                    },
+                    {
+                        "key":  "QUANTUM_COLLAPSE_SEAL.json",
+                        "sha256":  "09508886dd5ace2a30adfe71facb4a849e95012b4b5c9f5285f3a6c847a83b32"
+                    },
+                    {
+                        "key":  "QUANTUM_COLLAPSE_SEAL.json.sig",
+                        "sha256":  "18f60499ac9b467abfef977130d55e2cf7a599a3ffffdc9d2fc26effb7315be1"
+                    },
+                    {
+                        "key":  "QUANTUM_QUBIT_5D_BRIDGE_SEAL.json",
+                        "sha256":  "90f1fbc0a58d6d1e7bd193d02abcb5694f831615cd18cff0b2d0f1ee3968763c"
+                    },
+                    {
+                        "key":  "QUANTUM_QUBIT_5D_BRIDGE_SEAL.json.sig",
+                        "sha256":  "e570657ae8e3af101a9c8eb4bbb9ef57da9da8fe25bf8df0d177a6ace6fb367b"
+                    },
+                    {
+                        "key":  "query_hours_08_to_16.csv",
+                        "sha256":  "c66637e4c764ae77bb8b343d20ff7cad72f3c5ce652c0ba286086d01583a1ec0"
+                    },
+                    {
+                        "key":  "RBDOENET_4STACK_KERNEL_SEAL.json",
+                        "sha256":  "495ad2cb677ed12ab22097b1dd1b3825c28843bfb77bafe58efeca03ecb23b3f"
+                    },
+                    {
+                        "key":  "RBDOENET_4STACK_KERNEL_SEAL.json.sig",
+                        "sha256":  "2a740eba0944a6d2d0c828503900ef86883f82f61b14c8c0d14bccb5ce8b2038"
+                    },
+                    {
+                        "key":  "RBDOENET_ONCHAIN_ALIGNED_SEAL.json",
+                        "sha256":  "4993774a57c1155ef245fb60a3daeed19e360c1cd8cf24a31829c135d15c7580"
+                    },
+                    {
+                        "key":  "RBDOENET_ONCHAIN_ALIGNED_SEAL.json.sig",
+                        "sha256":  "61f38d1f8a8bb48e8c130e38dcaae365f1f7fbe45be13448c4c85e9bf7f3df86"
+                    },
+                    {
+                        "key":  "README.md",
+                        "sha256":  "32d544bc06eeae511ce781dfa5321f38cc09ea37aa05c8705dc16385e598dba7"
+                    },
+                    {
+                        "key":  "REAL_MAINNET_BALANCE_AUDIT.json",
+                        "sha256":  "87c07a47ab5feeca0e7f7e3dd6800e45df0d7c1a36b9a478d37f4f9f80702cb8"
+                    },
+                    {
+                        "key":  "REAL_MAINNET_BALANCE_AUDIT.json.sig",
+                        "sha256":  "24ab17053c94af8c66269067f2cababdec26cbbeabe599d4dd22c6ccf816e258"
+                    },
+                    {
+                        "key":  "REAL_MAINNET_TOKEN_SCAN.json",
+                        "sha256":  "0d0a5aec4bbb1e984bf009d06052d2a585cf5ae3d76478130d01a138b174c31e"
+                    },
+                    {
+                        "key":  "REAL_MAINNET_TOKEN_SCAN.json.sig",
+                        "sha256":  "e68868a272c060e9af5313682081240e7c23198f0376d01d0b47a313d9a642e8"
+                    },
+                    {
+                        "key":  "REAL_WORLD_VERIFIED_ASSETS_ONLY.json",
+                        "sha256":  "02bef159b3e9609c1af6a31aa343ca5ac46f7439a29b793e0f980d44794a817c"
+                    },
+                    {
+                        "key":  "REAL_WORLD_VERIFIED_ASSETS_ONLY.json.sig",
+                        "sha256":  "2461f5a329a04e4d74660e0c13776350029416c564d7a03fae0999eace254e59"
+                    },
+                    {
+                        "key":  "RECURSIVE_GIT_FSCK_PROOF.json",
+                        "sha256":  "246016cd9ee028871f3c2638995e38640cc715d97aa144478a02bbc055019c93"
+                    },
+                    {
+                        "key":  "REGINA_MULTIAGENT_ATTESTATION.json",
+                        "sha256":  "1c9105f99494ce9b681e34f310908b0e4dda3e9011581995cad6bba1086d5dfc"
+                    },
+                    {
+                        "key":  "ROBCLAWD_PLENUM_BRIDGE_SEAL.json",
+                        "sha256":  "abc9316cbedf7a963597a0224ffe66fd6cfdef9d9c68516a141b7caeb5a08e58"
+                    },
+                    {
+                        "key":  "robdoe.cer",
+                        "sha256":  "7c8fa53b91d7b67280db3575849e035b681c63cd62a99b5262c84b3df823b27e"
+                    },
+                    {
+                        "key":  "robdoe.com.cer",
+                        "sha256":  "7c8fa53b91d7b67280db3575849e035b681c63cd62a99b5262c84b3df823b27e"
+                    },
+                    {
+                        "key":  "RobDoe-MasterCli.ps1",
+                        "sha256":  "5823cae7b36bb3ee56f6be5b52e2289c597bb2fc4b37800926eb450952bd4f2d"
+                    },
+                    {
+                        "key":  "ROBDOENET_CONTRACT_DIFF_SEAL.json",
+                        "sha256":  "04b9f29540841ab0fe80d57661783ffa90fc55de08ee023ec46543fc5219152e"
+                    },
+                    {
+                        "key":  "ROBDOENET_CONTRACT_DIFF_SEAL.json.sig",
+                        "sha256":  "a6f7734d8d2756452306d05aef029050677ac32dd876a8da3cd15b5cf322974f"
+                    },
+                    {
+                        "key":  "ROBDOENET_DAG_BTREE_BRIDGE.json",
+                        "sha256":  "6a0bab88c55480cd1adfbe5bfe0f6e173cb64513c539f658d4610ae305e56cf7"
+                    },
+                    {
+                        "key":  "ROBDOENET_GEOECO_LEDGER_BRIDGE.json",
+                        "sha256":  "a77efdf845059e4d70e93ae4c6942532de0bcec7a45218ac5ecdb0775a6f83ee"
+                    },
+                    {
+                        "key":  "ROBDOENET_LIVE_PROBE.json",
+                        "sha256":  "41d46f2507d86aef190fb9e591b831c5d2eae4d323d01aeb907acc1248f6d980"
+                    },
+                    {
+                        "key":  "ROBDOENET_TOPOLOGY_SEAL.json",
+                        "sha256":  "9df766e99cd2fe9bafe11b5e7783c26bf57831060cec84de5d16122fee567ce3"
+                    },
+                    {
+                        "key":  "ROOT_AUTHORITY_BRIDGE.json",
+                        "sha256":  "966364db98f081ec18a1fa89e78699f30675ddd59e6c65e0f6cf0bc5aa725ec4"
+                    },
+                    {
+                        "key":  "roothash_seal.json",
+                        "sha256":  "660db5bd6d57db9399e669217c2e77cd6df68d5e479d0988714eab53ed4e843a"
+                    },
+                    {
+                        "key":  "ROYAL_PYRAMID_RING_ROUTE_SEAL.json",
+                        "sha256":  "7a3abfb5711de8204979a230efd65085a289075e94048f669ad98e5fa48e6c61"
+                    },
+                    {
+                        "key":  "ROYAL_PYRAMID_RING_ROUTE_SEAL.json.sig",
+                        "sha256":  "dd46b5d2b97e78695afdac4dd998a917f2732cd4dd078e45d7346565f65d503b"
+                    },
+                    {
+                        "key":  "rugby_channel_manifest.json",
+                        "sha256":  "634e906c09d938c9936077c33f73c933c77f173f1c40460d56fbaf70ea7f9cfc"
+                    },
+                    {
+                        "key":  "SAT9_AU_NOHEMI_WITNESS.json",
+                        "sha256":  "d79b9a5518195cec4ca635649d6d9b4e7f7510f9067ae2eadbb24b48ee8e5eec"
+                    },
+                    {
+                        "key":  "SATELLITE_17_GENESIS_PYRAMID_SEAL.json",
+                        "sha256":  "f6ba75e390647e390c1afa8e74c0e410df7f7bf3254590b71316662eb4399d5c"
+                    },
+                    {
+                        "key":  "SATELLITE_17_GENESIS_PYRAMID_SEAL.json.sig",
+                        "sha256":  "446d7896fab023b9d789d8cda1e0d0a45593ec34991a5dbc4582dbba69ef9583"
+                    },
+                    {
+                        "key":  "SATELLITE_GENESIS_MINT_WITNESS.json",
+                        "sha256":  "3a724c96fd515b3875150429217e4b9171cc67f046fb3b584cb78c2f48b2e02c"
+                    },
+                    {
+                        "key":  "SECURITY.md",
+                        "sha256":  "bfe5ba4642594982a870ac5a7864a1c33ba5d970361d0b8055075b0330c84226"
+                    },
+                    {
+                        "key":  "shire_box_back.json",
+                        "sha256":  "0d49d30a3c140c25cabc88fa92911dd48df17209498f6279e22176181dfe324e"
+                    },
+                    {
+                        "key":  "signed_blackhole_crawls/SIGNED_BLACKHOLE_CRAWL_20261209_184639Z.json",
+                        "sha256":  "7144bd7ee19cb3f261ab7fe29a1e90263c7fec61a3ee8589aefb461f340218fa"
+                    },
+                    {
+                        "key":  "signed_blackhole_crawls/validator_ecdsa_key.xml",
+                        "sha256":  "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5"
+                    },
+                    {
+                        "key":  "signed_julia_states/validator_ecdsa_key.xml",
+                        "sha256":  "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5"
+                    },
+                    {
+                        "key":  "signed_kuramoto_states/SIGNED_KURAMOTO_BLACKHOLE_20261209_184937Z.json",
+                        "sha256":  "1866e1294ddb29284da55ab8ec78f47db8cac57fae80465854036b44153a7603"
+                    },
+                    {
+                        "key":  "signed_kuramoto_states/validator_ecdsa_key.xml",
+                        "sha256":  "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/liquidity_manifest.json",
+                        "sha256":  "e4b6bc988da65406cb444af10a91ae7e5554f2f8973a6cb3b63eb774fa3394fd"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/liquidity_manifest.json.sig",
+                        "sha256":  "70b815faf7b3b0949016d331561b773bef4b32dc7d3efa3a4ae441e7e791f301"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/live_liquidity_state_104544Z.json",
+                        "sha256":  "e69635c5c6b7edd478cd229718cf4e59915c21f166ccf35e87eb0e64ce1176e0"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/live_liquidity_state_104544Z.json.sig",
+                        "sha256":  "85c1f7ac17091300546eff0331b5a2a0300b566ac9e3b5e3f8b807019f91f9f9"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/live_liquidity_state_sealed.json",
+                        "sha256":  "248dafab8597a8869e0998c2c951df1e071c0e59ad440d3e1e81927e97a456ac"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/live_liquidity_state_sealed.json.sig",
+                        "sha256":  "96d4b30918bb958ee16f0ca94732d8c14a58fd2651ad3b154fe554b54a343bfe"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/SIGNED_LIQUIDITY_BLACKHOLE_20261209_212330Z.json",
+                        "sha256":  "5c0b5bcae1cb563cab76ee3fef052fe1c7901a4550678cdc01f2c7fd05e2f9c3"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/UNIFIED_POOL_AND_HOLDINGS_SEAL.json",
+                        "sha256":  "a6bb27064ad0b95c03dc448e47efed866d818e4c69376fec54fc9f88eff5e0c2"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/UNIFIED_POOL_AND_HOLDINGS_SEAL.json.sig",
+                        "sha256":  "06dd5ff6fc44d8349a32bdf43b936557aee1bb2668e7ce8b61befdc26959c297"
+                    },
+                    {
+                        "key":  "signed_liquidity_states/validator_ecdsa_key.xml",
+                        "sha256":  "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5"
+                    },
+                    {
+                        "key":  "slip_payload.json",
+                        "sha256":  "a95102f65c16509ed6d883b5c7231663ebe1fedc847c7832259b329e141f66a8"
+                    },
+                    {
+                        "key":  "SOVEREIGN_5D_ASCII_HAND_SIGNAL.txt",
+                        "sha256":  "fe4ba8d48ad223eff1cfa45c1a7ec7b3d836996808cd419b7d25171a9a2417aa"
+                    },
+                    {
+                        "key":  "SOVEREIGN_CHON72_ELUA_ENTITY_MESH.json",
+                        "sha256":  "bf95bb2ab834020f6130c2e34c58bf3305d0a4e08d4018882703ef0ac2bfc209"
+                    },
+                    {
+                        "key":  "SOVEREIGN_CONSTITUTIONAL_ANCHOR_SEAL.json",
+                        "sha256":  "599931a824d6367895176289d305372c848d728d681e0d6c07ba56b0914b65ac"
+                    },
+                    {
+                        "key":  "SOVEREIGN_CONSTITUTIONAL_ANCHOR_SEAL.json.sig",
+                        "sha256":  "ac76f5dd97264ac38da75df6427722f2608dbd2a641227e8db12427a5ccac82d"
+                    },
+                    {
+                        "key":  "SOVEREIGN_GRANDMASTER_APEX_SEAL.json",
+                        "sha256":  "af3dfe8818d4c4a6786bf545a9540cb714824854c41fd21520ff222bc3340193"
+                    },
+                    {
+                        "key":  "SOVEREIGN_GRANDMASTER_APEX_SEAL.json.sig",
+                        "sha256":  "be00c240f0a9692140f0a6cbe8e4e6315cd0cd370e44b6a986de3ebecad84758"
+                    },
+                    {
+                        "key":  "SOVEREIGN_HEPTAD_GODEL_NEM.json",
+                        "sha256":  "74cc6137ec6079f235a7305efc45c1df1b816fd3acd55d1e59d38d25b14669e1"
+                    },
+                    {
+                        "key":  "SOVEREIGN_HEXADECAD_16_MESH.json",
+                        "sha256":  "483da198cd3ecc4a57ed02365915cb4f6b68c193015d611db3a04b181f5a88b5"
+                    },
+                    {
+                        "key":  "SOVEREIGN_ICOSAKAITRIAD_23_TENET_MESH.json",
+                        "sha256":  "9376db9fb869603159039b792b9b4590f7e72ab1b704f0dd4364d2968930fb45"
+                    },
+                    {
+                        "key":  "SOVEREIGN_LIVE_SHOWCASE.html",
+                        "sha256":  "eec12a83e795273eef7e0eecd312bcdbf3cfc3e9d70e95765b0db1f3486a413f"
+                    },
+                    {
+                        "key":  "SOVEREIGN_MASTER_STATE.json",
+                        "sha256":  "7490cff489dda9dbfddb97cb348fa3e4e538b941473e726e069d42e90623dda6"
+                    },
+                    {
+                        "key":  "SOVEREIGN_MONEY_RECEIPT_SEAL.json",
+                        "sha256":  "85643ed76e35ff4f6dca8596693a0f5181bbb8075503f2bbe71ebd2b49089d8c"
+                    },
+                    {
+                        "key":  "SOVEREIGN_MONEY_RECEIPT_SEAL.json.sig",
+                        "sha256":  "e500174c05a5bb50f286e41948531e9f2288417ea82b3ec662d1f9568c32579f"
+                    },
+                    {
+                        "key":  "SOVEREIGN_ORACLE_MASTER_SEAL.json",
+                        "sha256":  "4f17ba753cdd3bdaa234842aa6da355a0ff6ec1b07478338d0f1d0ba0b36b1a2"
+                    },
+                    {
+                        "key":  "SOVEREIGN_PENTACONTATETRAD_54_ROBDOE_MESH.json",
+                        "sha256":  "545081647c14415877773fde87c8571a2187a68c7e3555409595b31c425c4753"
+                    },
+                    {
+                        "key":  "SOVEREIGN_PENTAD_PROVMARK3.json",
+                        "sha256":  "58fe5fe285a8c0f4512dd574544eef1bb1a20da1469e2a8aa1d90a0539464f47"
+                    },
+                    {
+                        "key":  "SOVEREIGN_QUAD_WITNESS.json",
+                        "sha256":  "79490ada2f55866c1c2cd37ecd3dbfe04d1338d53d663940bc3df06f13127013"
+                    },
+                    {
+                        "key":  "SOVEREIGN_RELEASE_RECEIPT.json",
+                        "sha256":  "0e0b9f1c6eeb6646fbb4c88a42eb356ed86c413c2f761eb4c2b33e57b57413c9"
+                    },
+                    {
+                        "key":  "SOVEREIGN_TETRACONTATETRAD_44_MESH.json",
+                        "sha256":  "f0527872c5d2bb2cceec20c9449ecdb8f550d6a0ac10380c46f7f968d176a746"
+                    },
+                    {
+                        "key":  "SOVEREIGN_TRIACONTAHEXAD_36_GORDON_MESH.json",
+                        "sha256":  "2a38b412a6b67bed2e1416e939fc313ff614e3b0956b77539fe57f545d72ad74"
+                    },
+                    {
+                        "key":  "SOVEREIGN_TRIAD_WITNESS.json",
+                        "sha256":  "66e11b4a59ec9577fe575cf32cde21cc5e5a5df63b38188ecc6a75f38219caf0"
+                    },
+                    {
+                        "key":  "SOVEREIGN_TRIDECAD_ELUA_MESH.json",
+                        "sha256":  "6f969735a6418d1181fddde743b0f1fb6b439878287a581d5f0d4c0cd06ebdeb"
+                    },
+                    {
+                        "key":  "SOVEREIGN_UNDECAD_MESH.json",
+                        "sha256":  "09d3028cad74a2d2e28e32a4b3c1d66c00789856769664b1dcadc17ad8c61917"
+                    },
+                    {
+                        "key":  "SOVEREIGN_UNIFIED_HYPER_MATRIX_SEAL.json",
+                        "sha256":  "c40f0b9724a31194762e2a5dc92566563524061131395ba04cbdc5aeab64ca08"
+                    },
+                    {
+                        "key":  "SOVEREIGN_UNIFIED_HYPER_MATRIX_SEAL.json.sig",
+                        "sha256":  "cbe15b714c1046e7f5113732018466e88120188db1ce4dee0052845bf8829bbe"
+                    },
+                    {
+                        "key":  "sovereign_wealth_snapshot.json",
+                        "sha256":  "356f003f9fd200dc27c548e063f1d4722d9fceda7069b1005ebf72feb1049226"
+                    },
+                    {
+                        "key":  "sowing_parable_receipt.json",
+                        "sha256":  "88c60a5420cb3f3d7dceaa59c37373f4160e4a431abcbfef5388cf5d4eb181a7"
+                    },
+                    {
+                        "key":  "status_log.json",
+                        "sha256":  "e06a05fbeac930cd9770af3777b1756a6057ca43b50a6920c452ff7007786adf"
+                    },
+                    {
+                        "key":  "stream_24x7.log",
+                        "sha256":  "4366aa506240eba2d29a6cecc2e23023bbcb7c9e1d73a344955a13cf0356c693"
+                    },
+                    {
+                        "key":  "stream_24x7_channel.log",
+                        "sha256":  "2c875bc94aa08dd804bcfa3f8af04b7345c9fefaa07c26d07b84bfb69a40602c"
+                    },
+                    {
+                        "key":  "SYMBOLIC_MOTION_2026_NFT_SEAL.json",
+                        "sha256":  "67e2b7cb3d1f1536b2e4043419d8c60284789f643ea159a3d466f3b873c19904"
+                    },
+                    {
+                        "key":  "SYMBOLIC_SHADOW_2026_NFT_SEAL.json",
+                        "sha256":  "bdb57dac60022629f7ad83d6038d4c2cebad3d7f2e94e753f091b104f1b9927a"
+                    },
+                    {
+                        "key":  "Sync-BioMerkleOracleNode.ps1",
+                        "sha256":  "0b2af9fef2c81f194f38c8e0fd81eae4c9bdd12ff0515d9408b267e6da3995b1"
+                    },
+                    {
+                        "key":  "Sync-OracleSuite.ps1",
+                        "sha256":  "8a97c0d0f8298c25b9295b3c2840031c28c21e02902a8fa5c43a80ef4811b0f7"
+                    },
+                    {
+                        "key":  "TAG_50_MERKLE_CONTINUATION_SEAL.json",
+                        "sha256":  "ebff9d048ca03e1b58bbde157b91a0261695166e808f58494e358c8eefb98197"
+                    },
+                    {
+                        "key":  "tangle_witness_graph.json",
+                        "sha256":  "02cb79c573021c0555dd55b1b840641efd32d380240314d7cb01a4d0f006a384"
+                    },
+                    {
+                        "key":  "TENET_5D_ASSIST_PATTERN_NFT_SEAL.json",
+                        "sha256":  "a6e5cf7feedc2cf55d273622b72d385f8d3360d96be4c99ea421177638000db3"
+                    },
+                    {
+                        "key":  "TENET_RESONANCE_SEAL.json",
+                        "sha256":  "0e75a3f6cf8b99f83e2b2785b525cb5fc6b656c59d4dcb9e8bab5b307d729392"
+                    },
+                    {
+                        "key":  "TETRAD_7CIRCLE_BFT_DAG_SEAL.json",
+                        "sha256":  "96f5d776e6b4f1df44498870858a807bdc7c2d17f41e46773ab04701ae9397c2"
+                    },
+                    {
+                        "key":  "TETRAD_7CIRCLE_SCHEMA_SEAL.json",
+                        "sha256":  "f0f9cead633e68dd6a45488ff1518fe039edebeed84214672dffc775c26109e6"
+                    },
+                    {
+                        "key":  "tetrahedron_upstream.json",
+                        "sha256":  "b220bc05bacc99b6a465f7ba32da0fe3583b6d831e7432c6f2ab8886c3887759"
+                    },
+                    {
+                        "key":  "tls_license_audit.json",
+                        "sha256":  "edeca38e887cf6bc1626f2f8021c821bf78ad9f71ac4397ab19a83aa918f57f4"
+                    },
+                    {
+                        "key":  "TORCH_SHADOW_SEAL.json",
+                        "sha256":  "2feb75226e7fb59a98401906b6a3c9f29cc065c09f08a82a7f2cac759b0ad588"
+                    },
+                    {
+                        "key":  "TRI_ENERGY_QUANTUM_SEAL.json",
+                        "sha256":  "4a1a8992e5582307421bead288405a4d5d875360188e690ed3eb9dd9b178b0c1"
+                    },
+                    {
+                        "key":  "TRINITY_3X_FLOW_VALIDATION_REPORT.json",
+                        "sha256":  "402d79697c16d43f3077576065d9bd01bb4ae2f18fb2d40145ea10db65002359"
+                    },
+                    {
+                        "key":  "TRINITY_3X_FLOW_VALIDATION_REPORT.json.sig",
+                        "sha256":  "9d057167e5218004892b45a847ad43406b1ba6f916e987c61d5969568df91818"
+                    },
+                    {
+                        "key":  "TRINITY_5ENDPOINT_VERIFICATION_SEAL.json",
+                        "sha256":  "339029bf8b34298a5592a6b8299583c995e9ec446ff62573c0d6c738db53d19b"
+                    },
+                    {
+                        "key":  "TRINITY_5ENDPOINT_VERIFICATION_SEAL.json.sig",
+                        "sha256":  "394897cf3863b8ba584e9e4730946cfd187739f64c8035720586550ad3d4dc55"
+                    },
+                    {
+                        "key":  "trinity_dag_btree_state.json",
+                        "sha256":  "947deb30c5f9389f44d3a267545849a188416d9770fc2daa5fd8d011d37fd488"
+                    },
+                    {
+                        "key":  "TRINITY_GENESIS_MINT.json",
+                        "sha256":  "58689703c209c8eb946f30e8c77a81cea0ca269415c00b324175f168cf34986e"
+                    },
+                    {
+                        "key":  "TRINITY_MERKLE_DAG_WITNESS.json",
+                        "sha256":  "f18548d0e02ab4719022a7022590fb4da6dd2adaae379d9445c6a4b091d37dd3"
+                    },
+                    {
+                        "key":  "TRINITY_SATELLITE_GENESIS_SEAL.json",
+                        "sha256":  "c7e862afe8d514f755e32c42f858f4ca963463162fac40a29ff4fdeb20725b55"
+                    },
+                    {
+                        "key":  "trinity_witness_mint.json",
+                        "sha256":  "21785103383c077a0a92aa95cacd93cb6eadeb635a9305f4e2a6cbd3057a16fe"
+                    },
+                    {
+                        "key":  "trinity_witness_state.json",
+                        "sha256":  "e989e8f1fca37175609b0eb77af452f8d9751764e879fddf24cfca6c9d4a630b"
+                    },
+                    {
+                        "key":  "TRINITY_WORKSPACE_POW_ROOT.json",
+                        "sha256":  "bdb322585bfe9e875314fc6cc54ee62835c3a43adbd8bfc04c03a08d3084f111"
+                    },
+                    {
+                        "key":  "TRIPLE_GIT_MASTER_SEAL.json",
+                        "sha256":  "d6718c4e9c6bea8e3cd06db8920fe60bb4f2e6e3742fad6931356053dbf1ac22"
+                    },
+                    {
+                        "key":  "TRIPLE_GIT_MASTER_SEAL.json.sig",
+                        "sha256":  "7702967ef503f06c33a66e4251a0bf7042d640d06e0a02bec511b758bd904002"
+                    },
+                    {
+                        "key":  "TRON_GRID_WORKSPACE_BRIDGE_SEAL.json",
+                        "sha256":  "56b547e7f56b85a990b878b4e6c0a47ea3d46ceec03fd5621ed60075f6191904"
+                    },
+                    {
+                        "key":  "TRON_GRID_WORKSPACE_BRIDGE_SEAL.json.sig",
+                        "sha256":  "fbadca9acbb3db37f9885952d14f8daada8b15c7068f9a691135491275251003"
+                    },
+                    {
+                        "key":  "TRUTH_TRIANGLE_345_LIGHT_SEAL.json",
+                        "sha256":  "140c5c4bb32917bd3159e9d1ad8dd830ff4466cd0b32a6fe1238f262d9d0eff5"
+                    },
+                    {
+                        "key":  "UNIFIED_BRIDGE_MERKLE_SEAL.json",
+                        "sha256":  "077e8c4fc5a417000d31d353dbbf0ff3182bcf42e7c61627aea3fa038c9478ec"
+                    },
+                    {
+                        "key":  "unified_dag_btree_manifest.json",
+                        "sha256":  "77f7d45a15a95f4df6ee24a595177a4f2c997fab296b1a7d403769a4cc806a00"
+                    },
+                    {
+                        "key":  "Unify-CrossWorkspaceDagBTree.ps1",
+                        "sha256":  "bb11cc82b6fdd990e79b24463d6fd203051ee5d4a9f37d4f6c470d50ac9dcf1a"
+                    },
+                    {
+                        "key":  "UNSTOPPABLE_24_DOMAINS_MASTER_SEAL.json",
+                        "sha256":  "25f5c68704d3dccb33a77c88637dcd860af42814a1df8c0c35c51837e947336e"
+                    },
+                    {
+                        "key":  "UNSTOPPABLE_24_DOMAINS_MASTER_SEAL.json.sig",
+                        "sha256":  "f51b98a6281f49d3ac0646dd2dc7214409a0e61f24de12f54b9b190ddb2ed409"
+                    },
+                    {
+                        "key":  "UNSTOPPABLE_25_DOMAINS_MASTER_SEAL.json",
+                        "sha256":  "783879661a60a8f85ce0eeedcad01cc74819804f19d214e9e5c46b3a8ca010e7"
+                    },
+                    {
+                        "key":  "UNSTOPPABLE_25_DOMAINS_MASTER_SEAL.json.sig",
+                        "sha256":  "ef0f8db6b2dcf9b3e7193682da481ac2d3aa079bfbd2c87dc65982f0b92b8f93"
+                    },
+                    {
+                        "key":  "UNSTOPPABLE_PORTFOLIO_SEAL.json",
+                        "sha256":  "82d7ef3df3129d29746b00d4ead950c13d4dcd06589780961a298767a27b3485"
+                    },
+                    {
+                        "key":  "UNSTOPPABLE_PORTFOLIO_SEAL.json.sig",
+                        "sha256":  "7d3ce2ca6e80e283f7e590a3ae65d0e9053591d70fc1944190f855db65880b32"
+                    },
+                    {
+                        "key":  "VPN_DNS_IPFS_WUSHU_OBFUSCATION.json",
+                        "sha256":  "1f9184fd139a778bdc8acba578aacae5cc71be8b25b22f6ce8678244f9c33275"
+                    },
+                    {
+                        "key":  "VYPER_BFT_ORACLE_SEAL.json",
+                        "sha256":  "a8d2b23b8e2ebc3fd9f15f59de487742561590f44dc00f0ef25da36bc62d8ff8"
+                    },
+                    {
+                        "key":  "VYPER_BFT_ORACLE_SEAL.json.sig",
+                        "sha256":  "a91de7dc6633b865b39f049a95580c8771e37872d0251dd3950f918801c01744"
+                    },
+                    {
+                        "key":  "witness_genesis/trinity_witness_genesis_mint.json",
+                        "sha256":  "72f043fcce281e7601f31f6aef10a57ca0c2ec43b8bc09d8710dfd15b0c2e2cf"
+                    },
+                    {
+                        "key":  "WOVEN_BASKET_TENSION_SEAL.json",
+                        "sha256":  "8f28308fd2b37756ab3745656f236dbb0e0a3b1457a7efb4c592eb3e02566e5d"
+                    },
+                    {
+                        "key":  "WUSHU_CIRCADIAN_BIOELECTRIC_SEAL.json",
+                        "sha256":  "d3df6a416165b4533cedbf522dd8e9a79b14fd34975d9017ca81cccbcb38ee51"
+                    },
+                    {
+                        "key":  "WUSHU_DELTA_020GHZ_ZMACH_SEAL.json",
+                        "sha256":  "3efab30174d8e743c4290c1c00af1a40f06e13fbd9ab53f01377470e36c9e647"
+                    },
+                    {
+                        "key":  "WUSHU_MOMENTUM_FLOW_SEAL.json",
+                        "sha256":  "71a6d92df332993ba3e7511c45a64b468b9019e8a48b6b1c949fef838bb0ecd0"
+                    },
+                    {
+                        "key":  "WUSHU_QI_MOTION_SEAL.json",
+                        "sha256":  "f9034a5b1efe609e73a5a9af05bbe233eeafae53e13f98c8c17e8b269d54801f"
+                    },
+                    {
+                        "key":  "WUSHU_QIGONG_RESONANCE_SEAL.json",
+                        "sha256":  "5e72028be8d3141c62b233eb00d7669627f19acdf111565fac632597bcc16ec5"
+                    },
+                    {
+                        "key":  "XYO_17Sat_PixelWitness.json",
+                        "sha256":  "ec9ccd5d67b65a679be32ac4355593be9615a9f2313a5e2894482b71283000b7"
+                    },
+                    {
+                        "key":  "XYO_BOM_16SAT_EXTERNAL_WITNESS_SEAL.json",
+                        "sha256":  "914b025085f0a74d3a88b2719376f81dff0ed9c027fccb688964b6b778673941"
+                    },
+                    {
+                        "key":  "XYO_BOM_16SAT_EXTERNAL_WITNESS_SEAL.json.sig",
+                        "sha256":  "8de3489086786245eb3f3381e42beb0d587a95cecd3c41f89d80525a478baf44"
+                    },
+                    {
+                        "key":  "XYO_BTC_GODSEYE_SEAL.json",
+                        "sha256":  "ad78d121968a321da8c9efa7cab05ee6915ead631694e5f50080836f0fc583aa"
+                    },
+                    {
+                        "key":  "XYO2_SESSION_SEAL.json",
+                        "sha256":  "cb867beaa4d1179c89f7f72bad360bc8e10f4ae873696e8268a7d5362e9a7e47"
+                    },
+                    {
+                        "key":  "XYO2_SESSION_SEAL.json.sig",
+                        "sha256":  "81951a278e1577203017850c3245612737e975c6b88bc9b96ac705bd22742190"
+                    },
+                    {
+                        "key":  "xyo2_token_engine.py",
+                        "sha256":  "fbcbbb73450fa9926ad63740e651dfa4a280cda4f4ed4c0b22dea4dda5d82150"
+                    },
+                    {
+                        "key":  "XYO2_WUSHU_MOMENTUM_LEDGER.json",
+                        "sha256":  "6c9276f43f6b93fe187e2ecf87122f62838542b120bc7ee99060d3746177f2ae"
+                    },
+                    {
+                        "key":  "XYO2_WUSHU_MOMENTUM_LEDGER.json.sig",
+                        "sha256":  "da60c33e714a310b8df324dc568176b51cdd6e54a69f3d5b1a5355d7a9a9061d"
+                    },
+                    {
+                        "key":  "ZHA_TRON_GRID_STATE.json",
+                        "sha256":  "b352ce32f1522c4d35e32fc83e1dc087a9a521ef35d83ad32b9bc83b4ee23ac5"
+                    },
+                    {
+                        "key":  "ZHA_TRON_INTEGRATION_GUIDE.md",
+                        "sha256":  "27b1fd1caae95e8c78a8193b363fc67e7705d34537e2572a74b9cd05fae0732e"
+                    },
+                    {
+                        "key":  "ZHA_UNIFIED_SOUTHERN_HEMISPHERE_GUIDE.md",
+                        "sha256":  "253f481be422b82c192fe67a6948629bc9094f9f4dfaf35aaa89a02bceb183ec"
+                    },
+                    {
+                        "key":  "ZHA_UNIFIED_SOUTHERN_SECURITY_STATE.json",
+                        "sha256":  "1301b7e0fac906e85fe6eeb23711d1ea1890f71cfaf1798f319fbdb1e8724f3f"
+                    },
+                    {
+                        "key":  "ZODIAC_4ELEMENT_CYCLE_SEAL.json",
+                        "sha256":  "3818a7a4b3126f95baf210f596e8f82141a5bd8a77933498662e0037fd507dea"
+                    }
+                ]
+}
