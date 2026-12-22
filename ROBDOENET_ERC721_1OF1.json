@@ -1,0 +1,15 @@
+﻿{
+    "anchor_node":  "robdoenet.com",
+    "entity":  "ROBDOE PTY TLD",
+    "owner_wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "taiji_root":  "0x87d3502629bfdae8916b94a964560ada8d62b6b78e543104c81a0bb64e4ca05c",
+    "ContractFile":  "C:\\RobclawD\\RobdoeNet-1of1\\RobdoeNet1of1Sovereign.sol",
+    "ContractSHA256":  "1b9e4486c31b497e0f21013d7383e7e8ead003354c089a3e59de71809f2d3e34",
+    "ManifestFile":  "C:\\RobclawD\\RobdoeNet-1of1\\metadata_1.json",
+    "ManifestSHA256":  "885ea6f8cf194766ae59c7d5922436380d835548a2370a059cb33fa222571916",
+    "utc":  "2026-12-22T04:17:46.0492121Z",
+    "DeployedContract":  "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    "DeployTxHash":  "0x61f052c5e617291c913b6196f71810ea9c398a9b96b6059d1f9ccddb41f3b06a",
+    "VerifiedOwnerOf1":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+    "VerifiedTaijiRoot":  "0x87d3502629bfdae8916b94a964560ada8d62b6b78e543104c81a0bb64e4ca05c"
+}
