@@ -1,0 +1,50 @@
+﻿{
+    "_hash":  "ade3ef53ab42061a019674a6b6358824d764b4f5260ab522fc8547a9f8f32367",
+    "_signatures":  [
+                        "004863ffc66de8b5842aac7a7da5a125a8a29e8bebd2baac6286bec11a04fe3991a12f20fb0b4d29a127a436fdce73e663d11306158daa10fe683b4537afa35e",
+                        "cb05cc6023a48fe7791e37c0b93d0462cdc8d68ea1d2883516b0d65dad102c5ef59c5ad58412361e829ccce0fb4446a8df8984392e79d736df933236babc9582"
+                    ],
+    "addresses":  [
+                      "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                      "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD"
+                  ],
+    "payload_hashes":  [
+                           "ade3ef53ab42061a019674a6b6358824d764b4f5260ab522fc8547a9f8f32367"
+                       ],
+    "payload_schemas":  [
+                            "network.xyo.boundwitness"
+                        ],
+    "espVmark_sig":  "espVmark-XYO-RF24:ade3ef53ab42061a019674a6b6358824d764b4f5260ab522fc8547a9f8f32367",
+    "com5_hardware":  {
+                          "port":  "COM5",
+                          "hardware":  "USB-CH340 + nRF24L01",
+                          "status":  "PORT_NOT_PRESENT",
+                          "detected":  "COM3,COM4"
+                      },
+    "witness_data":  {
+                         "schema":  "network.xyo.boundwitness",
+                         "resolution":  "aiagency101.xyo",
+                         "anchor_node":  "robdoenet.com",
+                         "entity":  "ROBDOE PTY TLD",
+                         "timestamp_utc":  "2026-12-22T03:27:36.106Z",
+                         "unichain_block":  "67161465",
+                         "gods_eye_weather":  {
+                                                  "source":  "LOCAL_OFFLINE_CACHE",
+                                                  "station":  "Sussex Inlet / Ulladulla NSW",
+                                                  "sector":  "Sussex Inlet / Ulladulla NSW",
+                                                  "local_time":  "2026-12-22 14:27:36",
+                                                  "temp_c":  null,
+                                                  "wind_dir":  "N/A",
+                                                  "wind_kmh":  0,
+                                                  "gust_kmh":  0,
+                                                  "pressure_hpa":  null,
+                                                  "rain_mm":  0
+                                              },
+                         "tactile_output":  {
+                                                "state":  "NAV_GUIDANCE",
+                                                "freq_hz":  150,
+                                                "cycle":  "Steady_Pulse",
+                                                "pin":  "GPIO_12"
+                                            }
+                     }
+}

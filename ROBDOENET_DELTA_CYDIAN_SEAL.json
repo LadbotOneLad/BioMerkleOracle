@@ -1,0 +1,58 @@
+﻿{
+    "anchor_node":  "robdoenet.com",
+    "authority_domain":  "robdoe.com",
+    "entity":  "ROBDOE PTY TLD",
+    "sector_coordinates":  "Sussex Inlet NSW (-35.15, 150.59)",
+    "timestamp_utc":  "2026-12-22T03:41:49.000Z",
+    "gregorian_cycle":  {
+                            "year":  2026,
+                            "leap_year":  false,
+                            "day_of_year":  356.154,
+                            "year_progress_pct":  97.576449,
+                            "solar_arc_7200":  "1109 / 7200"
+                        },
+    "sidereal_cydian_cycle":  {
+                                  "julian_date":  2461396.654039,
+                                  "gmst_degrees":  146.1716,
+                                  "local_sidereal_deg":  296.7616,
+                                  "local_sidereal_hr":  19.7841
+                              },
+    "delta_oscillator_matrix":  [
+                                    {
+                                        "Band_Hz":  "0.5 Hz",
+                                        "Period_ms":  "2000 ms",
+                                        "Cos_Real":  -0.453029,
+                                        "Sin_Imag":  0.891496,
+                                        "Coherence":  0.9507
+                                    },
+                                    {
+                                        "Band_Hz":  "1.0 Hz",
+                                        "Period_ms":  "1000 ms",
+                                        "Cos_Real":  0.455774,
+                                        "Sin_Imag":  -0.890096,
+                                        "Coherence":  0.9517
+                                    },
+                                    {
+                                        "Band_Hz":  "1.5 Hz",
+                                        "Period_ms":  "666.67 ms",
+                                        "Cos_Real":  -0.458514,
+                                        "Sin_Imag":  0.888687,
+                                        "Coherence":  0.9526
+                                    },
+                                    {
+                                        "Band_Hz":  "2.5 Hz",
+                                        "Period_ms":  "400 ms",
+                                        "Cos_Real":  -0.463982,
+                                        "Sin_Imag":  0.885845,
+                                        "Coherence":  0.9545
+                                    },
+                                    {
+                                        "Band_Hz":  "4.0 Hz",
+                                        "Period_ms":  "250 ms",
+                                        "Cos_Real":  0.472151,
+                                        "Sin_Imag":  -0.881518,
+                                        "Coherence":  0.9572
+                                    }
+                                ],
+    "delta_cydian_sig":  "espVmark-DELTA:2ca4fb5727cb1fa93e51909cedbec63896714f3cde2f725511d49ed78e1e3ebc"
+}

@@ -1,0 +1,18 @@
+﻿{
+    "anchor_node":  "robdoenet.com",
+    "entity":  "ROBDOE PTY TLD",
+    "timestamp_utc":  "2026-12-22T03:23:39.789Z",
+    "bom_south_coast":  {
+                            "status":  "OFFLINE_FALLBACK",
+                            "station":  "Ulladulla AWS (ID 069138 / WMO 94938)",
+                            "note":  "The property \u0027observations\u0027 cannot be found on this object. Verify that the property exists."
+                        },
+    "unichain_mainnet":  {
+                             "status":  "ONLINE",
+                             "chain_id":  130,
+                             "rpc_endpoint":  "https://mainnet.unichain.org",
+                             "block_height":  "67161465",
+                             "gas_gwei":  0.0015
+                         },
+    "oracle_seal_sig":  "espVmark-ORACLE:7dc62ba9dfcf0715f39740830cc9a3451c47fc3e1115c90082ecf5e358fc71fc"
+}

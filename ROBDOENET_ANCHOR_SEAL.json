@@ -1,0 +1,28 @@
+﻿{
+    "anchor_node":  "robdoenet.com",
+    "authority_domain":  "robdoe.com",
+    "entity":  "ROBDOE PTY TLD",
+    "operator_identity":  "RobDoe",
+    "truth_engine":  "ATL https://0-robdoenet.com",
+    "timestamp_utc":  "2026-12-22T02:42:53.457Z",
+    "plenum_seal_sha256":  "bca0742d084c1f75a405b97af7f159a7098515a1f7d0c2329113a6788f90a656",
+    "biomerkle_seal_sha256":  "bca0742d084c1f75a405b97af7f159a7098515a1f7d0c2329113a6788f90a656",
+    "tactile_assist_layer":  {
+                                 "nav_guidance":  {
+                                                      "cycle":  "Steady",
+                                                      "pin_out":  "GPIO_12",
+                                                      "freq_hz":  150
+                                                  },
+                                 "boundary_warning":  {
+                                                          "cycle":  "Double_Pulse",
+                                                          "pin_out":  "GPIO_14",
+                                                          "freq_hz":  250
+                                                      },
+                                 "zone_transition":  {
+                                                         "cycle":  "Long_Sweep",
+                                                         "pin_out":  "GPIO_27",
+                                                         "freq_hz":  80
+                                                     }
+                             },
+    "robdoenet_anchor_sig":  "espVmark:c3aecf353f26e396b9785c7672be803e0d287676a010b39eef2612f5a03437ff"
+}

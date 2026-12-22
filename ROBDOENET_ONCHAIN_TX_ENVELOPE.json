@@ -1,0 +1,17 @@
+﻿{
+    "anchor_node":  "robdoenet.com",
+    "entity":  "ROBDOE PTY TLD",
+    "timestamp_utc":  "2026-12-22T03:50:47.5345860Z",
+    "sealed_json_count":  11,
+    "merkle_root":  "0x0b1037199acaf311ec1d643f76e439bb61c0b11e908b2757c81e7e74504848cb",
+    "ecdsa_p256_sig":  "0x237b7be81ef9ed86d948e64cf3c5519f604308d81fcfb765a460ffcdafb2ee7e15dcebf72a5a2a44507abd476f43da34b1686b549a342eb6416816676ad3716b",
+    "evm_tx_envelope":  {
+                            "chainId":  130,
+                            "from":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                            "to":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                            "value":  "0x0",
+                            "data":  "0x616e63680b1037199acaf311ec1d643f76e439bb61c0b11e908b2757c81e7e74504848cb"
+                        },
+    "txHash":  "0x0602d9e5b026cac2f735ff303217cae941ab9cb0feed3534ff5625de2d6c8a06",
+    "blockHash":  "0x7a5948c7cf44cf3ace43338338b22ea55a6d63e41716173539118085b6523af8"
+}

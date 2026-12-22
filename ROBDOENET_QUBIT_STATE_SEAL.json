@@ -1,0 +1,22 @@
+﻿{
+    "anchor_node":  "robdoenet.com",
+    "entity":  "ROBDOE PTY TLD",
+    "timestamp_utc":  "2026-12-22T03:33:28.211Z",
+    "num_qubits":  4,
+    "hilbert_dimension":  16,
+    "shots":  2048,
+    "entanglement":  "GHZ_MAXIMAL_SUPERPOSITION",
+    "eigenstates":  [
+                        {
+                            "Eigenstate":  "|0000\u003e",
+                            "Shots":  1000,
+                            "Probability":  48.83
+                        },
+                        {
+                            "Eigenstate":  "|1111\u003e",
+                            "Shots":  1048,
+                            "Probability":  51.17
+                        }
+                    ],
+    "qubit_seal_sig":  "espVmark-QUBIT:1b845a1b5621f4bbfdbac93be5fc93e5d0a4095e4df87a97ffdd22aa65c8a0e5"
+}
